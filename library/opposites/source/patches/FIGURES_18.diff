@@ -1,0 +1,106 @@
+diff -ru a/atlas/Atlas_of_Figures_17.json b/atlas/Atlas_of_Figures_17.json
+--- a/atlas/Atlas_of_Figures_17.json	2026-11-19 20:47:49.244288318 +0000
++++ b/atlas/Atlas_of_Figures_17.json	2026-11-19 20:47:49.271689394 +0000
+@@ -1577,7 +1577,7 @@
+     },
+     {
+       "id": 5,
+-      "name": "Coarse-graining and Thresholding",
++      "name": "Aggregation and Thresholding",
+       "description": "Specify the distinctions removed by a selected report.",
+       "figure_numbers": [
+         11,
+diff -ru a/atlas/figure_mapping_15.json b/atlas/figure_mapping_15.json
+--- a/atlas/figure_mapping_15.json	2026-11-19 20:47:49.236654275 +0000
++++ b/atlas/figure_mapping_15.json	2026-11-19 20:47:49.270825851 +0000
+@@ -342,7 +342,7 @@
+     },
+     {
+       "id": 5,
+-      "name": "Coarse-graining and Thresholding",
++      "name": "Aggregation and Thresholding",
+       "description": "Specify the distinctions removed by a selected report.",
+       "stable_ids": [
+         22,
+diff -ru a/atlas/source_figures_15.json b/atlas/source_figures_15.json
+--- a/atlas/source_figures_15.json	2026-11-19 20:47:49.229945767 +0000
++++ b/atlas/source_figures_15.json	2026-11-19 20:47:49.271412512 +0000
+@@ -1967,7 +1967,7 @@
+       "67"
+     ],
+     "key_point": "Inversion on \\(\\operatorname{Bij}(X)\\) is an involution. The map \\(f\\) on \\(X\\) is \\emph{not} an involution. The input carriers differ: bijections in one claim, states in the other.",
+-    "scope": "Appendix D.3; finite, complete three-state example. On \\(\\operatorname{Bij}(X)\\), the fixed inputs of \\(\\mathrm{Inv}\\) are exactly the involutive maps, including nonidentity ones.",
++    "scope": "Appendix D.3; finite, complete three-state example. On \\(\\operatorname{Bij}(X)\\), the fixed points of \\(\\mathrm{Inv}\\) are exactly the involutive maps, including nonidentity ones.",
+     "opening": "An inversion operator acts on \\emph{bijections}. It returns a transformation's inverse, not the effect of applying that same transformation twice to a state.",
+     "reading": "Inversion on \\(\\operatorname{Bij}(X)\\) is an involution. The map \\(f\\) on \\(X\\) is \\emph{not} an involution. The input carriers differ: bijections in one claim, states in the other.",
+     "source_file": "TOO_monochrome_figures_113-116.tex",
+diff -ru a/figures/groups/TOO_monochrome_figures_113-116.tex b/figures/groups/TOO_monochrome_figures_113-116.tex
+--- a/figures/groups/TOO_monochrome_figures_113-116.tex	2026-11-19 20:47:49.199943859 +0000
++++ b/figures/groups/TOO_monochrome_figures_113-116.tex	2026-11-19 20:47:49.270500888 +0000
+@@ -157,6 +157,6 @@
+ \]
+ \capline{Reading the figure}\par
+ Inversion on $\operatorname{Bij}(X)$ is an involution. The map $f$ on $X$ is \emph{not} an involution. The input carriers differ: bijections in one claim, states in the other.
+-\scope{Appendix D.3; finite, complete three-state example. On $\operatorname{Bij}(X)$, the fixed inputs of $\mathrm{Inv}$ are exactly the involutive maps, including nonidentity ones.}
++\scope{Appendix D.3; finite, complete three-state example. On $\operatorname{Bij}(X)$, the fixed points of $\mathrm{Inv}$ are exactly the involutive maps, including nonidentity ones.}
+ \xref{FIGURE 17: TWO-STEP RETURN \quad / \quad FIGURE 108: THREE-CYCLE \quad / \quad FIGURE 110: COMPOSITION}
+ \end{document}
+diff -ru a/figures/groups/TOO_monochrome_figures_17-20.tex b/figures/groups/TOO_monochrome_figures_17-20.tex
+--- a/figures/groups/TOO_monochrome_figures_17-20.tex	2026-11-19 20:47:49.182713187 +0000
++++ b/figures/groups/TOO_monochrome_figures_17-20.tex	2026-11-19 20:47:49.263187639 +0000
+@@ -37,7 +37,7 @@
+  \node[draw=black,rounded corners=2pt,minimum width=3.1cm,minimum height=0.95cm] (ca) at (3.3,2.67) {$000000$};
+  \node[draw=black,rounded corners=2pt,minimum width=3.1cm,minimum height=0.95cm] (cb) at (11.2,2.67) {$111111$};
+  \draw[<->,line width=1.05pt] (ca.east)--node[above,fill=white,inner sep=3pt] {$C$} (cb.west);
+- \node[font=\footnotesize,anchor=west,text=midgray] at (0,1.77) {No fixed words: every orbit has two states.};
++ \node[font=\footnotesize,anchor=west,text=midgray] at (0,1.77) {No fixed points: every orbit has two states.};
+  \draw[palegray,line width=0.8pt] (0,1.29)--(14.65,1.29);
+  \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0,0.67) {LINE REVERSAL $R$};
+  \node[draw=black,rounded corners=2pt,minimum width=3.1cm,minimum height=0.95cm] (ra) at (3.3,-0.35) {$100000$};
+diff -ru a/figures/groups/TOO_monochrome_figures_37-40.tex b/figures/groups/TOO_monochrome_figures_37-40.tex
+--- a/figures/groups/TOO_monochrome_figures_37-40.tex	2026-11-19 20:47:49.215547392 +0000
++++ b/figures/groups/TOO_monochrome_figures_37-40.tex	2026-11-19 20:47:49.270643244 +0000
+@@ -66,7 +66,7 @@
+ \end{center}
+ \vspace{0.27cm}
+ \begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+-\textbf{The same zero can mean different arrangements.} The middle and right configurations both have $r_1=0$; the second harmonic distinguishes them. Even $r_4=1$ does not identify which of these three states occurred.
++\textbf{The same zero can mean different configurations.} The middle and right configurations both have $r_1=0$; the second harmonic distinguishes them. Even $r_4=1$ does not identify which of these three states occurred.
+ }}\end{center}
+ \vspace{0.20cm}
+ \capline{Reading the figure}\par
+diff -ru a/figures/groups_print/TOO_monochrome_figures_113-116.tex b/figures/groups_print/TOO_monochrome_figures_113-116.tex
+--- a/figures/groups_print/TOO_monochrome_figures_113-116.tex	2026-11-19 20:47:49.208233443 +0000
++++ b/figures/groups_print/TOO_monochrome_figures_113-116.tex	2026-11-19 20:47:49.263027752 +0000
+@@ -157,6 +157,6 @@
+ \]
+ \capline{Reading the figure}\par
+ Inversion on $\operatorname{Bij}(X)$ is an involution. The map $f$ on $X$ is \emph{not} an involution. The input carriers differ: bijections in one claim, states in the other.
+-\scope{Appendix D.3; finite, complete three-state example. On $\operatorname{Bij}(X)$, the fixed inputs of $\mathrm{Inv}$ are exactly the involutive maps, including nonidentity ones.}
++\scope{Appendix D.3; finite, complete three-state example. On $\operatorname{Bij}(X)$, the fixed points of $\mathrm{Inv}$ are exactly the involutive maps, including nonidentity ones.}
+ \xref{FIGURE 2: TWO-STEP RETURN \quad / \quad FIGURE 100: THREE-CYCLE \quad / \quad FIGURE 102: COMPOSITION}
+ \end{document}
+diff -ru a/figures/groups_print/TOO_monochrome_figures_17-20.tex b/figures/groups_print/TOO_monochrome_figures_17-20.tex
+--- a/figures/groups_print/TOO_monochrome_figures_17-20.tex	2026-11-19 20:47:49.190793173 +0000
++++ b/figures/groups_print/TOO_monochrome_figures_17-20.tex	2026-11-19 20:47:49.262917060 +0000
+@@ -37,7 +37,7 @@
+  \node[draw=black,rounded corners=2pt,minimum width=3.1cm,minimum height=0.95cm] (ca) at (3.3,2.67) {$000000$};
+  \node[draw=black,rounded corners=2pt,minimum width=3.1cm,minimum height=0.95cm] (cb) at (11.2,2.67) {$111111$};
+  \draw[<->,line width=1.05pt] (ca.east)--node[above,fill=white,inner sep=3pt] {$C$} (cb.west);
+- \node[font=\footnotesize,anchor=west,text=midgray] at (0,1.77) {No fixed words: every orbit has two states.};
++ \node[font=\footnotesize,anchor=west,text=midgray] at (0,1.77) {No fixed points: every orbit has two states.};
+  \draw[palegray,line width=0.8pt] (0,1.29)--(14.65,1.29);
+  \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0,0.67) {LINE REVERSAL $R$};
+  \node[draw=black,rounded corners=2pt,minimum width=3.1cm,minimum height=0.95cm] (ra) at (3.3,-0.35) {$100000$};
+diff -ru a/figures/groups_print/TOO_monochrome_figures_37-40.tex b/figures/groups_print/TOO_monochrome_figures_37-40.tex
+--- a/figures/groups_print/TOO_monochrome_figures_37-40.tex	2026-11-19 20:47:49.223209147 +0000
++++ b/figures/groups_print/TOO_monochrome_figures_37-40.tex	2026-11-19 20:47:49.263113345 +0000
+@@ -66,7 +66,7 @@
+ \end{center}
+ \vspace{0.27cm}
+ \begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+-\textbf{The same zero can mean different arrangements.} The middle and right configurations both have $r_1=0$; the second harmonic distinguishes them. Even $r_4=1$ does not identify which of these three states occurred.
++\textbf{The same zero can mean different configurations.} The middle and right configurations both have $r_1=0$; the second harmonic distinguishes them. Even $r_4=1$ does not identify which of these three states occurred.
+ }}\end{center}
+ \vspace{0.20cm}
+ \capline{Reading the figure}\par

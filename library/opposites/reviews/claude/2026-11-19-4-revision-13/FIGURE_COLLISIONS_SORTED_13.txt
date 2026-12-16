@@ -1,0 +1,40 @@
+FIGURE COLLISIONS IN REVISION 12, SORTED BY CLAUDE (2026-11-19)
+
+Method: for each of the 44 figure pages with candidates in
+COLLISION_TRIAGE_12.tsv, the overlapping word boxes were located in
+AMTO_Revision_12_Complete.pdf and the area rendered at 220-300 dpi,
+then judged by eye. Of the 147 candidates, 9 are real; the other 138
+are typesetting artefacts that print correctly: stacked fractions,
+sub- and superscripts, primes, labels under braces, kets and case
+braces. Four further faults were seen in the same crops that a
+word-box check cannot find (a line or bar through a label).
+
+REAL COLLISIONS TO REPAIR (figure numbers as printed)
+
+1. Figure 13: the small label "x" at the arrow tip sits on the last
+   letter of "PRESENT REPORT". Move the label or the heading.
+2. Figure 15: the label "Y_s" at the arrow tip sits on "REFERENCE"
+   in "ALIGNED REFERENCE". Move the label below the heading's line.
+3. Figure 21: the dashed line |1-k| = 1 runs through its own label
+   "|1 - k| = 1" at the right of the plot. Set the label above the
+   line, clear of it, inside the plot frame.
+4. Figure 39: the subscript-like "B" sits on "BELL" in "DIFFERENT
+   BELL PAIR". Move it clear of the heading.
+5. Figure 40: the label "<ZZ>" at the arrow tip is printed over
+   "JOINT SIGNS" in the heading "TWO INDEPENDENT JOINT SIGNS; ONE
+   DERIVED SIGN". Move the arrow's label or the heading.
+6. Figure 43: in the right panel, the thick black bar for outcome 11
+   covers the column label "11". Keep bars below their labels.
+7. Figure 56: the double arrow under the axis runs through the tick
+   labels "1" and "3", and the label "x'_2 - x'_0 = 2" touches the
+   open circle at 2. Lower the arrow below the tick labels and give
+   its label room.
+8. Figure 64: the legend entries "y_A" and "y_B" sit on the caption
+   "Peak sideband voltage after settling". Separate caption and
+   legend.
+9. Figure 95: the label "same report != same state" covers "h = 1"
+   under node b, and the dashed line passes through the label. Move
+   the label clear of both.
+
+After repairing, run the word-box check and a line-over-label check
+on these nine pages, and send a 300 dpi image of each.

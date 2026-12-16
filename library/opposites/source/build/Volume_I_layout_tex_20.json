@@ -1,0 +1,18 @@
+{
+  "revision": 20,
+  "tex_file": "Volume_I.tex",
+  "counts": {
+    "inline_diagram_introductions_kept": 2,
+    "short_tables_boxed": 98,
+    "long_table_leadins_in_first_head": 7,
+    "table_leadins_kept": 67,
+    "display_leadins_joined": 567,
+    "display_continuations_joined": 72,
+    "consecutive_display_groups_kept": 3,
+    "standalone_url_lines": 21,
+    "long_url_path_footnotesize": 2,
+    "source_notes_with_url_ragged_right": 1
+  },
+  "input_sha256": "1ec6fd2d50690588e6ec72c91572facc392deb1dde01218f5084c88525f91e4f",
+  "output_sha256": "0c1abfba1c6a8479bf3d0210fc38869872ac09cb66d0f2f8c538439e8046f99c"
+}

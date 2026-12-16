@@ -1,0 +1,2 @@
+line	old	new	why
+20070	the event “output \(w\)” implies	the event “output \(w\)” implies, since outcome probabilities of two unit vectors differ by at most their distance,	Proof audit note 1 (Result 72.6.1): the implicit fact stated (the founder, 2026-11-19); proved in Lean as prob_diff_le

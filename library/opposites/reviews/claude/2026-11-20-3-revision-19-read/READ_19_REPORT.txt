@@ -1,0 +1,99 @@
+REVISION 19: MY READ OF THE FINAL COMPLETE EDITION
+2026-11-20.
+
+ANSWER
+Yes, I found mistakes: 53 of them. Each is a row in READ_LOG_20.tsv, with its page,
+its line in the master and a proposed fix. Twelve rows are minor or optional. None is
+an error in a result or a proof. Every worked number I recomputed holds. Three rows
+are wrong symbols inside formulas (item 4 below).
+
+THE ONES THAT MATTER MOST
+1. The book contradicts its own last page, in 13 places (rows 45 and 50). Page 1125
+   says the group's other work "is not cited" and "The notes cite outside sources
+   only." Yet:
+   - Notes [121], [122], [127] and [130] say "Selected passages in the project's
+     Method source inform…" or similar.
+   - Page 331 mentions "the project's neural-field and holographic proposals".
+   - Page 794 quotes "the Codex's phrase", a name that appears nowhere else in the
+     book.
+   - Page 822 brings in "The Principle of Non-defeat" as if the reader knew it.
+   - Notes [126] and [131] point to the drafting record, which the reader cannot see.
+   - Four more passages in Part X point to a source without naming it: "the
+     source's practical aim", "the practical sources", "the source's spiral" and
+     "the strategic caution".
+   These are leftovers from the Revision 9 rule J4, and the gap is mine. My check
+   looked for "Living Codex" and "project text", but not for a bare "Codex",
+   "project's", "Method" or "the source's". I have now searched the master for all of
+   those words and read every hit. These 13 are all that remain. The other uses of
+   "the source's" refer to the Tao Te Ching, the Kybalion and the Tai Chi texts, which
+   the book does cite.
+2. Three pairs of figures print out of order (row 53). Figure 5 comes before Figure 4
+   (pages 203 and 205), 15 before 14 (pages 325 and 328), and 34 before 33 (pages 461
+   and 465). This gap is also mine. In Revision 19 I moved the plates' anchors and did
+   not check that the numbers still followed page order. The fix is to swap the
+   numbers in each pair. Appendix L and the concordance change to match.
+3. Twenty chapter notes, [101] to [120], have no callout in the text (row 34). Every
+   other note is called out.
+4. Three formulas carry a wrong symbol:
+   - Page 503 prints ⟨g′ₓ|gₓ⟩ where ⟨g_{x′}|gₓ⟩ is meant (row 38).
+   - On page 631 a plus sign fell into a subscript (row 42).
+   - On page 762 two superscripts carry a stray comma (row 43).
+5. Page 806 has "a understood limit" (row 47). It is the only grammar slip I found.
+6. In the source notes, 32 of the 157 printed web addresses show gaps, as in "https:
+   //www…" (row 1). The justified lines stretch them, and a reader copying one by hand
+   would copy the gaps. The fix goes in the build, not the text.
+7. One example is not credited (row 46). The window example on page 786 is Mary Parker
+   Follett's, from "Constructive Conflict" (1925). I recommend crediting her.
+
+The other rows are about notation and consistency:
+- The same object is written two ways, for example ℝ and R, 𝔽₂ and F2, 𝒟 and D.
+- One letter is used for two things: R in Chapter 101, E on pages 603 to 607.
+- The variable a is set as plain text in 16 places, where it reads like the
+  article.
+- Thirteen raw \emph commands in Appendix L print correctly in the PDF, but the HTML
+  and EPUB drop the words (row 52).
+
+HOW I READ IT
+- The text: all 35,648 lines of the master, in 116 parts, each part against the PDF
+  pages it prints on.
+- The mathematics: I recomputed every worked number in Chapters 101 to 132 and every
+  appendix table I could compute. That includes Appendix E's 64 rows, its fixed
+  points, orbits and Burnside count, and Appendices F, G20 and M. All hold.
+- The cross-references: all 159 cited Results and every Definition exist, and so do
+  all 338 glossary locators. The three parts of Appendix L agree with each other (116
+  figures, 70 operations). The note numbers cited in Appendix J match the notes.
+- Whole-book scans for raw markup, stray symbols, spacing and mixed notation.
+- The PDF:
+  - No text is within half an inch of the trim. Only plates reach past the text
+    block, and by 7 points or less.
+  - All 10 blank pages are left-hand pages, there so that the next section opens on
+    a right-hand page: six parts, the appendices, Appendix M, the note for machine
+    readers and the closing page.
+  - I looked at all 1,125 pages on 38 contact sheets. The page order of all 116 plates
+    was checked against the figure numbers. That is how row 53 was found.
+
+WHAT I DID NOT CHECK
+- The quotations from Legge's Tao Te Ching, Hegel and the Kybalion against the
+  printed books.
+- The four web addresses still unconfirmed from Revision 19. Opening them once in a
+  browser would settle it.
+- Fine typography. I saw the pages at thumbnail size, 30 to a sheet. That is enough
+  for layout, blank pages and plates, but not for kerning or one wrong glyph. The text
+  itself I read in full, from the master and from the PDF's own text.
+- The HTML and EPUB, beyond the one test that found row 52.
+
+WHAT I WILL DO NEXT (my inclinations, as you said)
+- Revision 20, the text round. As in Revision 19, I will apply the fixes to the master
+  myself and check each one. Then I will write ChatGPT a letter for the build work:
+  the renumbered figures, the web-address notes, and a fresh PDF. I will take all 12
+  optional rows as well, credit Follett, and make the 20 "ln" into "log" so the
+  natural logarithm has one notation. G1 from my Revision 19 review (Appendix L line
+  34907) goes in too.
+- When their PDF comes back, I will read every page that changed.
+- The printer and binder stay for last, as you said.
+
+FILES
+- READ_LOG_20.tsv: the 53 findings.
+- tools/: the scripts I used for the read (ctx.py looks up a phrase on its page; the
+  scan, note, cross-reference and structure checks; pdfscan.py for margins and blank
+  pages).

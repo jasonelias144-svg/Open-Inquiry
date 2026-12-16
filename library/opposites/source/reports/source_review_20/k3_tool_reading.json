@@ -1,0 +1,20 @@
+[
+  {
+    "file": "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/claude_tools_20/urlocc.py",
+    "sha256": "e9b101f3dc99260322a60d59dbd816e89515f2bc3b9d563fd29554424ecebaba",
+    "fully_read_before_execution": true,
+    "safe_for_requested_read_only_check": true
+  },
+  {
+    "file": "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/claude_tools_20/urlgaps.py",
+    "sha256": "3fa43d494f772804ecebc255243aaa343e545700b6ed24e12dc9f65ea4fa7b06",
+    "fully_read_before_execution": true,
+    "safe_for_requested_read_only_check": true
+  },
+  {
+    "file": "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/claude_tools_20/noteindent2.py",
+    "sha256": "d2ab847ae349828cc137b35c30f75dc34575b47ca2a7018e2ca2061b21cc5df7",
+    "fully_read_before_execution": true,
+    "safe_for_requested_read_only_check": true
+  }
+]

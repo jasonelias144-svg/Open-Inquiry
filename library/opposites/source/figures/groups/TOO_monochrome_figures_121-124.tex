@@ -1,0 +1,150 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,array}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,shapes.misc}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad APPENDIX #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{17pt}{\sffamily\bfseries\Large #3}\par\vspace{8pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.38em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.20em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% 121
+\figurehead{121}{I}{One word can name four different operations}
+Appendix I warns that \emph{inverse}, \emph{inverse image}, \emph{converse}, and \emph{reciprocal} answer different questions. The operation, carrier, and input type must be retained.
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},>=Stealth]
+\foreach \x/\y/\lab in {0/4.2/Function inverse,6/4.2/Inverse image,0/1.1/Relation converse,6/1.1/Numerical reciprocal}{
+ \draw[rounded corners=5pt,line width=0.55pt,fill=gray!5] (\x,\y) rectangle ++(5.6,2.6);
+ \node[anchor=north west,font=\sffamily\bfseries\small] at (\x+0.21,\y+2.39) {\lab};
+}
+\node[align=center] at (2.8,5.75) {$g(t)=t+1$};
+\node[align=center] at (2.8,5.03) {$g^{-1}(t)=t-1$};
+\node[align=center] at (8.8,5.75) {$f(t)=t^2,\quad t\in\mathbb R$};
+\node[align=center] at (8.8,5.03) {$f^{-1}(\{4\})=\{-2,2\}$};
+\node[align=center] at (2.8,2.65) {$R=\{(a,b)\}$};
+\node[align=center] at (2.8,1.88) {$R^{\smile}=\{(b,a)\}$};
+\node[align=center] at (8.8,2.65) {$r(x)=1/x,\quad x\ne 0$};
+\node[align=center] at (8.8,1.88) {$r(2)=1/2,\quad r(r(2))=2$};
+\end{tikzpicture}
+\end{center}
+\[
+\underbrace{g^{-1}}_{\text{inverse function}}\qquad
+\underbrace{f^{-1}(B)}_{\text{preimage of a set}}\qquad
+\underbrace{R^{\smile}}_{\text{converse relation}}\qquad
+\underbrace{1/x}_{\text{numeric reciprocal}}
+\]
+\capline{Reading the figure}\par
+Notation alone does not determine the operation. In particular, $f^{-1}(\{4\})$ exists as an inverse image even though $f(t)=t^2$ has no inverse function on all of $\mathbb R$.
+\scope{Appendix I.6, with working definitions in I.2--I.5 and Appendix B.3. The displayed mappings are explicit illustrative instances of the four distinctions; they do not identify the four operations.}
+\xref{FIGURE 114: AN INVERSE IMAGE IS NOT AN INVERSE FUNCTION}
+\xref{FIGURE 116: INVERTING A MAP IS NOT ITERATING ITS ACTION}
+\xref{FIGURE 26: PRESERVATION IS NOT ALWAYS EQUIVALENCE}
+\newpage
+% 122
+\figurehead{122}{I}{The question selects a path through the glossary}
+An alphabetical glossary and a conceptual index locate the same terms differently. Appendix I.8 organizes entry routes by the question under investigation, not by a universal equivalence of terms.
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[anchor=west,font=\sffamily\bfseries\small] at (0.2,6.1) {QUESTION};
+\node[anchor=west,font=\sffamily\bfseries\small] at (4.36,6.1) {TERMS TO CONNECT};
+\node[anchor=west,font=\sffamily\bfseries\small] at (9.4,6.1) {RETURN ROUTE};
+\foreach \y/\q/\terms/\route in {
+ 4.9/{What kind of opposition?}/{Carrier, predicate, complement,\ldots}/{Ch. 2--4; 10--16; A},
+ 3.25/{What does a report retain?}/{Observable, fiber, aggregation,\ldots}/{Ch. 42--49; H.3},
+ 1.6/{How should inquiry proceed?}/{Evidence, counterexample, witness,\ldots}/{Ch. 121--132; G--H}
+}{
+ \draw[gray!40] (0.16,\y-0.64)--(11.65,\y-0.64);
+ \node[draw,rounded corners=3pt,align=left,anchor=west,minimum height=1.05cm,text width=3.55cm,inner sep=6pt] at (0.18,\y) {\q};
+ \node[draw,rounded corners=3pt,align=left,anchor=west,minimum height=1.05cm,text width=3.95cm,inner sep=6pt] at (4.37,\y) {\terms};
+ \node[draw,rounded corners=3pt,align=left,anchor=west,minimum height=1.05cm,text width=2.25cm,inner sep=5pt] at (9.43,\y) {\route};
+ \draw[->,thick] (3.93,\y)--(4.34,\y);\draw[->,thick] (8.92,\y)--(9.40,\y);
+}
+\node[font=\footnotesize,align=center] at (5.9,0.25) {The routes retrieve arguments; they do not replace their local definitions and conditions.};
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+The same method can begin from a named term, a reader's question, or a formal result. The conceptual index directs a reader to chapter and appendix ranges; the individual glossary entries supply more specific locators.
+\scope{Appendix I.8--I.9, with three abbreviated, faithful routes from its nine-row conceptual index. The middle column is selective, not a complete reproduction of the source table. The routes do not impose one meaning across disciplines.}
+\xref{FIGURE 100: THE MINIMUM REPORT DEPENDS ON THE QUESTIONS ASKED}
+\xref{FIGURE 103: A TYPED MAP CAN DERIVE A SOLE-SPEAKER ANSWER}
+\xref{FIGURE 121: ONE WORD CAN NAME FOUR DIFFERENT OPERATIONS}
+\newpage
+% 123
+\figurehead{123}{J}{The source witness does not license every conclusion}
+The reading appendix distinguishes what an identified source directly supports from claims requiring new evidence or interpretation.
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries\footnotesize,align=center] at (2.05,6.5) {IDENTIFIED\\WITNESS};
+\node[font=\sffamily\bfseries\footnotesize,align=center] at (6.0,6.5) {SUPPORTED\\READING};
+\node[font=\sffamily\bfseries\footnotesize,align=center] at (10.0,6.5) {FURTHER TEST\\NEEDED};
+\foreach \y/\a/\b/\c in {
+ 5.0/{Selected score passage}/{Notated voice relation}/{Audible or listener effect},
+ 3.2/{Identified Taiji text}/{Stated instructional terms}/{Physiological efficacy},
+ 1.4/{Chosen translation}/{Wording of the passage}/{Universal empirical claim}
+}{
+ \node[draw,rounded corners=3pt,fill=gray!7,minimum width=3.33cm,minimum height=1.2cm,align=center,text width=3.05cm] at (2.03,\y) {\a};
+ \node[draw,rounded corners=3pt,minimum width=3.33cm,minimum height=1.2cm,align=center,text width=3.05cm] at (6.04,\y) {\b};
+ \node[draw,dashed,rounded corners=3pt,minimum width=3.33cm,minimum height=1.2cm,align=center,text width=3.05cm] at (10.06,\y) {\c};
+ \draw[->,thick] (3.74,\y)--(4.35,\y);
+ \draw[->,dashed,gray] (7.74,\y)--(8.36,\y);
+}
+\node[align=center,font=\footnotesize] at (6.0,0.34) {Solid arrow: support within the stated reading.\qquad Dashed arrow: additional investigation required.};
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+A score may settle a notated interval without measuring a performance. An instructional text may identify a practice without experimentally establishing its effects. A translation documents a selected wording, not the truth of every proposition attributed to it.
+\scope{Appendix J.3--J.5. These are epistemic scope markers, not claims that the further effects are false. An expanded inquiry requires the particular score, practice, translation, and evidence appropriate to its question.}
+\xref{FIGURE 83: ACKNOWLEDGING A FACT DOES NOT SETTLE ITS MEANING}
+\xref{FIGURE 99: FINITE AGREEMENT DOES NOT IDENTIFY AN UNRESTRICTED RULE}
+\xref{FIGURE 111: A FAILED REPAIR ROUTE IS NOT A PROOF OF NECESSITY}
+\newpage
+%124
+\figurehead{124}{J}{An established identity is not a checked artifact}
+The companion proof development distinguishes a displayed mathematical result from its checked artifact. A successful machine check has its own declared system, theorem statement, and retained proof.
+\[
+ U\subseteq X,\quad A\subseteq X:\qquad (X\setminus A)\cap U\;=\; U\setminus(A\cap U).
+\]
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\foreach \xx/\name in {0/{Restriction after complement},6.05/{Complement after restriction}}{
+ \draw[thick] (\xx+0.25,0.65) rectangle ++(5.4,3.7);
+ \node[anchor=north,font=\sffamily\bfseries\small] at (\xx+2.94,4.13) {\name};
+ \begin{scope}
+  \clip (\xx+2.33,2.31) circle (1.07);
+  \fill[gray!45] (\xx+2.33,2.31) circle (1.07);
+  \fill[white] (\xx+3.45,2.31) circle (1.12);
+ \end{scope}
+ \draw[very thick] (\xx+2.33,2.31) circle (1.07);
+ \draw[very thick] (\xx+3.45,2.31) circle (1.12);
+ \node[font=\footnotesize] at (\xx+1.26,3.25) {$U$};
+ \node[font=\footnotesize] at (\xx+4.44,3.23) {$A$};
+ \node[font=\footnotesize] at (\xx+4.72,0.87) {$X$};
+}
+\node[font=\footnotesize,align=center] at (2.94,0.25) {$U\cap (X\setminus A)$};
+\node[font=\footnotesize,align=center] at (9.0,0.25) {$U\setminus(A\cap U)$};
+\end{tikzpicture}
+\end{center}
+\begin{center}
+\begin{tabular}{@{}p{0.21\textwidth}p{0.68\textwidth}@{}}
+\toprule
+Status & What is retained \\
+\midrule
+\textbf{Displayed result} & The set identity and its assumptions, including $U=\varnothing$. \\
+\textbf{Checked artifact} & lean/AMTO/Part1.lean, theorem result\_3\_6\_1 (Lean 4 v4.36.0, 2026-11-19). \\
+\textbf{What a check does not add} & The book's interpretation of the identity. \\
+\bottomrule
+\end{tabular}
+\end{center}
+\capline{Reading the figure}\par
+Both shaded regions are the same. That mathematical fact does not by itself show that a proof assistant has verified the statement; the checked record is a separate artifact, lean/AMTO/Part1.lean, theorem result\_3\_6\_1.
+\scope{Appendix J.6, M6, and J.9. The Lean companion records a formal check of the restriction identity, including the empty-carrier case. Its README and proof register identify the checker, versions, and axiom audit; the interpretation requires separate argument.}
+\xref{FIGURE 99: FINITE AGREEMENT DOES NOT IDENTIFY AN UNRESTRICTED RULE}
+\xref{FIGURE 103: A TYPED MAP CAN DERIVE A SOLE-SPEAKER ANSWER}
+\xref{FIGURE 111: A FAILED REPAIR ROUTE IS NOT A PROOF OF NECESSITY}
+\end{document}

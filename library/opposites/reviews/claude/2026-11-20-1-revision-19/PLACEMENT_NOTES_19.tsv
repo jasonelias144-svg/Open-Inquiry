@@ -1,0 +1,117 @@
+figure	chapter	section	basis
+14	47	8	cited: "forced oscillator from Chapter 47.8"
+16	47	11	cited: "ambiguity appears in Chapter 47.11"
+19	50	4	cited 50.3-50.4; the plate shows the reachable sets defined in 50.4
+20	51	7	cited 51.7-51.9; the comparison table it plots is in 51.7
+21	52	4	read: the scalar feedback classification of 52.4
+22	53	7	read: title matches 53.7 Recovery of Radius and Retention of Phase
+23	54	5	read: the values w1=1.6, w2=1.0, K=0.5 and the two fixed phases are 54.5
+24	55	3	read: the three configurations are 55.3's table
+25	57	3	read: anchored right (marginal bounds and joint reachable set)
+26	58	11	cited 58.3, 58.8-58.11; the plate uses 58.11 numbers
+27	59	7	anchored right (the deadlines and the table of 59.7)
+28	60	3	anchored right (60.3 example)
+29	61	3	anchored right (cited 61.1-61.3)
+30	63	2	read: inclusive and exclusive OR are introduced in 63.2 (build anchors it in 63.1 by the fallback)
+31	64	2	read: the tonal example and threshold table of 64.2 (build: 64.3)
+32	64	6	cited 64.6
+33	65	7	cited 65.7 (build: 65.1 by the fallback; prints on p462 before 65.3)
+34	65	3	cited 65.2-65.3
+35	66	8	cited 66.8 (build: 66.2)
+36	66	9	cited 66.9
+37	67	2	read: meet, join and orthocomplement are defined in 67.2 (build: 67.1)
+38	67	9	cited 67.9
+39	68	4	read: anchored right (68.4 the same local states, two wholes)
+40	68	7	cited 68.7
+41	69	7	read: the direct circuit is 69.7 and the run 69.4 (build: 69.3; prints p499 after 69.5). Choose 69.7.
+42	70	2	read: anchored right (70.2 Toffoli)
+43	71	4	read: the four-candidate calculation 71.2-71.4 (build: 71.2)
+44	71	8	anchored right (71.8)
+45	72	11	anchored right (72.11 total cost)
+46	73	5	cited 73.5-73.6
+47	76	6	cited 76.6
+48	77	5	cited 77.5
+49	78	4	cited 78.4-78.5
+50	80	5	read: velocity, shear and dissipation; dissipation is defined in 80.5 (build: 80.1 by the fallback, prints p585 before 80.2)
+51	81	5	read: reversal of U, 81.5 (build: 81.4)
+52	82	4	read: initial data select the mixture (82.4) (build: 82.3)
+53	82	5	read: a standing wave, nodes (82.5-82.6) (build: 82.6)
+54	83	6	read: bandwidth and ring-down, 83.6-83.7 (build: 83.7)
+55	84	7	read: the finite product 84.7 (cited 84.3-84.8; build: 84.2, prints p620 before 84.5)
+56	85	2	cited 85.2; anchored right
+57	86	4	read: yielding and sticking, 86.3-86.4 (cited 86.3; build: 86.12)
+58	87	8	cited 87.7-87.9 (build: 87.4, prints p646 before 87.7)
+59	88	4	cited 88.4 (build: 88.1, prints p651 before 88.4)
+60	89	2	cited 89.2-89.4 (build: 89.1)
+61	90	8	cited 90.8; anchored right
+62	91	5	read: letter reflection 91.5-91.7 (cited 91.4-91.7)
+63	92	3	read: the passing role 92.3 (cited 92.2-92.8; build: 92.2)
+64	93	6	cited 93.6; anchored right
+65	94	5	read: the fitting set A defined in 94.5 (cited 94.4-94.8; build: 94.6)
+66	95	5	cited 95.5-95.8 (build: 95.1, prints p706 before 95.2)
+67	96	5	cited 96.5; anchored right
+68	97	5	cited 97.5-97.7; anchored right
+69	98	5	cited 98.5; anchored right
+70	99	4	cited 99.4; anchored right
+71	100	8	read: counterweights 100.8 (scope cites 100.7-100.9; build: 100.8, anchored right)
+72	101	4	read: represented vs modeled feasible sets, defined in 101.4 (scope cites 101.1-101.4; build: 101.1, plate p760 before 101.4)
+73	102	7	read: repeated game and V_C, V_D defined in 102.7 (scope cites 102.4-102.7; build: 102.4, plate p770 before 102.7)
+74	103	7	read: the 11:10 report and the 12:10 completion, 103.7 (scope cites 103.6-103.8; build: fallback 103.1, plate p777 two pages BEFORE the case is introduced on p778)
+75	104	10	read: ratio and resource slack defined in 104.10 (scope cites 104.4-104.10; build: 104.4, plate p786 two pages before sigma and rho are defined on p788)
+76	105	6	read: the Lina-Oren case, 105.6 (scope cites 105.4-105.8; build: 105.4, plate p794 lands inside 105.6 anyway)
+77	106	7	read: rules restricting actions, 106.7 (scope cites 106.6-106.8; build: 106.7, anchored right)
+78	107	3	cited 107.3-107.5; anchored right (107.3)
+79	108	4	read: partial allocations and shortfalls, 108.4 (scope cites 108.2-108.4; build: fallback 108.1, plate p816 one page before 108.4)
+80	109	8	read: the repair record (B,E), 109.8 (scope cites 109.8; build: 109.6, plate p826 one page before 109.8)
+81	110	2	cited 110.2 and 110.6; anchored right (110.2)
+82	111	2	cited 111.2-111.6; anchored right (111.2)
+83	112	2	cited 112.2-112.6; anchored right (112.2)
+84	113	9	cited 113.9-113.10; anchored right (113.9)
+85	114	10	read: the weighted update, 114.10 (scope cites 114.1 and 114.10; build: 114.9, plate p868 lands at the start of 114.10)
+86	115	6	read: the allocation outcome, 115.6-115.8 (cites 115.6-115.9; build: 115.1, plate p872 three pages before 115.6 on p874)
+87	116	4	read: output fibers and recovery, 116.4 (cites 116.2, 116.4, 116.6; build: fallback 116.1, plate p879 before 116.2)
+88	117	7	cited 117.6-117.7; anchored right (117.7)
+89	118	7	read: the orbit radii across the family, 118.7 (cites 118.6-118.8; build: 118.3, plate p896 one page before the model is introduced on p897)
+90	119	7	cited 119.7; anchored right
+91	120	3	read: minimum report, 120.3 (cited 120.3; build: fallback 120.1, plate p910 inside 120.3)
+92	121	4	read: the receipt question and the two extensions, 121.4 (scope cites 121.3-121.5; build: 121.9, plate p922 four pages after 121.4)
+93	122	6	cited 122.6; anchored right
+94	123	3	cited 123.1-123.4; anchored right (123.3)
+95	124	3	cited 124.3; anchored right
+96	125	3	pilot plate (head gives chapter only); the midpoint field, 125.3; plate p948 after 125.3 on p947: right
+97	125	6	read: the transformation table, 125.6 (scope cites 125.3-125.6; build: 125.3, plate p949 two pages before 125.6 on p951)
+98	126	3	read: the four occupancy regions, 126.3 (cites 126.1-126.6; build: 126.3, anchored right)
+99	127	5	read: the fixed-flux source minimum, 127.5 (scope cites 127.5-127.8; build: fallback 127.1, plate p964 one page before 127.5)
+100	128	7	read: the three-cycle, 128.7 (cites 128.7; build: 128.2, plate p971 two pages before 128.7 on p973)
+101	129	3	cited 129.3 and 129.6; anchored right (129.3)
+102	130	3	read: the two-involution proposal, 130.3 (scope cites 130.3-130.5; build: fallback 130.1, plate p985 lands after 130.3 starts on p984 anyway)
+103	131	2	read: the witness (2,1), 131.2 (scope cites 131.2-131.7; build: fallback 131.1, plate p992 lands after 131.2 on p991 anyway)
+104	132	2	read: the J and K maps, 132.2 (cites 132.1-132.3; build: 132.1, plate p997 one page before 132.2)
+105	A	6	appendix plate; cites A.6; plate p1009 after A.6 on p1007: right
+106	B	3	appendix plate; cites B.3 and C.1; plate p1016 after B.3 on p1013: right
+107	C	2	appendix plate; cites C.2 and B.2; plate p1021 before C.2 on p1022 (one page early)
+108	D	3	appendix plate; cites D.3; plate p1032 after D.3 on p1031: right
+109	E	6	appendix plate; cites E.5-E.6; plate p1044 after E.6 on p1042: right
+110	F	3	appendix plate; cites F.2-F.3; plate p1049 after F.3 on p1048: right
+111	G	3	appendix plate; cites G.3 (G07); build: G.1, plate p1057 two pages before G.3 on p1059
+112	H	6	appendix plate; cites H.5-H.6; build: H.2, plate p1066 three pages before H.5 on p1069
+113	I	6	appendix plate; cites I.6 and I.2-I.5; build: I.1, plate p1075 before I.6
+114	I	8	appendix plate; cites I.8-I.9; build: I.1, plate p1076 well before I.8
+115	J	3	appendix plate; cites J.3-J.5; build: J.1?, plate p1095 after J.3 on p1090: right
+116	J	6	appendix plate; cites J.6 (M6) and J.9; plate p1096 before M6 on p1097 (one page early)
+1	12	1	pilot plate (head gives chapter only); the four regions are defined in 12.1
+2	23	5	read: C has no fixed word (23.4), R fixes eight (23.5); build: fallback 23.1
+3	25	4	pilot plate (head gives chapter only); atlas cites 25.4, the six-line rotation
+4	28	6	read: opposed, orthogonal, independent, 28.6; build: fallback 28.1
+5	28	4	read: the matrix whose inverse depends on the field, 28.4; anchored right
+6	29	2	read: preservation and reflection, 29.2; anchored right
+7	30	4	read: a finite constant does not bound the configuration, 30.4; build: 30.2
+8	35	3	read: supplied edge rules versus projections (the scope's point), 35.3; build: 35.2
+9	37	7	read: which boundary is changed, 37.7; anchored right
+10	42	8	read: sampling and apparent rest, 42.8 (head names Chapters 42 and 53); build: fallback 42.1
+11	44	3	read: hidden magnitude after the fibers of 44.2, 44.3; build: fallback 44.1
+12	45	6	read: the exact sign example, 45.6; anchored right
+13	46	5	cited 46.5; anchored right
+15	47	5	read: a reference that makes phase readable, 47.5; anchored right
+17	48	5	cited 48.5; anchored right
+18	49	3	cited 49.3; build: fallback 49.1

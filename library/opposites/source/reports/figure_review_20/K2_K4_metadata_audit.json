@@ -1,0 +1,159 @@
+{
+  "pass": true,
+  "figure_records": 116,
+  "stable_id_number_changes": [
+    {
+      "stable_id": 25,
+      "before": 5,
+      "after": 4,
+      "title": "The same matrix can lose its inverse"
+    },
+    {
+      "stable_id": 29,
+      "before": 4,
+      "after": 5,
+      "title": "Opposition, orthogonality, independence"
+    },
+    {
+      "stable_id": 42,
+      "before": 15,
+      "after": 14,
+      "title": "A reference turns phase into a readable distinction"
+    },
+    {
+      "stable_id": 43,
+      "before": 14,
+      "after": 15,
+      "title": "Resonance is a response, not a guaranteed reception"
+    },
+    {
+      "stable_id": 55,
+      "before": 34,
+      "after": 33,
+      "title": "The negation stays fixed while the conjunction changes"
+    },
+    {
+      "stable_id": 56,
+      "before": 33,
+      "after": 34,
+      "title": "The same relations yield different compositions"
+    }
+  ],
+  "operation_index_changes": [
+    {
+      "operation": 8,
+      "before": [
+        4,
+        16,
+        38,
+        39,
+        40
+      ],
+      "after": [
+        5,
+        16,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "operation": 9,
+      "before": [
+        5,
+        17,
+        42
+      ],
+      "after": [
+        4,
+        17,
+        42
+      ]
+    },
+    {
+      "operation": 14,
+      "before": [
+        10,
+        13,
+        15,
+        52
+      ],
+      "after": [
+        10,
+        13,
+        14,
+        52
+      ]
+    },
+    {
+      "operation": 29,
+      "before": [
+        13,
+        14,
+        27,
+        53,
+        74
+      ],
+      "after": [
+        13,
+        15,
+        27,
+        53,
+        74
+      ]
+    },
+    {
+      "operation": 38,
+      "before": [
+        5,
+        19,
+        64,
+        83
+      ],
+      "after": [
+        4,
+        19,
+        64,
+        83
+      ]
+    },
+    {
+      "operation": 54,
+      "before": [
+        2,
+        5,
+        85,
+        100
+      ],
+      "after": [
+        2,
+        4,
+        85,
+        100
+      ]
+    },
+    {
+      "operation": 63,
+      "before": [
+        2,
+        5,
+        104,
+        109
+      ],
+      "after": [
+        2,
+        4,
+        104,
+        109
+      ]
+    }
+  ],
+  "historical_files_and_plate_sources_unchanged": 36,
+  "section_anchors_preserved": 116,
+  "source_snapshot_comparison_key": "stable_id",
+  "public_atlas_operation_index_consistent": true,
+  "raw_emphasis_macros_remaining": 0,
+  "raw_L_macros_remaining": 0,
+  "master20_unchanged": true,
+  "record_field_changes": 50
+}

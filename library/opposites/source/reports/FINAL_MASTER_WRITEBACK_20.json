@@ -1,0 +1,750 @@
+{
+  "revision": 20,
+  "input_master_sha256": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+  "final_master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "line_count_unchanged": true,
+  "changed_line_count": 148,
+  "only_appendix_L_page_numbers": true,
+  "changes": [
+    {
+      "line": 34914,
+      "before": "Figure 57. Changing one relation while keeping another. Chapter 86, page 639.",
+      "after": "Figure 57. Changing one relation while keeping another. Chapter 86, page 637."
+    },
+    {
+      "line": 34918,
+      "before": "Figure 67. Useful absence depends on a present arrangement. Chapter 96, page 719.",
+      "after": "Figure 67. Useful absence depends on a present arrangement. Chapter 96, page 717."
+    },
+    {
+      "line": 34922,
+      "before": "Figure 68. Reciprocal dependence is not yet contradiction. Chapter 97, page 727.",
+      "after": "Figure 68. Reciprocal dependence is not yet contradiction. Chapter 97, page 725."
+    },
+    {
+      "line": 34926,
+      "before": "Figure 72. A represented option may not be available. Chapter 101, page 763.",
+      "after": "Figure 72. A represented option may not be available. Chapter 101, page 761."
+    },
+    {
+      "line": 34930,
+      "before": "Figure 76. Access does not extend an agreement. Chapter 105, page 797.",
+      "after": "Figure 76. Access does not extend an agreement. Chapter 105, page 795."
+    },
+    {
+      "line": 34934,
+      "before": "Figure 81. Three movements across three domains. Chapter 110, page 835.",
+      "after": "Figure 81. Three movements across three domains. Chapter 110, page 833."
+    },
+    {
+      "line": 34938,
+      "before": "Figure 93. A recorded absence is not an unfilled entry. Chapter 122, page 929.",
+      "after": "Figure 93. A recorded absence is not an unfilled entry. Chapter 122, page 927."
+    },
+    {
+      "line": 34942,
+      "before": "Figure 96. Opposite charges: canceling scalar, reinforcing field. Chapter 125, page 949.",
+      "after": "Figure 96. Opposite charges: canceling scalar, reinforcing field. Chapter 125, page 947."
+    },
+    {
+      "line": 34946,
+      "before": "Figure 98. Four activity profiles from one pair of predicates. Chapter 126, page 957.",
+      "after": "Figure 98. Four activity profiles from one pair of predicates. Chapter 126, page 955."
+    },
+    {
+      "line": 34950,
+      "before": "Figure 104. An involution may exchange states or fix them. Chapter 132, page 998.",
+      "after": "Figure 104. An involution may exchange states or fix them. Chapter 132, page 996."
+    },
+    {
+      "line": 34954,
+      "before": "Figure 105. Opposed changes are not necessarily inverse actions. Appendix A, page 1010.",
+      "after": "Figure 105. Opposed changes are not necessarily inverse actions. Appendix A, page 1008."
+    },
+    {
+      "line": 34958,
+      "before": "Figure 112. A change of carrier is not a change of membership. Appendix H, page 1068.",
+      "after": "Figure 112. A change of carrier is not a change of membership. Appendix H, page 1066."
+    },
+    {
+      "line": 34962,
+      "before": "Figure 114. The question selects a path through the glossary. Appendix I, page 1085.",
+      "after": "Figure 114. The question selects a path through the glossary. Appendix I, page 1083."
+    },
+    {
+      "line": 34997,
+      "before": "Figure 46. An exact Boolean context is not the whole quantum lattice. Chapter 73, page 534.",
+      "after": "Figure 46. An exact Boolean context is not the whole quantum lattice. Chapter 73, page 533."
+    },
+    {
+      "line": 35001,
+      "before": "Figure 51. Reversal changes signs, not every observable. Chapter 81, page 595.",
+      "after": "Figure 51. Reversal changes signs, not every observable. Chapter 81, page 593."
+    },
+    {
+      "line": 35005,
+      "before": "Figure 52. The same initial shape can have opposed futures. Chapter 82, page 604.",
+      "after": "Figure 52. The same initial shape can have opposed futures. Chapter 82, page 602."
+    },
+    {
+      "line": 35009,
+      "before": "Figure 56. The anchor, not just the units, controls a ratio. Chapter 85, page 628.",
+      "after": "Figure 56. The anchor, not just the units, controls a ratio. Chapter 85, page 626."
+    },
+    {
+      "line": 35013,
+      "before": "Figure 62. The carrier decides whether a reflection is exact. Chapter 91, page 677.",
+      "after": "Figure 62. The carrier decides whether a reflection is exact. Chapter 91, page 675."
+    },
+    {
+      "line": 35017,
+      "before": "Figure 64. Operation order changes the same two frequencies. Chapter 93, page 694.",
+      "after": "Figure 64. Operation order changes the same two frequencies. Chapter 93, page 692."
+    },
+    {
+      "line": 35021,
+      "before": "Figure 70. Contrary motion can preserve one projection. Chapter 99, page 744.",
+      "after": "Figure 70. Contrary motion can preserve one projection. Chapter 99, page 742."
+    },
+    {
+      "line": 35025,
+      "before": "Figure 85. A fixed point need not attract repeated exchanges. Chapter 114, page 871.",
+      "after": "Figure 85. A fixed point need not attract repeated exchanges. Chapter 114, page 869."
+    },
+    {
+      "line": 35029,
+      "before": "Figure 97. One canceled charge total, four different field results. Chapter 125, page 952.",
+      "after": "Figure 97. One canceled charge total, four different field results. Chapter 125, page 950."
+    },
+    {
+      "line": 35033,
+      "before": "Figure 100. A three-cycle cannot become an exact two-state flip. Chapter 128, page 973.",
+      "after": "Figure 100. A three-cycle cannot become an exact two-state flip. Chapter 128, page 971."
+    },
+    {
+      "line": 35037,
+      "before": "Figure 102. Two self-undoing operations need not compose to one. Chapter 130, page 985.",
+      "after": "Figure 102. Two self-undoing operations need not compose to one. Chapter 130, page 983."
+    },
+    {
+      "line": 35041,
+      "before": "Figure 106. An inverse image is not an inverse function. Appendix B, page 1017.",
+      "after": "Figure 106. An inverse image is not an inverse function. Appendix B, page 1015."
+    },
+    {
+      "line": 35045,
+      "before": "Figure 108. Inverting a map is not iterating its action. Appendix D, page 1032.",
+      "after": "Figure 108. Inverting a map is not iterating its action. Appendix D, page 1030."
+    },
+    {
+      "line": 35049,
+      "before": "Figure 109. Equal orbit counts need not give equal partitions. Appendix E, page 1043.",
+      "after": "Figure 109. Equal orbit counts need not give equal partitions. Appendix E, page 1041."
+    },
+    {
+      "line": 35053,
+      "before": "Figure 113. One word can name four different operations. Appendix I, page 1084.",
+      "after": "Figure 113. One word can name four different operations. Appendix I, page 1082."
+    },
+    {
+      "line": 35088,
+      "before": "Figure 45. A query advantage is not a total-cost theorem. Chapter 72, page 528.",
+      "after": "Figure 45. A query advantage is not a total-cost theorem. Chapter 72, page 527."
+    },
+    {
+      "line": 35092,
+      "before": "Figure 48. Stationary action need not be least action. Chapter 77, page 564.",
+      "after": "Figure 48. Stationary action need not be least action. Chapter 77, page 562."
+    },
+    {
+      "line": 35096,
+      "before": "Figure 49. Attraction and localization together select a finite scale. Chapter 78, page 571.",
+      "after": "Figure 49. Attraction and localization together select a finite scale. Chapter 78, page 569."
+    },
+    {
+      "line": 35100,
+      "before": "Figure 58. Balance depends on motion, not only position. Chapter 87, page 647.",
+      "after": "Figure 58. Balance depends on motion, not only position. Chapter 87, page 645."
+    },
+    {
+      "line": 35104,
+      "before": "Figure 63. A locally dissonant event can serve a continuing line. Chapter 92, page 685.",
+      "after": "Figure 63. A locally dissonant event can serve a continuing line. Chapter 92, page 683."
+    },
+    {
+      "line": 35108,
+      "before": "Figure 65. A valid word need not be a permitted configuration. Chapter 94, page 702.",
+      "after": "Figure 65. A valid word need not be a permitted configuration. Chapter 94, page 700."
+    },
+    {
+      "line": 35112,
+      "before": "Figure 71. A target can exist without a permitted repair. Chapter 100, page 757.",
+      "after": "Figure 71. A target can exist without a permitted repair. Chapter 100, page 755."
+    },
+    {
+      "line": 35116,
+      "before": "Figure 75. Two reserves are not one measure of success. Chapter 104, page 791.",
+      "after": "Figure 75. Two reserves are not one measure of success. Chapter 104, page 789."
+    },
+    {
+      "line": 35120,
+      "before": "Figure 77. A rule can remove actions without changing payoffs. Chapter 106, page 805.",
+      "after": "Figure 77. A rule can remove actions without changing payoffs. Chapter 106, page 803."
+    },
+    {
+      "line": 35124,
+      "before": "Figure 83. A boundary rule changes the law of composition. Chapter 112, page 852.",
+      "after": "Figure 83. A boundary rule changes the law of composition. Chapter 112, page 850."
+    },
+    {
+      "line": 35128,
+      "before": "Figure 84. A common boundary admits different limiting values. Chapter 113, page 862.",
+      "after": "Figure 84. A common boundary admits different limiting values. Chapter 113, page 860."
+    },
+    {
+      "line": 35132,
+      "before": "Figure 88. Formation is not the same as operation. Chapter 117, page 891.",
+      "after": "Figure 88. Formation is not the same as operation. Chapter 117, page 889."
+    },
+    {
+      "line": 35136,
+      "before": "Figure 95. Two reported steps need not form one real path. Chapter 124, page 941.",
+      "after": "Figure 95. Two reported steps need not form one real path. Chapter 124, page 939."
+    },
+    {
+      "line": 35140,
+      "before": "Figure 99. An exact transfer can fail under an added bound. Chapter 127, page 965.",
+      "after": "Figure 99. An exact transfer can fail under an added bound. Chapter 127, page 963."
+    },
+    {
+      "line": 35144,
+      "before": "Figure 116. An established identity is not a checked artifact. Appendix J, page 1095.",
+      "after": "Figure 116. An established identity is not a checked artifact. Appendix J, page 1093."
+    },
+    {
+      "line": 35183,
+      "before": "Figure 47. Opposed forces can preserve a net moment. Chapter 76, page 556.",
+      "after": "Figure 47. Opposed forces can preserve a net moment. Chapter 76, page 554."
+    },
+    {
+      "line": 35187,
+      "before": "Figure 55. Opposite rates can cancel while amplitudes remain. Chapter 84, page 622.",
+      "after": "Figure 55. Opposite rates can cancel while amplitudes remain. Chapter 84, page 620."
+    },
+    {
+      "line": 35191,
+      "before": "Figure 61. Equal vertical pitches can hide different voices. Chapter 90, page 671.",
+      "after": "Figure 61. Equal vertical pitches can hide different voices. Chapter 90, page 669."
+    },
+    {
+      "line": 35195,
+      "before": "Figure 66. Two summaries together can still conceal an assignment. Chapter 95, page 711.",
+      "after": "Figure 66. Two summaries together can still conceal an assignment. Chapter 95, page 709."
+    },
+    {
+      "line": 35199,
+      "before": "Figure 69. A signed contrast can hide two different states. Chapter 98, page 736.",
+      "after": "Figure 69. A signed contrast can hide two different states. Chapter 98, page 734."
+    },
+    {
+      "line": 35203,
+      "before": "Figure 79. Equal total shortfall does not allocate the same loss. Chapter 108, page 819.",
+      "after": "Figure 79. Equal total shortfall does not allocate the same loss. Chapter 108, page 817."
+    },
+    {
+      "line": 35207,
+      "before": "Figure 82. Combining inputs does not determine what survives. Chapter 111, page 846.",
+      "after": "Figure 82. Combining inputs does not determine what survives. Chapter 111, page 844."
+    },
+    {
+      "line": 35211,
+      "before": "Figure 87. Joint dependence is not individual recoverability. Chapter 116, page 883.",
+      "after": "Figure 87. Joint dependence is not individual recoverability. Chapter 116, page 881."
+    },
+    {
+      "line": 35215,
+      "before": "Figure 91. The minimum report depends on the questions asked. Chapter 120, page 911.",
+      "after": "Figure 91. The minimum report depends on the questions asked. Chapter 120, page 909."
+    },
+    {
+      "line": 35219,
+      "before": "Figure 94. A typed map can derive a sole-speaker answer. Chapter 123, page 935.",
+      "after": "Figure 94. A typed map can derive a sole-speaker answer. Chapter 123, page 933."
+    },
+    {
+      "line": 35223,
+      "before": "Figure 111. Every pairwise projection can miss a joint condition. Appendix G, page 1057.",
+      "after": "Figure 111. Every pairwise projection can miss a joint condition. Appendix G, page 1055."
+    },
+    {
+      "line": 35266,
+      "before": "Figure 43. Phase becomes an observable amplitude difference. Chapter 71, page 514.",
+      "after": "Figure 43. Phase becomes an observable amplitude difference. Chapter 71, page 513."
+    },
+    {
+      "line": 35270,
+      "before": "Figure 44. The Fourier transform tests retained coherence. Chapter 71, page 517.",
+      "after": "Figure 44. The Fourier transform tests retained coherence. Chapter 71, page 516."
+    },
+    {
+      "line": 35274,
+      "before": "Figure 53. A vanishing displacement is not a node. Chapter 82, page 605.",
+      "after": "Figure 53. A vanishing displacement is not a node. Chapter 82, page 603."
+    },
+    {
+      "line": 35278,
+      "before": "Figure 74. Acknowledging a fact does not settle its meaning. Chapter 103, page 781.",
+      "after": "Figure 74. Acknowledging a fact does not settle its meaning. Chapter 103, page 779."
+    },
+    {
+      "line": 35282,
+      "before": "Figure 90. Finite agreement does not identify an unrestricted rule. Chapter 119, page 905.",
+      "after": "Figure 90. Finite agreement does not identify an unrestricted rule. Chapter 119, page 903."
+    },
+    {
+      "line": 35286,
+      "before": "Figure 92. One activity record, two different receipt answers. Chapter 121, page 919.",
+      "after": "Figure 92. One activity record, two different receipt answers. Chapter 121, page 917."
+    },
+    {
+      "line": 35290,
+      "before": "Figure 101. The same markings, four different classifications. Chapter 129, page 979.",
+      "after": "Figure 101. The same markings, four different classifications. Chapter 129, page 977."
+    },
+    {
+      "line": 35294,
+      "before": "Figure 107. Witnesses change when quantifier order changes. Appendix C, page 1023.",
+      "after": "Figure 107. Witnesses change when quantifier order changes. Appendix C, page 1021."
+    },
+    {
+      "line": 35298,
+      "before": "Figure 115. The source witness does not license every conclusion. Appendix J, page 1092.",
+      "after": "Figure 115. The source witness does not license every conclusion. Appendix J, page 1090."
+    },
+    {
+      "line": 35321,
+      "before": "Figure 50. One reflection, three different responses. Chapter 80, page 587.",
+      "after": "Figure 50. One reflection, three different responses. Chapter 80, page 585."
+    },
+    {
+      "line": 35325,
+      "before": "Figure 54. A narrower resonance retains a longer decay. Chapter 83, page 614.",
+      "after": "Figure 54. A narrower resonance retains a longer decay. Chapter 83, page 612."
+    },
+    {
+      "line": 35329,
+      "before": "Figure 59. Equal net torque can conceal different opposing efforts. Chapter 88, page 654.",
+      "after": "Figure 59. Equal net torque can conceal different opposing efforts. Chapter 88, page 652."
+    },
+    {
+      "line": 35333,
+      "before": "Figure 60. One transfer, several simultaneous questions. Chapter 89, page 660.",
+      "after": "Figure 60. One transfer, several simultaneous questions. Chapter 89, page 658."
+    },
+    {
+      "line": 35337,
+      "before": "Figure 73. Future consequences can reverse an incentive. Chapter 102, page 774.",
+      "after": "Figure 73. Future consequences can reverse an incentive. Chapter 102, page 772."
+    },
+    {
+      "line": 35341,
+      "before": "Figure 78. An earlier arrival need not leave a larger reserve. Chapter 107, page 811.",
+      "after": "Figure 78. An earlier arrival need not leave a larger reserve. Chapter 107, page 809."
+    },
+    {
+      "line": 35345,
+      "before": "Figure 80. A completed repair need not erase an incurred loss. Chapter 109, page 830.",
+      "after": "Figure 80. A completed repair need not erase an incurred loss. Chapter 109, page 828."
+    },
+    {
+      "line": 35349,
+      "before": "Figure 86. A typed output can retain inputs while changing their roles. Chapter 115, page 876.",
+      "after": "Figure 86. A typed output can retain inputs while changing their roles. Chapter 115, page 874."
+    },
+    {
+      "line": 35353,
+      "before": "Figure 89. The attracting shape need not have one amplitude. Chapter 118, page 898.",
+      "after": "Figure 89. The attracting shape need not have one amplitude. Chapter 118, page 896."
+    },
+    {
+      "line": 35357,
+      "before": "Figure 103. A failed repair route is not a proof of necessity. Chapter 131, page 992.",
+      "after": "Figure 103. A failed repair route is not a proof of necessity. Chapter 131, page 990."
+    },
+    {
+      "line": 35361,
+      "before": "Figure 110. One delayed observation changes the stability range. Appendix F, page 1049.",
+      "after": "Figure 110. One delayed observation changes the stability range. Appendix F, page 1047."
+    },
+    {
+      "line": 35553,
+      "before": "| 43 | Phase becomes an observable amplitude difference | Observe | 514 |",
+      "after": "| 43 | Phase becomes an observable amplitude difference | Observe | 513 |"
+    },
+    {
+      "line": 35554,
+      "before": "| 44 | The Fourier transform tests retained coherence | Observe | 517 |",
+      "after": "| 44 | The Fourier transform tests retained coherence | Observe | 516 |"
+    },
+    {
+      "line": 35555,
+      "before": "| 45 | A query advantage is not a total-cost theorem | Bound | 528 |",
+      "after": "| 45 | A query advantage is not a total-cost theorem | Bound | 527 |"
+    },
+    {
+      "line": 35556,
+      "before": "| 46 | An exact Boolean context is not the whole quantum lattice | Transform | 534 |",
+      "after": "| 46 | An exact Boolean context is not the whole quantum lattice | Transform | 533 |"
+    },
+    {
+      "line": 35557,
+      "before": "| 47 | Opposed forces can preserve a net moment | Preserve | 556 |",
+      "after": "| 47 | Opposed forces can preserve a net moment | Preserve | 554 |"
+    },
+    {
+      "line": 35558,
+      "before": "| 48 | Stationary action need not be least action | Bound | 564 |",
+      "after": "| 48 | Stationary action need not be least action | Bound | 562 |"
+    },
+    {
+      "line": 35559,
+      "before": "| 49 | Attraction and localization together select a finite scale | Bound | 571 |",
+      "after": "| 49 | Attraction and localization together select a finite scale | Bound | 569 |"
+    },
+    {
+      "line": 35560,
+      "before": "| 50 | One reflection, three different responses | Respond | 587 |",
+      "after": "| 50 | One reflection, three different responses | Respond | 585 |"
+    },
+    {
+      "line": 35561,
+      "before": "| 51 | Reversal changes signs, not every observable | Transform | 595 |",
+      "after": "| 51 | Reversal changes signs, not every observable | Transform | 593 |"
+    },
+    {
+      "line": 35562,
+      "before": "| 52 | The same initial shape can have opposed futures | Transform | 604 |",
+      "after": "| 52 | The same initial shape can have opposed futures | Transform | 602 |"
+    },
+    {
+      "line": 35563,
+      "before": "| 53 | A vanishing displacement is not a node | Observe | 605 |",
+      "after": "| 53 | A vanishing displacement is not a node | Observe | 603 |"
+    },
+    {
+      "line": 35564,
+      "before": "| 54 | A narrower resonance retains a longer decay | Respond | 614 |",
+      "after": "| 54 | A narrower resonance retains a longer decay | Respond | 612 |"
+    },
+    {
+      "line": 35565,
+      "before": "| 55 | Opposite rates can cancel while amplitudes remain | Preserve | 622 |",
+      "after": "| 55 | Opposite rates can cancel while amplitudes remain | Preserve | 620 |"
+    },
+    {
+      "line": 35566,
+      "before": "| 56 | The anchor, not just the units, controls a ratio | Transform | 628 |",
+      "after": "| 56 | The anchor, not just the units, controls a ratio | Transform | 626 |"
+    },
+    {
+      "line": 35567,
+      "before": "| 57 | Changing one relation while keeping another | Distinguish | 639 |",
+      "after": "| 57 | Changing one relation while keeping another | Distinguish | 637 |"
+    },
+    {
+      "line": 35568,
+      "before": "| 58 | Balance depends on motion, not only position | Bound | 647 |",
+      "after": "| 58 | Balance depends on motion, not only position | Bound | 645 |"
+    },
+    {
+      "line": 35569,
+      "before": "| 59 | Equal net torque can conceal different opposing efforts | Respond | 654 |",
+      "after": "| 59 | Equal net torque can conceal different opposing efforts | Respond | 652 |"
+    },
+    {
+      "line": 35570,
+      "before": "| 60 | One transfer, several simultaneous questions | Respond | 660 |",
+      "after": "| 60 | One transfer, several simultaneous questions | Respond | 658 |"
+    },
+    {
+      "line": 35571,
+      "before": "| 61 | Equal vertical pitches can hide different voices | Preserve | 671 |",
+      "after": "| 61 | Equal vertical pitches can hide different voices | Preserve | 669 |"
+    },
+    {
+      "line": 35572,
+      "before": "| 62 | The carrier decides whether a reflection is exact | Transform | 677 |",
+      "after": "| 62 | The carrier decides whether a reflection is exact | Transform | 675 |"
+    },
+    {
+      "line": 35573,
+      "before": "| 63 | A locally dissonant event can serve a continuing line | Bound | 685 |",
+      "after": "| 63 | A locally dissonant event can serve a continuing line | Bound | 683 |"
+    },
+    {
+      "line": 35574,
+      "before": "| 64 | Operation order changes the same two frequencies | Transform | 694 |",
+      "after": "| 64 | Operation order changes the same two frequencies | Transform | 692 |"
+    },
+    {
+      "line": 35575,
+      "before": "| 65 | A valid word need not be a permitted configuration | Bound | 702 |",
+      "after": "| 65 | A valid word need not be a permitted configuration | Bound | 700 |"
+    },
+    {
+      "line": 35576,
+      "before": "| 66 | Two summaries together can still conceal an assignment | Preserve | 711 |",
+      "after": "| 66 | Two summaries together can still conceal an assignment | Preserve | 709 |"
+    },
+    {
+      "line": 35577,
+      "before": "| 67 | Useful absence depends on a present arrangement | Distinguish | 719 |",
+      "after": "| 67 | Useful absence depends on a present arrangement | Distinguish | 717 |"
+    },
+    {
+      "line": 35578,
+      "before": "| 68 | Reciprocal dependence is not yet contradiction | Distinguish | 727 |",
+      "after": "| 68 | Reciprocal dependence is not yet contradiction | Distinguish | 725 |"
+    },
+    {
+      "line": 35579,
+      "before": "| 69 | A signed contrast can hide two different states | Preserve | 736 |",
+      "after": "| 69 | A signed contrast can hide two different states | Preserve | 734 |"
+    },
+    {
+      "line": 35580,
+      "before": "| 70 | Contrary motion can preserve one projection | Transform | 744 |",
+      "after": "| 70 | Contrary motion can preserve one projection | Transform | 742 |"
+    },
+    {
+      "line": 35581,
+      "before": "| 71 | A target can exist without a permitted repair | Bound | 757 |",
+      "after": "| 71 | A target can exist without a permitted repair | Bound | 755 |"
+    },
+    {
+      "line": 35582,
+      "before": "| 72 | A represented option may not be available | Distinguish | 763 |",
+      "after": "| 72 | A represented option may not be available | Distinguish | 761 |"
+    },
+    {
+      "line": 35583,
+      "before": "| 73 | Future consequences can reverse an incentive | Respond | 774 |",
+      "after": "| 73 | Future consequences can reverse an incentive | Respond | 772 |"
+    },
+    {
+      "line": 35584,
+      "before": "| 74 | Acknowledging a fact does not settle its meaning | Observe | 781 |",
+      "after": "| 74 | Acknowledging a fact does not settle its meaning | Observe | 779 |"
+    },
+    {
+      "line": 35585,
+      "before": "| 75 | Two reserves are not one measure of success | Bound | 791 |",
+      "after": "| 75 | Two reserves are not one measure of success | Bound | 789 |"
+    },
+    {
+      "line": 35586,
+      "before": "| 76 | Access does not extend an agreement | Distinguish | 797 |",
+      "after": "| 76 | Access does not extend an agreement | Distinguish | 795 |"
+    },
+    {
+      "line": 35587,
+      "before": "| 77 | A rule can remove actions without changing payoffs | Bound | 805 |",
+      "after": "| 77 | A rule can remove actions without changing payoffs | Bound | 803 |"
+    },
+    {
+      "line": 35588,
+      "before": "| 78 | An earlier arrival need not leave a larger reserve | Respond | 811 |",
+      "after": "| 78 | An earlier arrival need not leave a larger reserve | Respond | 809 |"
+    },
+    {
+      "line": 35589,
+      "before": "| 79 | Equal total shortfall does not allocate the same loss | Preserve | 819 |",
+      "after": "| 79 | Equal total shortfall does not allocate the same loss | Preserve | 817 |"
+    },
+    {
+      "line": 35590,
+      "before": "| 80 | A completed repair need not erase an incurred loss | Respond | 830 |",
+      "after": "| 80 | A completed repair need not erase an incurred loss | Respond | 828 |"
+    },
+    {
+      "line": 35591,
+      "before": "| 81 | Three movements across three domains | Distinguish | 835 |",
+      "after": "| 81 | Three movements across three domains | Distinguish | 833 |"
+    },
+    {
+      "line": 35592,
+      "before": "| 82 | Combining inputs does not determine what survives | Preserve | 846 |",
+      "after": "| 82 | Combining inputs does not determine what survives | Preserve | 844 |"
+    },
+    {
+      "line": 35593,
+      "before": "| 83 | A boundary rule changes the law of composition | Bound | 852 |",
+      "after": "| 83 | A boundary rule changes the law of composition | Bound | 850 |"
+    },
+    {
+      "line": 35594,
+      "before": "| 84 | A common boundary admits different limiting values | Bound | 862 |",
+      "after": "| 84 | A common boundary admits different limiting values | Bound | 860 |"
+    },
+    {
+      "line": 35595,
+      "before": "| 85 | A fixed point need not attract repeated exchanges | Transform | 871 |",
+      "after": "| 85 | A fixed point need not attract repeated exchanges | Transform | 869 |"
+    },
+    {
+      "line": 35596,
+      "before": "| 86 | A typed output can retain inputs while changing their roles | Respond | 876 |",
+      "after": "| 86 | A typed output can retain inputs while changing their roles | Respond | 874 |"
+    },
+    {
+      "line": 35597,
+      "before": "| 87 | Joint dependence is not individual recoverability | Preserve | 883 |",
+      "after": "| 87 | Joint dependence is not individual recoverability | Preserve | 881 |"
+    },
+    {
+      "line": 35598,
+      "before": "| 88 | Formation is not the same as operation | Bound | 891 |",
+      "after": "| 88 | Formation is not the same as operation | Bound | 889 |"
+    },
+    {
+      "line": 35599,
+      "before": "| 89 | The attracting shape need not have one amplitude | Respond | 898 |",
+      "after": "| 89 | The attracting shape need not have one amplitude | Respond | 896 |"
+    },
+    {
+      "line": 35600,
+      "before": "| 90 | Finite agreement does not identify an unrestricted rule | Observe | 905 |",
+      "after": "| 90 | Finite agreement does not identify an unrestricted rule | Observe | 903 |"
+    },
+    {
+      "line": 35601,
+      "before": "| 91 | The minimum report depends on the questions asked | Preserve | 911 |",
+      "after": "| 91 | The minimum report depends on the questions asked | Preserve | 909 |"
+    },
+    {
+      "line": 35602,
+      "before": "| 92 | One activity record, two different receipt answers | Observe | 919 |",
+      "after": "| 92 | One activity record, two different receipt answers | Observe | 917 |"
+    },
+    {
+      "line": 35603,
+      "before": "| 93 | A recorded absence is not an unfilled entry | Distinguish | 929 |",
+      "after": "| 93 | A recorded absence is not an unfilled entry | Distinguish | 927 |"
+    },
+    {
+      "line": 35604,
+      "before": "| 94 | A typed map can derive a sole-speaker answer | Preserve | 935 |",
+      "after": "| 94 | A typed map can derive a sole-speaker answer | Preserve | 933 |"
+    },
+    {
+      "line": 35605,
+      "before": "| 95 | Two reported steps need not form one real path | Bound | 941 |",
+      "after": "| 95 | Two reported steps need not form one real path | Bound | 939 |"
+    },
+    {
+      "line": 35606,
+      "before": "| 96 | Opposite charges: canceling scalar, reinforcing field | Distinguish | 949 |",
+      "after": "| 96 | Opposite charges: canceling scalar, reinforcing field | Distinguish | 947 |"
+    },
+    {
+      "line": 35607,
+      "before": "| 97 | One canceled charge total, four different field results | Transform | 952 |",
+      "after": "| 97 | One canceled charge total, four different field results | Transform | 950 |"
+    },
+    {
+      "line": 35608,
+      "before": "| 98 | Four activity profiles from one pair of predicates | Distinguish | 957 |",
+      "after": "| 98 | Four activity profiles from one pair of predicates | Distinguish | 955 |"
+    },
+    {
+      "line": 35609,
+      "before": "| 99 | An exact transfer can fail under an added bound | Bound | 965 |",
+      "after": "| 99 | An exact transfer can fail under an added bound | Bound | 963 |"
+    },
+    {
+      "line": 35610,
+      "before": "| 100 | A three-cycle cannot become an exact two-state flip | Transform | 973 |",
+      "after": "| 100 | A three-cycle cannot become an exact two-state flip | Transform | 971 |"
+    },
+    {
+      "line": 35611,
+      "before": "| 101 | The same markings, four different classifications | Observe | 979 |",
+      "after": "| 101 | The same markings, four different classifications | Observe | 977 |"
+    },
+    {
+      "line": 35612,
+      "before": "| 102 | Two self-undoing operations need not compose to one | Transform | 985 |",
+      "after": "| 102 | Two self-undoing operations need not compose to one | Transform | 983 |"
+    },
+    {
+      "line": 35613,
+      "before": "| 103 | A failed repair route is not a proof of necessity | Respond | 992 |",
+      "after": "| 103 | A failed repair route is not a proof of necessity | Respond | 990 |"
+    },
+    {
+      "line": 35614,
+      "before": "| 104 | An involution may exchange states or fix them | Distinguish | 998 |",
+      "after": "| 104 | An involution may exchange states or fix them | Distinguish | 996 |"
+    },
+    {
+      "line": 35615,
+      "before": "| 105 | Opposed changes are not necessarily inverse actions | Distinguish | 1010 |",
+      "after": "| 105 | Opposed changes are not necessarily inverse actions | Distinguish | 1008 |"
+    },
+    {
+      "line": 35616,
+      "before": "| 106 | An inverse image is not an inverse function | Transform | 1017 |",
+      "after": "| 106 | An inverse image is not an inverse function | Transform | 1015 |"
+    },
+    {
+      "line": 35617,
+      "before": "| 107 | Witnesses change when quantifier order changes | Observe | 1023 |",
+      "after": "| 107 | Witnesses change when quantifier order changes | Observe | 1021 |"
+    },
+    {
+      "line": 35618,
+      "before": "| 108 | Inverting a map is not iterating its action | Transform | 1032 |",
+      "after": "| 108 | Inverting a map is not iterating its action | Transform | 1030 |"
+    },
+    {
+      "line": 35619,
+      "before": "| 109 | Equal orbit counts need not give equal partitions | Transform | 1043 |",
+      "after": "| 109 | Equal orbit counts need not give equal partitions | Transform | 1041 |"
+    },
+    {
+      "line": 35620,
+      "before": "| 110 | One delayed observation changes the stability range | Respond | 1049 |",
+      "after": "| 110 | One delayed observation changes the stability range | Respond | 1047 |"
+    },
+    {
+      "line": 35621,
+      "before": "| 111 | Every pairwise projection can miss a joint condition | Preserve | 1057 |",
+      "after": "| 111 | Every pairwise projection can miss a joint condition | Preserve | 1055 |"
+    },
+    {
+      "line": 35622,
+      "before": "| 112 | A change of carrier is not a change of membership | Distinguish | 1068 |",
+      "after": "| 112 | A change of carrier is not a change of membership | Distinguish | 1066 |"
+    },
+    {
+      "line": 35623,
+      "before": "| 113 | One word can name four different operations | Transform | 1084 |",
+      "after": "| 113 | One word can name four different operations | Transform | 1082 |"
+    },
+    {
+      "line": 35624,
+      "before": "| 114 | The question selects a path through the glossary | Distinguish | 1085 |",
+      "after": "| 114 | The question selects a path through the glossary | Distinguish | 1083 |"
+    },
+    {
+      "line": 35625,
+      "before": "| 115 | The source witness does not license every conclusion | Observe | 1092 |",
+      "after": "| 115 | The source witness does not license every conclusion | Observe | 1090 |"
+    },
+    {
+      "line": 35626,
+      "before": "| 116 | An established identity is not a checked artifact | Bound | 1095 |",
+      "after": "| 116 | An established identity is not a checked artifact | Bound | 1093 |"
+    }
+  ]
+}

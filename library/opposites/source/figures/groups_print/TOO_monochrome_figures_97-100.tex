@@ -1,0 +1,175 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array,booktabs}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns,decorations.pathreplacing}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.80}
+\definecolor{softgray}{gray}{0.95}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.43em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{18pt}{\sffamily\bfseries\Large #3}\par\vspace{7pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% FIGURE 88
+\figurehead{88}{117}{Formation is not the same as operation}
+A complete, resource-bearing transition model distinguishes joining two parts from performing a later operation. Both actions are necessary, and each consumes a different declared allowance.
+\[
+\begin{aligned}
+\mathrm{join}(L,1,p)&=(J,0,p),\\
+\mathrm{operate}(J,c,1)&=(O,c,0).
+\end{aligned}
+\qquad \text{Cost of each admitted action}=1.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+\tikzset{stage/.style={draw=black,rounded corners=2pt,minimum width=2.55cm,minimum height=1.05cm,fill=gray!5,align=center}}
+\node[stage] (loose) at (1.55,3.0) {$\mathbf{L}$: loose parts\\$(c,p)=(1,1)$};
+\node[stage] (joined) at (5.28,3.0) {$\mathbf{J}$: formed joint\\$(c,p)=(0,1)$};
+\node[stage] (operated) at (9.0,3.0) {$\mathbf{O}$: operated once\\$(c,p)=(0,0)$};
+\draw[-{Stealth[length=3mm]},line width=1.1pt] (loose)--(joined);
+\node[font=\footnotesize,fill=white,inner sep=1pt] at (3.40,3.80) {join / 1 unit};
+\draw[-{Stealth[length=3mm]},line width=1.1pt] (joined)--(operated);
+\node[font=\footnotesize,fill=white,inner sep=1pt] at (7.12,3.80) {operate / 1 unit};
+\draw[gray!60,dashed] (0.28,2.48)--(10.0,2.48);
+\node[anchor=west,font=\small\sffamily\bfseries] at (0.28,2.14) {Target $G$: stage $O$};
+\node[anchor=west,font=\footnotesize] at (0.28,1.70) {From $(L,1,1)$, the target requires both actions and budget $C\ge 2$.};
+\node[anchor=west,font=\footnotesize] at (0.28,1.24) {With only \textrm{join}, or with $C=1$, the final stage is unreachable.};
+\node[anchor=west,font=\footnotesize] at (0.28,0.78) {From $(L,0,1)$ or $(L,1,0)$, one required resource is absent.};
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+The intermediate joint is a formed arrangement, not an achieved operation. The complete action inventory proves the reachable and unreachable cases under the stated initial states, costs, and resource flags.
+\scope{Chapters 117.6--117.7. This is a finite stipulated assembly model. The arrows do not establish that real components can be physically joined or operated, nor that the finished arrangement remains stable after the single operation.}
+\xref{FIGURE 19: A POSSIBLE STATE IS NOT YET A REACHABLE STATE}
+\xref{FIGURE 86: A TYPED OUTPUT CAN RETAIN INPUTS WHILE CHANGING THEIR ROLES}
+\xref{FIGURE 80: A COMPLETED REPAIR NEED NOT ERASE AN INCURRED LOSS}
+\newpage
+% FIGURE 89
+\figurehead{89}{118}{The attracting shape need not have one amplitude}
+A family of dynamical systems can share the existence of an attracting periodic orbit while assigning different sizes to that orbit. Radial recovery does not restore a specific phase on it.
+\[
+\dot z=(\mu-g|z|^2+i\omega)z,\quad
+r_*=\sqrt{\mu/g},\quad T=\frac{2\pi}{\omega},
+\qquad \mu,g,\omega>0.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+\foreach \xx/\radius/\musample/\rr in {2.45/0.77/1/1,7.92/1.54/4/2}{
+  \node[font=\sffamily\bfseries\small] at (\xx,4.82) {$(\mu,g,\omega)=(\musample,1,1)$};
+  \draw[gray!50,thin,->] (\xx-2.15,2.48)--(\xx+2.15,2.48);
+  \draw[gray!50,thin,->] (\xx,0.42)--(\xx,4.58);
+  \draw[line width=1.15pt] (\xx,2.48) circle (\radius);
+  \draw[-{Stealth[length=3mm]},line width=1.05pt] ({\xx+\radius+0.49},2.48)--({\xx+\radius+0.08},2.48);
+  \draw[-{Stealth[length=3mm]},line width=1.05pt] ({\xx+\radius-0.54},2.48)--({\xx+\radius-0.09},2.48);
+  \draw[-{Stealth[length=2.4mm]},gray!65!black,line width=1pt] ({\xx+\radius*0.70},{2.48+\radius*0.70}) arc[start angle=45,end angle=114,radius=\radius];
+  \node[font=\footnotesize,fill=white,inner sep=1.2pt] at (\xx,0.26) {$r_*=\rr$, $T=2\pi$};
+}
+\node[font=\footnotesize,fill=white,inner sep=1.6pt] at (2.45,2.48) {orbit};
+\node[font=\footnotesize,fill=white,inner sep=1.6pt] at (7.92,2.48) {orbit};
+\end{tikzpicture}
+\end{center}
+\[
+\frac{du}{d\tau}=u(1-u^2),\qquad
+u=\frac{r}{r_*},\quad\tau=\mu t,
+\qquad \frac{d\theta}{d\tau}=\frac{\omega}{\mu}.
+\]
+\capline{Reading the figure}\par
+The two circles attract radial trajectories starting with $r>0$, but their radii are $1$ and $2$. Both have the same physical period here because $\omega=1$. The normalized radial equation is shared, while the normalized angular speed remains parameter dependent.
+\scope{Chapter 118.6--118.8. The diagram is schematic in its inward/outward arrows; the existence and radial attraction of each circle follow from the declared differential equation. Orbit attraction is not convergence to one timed phase, nor a universal amplitude claim.}
+\xref{FIGURE 23: LOCKING IS NOT THE SAME AS STABILITY}
+\xref{FIGURE 21: STABILITY INCLUDES STATES THAT DO NOT ATTRACT}
+\xref{FIGURE 85: A FIXED POINT NEED NOT ATTRACT REPEATED EXCHANGES}
+\newpage
+% FIGURE 90
+\figurehead{90}{119}{Finite agreement does not identify an unrestricted rule}
+Two models can match every observed sample and still disagree elsewhere. Identification requires either additional evidence or a restriction on the admitted class of possible models.
+\[
+ f(x)=x,\qquad g(x)=x^2,\qquad f(0)=g(0),\quad f(1)=g(1).
+\]
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+width=11.8cm,height=8.0cm,
+axis lines=left,axis line style={->,thin},
+xmin=-0.12,xmax=2.35,ymin=-0.25,ymax=5.05,
+xtick={0,1,2},ytick={0,1,2,4},
+major grid style={gray!20},grid=both,
+minor tick num=0,
+xlabel={$x$},ylabel={$y$},
+label style={font=\small},tick label style={font=\footnotesize},
+legend style={draw=none,fill=white,at={(0.03,0.98)},anchor=north west,font=\small},
+]
+\addplot[black,thick,domain=0:2.18,samples=100] {x};
+\addlegendentry{$f(x)=x$}
+\addplot[gray!65!black,thick,densely dashed,domain=0:2.18,samples=100] {x^2};
+\addlegendentry{$g(x)=x^2$}
+\addplot[only marks,mark=*,mark size=2.6pt,black] coordinates {(0,0)(1,1)};
+\addplot[only marks,mark=o,mark size=3pt,black] coordinates {(2,2)(2,4)};
+\draw[gray!55,densely dotted] (axis cs:2,2)--(axis cs:2,4);
+\node[font=\footnotesize,anchor=west,fill=white,inner sep=1pt] at (axis cs:2.03,3.05) {$\Delta=2$};
+\node[font=\footnotesize,anchor=west] at (axis cs:1.08,0.53) {shared sample};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\[
+ g(x)=f(x)+c\prod_{j=1}^{k}(x-x_j),\qquad c\ne0.
+\]
+\capline{Reading the figure}\par
+For arbitrary distinct sampled real inputs $x_j$, the added product vanishes at all samples but not at other real inputs. Thus finitely many exact checks do not identify an unrestricted real-valued rule.
+\scope{Chapter 119.7. This counterexample does not deny finite identification under a restricted model class: two exact distinct samples determine an affine function. Nor does it deny exhaustive verification on a declared finite domain.}
+\xref{FIGURE 10: REGULAR SAMPLES CAN CONCEAL DIFFERENT MOTION}
+\xref{FIGURE 66: TWO SUMMARIES TOGETHER CAN STILL CONCEAL AN ASSIGNMENT}
+\xref{FIGURE 84: A COMMON BOUNDARY ADMITS DIFFERENT LIMITING VALUES}
+\newpage
+% FIGURE 91
+\figurehead{91}{120}{The minimum report depends on the questions asked}
+For four ordered bit pairs, a sum report is sufficient to recover the total but not the individual bits. Adding a question about the first bit forces the middle fiber to split.
+\[
+D=\{00,01,10,11\},\qquad
+x\sim x' \iff q_i(x)=q_i(x')\ \text{for every required question }q_i.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,font=\small]
+\tikzset{inp/.style={draw=gray!60,fill=gray!5,minimum width=1.2cm,minimum height=0.55cm,rounded corners=1pt},resultbox/.style={draw=black,fill=gray!10,minimum width=2.18cm,minimum height=0.68cm,rounded corners=1pt}}
+\node[font=\sffamily\bfseries\small] at (2.48,5.00) {Only the total $a+b$};
+\node[font=\sffamily\bfseries\small] at (8.05,5.00) {Total and first bit};
+\foreach \v/\yy in {00/4.15,01/3.26,10/2.37,11/1.48}{
+  \node[inp] (l\v) at (0.88,\yy) {$\v$};
+  \node[inp] (r\v) at (6.30,\yy) {$\v$};
+}
+\node[resultbox] (s0) at (3.43,4.15) {sum $0$};
+\node[resultbox] (s1) at (3.43,2.79) {sum $1$};
+\node[resultbox] (s2) at (3.43,1.48) {sum $2$};
+\draw[->,gray!70] (l00.east)--(s0.west);
+\draw[->,gray!70] (l01.east)--(s1.west);
+\draw[->,gray!70] (l10.east)--(s1.west);
+\draw[->,gray!70] (l11.east)--(s2.west);
+\foreach \v/\yy/\report in {00/4.15/{(0,0)},01/3.26/{(1,0)},10/2.37/{(1,1)},11/1.48/{(2,1)}}{
+  \node[resultbox] (o\v) at (9.05,\yy) {$\report$};
+  \draw[->,gray!70] (r\v.east)--(o\v.west);
+}
+\node[font=\footnotesize] at (2.47,0.67) {3 distinguishable values};
+\node[font=\footnotesize] at (8.04,0.67) {4 distinguishable values};
+\draw[gray!55,densely dashed] (5.23,0.45)--(5.23,4.62);
+\end{tikzpicture}
+\end{center}
+\[
+ d_i(h(x))=q_i(x),\qquad
+\#h(D)\ge \#(D/\!\sim).
+\]
+\capline{Reading the figure}\par
+With only the total as task, $\{00\}$, $\{01,10\}$, $\{11\}$ are three equivalence classes. The added first-bit question separates $01$ from $10$, requiring four distinct report values. Reporting the equivalence class attains the lower bound.
+\scope{Chapter 120.3. Minimality concerns the number of distinct report values under stated task questions. It is not an estimate of bits stored, real measurement costs, physical acquisition, or the size of an implementation.}
+\xref{FIGURE 11: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 18: A REPORT IS SUFFICIENT ONLY RELATIVE TO ITS TASK}
+\xref{FIGURE 87: JOINT DEPENDENCE IS NOT INDIVIDUAL RECOVERABILITY}
+\end{document}

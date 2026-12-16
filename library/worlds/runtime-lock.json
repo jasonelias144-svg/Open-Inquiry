@@ -1,0 +1,19 @@
+{
+  "revision": "91367feeeabafb9a73aac32921f6bffe41bad357",
+  "sha256": {
+    "commons/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "commons/atlas.py": "e3e7ac401f3ae731c7a76d61aadab976ef555f5db1d24abffb4aaebb4f7d57e9",
+    "commons/rooms.py": "4a6378d782ae18e3eecf966c9d1399b4421d3cf31439c62792cd3f1aa8ebec05",
+    "commons/report.py": "882683fd8eb1c122ff41df887dcbe03f5932e8a9a50dc9b9dcabcabb61da47f1",
+    "commons/originals/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "commons/originals/charge.py": "3c9466856e5ebaca10db4062c6dc6c6a8d942742cb58928c4471d2ce355640e7",
+    "commons/originals/garden.py": "64476dba8ff2c88d74da1cf8a5a6326f85074008e219b2253c7b7dc306ece135",
+    "commons/originals/optics.py": "696e570a074fc639847e5de59aea20d0c717b673ffee0c96a59b055297a95c0d",
+    "commons/originals/poetry.py": "8a215da4d640337f7553d87ba73ce84aaabb003aa5a8e90f9fe54606648ff507",
+    "folded_post/paper.py": "c86e34b8708cc4e49927ea2645b9c1605605f071f8f9a9bcff7eb484f9805346",
+    "foley_house/sound.py": "9391b80741bfcc3246ddd0416d1ff2bf919bb4dc6e5756226297c7443ab7b635",
+    "world_visits/__init__.py": "bdb75259e8f99b4b40df844e04af77fb712b691d9335a7ecce206ce9fc7f6cc7",
+    "world_visits/foley.py": "8c8df1b855436452ed93d0b87fe1169bd0a20a162ee1ebdd837c69389ee9d1c5",
+    "world_visits/table.py": "c6fbd953cd03788212eafb872b63a7e04008d75ae442f6f1e32fdc6cdc90cd9c"
+  }
+}

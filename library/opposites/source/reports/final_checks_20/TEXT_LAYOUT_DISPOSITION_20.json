@@ -1,0 +1,194 @@
+{
+  "revision": 20,
+  "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+  "review_method": "Direct inspection of all16 rendered contact sheets, covering73 unique final pages across the complete edition, three volumes, and four covers; scanner candidates additionally read as extracted text. Exact pages and hashes are in final_visuals_20/Review_Pages_20.json.",
+  "folios": {
+    "candidates": 0
+  },
+  "widows": {
+    "candidates": 1,
+    "page": 445,
+    "disposition": "Complete truth-table header at top of page; not a paragraph widow."
+  },
+  "orphans": {
+    "candidates": 1,
+    "page": 187,
+    "disposition": "The entire For C paragraph ends with no binary solution on187;188 starts a new For R paragraph."
+  },
+  "broken_words_across_pages": 0,
+  "leadins": {
+    "candidates": 4,
+    "pages": [
+      495,
+      1036,
+      1068,
+      1079
+    ],
+    "disposition": "All are table continuation rows/repeated headers, not detached prose introductions."
+  },
+  "split_table_candidates": [
+    {
+      "pages": "147-148",
+      "scanner_header": "Contribution",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "151-152",
+      "scanner_header": "Entry R20.01",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "495-496",
+      "scanner_header": "Cells 0\u20133",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "602-603",
+      "scanner_header": "A MATHEMATICAL THEORY OF OPPOSITES",
+      "classification": "false_positive",
+      "observation": "Adjacent figure plates 52 and 53 repeat the book running head; neither page contains a split table."
+    },
+    {
+      "pages": "628-629",
+      "scanner_header": "Conditions",
+      "classification": "false_positive",
+      "observation": "The shared word Conditions belongs to prose and section titles, not a continuing table."
+    },
+    {
+      "pages": "665-666",
+      "scanner_header": "Soprano",
+      "classification": "false_positive",
+      "observation": "Soprano appears in two distinct musical tables; the entry table on665 is complete and the passage table begins whole on666."
+    },
+    {
+      "pages": "906-907",
+      "scanner_header": "Conditions that travel with it",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "974-975",
+      "scanner_header": "Judgment",
+      "classification": "false_positive",
+      "observation": "Judgment repeats between the chapter title/prose and the new activity table; no table continues from974."
+    },
+    {
+      "pages": "1011-1012",
+      "scanner_header": "Meaning",
+      "classification": "false_positive",
+      "observation": "Separate complete notation tables B.2 and B.3 reuse the header Meaning."
+    },
+    {
+      "pages": "1012-1013",
+      "scanner_header": "Meaning",
+      "classification": "false_positive",
+      "observation": "Separate notation tables B.3 and B.4 reuse the header Meaning; the B.4 table starts whole on1013."
+    },
+    {
+      "pages": "1013-1014",
+      "scanner_header": "Meaning",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1028-1029",
+      "scanner_header": "Declared carrier",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1036-1037",
+      "scanner_header": "Word \ud835\udc65",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1059-1060",
+      "scanner_header": "Decisive control",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1067-1068",
+      "scanner_header": "Condition to take",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1068-1069",
+      "scanner_header": "Condition to take",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1078-1079",
+      "scanner_header": "Developed at",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1079-1080",
+      "scanner_header": "Working reading and",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1080-1081",
+      "scanner_header": "Chief locations",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1082-1083",
+      "scanner_header": "A MATHEMATICAL THEORY OF OPPOSITES",
+      "classification": "false_positive",
+      "observation": "Adjacent figure plates113 and114 repeat the book running head; neither is a table continuation."
+    },
+    {
+      "pages": "1085-1086",
+      "scanner_header": "Documented use and",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1088-1089",
+      "scanner_header": "Main route",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1116-1117",
+      "scanner_header": "Family",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1117-1118",
+      "scanner_header": "Family",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    },
+    {
+      "pages": "1118-1119",
+      "scanner_header": "Family",
+      "classification": "permitted_longtable_continuation",
+      "observation": "Continuing long table: repeated header, intact rows, adequate margins and clear continuation confirmed on rendered paired pages."
+    }
+  ],
+  "permitted_continuations": 18,
+  "false_table_candidates": 7,
+  "monospace": {
+    "pages": [
+      11,
+      700
+    ],
+    "disposition": "Intentional machine checksum and binary labels on figure65."
+  },
+  "front_matter": "Title, CC0 page, contents, final-master filename/hash, introduction, and supplementary title pages render without clipping or overlap. Intentional blank recto/verso spacer1122 precedes final colophon1123.",
+  "covers": "All four standard front covers render the construction plate and correct edition labels with adequate whitespace and no author line.",
+  "short_tables": "All301 designated short tables are independently bound and unsplit in compiled TeX/AUX/PDF;18 permitted longtable continuation matches are not failures of that rule.",
+  "pass": true
+}

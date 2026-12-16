@@ -1,0 +1,15 @@
+{
+  "revision": 20,
+  "edition": "Volume_I",
+  "counts": {
+    "drawn_mermaid_blocks": 2,
+    "diagram_source_comments_excluded": 2,
+    "table_leadins_kept": 67,
+    "short_tables_boxed": 98,
+    "display_leadins_joined": 567,
+    "display_continuations_joined": 72,
+    "standalone_url_lines": 21,
+    "long_tables_retained": 14
+  },
+  "generated_markdown_sha256": "90094573a09d573c617c6169693bed558c6900fd0e192db2b4b613fb9d4c4722"
+}

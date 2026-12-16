@@ -1,0 +1,121 @@
+{
+  "revision": 20,
+  "historical_clean_build_report": "reports/CLEAN_BUILD_20.json",
+  "clean_build_report_sha256": "38ea023cf1eff617c60a8fa91cdafad1af10d9e11d7f6a4df7002579187634c6",
+  "historical_inputs_unchanged_during_build": 350,
+  "inputs_still_unchanged_after_digital_finalization": 347,
+  "authorized_digital_only_postbuild_updates": [
+    {
+      "path": "tools/generate_digital_exports_20.py",
+      "clean_build_after_sha256": "ce5648b103f10daa1b094008df2f0eca1c90564ace6bc942f700cca99936e8a3",
+      "final_sha256": "09896233cbc79f3975f78bb417fd43b3659d6b4a2439e27e4518f3c0baf08891"
+    },
+    {
+      "path": "tools/digital_export_20.css",
+      "clean_build_after_sha256": "ecf062d37dd63fcdeeb589edd7becf5b15a1133ed3b96a424fe056e255af18d0",
+      "final_sha256": "447233e455782df94a7a32264be9be5cce815b8fbf0ee5f5c02855109da0fb48"
+    },
+    {
+      "path": "tools/verify_digital_exports_20.py",
+      "clean_build_after_sha256": "56e26ee43cfad15de7d67d7fe984db925bd521bd34f4f36cb8265e62f4343e66",
+      "final_sha256": "7c0c0a9b14da64c680e28ac4cb7bc2c0c256a584f836ffa629adb18c211abd01"
+    }
+  ],
+  "new_digital_helper": {
+    "path": "tools/generate_vector_assets_20.py",
+    "sha256": "b9fdab6623d1aa499ad1b2eb9174637e7ac9c3fffddfe7bef0724e257fa0972f"
+  },
+  "all_existing_non_digital_inputs_still_match_clean_build": true,
+  "scope": "The three changed files are the separately invoked HTML/EPUB renderer, independent digital verifier, and digital stylesheet. No existing non-digital input from the 350-file clean-build inventory changed. Historical before/after build evidence is preserved unchanged.",
+  "explicit_unchanged_pdf_core": [
+    {
+      "path": "generate_machine_exports_20.py",
+      "clean_build_after_sha256": "756e50dceefafc21536178d7fd3db68a656b8806f67406d4fa3a9192388a9706",
+      "final_sha256": "756e50dceefafc21536178d7fd3db68a656b8806f67406d4fa3a9192388a9706",
+      "unchanged": true
+    },
+    {
+      "path": "machine_note_template_20.md",
+      "clean_build_after_sha256": "b28a7d9e2cb9c8cf5c44b45f9125091a64e9993a7b2a6348d61c30aa4b10332a",
+      "final_sha256": "b28a7d9e2cb9c8cf5c44b45f9125091a64e9993a7b2a6348d61c30aa4b10332a",
+      "unchanged": true
+    },
+    {
+      "path": "run_revision20_build.py",
+      "clean_build_after_sha256": "1cf7626db9ab31a118493d48196d9963b5b48af60f32e03d6a8168cf285b91a2",
+      "final_sha256": "1cf7626db9ab31a118493d48196d9963b5b48af60f32e03d6a8168cf285b91a2",
+      "unchanged": true
+    },
+    {
+      "path": "build_from_source_20.sh",
+      "clean_build_after_sha256": "2554069442d8c0279be2288ed3da15aa420739878721d552aaf6a1aefcad8917",
+      "final_sha256": "2554069442d8c0279be2288ed3da15aa420739878721d552aaf6a1aefcad8917",
+      "unchanged": true
+    },
+    {
+      "path": "TOO_retypeset_pipeline_15.py",
+      "clean_build_after_sha256": "12b4a63741ae2c9357cd1f79c4fbe5d6eb9508c376c8fffce2ab0c584a6f636d",
+      "final_sha256": "12b4a63741ae2c9357cd1f79c4fbe5d6eb9508c376c8fffce2ab0c584a6f636d",
+      "unchanged": true
+    },
+    {
+      "path": "layout_revision20.py",
+      "clean_build_after_sha256": "e44fb9ae914c2b291d4b88772ce1d46ab6af50bf936b6cd91b5b471cadbdaf76",
+      "final_sha256": "e44fb9ae914c2b291d4b88772ce1d46ab6af50bf936b6cd91b5b471cadbdaf76",
+      "unchanged": true
+    },
+    {
+      "path": "postprocess_layout_20.py",
+      "clean_build_after_sha256": "fcd47dd687d0d1f30edaa3cc00d20bf09d45f086b1d3f14013929279e95ce436",
+      "final_sha256": "fcd47dd687d0d1f30edaa3cc00d20bf09d45f086b1d3f14013929279e95ce436",
+      "unchanged": true
+    },
+    {
+      "path": "too_latex_template.tex",
+      "clean_build_after_sha256": "0996a61d998e16546a58119ec18b5a4e26fbeaca0c2e2110960e0f04971679fe",
+      "final_sha256": "0996a61d998e16546a58119ec18b5a4e26fbeaca0c2e2110960e0f04971679fe",
+      "unchanged": true
+    },
+    {
+      "path": "too_layout_20.tex",
+      "clean_build_after_sha256": "fd43137346da42b5eb573111e8c94f77544f00ad8c3a603b380c7431001f3ee3",
+      "final_sha256": "fd43137346da42b5eb573111e8c94f77544f00ad8c3a603b380c7431001f3ee3",
+      "unchanged": true
+    },
+    {
+      "path": "too_plate_queue_20.tex",
+      "clean_build_after_sha256": "50bb66d9c1b023721e0b45c884ea1b9efd93c02820f792c3e1947c8a53a9abd9",
+      "final_sha256": "50bb66d9c1b023721e0b45c884ea1b9efd93c02820f792c3e1947c8a53a9abd9",
+      "unchanged": true
+    },
+    {
+      "path": "qc_revision_20.py",
+      "clean_build_after_sha256": "12cdd20b51c67b2f0a78965097812d15e9ff0c62ed3e3e51f35160a6205ca830",
+      "final_sha256": "12cdd20b51c67b2f0a78965097812d15e9ff0c62ed3e3e51f35160a6205ca830",
+      "unchanged": true
+    }
+  ],
+  "final_output_audit": {
+    "path": "reports/digital_exports_20/DIGITAL_EXPORT_AUDIT_20.json",
+    "sha256": "f6bece532949879239b6ae18a4212016fa069e5bd357a02a381e77f1a50de378",
+    "master_file": "A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+    "master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37"
+  },
+  "final_audited_outputs": [
+    {
+      "path": "digital/A_Mathematical_Theory_of_Opposites_20.html",
+      "bytes": 46784678,
+      "sha256": "9362ea01d62bafb17379a0751753d6a1f323bd5d8eeee5e802dc576d4bbf1bda"
+    },
+    {
+      "path": "digital/A_Mathematical_Theory_of_Opposites_20.epub",
+      "bytes": 7588393,
+      "sha256": "f06c20db6e0e3ea777c22b5df95e89f75560539e59e8214aa0fdf8677f827936"
+    },
+    {
+      "path": "text/A_Mathematical_Theory_of_Opposites_20.md",
+      "bytes": 2368175,
+      "sha256": "c0c2fb9ff3c9977532eb07407b7200fd240e2308f6013c394ade98c5feaf72ed"
+    }
+  ]
+}

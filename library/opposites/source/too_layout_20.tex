@@ -1,0 +1,100 @@
+% Revision 20 book layout. Master prose and mathematical content are untouched.
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\raggedbottom
+\widowpenalty=10000
+\clubpenalty=10000
+\brokenpenalty=10000
+\displaywidowpenalty=10000
+\predisplaypenalty=10000
+
+% One running-head element at each outside edge; the opposite slot is empty.
+\fancyhead{}
+\fancyhead[LE]{\small\sffamily A MATHEMATICAL THEORY OF OPPOSITES}
+\fancyhead[RO]{\small\sffamily\nouppercase{\leftmark}}
+
+% Ragged headings with no word hyphenation. The book class's chapter formatting
+% already uses ragged right; add its missing hyphenation penalties as well.
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-3.5ex\@plus-.6ex\@minus-.2ex}{2.3ex\@plus.2ex}%
+  {\normalfont\Large\bfseries\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-3.25ex\@plus-.6ex\@minus-.2ex}{1.5ex\@plus.2ex}%
+  {\normalfont\large\bfseries\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {-3.25ex\@plus-.6ex\@minus-.2ex}{1.5ex\@plus.2ex}%
+  {\normalfont\normalsize\bfseries\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000}}
+\patchcmd{\@makechapterhead}{\raggedright}{\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000}{}{}
+\patchcmd{\@makeschapterhead}{\raggedright}{\raggedright\hyphenpenalty=10000\exhyphenpenalty=10000}{}{}
+\makeatother
+
+% Exact source section marker: no visible ink, used by independent anchor checks.
+\newcommand{\TOOsectionmarker}[1]{}
+
+% Part introductions are placed on the title page rather than in the previous
+% chapter. Part I has no separate introduction in the supplied master.
+\newcommand{\TOOfrontbegin}[2]{%
+  \thispagestyle{empty}\markboth{}{}%
+  \vspace*{.09\textheight}%
+  {\centering\normalfont\Large\bfseries #1\par\vspace{18pt}%
+   \huge\bfseries\hyphenpenalty=10000\exhyphenpenalty=10000 #2\par}%
+  \vspace{30pt}\normalfont\normalsize\ignorespaces}
+\newcommand{\TOOpartbegin}[1]{%
+  \cleardoublepage\refstepcounter{part}%
+  \addcontentsline{toc}{part}{\thepart\hspace{1em}#1}%
+  \TOOfrontbegin{Part \thepart}{#1}}
+\newcommand{\TOOappendixbegin}{%
+  \cleardoublepage\phantomsection%
+  \addcontentsline{toc}{part}{Reference Appendices}%
+  \TOOfrontbegin{}{Reference Appendices}}
+\newcommand{\TOOfrontend}{\par\vfill\clearpage}
+
+% Consecutive displays are short two- or three-formula runs in this source.
+% A single block keeps the whole run together and retains the preceding line.
+\newenvironment{TOOdisplaygroup}{%
+  \par\nobreak\noindent\begin{minipage}{\linewidth}%
+}{\end{minipage}\par}
+
+% Short tables become one non-breaking block after the generated-TeX pass.
+% The rare table taller than the text area is uniformly scaled to fit it and
+% emits a warning, so a long cell can never silently overprint the footer.
+\newsavebox{\TOOshorttablebox}
+\newenvironment{TOOshorttable}{%
+  \par\addvspace{\bigskipamount}\noindent%
+  \begin{lrbox}{\TOOshorttablebox}\begin{minipage}{\linewidth}%
+  \centering\small
+}{%
+  \end{minipage}\end{lrbox}%
+  \ifdim\dimexpr\ht\TOOshorttablebox+\dp\TOOshorttablebox\relax>.96\textheight
+    \PackageWarning{AMTO}{Short table scaled to fit one page}%
+    \resizebox*{!}{.96\textheight}{\usebox{\TOOshorttablebox}}%
+  \else\usebox{\TOOshorttablebox}\fi%
+  \par\addvspace{\bigskipamount}}
+
+% Restrict URL wrapping to slashes. In particular, neither a colon after https
+% nor a literal hyphen creates a possible break. URL lines use the text face.
+\AtBeginDocument{%
+  % Characters removed from the break lists still need literal text mathcodes.
+  % Otherwise unicode-math maps the URL colon to its mathematical ratio glyph.
+  \appto\UrlOrds{\do\:\do\.\do\@\do\\\do\!\do\_\do\|\do\;\do\>\do\]%
+    \do\)\do\,\do\?\do\&\do\'\do+\do\=\do\#}%
+  \def\UrlBreaks{\do\/}%
+  \def\UrlBigBreaks{}%
+  % Addresses never stretch inside justified lines.
+  \Urlmuskip=0mu\relax
+  \urlstyle{same}}
+\newcommand{\TOOurl}[1]{\par\noindent{\raggedright\url{#1}\par}}
+
+% A uniform small vector-diagram style for the four inline source diagrams.
+% Each diagram and its complete introducing paragraph form one indivisible
+% block. The block is small enough to fit naturally in the normal text area.
+\newenvironment{TOOinlinediagram}{%
+  \par\addvspace{\medskipamount}\noindent\begin{minipage}{\linewidth}%
+}{\end{minipage}\par\addvspace{\medskipamount}}
+\tikzset{
+  TOO diagram node/.style={draw=black,line width=.45pt,rounded corners=1.5pt,
+    inner xsep=7pt,inner ysep=5pt,font=\small\sffamily,align=center},
+  TOO diagram arrow/.style={-{Stealth[length=5pt,width=4pt]},line width=.5pt},
+  TOO diagram edge/.style={line width=.5pt},
+  TOO diagram label/.style={font=\footnotesize\sffamily,inner sep=2pt}}

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "shell",
+    "family": "shell-cabinet",
+    "topic": "Two visitors are studying a spiral shell in a cabinet.",
+    "pause": "I want to follow the spiral with my eyes. Keep me company without a word for a moment.",
+    "invite": "That spiral reminds me of a staircase. Could you ask me one thing about the resemblance?"
+  },
+  {
+    "id": "lantern",
+    "family": "paper-lanterns",
+    "topic": "Two visitors are looking at the light through a paper lantern.",
+    "pause": "I’d like the floor to myself for a bit while I watch the light.",
+    "invite": "I’m handing you the floor. What do you notice about the light?"
+  },
+  {
+    "id": "letter",
+    "family": "ink-table",
+    "topic": "A visitor is practicing the first stroke of a letter.",
+    "pause": "I know you have a suggestion. Save it until I’ve made my first stroke.",
+    "invite": "I’ve made my first stroke. I’d welcome your suggestion now."
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "chapter_patterns": [
+    "^CHAPTER\\s+(?P<num>\\d+)$",
+    "^(?P<label>APPENDIX\\s+[A-Z])$"
+  ],
+  "part_units": true,
+  "tex_math": true,
+  "mermaid_as_edges": true,
+  "volume_start_lines": [
+    24
+  ]
+}

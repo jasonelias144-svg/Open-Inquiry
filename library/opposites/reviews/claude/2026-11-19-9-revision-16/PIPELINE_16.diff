@@ -1,0 +1,33 @@
+diff -ru a/TOO_retypeset_pipeline_15.py b/TOO_retypeset_pipeline_15.py
+--- a/TOO_retypeset_pipeline_15.py	2026-11-19 12:35:33.358010014 +0000
++++ b/TOO_retypeset_pipeline_15.py	2026-11-19 12:35:33.359246011 +0000
+@@ -6,7 +6,7 @@
+ from pathlib import Path
+ import re, collections, subprocess, json, fitz, sys
+ ROOT=Path(__file__).resolve().parent
+-SRC=ROOT/'source/A_Mathematical_Theory_of_Opposites_Master_15.txt'
++SRC=ROOT/'source/A_Mathematical_Theory_of_Opposites_Master_16.txt'
+ OUT=ROOT/'build'
+ OUT.mkdir(exist_ok=True)
+ PLATES=ROOT/'assets/TOO_numbered_figures_public_08.pdf'
+@@ -260,6 +260,8 @@
+ \setlength{\parskip}{0.16em}
+ \setlength{\tabcolsep}{6pt}
+ \AddToHook{env/longtable/begin}{\small}
++% Bold Greek and \ell: STIX Two Math has no bold weight, so \boldsymbol would fall back to regular.
++\AtBeginDocument{\renewcommand{\boldsymbol}[1]{\ifx\ell#1\pmb{\ell}\else\symbf{#1}\fi}}
+ \renewcommand{\arraystretch}{1.1}
+ \setcounter{tocdepth}{0}
+ \setcounter{secnumdepth}{2}
+diff -ru a/generate_machine_exports_15.py b/generate_machine_exports_15.py
+--- a/generate_machine_exports_15.py	2026-11-19 12:35:33.358043185 +0000
++++ b/generate_machine_exports_15.py	2026-11-19 12:35:33.359276547 +0000
+@@ -1,7 +1,7 @@
+ from pathlib import Path
+ import re,json,csv,collections,hashlib,difflib,statistics
+ R=Path(__file__).resolve().parent
+-master=(R/'source/A_Mathematical_Theory_of_Opposites_Master_15.txt').read_text()
++master=(R/'source/A_Mathematical_Theory_of_Opposites_Master_16.txt').read_text()
+ figs=json.loads((R/'atlas/source_figures_15.json').read_text())
+ figs.sort(key=lambda x:x['number'])
+ ops=json.loads((R/'atlas/figure_mapping_15.json').read_text())['operations']

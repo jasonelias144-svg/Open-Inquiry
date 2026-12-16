@@ -1,0 +1,30 @@
+{
+  "volumes": {
+    "I": {
+      "chapters": [
+        1,
+        49
+      ],
+      "markdown_words": 100246,
+      "original_figure_plates": 18
+    },
+    "II": {
+      "chapters": [
+        50,
+        99
+      ],
+      "markdown_words": 112032,
+      "original_figure_plates": 52
+    },
+    "III": {
+      "chapters": [
+        100,
+        132
+      ],
+      "markdown_words": 112993,
+      "original_figure_plates": 46
+    }
+  },
+  "math_replacements": 0,
+  "unique_figure_nos": 116
+}

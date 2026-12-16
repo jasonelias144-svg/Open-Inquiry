@@ -1,0 +1,622 @@
+line	letter	context
+164	M	REFERENCE APPENDICES A–M
+166	B	Appendix B — NOTATION, TYPES, AND F
+167	C	Appendix C — MATHEMATICAL PREREQUIS
+168	D	Appendix D — TRANSFORMATIONS, SYMME
+169	E	Appendix E — HEXAGRAM ENCODINGS, OP
+170	F	Appendix F — DYNAMICS, STABILITY, A
+171	G	Appendix G — RESULTS, CONDITIONS, A
+172	H	Appendix H — REUSABLE ANALYSIS RECO
+174	J	Appendix J — SOURCES, READING ROUTE
+175	K	Appendix K — THE FIVE MODES
+176	L	Appendix L — ATLAS OF FIGURES
+177	M	Appendix M — CONSTRUCTION PLATE
+188	G	the full status key. Appendix G records selected results
+218	V	Part V — Representation, Inform
+221	V	Part V contains representationa
+255	X	Part X — Choice, Value, and Eth
+258	X	Part X concerns purposes, crite
+276	M	Reference Appendices A–M
+329	a	Discovering that a card lacks a
+411	a	magnitudes and positions. In a
+597	X	judgment can move toward Part X, on
+633	J	[1] Samuel J. Ling, William Moebs, an
+702	a	useful investigation. Suppose a
+1047	a	rientation. A change requires a
+1166	a	s 0 through 4, define high as a
+1337	a	, misstates a fact, or adopts a
+1601	a	nge in a scalar quantity over a
+2188	J	[2] Samuel J. Ling, William Moebs, an
+2618	L	[3] L. A. Zadeh, “Fuzzy Sets,”
+2700	a	ginal request unmet. Changing a
+2962	a	tion matters. If the ratio is a
+3037	a	ose possibilities establishes a
+3243	a	ed region. Self-pairing under a
+3472	a	XII returns to the method as a
+5269	a	for an overlap test, while a
+5338	a	This is a construction on a
+5619	a	supply its cause, a
+5990	a	family, occurrence in a
+6319	a	gnment. Whether every row has a
+6424	a	e occupied-region profile. On a
+6476	a	conditions make the two poles a
+6601	a	strictly positive weights on a
+6718	a	while retaining MATH gives a
+7001	a	lues, temporal conditions, or a
+7096	a	ive findings. Failure to find a
+7168	a	roducing MATH instead gives a
+7347	a	e table: an explicit witness, a
+7444	a	e observable can coexist with a
+7508	a	d or otherwise established in a
+7518	a	e the deterministic result by a
+7654	a	sical quantity has a kind and a
+7684	a	legitimate construction, with a
+7746	a	ordinary sum of a length and a
+7748	a	convert a time interval into a
+7898	a	its reference. Approval needs a
+8031	a	efined claim can also receive a
+8053	a	ions. In particular, truth in a
+8133	a	A language encoding MATH as a
+8213	a	MATH to a nonempty MATH , a
+10263	J	der gives the inverse scaling J/K.
+12091	m	ir branch assignments with (a,m,upstream) and (b,m,downs
+12091	b	ents with (a,m,upstream) and (b,m,downstream). Their dec
+12091	m	ts with (a,m,upstream) and (b,m,downstream). Their decla
+12164	e	n be recorded as (Mira,sender,e) and (Sol,receiver,e). T
+12164	e	a,sender,e) and (Sol,receiver,e). These are participatio
+12172	C	EX20, two participants choose C or D. Stipulate the foll
+12172	D	two participants choose C or D. Stipulate the following
+12181	D	e other participant, choosing D gives the larger individ
+12739	D	ble, each participant prefers D at either fixed choice o
+12750	C	Against C, a participant now prefe
+12750	C	C, a participant now prefers C, receiving six rather th
+12750	D	six rather than five. Against D, that participant still
+12750	D	hat participant still prefers D, receiving one rather th
+13573	E	[8] Claude E. Shannon, “A Mathematica
+14425	E	[14] Joel E. Tohline, Louisiana Stat
+14428	C	[15] C. A. Anastassiou, R. Peri
+14428	R	[15] C. A. Anastassiou, R. Perin, H. Markram, and
+14428	H	C. A. Anastassiou, R. Perin, H. Markram, and C. Koch, “
+14428	C	ou, R. Perin, H. Markram, and C. Koch, “Ephaptic couplin
+14676	B	Model B sets MATH and MATH .
+14680	B	MATH with certainty. Model B leaves MATH , still equ
+14802	V	Part V has followed distinction
+15900	W	[18] Nikhil Chopra and Mark W. Spong, “On Synchronizat
+16021	j	rence on an undirected edge i—j by the target MATH mod
+16275	m	ve calculation, choose MATH m/s², MATH m, and MATH
+16275	m	n, choose MATH m/s², MATH m, and MATH m. Then MAT
+16275	m	H m/s², MATH m, and MATH m. Then MATH s⁻¹. Values
+16275	s	m, and MATH m. Then MATH s⁻¹. Values below are roun
+16287	m	MATH , approximately 0.0561 m. The exact equality defi
+16289	m	At MATH m and MATH , choosing MA
+16289	m	m and MATH , choosing MATH m preserves static equilib
+16367	J	[20] Robert J. Griffin, Georg Wiedebac
+16762	m	Use MATH m and, for the original fi
+16762	m	itational acceleration MATH m/s² and height MATH m.
+16762	m	MATH m/s² and height MATH m. Then MATH s⁻¹. With
+16762	s	height MATH m. Then MATH s⁻¹. With MATH m/s, the
+16762	m	Then MATH s⁻¹. With MATH m/s, the disturbance allow
+16762	m	sturbance allowance is MATH m and MATH m.
+16762	m	owance is MATH m and MATH m.
+16796	D	[22] Aaron D. Ames, Xiangru Xu, Jessy
+16796	W	on D. Ames, Xiangru Xu, Jessy W. Grizzle, and Paulo Tabu
+16798	G	[23] Anil Alan, Tamas G. Molnar, Aaron D. Ames,
+16798	D	Alan, Tamas G. Molnar, Aaron D. Ames, and Gábor Orosz,
+16909	m	chapter's parameters: MATH m, MATH s⁻¹, MATH m/s,
+16909	s	parameters: MATH m, MATH s⁻¹, MATH m/s, MATH m,
+16909	m	MATH m, MATH s⁻¹, MATH m/s, MATH m, and MATH
+16909	m	MATH s⁻¹, MATH m/s, MATH m, and MATH m. Then MAT
+16909	m	TH m/s, MATH m, and MATH m. Then MATH m.
+16909	m	m, and MATH m. Then MATH m.
+16911	s	ust handover budget is MATH s. The nominal-interval bu
+16911	s	nal-interval budget is MATH s. The latter is more than
+16915	s	| 0 s | 0.01000 | 0.05000 | Ye
+16916	s	| 0.100 s | 0.02542 | 0.06542 | Ye
+16918	s	| 0.200 s | 0.04651 | 0.08651 | No
+16921	s	l times are rounded. At 0.200 s, the nominal test still
+17014	D	etary, Yuxiao Chen, and Aaron D. Ames, “Control Barrier
+17991	L	[28] L. A. Zadeh, “Fuzzy sets,”
+18195	V	tening along an ordered pair; V measures darkening. They
+18283	H	[30] Enrique H. Ruspini, “Possibility a
+18919	Z	| Bell pair, Z and MATH | 1/2 | 0 | 0
+18921	X	| Bell pair, X and MATH | 1/2 | 0 | 0
+19395	M	[35] A. M. Turing, “On Computable
+19397	E	[36] John E. Savage, Models of Compu
+19667	H	[37] Charles H. Bennett, “Logical Rever
+19940	W	[40] Peter W. Shor, “Polynomial-Time
+20114	x	t fair bits MATH and output(x,x). Exponentially many c
+20114	x	fair bits MATH and output(x,x). Exponentially many cor
+20171	N	arches, its average charge is N/K, giving MATH per sea
+20189	H	[44] Charles H. Bennett, Ethan Bernstei
+20461	C	e | MATH , MATH | Coulomb, C |
+20462	m	| MATH , MATH , a | Metre, m |
+20462	a	separation | MATH , MATH , a | Metre,
+20463	N	tric force | MATH | Newton, N |
+20464	N	| Electric field | MATH | N/C, equivalently V/m |
+20464	V	| MATH | N/C, equivalently V/m |
+20465	V	ic potential | MATH | Volt, V = J/C |
+20465	J	otential | MATH | Volt, V = J/C |
+20466	N	| Coulomb constant | MATH | N m²/C² |
+20480	N	ultiplication by MATH gives N/C. The denominator's thi
+20495	N	TH divided by length, giving N·m/C = J/C.
+20495	m	divided by length, giving N·m/C = J/C.
+20495	J	ded by length, giving N·m/C = J/C.
+20697	C	rvable: charge is measured in C, potential in V, field i
+20697	V	s measured in C, potential in V, field in N/C, and force
+20697	N	n C, potential in V, field in N/C, and force in N.
+20697	N	V, field in N/C, and force in N.
+20896	N	Impulse has units N·s=kg·m/s.[47] A force ma
+20896	s	Impulse has units N·s=kg·m/s.[47] A force magn
+20896	m	Impulse has units N·s=kg·m/s.[47] A force magnitude
+20898	m	article initially moving at 3 m/s along MATH . Apply a
+20898	N	Apply a constant resultant 6 N along MATH for 0.5 s.
+20898	s	tant 6 N along MATH for 0.5 s. Its acceleration is 3 m
+20898	m	0.5 s. Its acceleration is 3 m/s²; the impulse is 3 N·s
+20898	N	n is 3 m/s²; the impulse is 3 N·s. Momentum increases fr
+20898	s	is 3 m/s²; the impulse is 3 N·s. Momentum increases from
+20898	m	ntum increases from 6 to 9 kg·m/s, and velocity increase
+20898	m	and velocity increases to 4.5 m/s.
+20900	m	al its displacement is MATH m along MATH . The work i
+20900	J	ng MATH . The work is MATH J. Independently, its kine
+20900	J	netic energy increases from 9 J to 20.25 J, also a chang
+20900	J	y increases from 9 J to 20.25 J, also a change of 11.25
+20900	J	.25 J, also a change of 11.25 J. Impulse and work give c
+20979	m	| Linear momentum | kg·m/s |
+20980	N	| Force | N=kg·m/s² |
+20980	m	| Force | N=kg·m/s² |
+20981	N	| Impulse | N·s |
+20981	s	| Impulse | N·s |
+20983	N	| Torque | N·m |
+20983	m	| Torque | N·m |
+20984	J	ic energy, potential energy | J=N·m |
+20984	N	energy, potential energy | J=N·m |
+20984	m	nergy, potential energy | J=N·m |
+20985	W	| Power | W=J/s |
+20985	J	| Power | W=J/s |
+21111	J	Action has units J·s. It is a functional: i
+21111	s	Action has units J·s. It is a functional: its
+21167	s	ar frequency MATH has units s⁻¹; ordinary frequency is
+21252	J	be a smooth scalar with units J·s and define MATH . Its
+21252	s	a smooth scalar with units J·s and define MATH . Its a
+21310	J	| MATH | J·s | Lagrangian action |
+21310	s	| MATH | J·s | Lagrangian action |
+21311	J	| MATH | J | Mechanical energy diss
+21312	s	with force input MATH | N²·s | A chosen squared-force
+21330	P	[51] Richard P. Feynman, Robert B. Leig
+21330	B	1] Richard P. Feynman, Robert B. Leighton, and Matthew S
+21353	J	MATH . Thus MATH has units J·m. Positive inertial mas
+21353	m	ATH . Thus MATH has units J·m. Positive inertial masse
+21462	m	nsity MATH , whose units are m⁻¹, includes the spherica
+21581	B	[55] B. Zwiebach, MIT 8.06 Quan
+21583	J	[56] J. Branson, UC San Diego,
+21608	m	| MATH | Velocity | m/s |
+21609	N	| MATH | Pressure | Pa=N/m² |
+21611	s	ATH | Dynamic viscosity | Pa·s=kg/(m·s) |
+21611	m	Dynamic viscosity | Pa·s=kg/(m·s) |
+21611	s	ynamic viscosity | Pa·s=kg/(m·s) |
+21613	m	Gravitational acceleration | m/s² |
+21614	N	MATH | Body-force density | N/m³ |
+21630	m	MATH . Both terms have units m/s². The derivatives coin
+21647	s	The constant MATH has units s⁻¹. Although MATH , the
+21679	s	train tensor MATH has units s⁻¹. Multiplication by MA
+21691	N	e momentum equation has units N/m³. Dividing by MATH g
+21770	m	parameter set, choose MATH m, MATH Pa/m, MATH Pa·
+21770	s	TH m, MATH Pa/m, MATH Pa·s, and MATH kg/m³. Then
+21770	m	. Then MATH m²/s and MATH m/s = 0.5 mm/s.
+21778	s	ncy is explicit: (Pa/m)m²/(Pa·s)=m/s.
+21778	m	is explicit: (Pa/m)m²/(Pa·s)=m/s.
+21793	s	iscous time scale MATH is 1 s for the assigned paramet
+21836	s	as units Pa; MATH has units s⁻¹. The constitutive law
+21888	s	MATH has units m³/(Pa·s), and MATH has units P
+21888	s	a·s), and MATH has units Pa·s/m³. The analogy with a l
+21915	W	This has units W/m³. Positivity follows f
+21928	W	The units of MATH are W/m². It is power divided
+21961	m	in the assigned values MATH m, MATH Pa·s, MATH Pa/
+21961	s	ed values MATH m, MATH Pa·s, MATH Pa/m, and MATH
+21961	m	ose a developed length MATH m and a representative spa
+21961	m	ntative spanwise width MATH m, continuing to neglect s
+21963	m	m²/s, MATH m³/s, and MATH m/s. The wall-shear magnit
+21963	N	xerts streamwise force MATH N; the pressure difference
+21963	N	nce MATH Pa supplies MATH N across the section.
+21965	W	The dissipation is MATH W/m², giving total power
+21965	W	m², giving total power MATH W, exactly equal to MATH
+22053	W	ed driving term and has units W/m². For any endpoint-zer
+22128	s	Vorticity has units s⁻¹. Circulation has units
+22206	m	assigned example, let MATH m, MATH m/s, and MATH
+22206	m	example, let MATH m, MATH m/s, and MATH kg/m³. The
+22206	s	. The core angular speed is 1 s⁻¹, core vorticity is 2 s
+22206	s	is 1 s⁻¹, core vorticity is 2 s⁻¹, and outer circulation
+22387	m	TH is wavenumber, with units m⁻¹, and wavelength is MA
+22403	N	Tension has units N, linear density kg/m, an
+22403	m	ty kg/m, and MATH has units m/s. Both sides of the for
+22403	N	the force equation have units N/m. This equation is a co
+22503	m	se assigned parameters MATH m, MATH N, and MATH kg
+22503	N	d parameters MATH m, MATH N, and MATH kg/m. Then
+22503	m	and MATH kg/m. Then MATH m/s, MATH rad/s, and MA
+22514	J	n. Its total energy is MATH J, approximately 0.247 mJ.
+22547	N	atio MATH . MATH has units N·m. This fourth-order ben
+22547	m	io MATH . MATH has units N·m. This fourth-order bendi
+22609	S	[69] S. J. D. D'Alessio, Forced
+22609	J	[69] S. J. D. D'Alessio, Forced fr
+22609	D	[69] S. J. D. D'Alessio, Forced free
+22652	N	as units kg, MATH has units N/m, MATH has units kg/s
+22652	N	ts kg/s, and MATH has units N. Both MATH and MATH
+22652	s	H . The rate MATH has units s⁻¹.
+22669	m	sceptibility MATH has units m/N. Writing MATH gives
+22783	N	gned values MATH kg, MATH N/m, MATH kg/s, and MAT
+22783	N	N/m, MATH kg/s, and MATH N. These give MATH rad/s
+22783	s	ese give MATH rad/s, MATH s⁻¹, and MATH .
+22791	s	ATH -folding time MATH | 20 s |
+22793	m	At MATH , MATH m and the mean absorbed po
+22793	W	mean absorbed power is MATH W. The mechanical energy i
+22793	J	t through the cycle at MATH J, while power is continuo
+22795	s	ATH to 1.6 kg/s gives MATH s⁻¹ and MATH rad/s. Free
+22795	s	still oscillates, yet MATH s⁻², so no positive-freque
+22816	s	Laplace variable, with units s⁻¹. This is an ideal band
+23047	J	MATH and MATH have units J/m³ and MATH has units
+23047	J	its J/m³ and MATH has units J/m. Consequently MATH h
+23395	R	[78] David R. Nelson and J. M. Koster
+23395	J	[78] David R. Nelson and J. M. Kosterlitz, “Univers
+23395	M	[78] David R. Nelson and J. M. Kosterlitz, “Universal
+23395	J	(1977), 1201–1205, abstract; J. Michael Kosterlitz, Nob
+23625	m	ample, take MATH kg, MATH m/s², MATH m, MATH m,
+23625	m	MATH kg, MATH m/s², MATH m, MATH m, and MATH . T
+23625	m	MATH m/s², MATH m, MATH m, and MATH . Then MATH
+23625	N	H m, and MATH . Then MATH N, MATH N, and MATH m.
+23625	N	MATH . Then MATH N, MATH N, and MATH m. These are
+23625	m	MATH N, MATH N, and MATH m. These are calculated su
+23691	m	Take MATH m, MATH m/s² and MATH
+23691	m	Take MATH m, MATH m/s² and MATH m, giving
+23691	m	TH m, MATH m/s² and MATH m, giving MATH s⁻¹:
+23691	s	² and MATH m, giving MATH s⁻¹:
+23724	m	TH and MATH , assign MATH m/s, MATH m, and MATH
+23724	m	H , assign MATH m/s, MATH m, and MATH m. Then MAT
+23724	m	TH m/s, MATH m, and MATH m. Then MATH m. At MATH
+23724	m	m, and MATH m. Then MATH m. At MATH s, MATH m a
+23724	s	m. Then MATH m. At MATH s, MATH m and the certif
+23724	m	MATH m. At MATH s, MATH m and the certificate hold
+23724	s	certificate holds. At MATH s, MATH m and it fails.
+23724	m	te holds. At MATH s, MATH m and it fails. Failure of
+23746	L	[82] A. L. Hof, M. G. J. Gazendam
+23746	M	[82] A. L. Hof, M. G. J. Gazendam and W. E
+23746	G	[82] A. L. Hof, M. G. J. Gazendam and W. E. S
+23746	J	[82] A. L. Hof, M. G. J. Gazendam and W. E. Sink
+23746	W	L. Hof, M. G. J. Gazendam and W. E. Sinke, “The conditio
+23746	E	Hof, M. G. J. Gazendam and W. E. Sinke, “The condition f
+23807	N	pose the task requires MATH N·m. The assigned pairs (1
+23807	m	se the task requires MATH N·m. The assigned pairs (12,
+23807	N	·m. The assigned pairs (12,7) N·m and (7,2) N·m supply t
+23807	m	. The assigned pairs (12,7) N·m and (7,2) N·m supply tha
+23807	N	ed pairs (12,7) N·m and (7,2) N·m supply that same net t
+23807	m	pairs (12,7) N·m and (7,2) N·m supply that same net tor
+23809	W	airs give net joint power 1.5 W. This algebra does not d
+23847	N	ferent records and have units N, N·s, J and W respective
+23847	N	ent records and have units N, N·s, J and W respectively.
+23847	s	t records and have units N, N·s, J and W respectively.[8
+23847	J	ecords and have units N, N·s, J and W respectively.[83]
+23847	W	and have units N, N·s, J and W respectively.[83]
+23849	N	nstant horizontal net force 5 N for 0.20 s. The impulse
+23849	s	zontal net force 5 N for 0.20 s. The impulse is 1 N·s an
+23849	N	for 0.20 s. The impulse is 1 N·s and MATH m/s:
+23849	s	or 0.20 s. The impulse is 1 N·s and MATH m/s:
+23849	m	e impulse is 1 N·s and MATH m/s:
+23853	m	| 0 m/s | 0.10 m/s | 0.010 m |
+23853	m	| 0 m/s | 0.10 m/s | 0.010 m | 0.050 J |
+23853	m	| 0 m/s | 0.10 m/s | 0.010 m | 0.050 J |
+23853	J	| 0.10 m/s | 0.010 m | 0.050 J |
+23854	m	| 0.20 m/s | 0.30 m/s | 0.050 m |
+23854	m	| 0.20 m/s | 0.30 m/s | 0.050 m | 0.250 J |
+23854	m	| 0.20 m/s | 0.30 m/s | 0.050 m | 0.250 J |
+23854	J	| 0.30 m/s | 0.050 m | 0.250 J |
+23981	K	raling and Emptying (Appendix K). They can contribute to
+24069	K	hird, use the modes (Appendix K). Grounding may continue
+24128	C	pitch names use C4 for middle C. The capitalized part na
+24394	L	MATH . Within a fixed span[0,L], a constructed event re
+24745	s	coefficient MATH has units s⁻¹. The cutoff frequency
+24751	V	Let MATH be a 1 V peak sinusoid at 440 Hz,
+24753	B	, then filters: MATH . Route B filters the carrier firs
+24755	B	multiply, then filter | Route B: filter, then multiply |
+24757	V	| 330 Hz | MATH V | MATH V |
+24757	V	| 330 Hz | MATH V | MATH V |
+24758	V	| 550 Hz | MATH V | MATH V |
+24758	V	| 550 Hz | MATH V | MATH V |
+24760	B	n at its own frequency. Route B gives the carrier the fi
+24760	B	and 550 Hz phase lags; Route B carries the carrier's M
+24766	m	splacement response has units m/N.[72]
+24778	s	is the Laplace variable, in s⁻¹. Substituting MATH g
+24852	s	For MATH s⁻¹ and MATH rad/s, the
+24852	s	d the local decay rate is 0.8 s⁻¹. These are consequence
+24890	O	[91] Julius O. Smith III, Introduction
+25652	G	[97] G. W. F. Hegel, The Logic
+25652	W	[97] G. W. F. Hegel, The Logic of
+25652	F	[97] G. W. F. Hegel, The Logic of Heg
+25675	V	| V | The mental universe an
+25676	X	| X | Polarity, degrees, and
+25686	V	ial conditions, while Chapter V develops a universe gene
+25694	V	ifferentiates levels. Chapter V places THE ALL in itself
+25700	X	Chapter X imposes a significant co
+25740	X	Chapter X places love and hate alo
+25890	V	). Selected chapters II, III, V, X, XI, and XV of the pu
+25890	X	Selected chapters II, III, V, X, XI, and XV of the publi
+26077	K	The five modes (Appendix K) can also organize the q
+26105	X	the purposes they serve. Part X turns to choice, value,
+26109	C	, BWV 1080, with C4 as middle C. Notation, performance a
+27876	C	ffs. Each participant chooses C or D and prefers a highe
+27876	D	Each participant chooses C or D and prefers a higher own
+27878	C	cipant / second participant | C | D |
+27878	D	nt / second participant | C | D |
+27880	C	| C | (3,3) | (0,5) |
+27881	D	| D | (5,0) | (1,1) |
+27883	D	In one round, choosing D improves one's payoff at
+27887	C	nsider a fixed policy: choose C while no D has occurred;
+27887	D	xed policy: choose C while no D has occurred; after any
+27887	D	no D has occurred; after any D, choose D forever. Begin
+27887	D	occurred; after any D, choose D forever. Begin with no p
+27887	D	forever. Begin with no prior D. Compare continuing with
+27887	C	or D. Compare continuing with C against choosing D now,
+27887	D	nuing with C against choosing D now, given that the othe
+27903	C	comparison favors continuing C when MATH , is tied whe
+27903	D	TH , and favors the specified D continuation when MATH
+27911	D	distinction. Its response to D is permanent. Once that
+27911	C	conduct provides a return to C under the stated policy.
+29359	a	| Chosen order | Assigned to a | Assigne
+29362	a	| Change MATH , then a | 1 | 0 |
+29965	a	Report the sum together with a | Availab
+30088	a	| Total MATH and first bit a | 4 | The
+30242	m	H contains exactly (Mira,Sol,m,e), with MATH assigned
+30242	e	contains exactly (Mira,Sol,m,e), with MATH assigned t
+30912	N	ATH in metres, and MATH in N·m²/C². The field express
+30912	N	ession consequently has units N/C.
+30932	J	antities. Potential has units J/C, or volts. Their zero
+31660	a	| Gain a | First t
+32192	J	s developed in this book. The J and K maps are a new con
+32192	K	loped in this book. The J and K maps are a new construct
+32411	B	B.1 Begin with the declara
+32432	B	B.2 Sets, predicates, and
+32461	B	B.3 Maps, composition, ima
+32498	B	B.4 Vectors, operators, an
+32524	B	B.5 States, observations,
+32551	B	B.6 Grades, probabilities,
+32576	B	B.7 Physical quantities, u
+32578	m	selected unit. The equality 2 m=200 cm describes one len
+32584	m	| MATH | Velocity field | m/s |
+32586	s	ATH | Dynamic viscosity | Pa·s=kg/(m·s) |
+32586	m	Dynamic viscosity | Pa·s=kg/(m·s) |
+32586	s	ynamic viscosity | Pa·s=kg/(m·s) |
+32603	B	B.8 Local symbol reuse and
+32622	B	B.9 Claim status and reada
+32643	C	an ambiguous symbol. Appendix C supplies prerequisite ex
+32654	B	small calculations. Appendix B supplies the notation; t
+32658	C	C.1 Sets, relations, and f
+32674	C	C.2 Conditions, quantifier
+32690	C	C.3 Orders, lattices, and
+32704	C	C.4 Groups, actions, and o
+32722	C	C.5 Linear maps, matrices,
+32745	C	C.6 Complex numbers, inner
+32766	C	C.7 Derivatives, integrals
+32795	C	C.8 Partial derivatives an
+32831	C	C.9 Following a moving arg
+32849	C	C.10 Differential equation
+32868	C	C.11 Constrained variation
+32896	C	C.12 Probability, independ
+32922	C	C.13 Hilbert spaces, tenso
+32949	C	C.14 Routes back into the
+32967	C	develops the stated Appendix C brief and this book's to
+32974	D	D.1 Read the operation wit
+32988	B	e Chapters 21–26 and Appendix B.
+32990	D	D.2 A table of typed opera
+33011	D	D.3 Inverting a map is an
+33038	D	D.4 Composition and restor
+33061	D	D.5 Partial domains and re
+33086	D	D.6 Symmetry, invariant se
+33104	D	D.7 Six-line operations an
+33130	E	Appendix E supplies the complete st
+33134	D	D.8 Reciprocal reflection
+33160	D	D.9 Preservation, reflecti
+33199	D	D.10 What a compressed tra
+33216	E	E.1 Encoding and lookup or
+33232	E	E.2 Operations, inverses,
+33261	E	E.3 Complete transformatio
+33263	E	MATH is the lookup index of §E.1. Leading zeros are par
+33334	E	E.4 Fixed points and pairs
+33365	E	E.5 Rotation periods and f
+33389	E	E.6 A different action wit
+33397	E	ed counts are the entries of §E.4.
+33407	E	E.7 The full combined acti
+33459	E	E.8 Invariants and binary
+33477	E	E.9 Pairings, relabelings,
+33493	E	E.10 Using the reference
+33510	F	F.1 Read a model with its
+33522	F	F.2 Immediate scalar feedb
+33559	F	F.3 A one-update observati
+33593	F	F.4 An exact sign report c
+33608	F	F.5 An attracting circle w
+33645	F	F.6 Two coupled phases
+33680	F	F.7 Nominal support and as
+33718	F	F.8 Disturbance reserve un
+33756	F	F.9 An uncertainty interva
+33765	F	didate lies. The feedback in §F.8 still receives the act
+33773	F	F.10 A specified observati
+33775	F	uous exact-state feedback of §F.8 become available immed
+33810	F	F.11 Preserve the status o
+33833	G	G.1 How to read the regist
+33853	G	G.2 Classical membership r
+33896	D	ion: Chapters 21–23; Appendix D.2; Result 23.4.1.
+33906	G	G.3 What a relational repr
+33924	G	G.4 Exact reports and thei
+33956	G	G.5 Resource feasibility a
+33968	G	G.6 Inversion, fixed objec
+33976	D	: Chapter 23.8–23.9; Appendix D.3; R6; Result 23.8.2.
+33986	E	–25.9 and 26.4–26.9; Appendix E; Result 25.8.1.
+33988	G	G.7 Dependence, recovery,
+34012	G	G.8 Carrier, knowledge, an
+34030	G	G.9 Dynamic and control re
+34038	F	–53 and 118.4–118.6; Appendix F; R5 and R8; Result 51.3.
+34042	F	clipped feedback of Appendix F.8, MATH is preserved f
+34046	F	8.10 and Chapter 59; Appendix F.8–F.10; R8; Result 58.5.
+34046	F	and Chapter 59; Appendix F.8–F.10; R8; Result 58.5.1.
+34048	G	G.10 Joint objectives and
+34088	G	G.11 Repair cross-referenc
+34103	G	idence to the claim's scope | G.1 |
+34107	G	G.12 Adding another result
+34115	D	–R10 requirements. Appendices D–F provide the detailed o
+34115	F	10 requirements. Appendices D–F provide the detailed ope
+34122	H	H.1 Choose a record that f
+34132	H	H.2 The compact record
+34149	H	H.3 Extensions for a fulle
+34177	G	Appendix G supplies the result-stat
+34179	H	H.4 Completed physical rec
+34231	N	in metres; MATH has units N·m²/C². MATH has units
+34231	N	its N·m²/C². MATH has units N/C, MATH has units J/C,
+34231	J	s units N/C, MATH has units J/C, and each force has un
+34231	N	J/C, and each force has units N.
+34239	H	H.5 Completed semantic rec
+34286	H	H.6 Record what changed be
+34303	H	H.7 Add dynamics or transf
+34307	F	Appendix F supplies complete model
+34315	H	H.8 Worked-case index
+34323	E	Chapters 25–26, 94; Appendix E | Bottom-to-top encoding
+34345	H	H.9 Completion and continu
+34364	B	s 28.6 name chapter sections; B.3 names an appendix sect
+34364	H	cal order separates. Appendix H indexes worked cases; Ap
+34364	J	ndexes worked cases; Appendix J supplies sources and fur
+34368	C	I.2 A–C
+34400	B	utside MATH within MATH . [B.2; 63.1]
+34408	B	iate admission checks. [22.1; B.3; D.4–D.5]
+34408	D	admission checks. [22.1; B.3; D.4–D.5]
+34408	D	ssion checks. [22.1; B.3; D.4–D.5]
+34426	G	the conditional claim. [16.6; G.1]
+34434	D	I.3 D–I
+34444	B	n undefined operation. [18.1; B.1]
+34456	G	must retain its scope. [20.3; G.1]
+34464	B	nverse function. [20.5; 44.2; B.3]
+34472	D	ed value”, or “fixed input”. [D.1–D.3]
+34472	D	alue”, or “fixed input”. [D.1–D.3]
+34476	B	tions; declare the carriers. [B.1; B.3]
+34476	B	; declare the carriers. [B.1; B.3]
+34484	B	the identity transformation. [B.3; 25.10]
+34486	B	upports a surjective report. [B.3; 44.1]
+34496	B	l values and inverse images. [B.3; D.3–D.4]
+34496	D	ues and inverse images. [B.3; D.3–D.4]
+34496	D	and inverse images. [B.3; D.3–D.4]
+34498	D	additional condition. [23.1; D.1]
+34502	J	I.4 J–R
+34502	R	I.4 J–R
+34504	C	pan, not ordinary set union. [C.3; 67.2]
+34514	B	put carriers and laws. [11.3; B.2; 64.1]
+34528	C	unless totality is imposed. [C.3]
+34530	D	dividual vectors. [67.2–67.3; D.2]
+34534	B	well as equal values there. [B.1; B.3; D.5]
+34534	B	as equal values there. [B.1; B.3; D.5]
+34534	D	qual values there. [B.1; B.3; D.5]
+34540	H	rmine the field there. [74.4; H.4]
+34550	G	ty distribution. [12.6; 16.6; G.2]
+34558	B	ten MATH . [18.5; 27.1–27.3; B.3]
+34574	D	mitted is a constraint. [3.6; D.5]
+34580	S	I.5 S–W
+34580	W	I.5 S–W
+34588	B	distinct declarations. [10.4; B.1]
+34598	D	ving its members. [24.1–24.3; D.6]
+34610	B	dge of an answer. [19.4–19.5; B.1]
+34618	B	t inputs mapping into a set | B.3; 21; 29.2–29.3 |
+34625	G	have different roles | 19–20; G.1; H.3 |
+34625	H	different roles | 19–20; G.1; H.3 |
+34655	B	ion, orbit, symmetry | 21–29; B; D–E |
+34655	D	, orbit, symmetry | 21–29; B; D–E |
+34655	E	orbit, symmetry | 21–29; B; D–E |
+34656	H	rtainty, sufficiency | 42–49; H.3 |
+34657	F	recovery, invariant | 50–60; F |
+34658	H	ssipation, resonance | 74–85; H.4 |
+34659	C	tability, complexity | 63–73; C |
+34661	G	ion, normalization | 111–120; G |
+34662	G	ransfer conditions | 121–132; G–H |
+34662	H	nsfer conditions | 121–132; G–H |
+34674	B	distinctions, with Appendices B–H providing formal conve
+34674	H	stinctions, with Appendices B–H providing formal convent
+34681	J	J.1 What a source record e
+34701	J	J.2 Mathematical and physi
+34707	E	| Information: Claude E. Shannon, “A Mathematica
+34708	L	| Graded membership: L. A. Zadeh, “Fuzzy Sets”
+34708	H	fuzzy logic” (2006); Enrique H. Ruspini, “Possibility a
+34710	M	| Computation: A. M. Turing, “On Computable
+34710	E	dungsproblem” (1936–37); John E. Savage, Models of Compu
+34710	H	odels of Computation; Charles H. Bennett, “Logical Rever
+34711	J	Fields and mechanics: Samuel J. Ling, William Moebs, an
+34712	D	Underactuated Robotics; Aaron D. Ames and colleagues, co
+34712	F	s. | Chapters 50–61; Appendix F; notes [17], [20], [22–2
+34717	J	J.3 Textual and musical wi
+34725	E	y. | Chapters 94–95; Appendix E; notes [92–95] |
+34727	G	| G. W. F. Hegel, The Logic
+34727	W	| G. W. F. Hegel, The Logic of
+34727	F	| G. W. F. Hegel, The Logic of Heg
+34728	V	ed complete chapters II, III, V, X, XI, and XV. The cite
+34728	X	complete chapters II, III, V, X, XI, and XV. The cited w
+34734	J	J.4 Source scope and attri
+34742	J	J.5 Reading routes through
+34749	B	ons tested? | Chapters 9–30 | B for conventions; C for p
+34749	C	ers 9–30 | B for conventions; C for prerequisites; D for
+34749	D	entions; C for prerequisites; D for operations; G for co
+34749	G	requisites; D for operations; G for conditions and count
+34750	H	s 31–40 | A for distinctions; H for an analysis record |
+34751	C	to infer? | Chapters 41–49 | C for basic tools; G for f
+34751	G	rs 41–49 | C for basic tools; G for fiber and closure re
+34751	H	or fiber and closure results; H for reports and tasks |
+34752	F	interact? | Chapters 50–61 | F for the reference models
+34752	G	| F for the reference models; G for their limits |
+34753	B	the case? | Chapters 62–73 | B–C for conventions and pr
+34753	C	he case? | Chapters 62–73 | B–C for conventions and prer
+34753	G	onventions and prerequisites; G for controls |
+34754	F	ter 125 as a worked inquiry | F–G and the chapter's own
+34754	G	r 125 as a worked inquiry | F–G and the chapter's own ph
+34755	E	tionships? | Chapters 86–99 | E for hexagram encodings;
+34756	H	s enter? | Chapters 100–110 | H for criteria, participan
+34757	G	eneration, Chapters 111–120 | G for retained results; H
+34757	H	120 | G for retained results; H for constructions and te
+34758	H	ntinued? | Chapters 121–132 | H for reusable records; I
+34762	J	J.5.1 Further reading: the
+34773	C	| C. K. Ogden, Opposition: A
+34773	K	| C. K. Ogden, Opposition: A Li
+34775	J	J.6 Open mathematical and
+34791	J	J.7 Open physical, interpr
+34803	J	J.8 Speculative routes and
+34813	J	J.9 The next inquiry's rec
+34815	H	Appendix H provides the reusable an
+34821	J	J.10 Completion and contin
+34823	J	nitial reference appendices A–J is composed. The atlas,
+34836	K	K.1 Scope of the framework
+34842	K	K.2 Adapting — Water
+34846	K	K.3 Grounding — Earth
+34850	K	K.4 Observing — Fire
+34854	K	K.5 Spiraling — Wind
+34858	K	K.6 Emptying — Void
+34862	K	K.7 Several modes at once
+34868	K	K.8 Use within this book
+34877	L	L.1 Purpose and use
+34881	L	L.2 Figures by family
+34883	L	L.2.1 — Distinguish
+34958	H	change of membership. Chapter H, page 1077.
+34966	L	L.2.2 — Transform
+35014	F	fixes the letter position of F. On semitone numbers, th
+35018	B	d approximately MATH ; route B produces approximately
+35041	B	an inverse function. Chapter B, page 1022.
+35045	D	iterating its action. Chapter D, page 1040.
+35049	E	ive equal partitions. Chapter E, page 1049.
+35057	L	L.2.3 — Bound
+35109	C	enting all positions leads to C outside the stipulated f
+35144	J	t a checked artifact. Chapter J, page 1104.
+35148	L	L.2.4 — Preserve
+35196	B	ks at cue 1 in A but cue 2 in B; Sol occupies the other
+35223	G	ss a joint condition. Chapter G, page 1067.
+35227	L	L.2.5 — Observe
+35294	C	tifier order changes. Chapter C, page 1032.
+35298	J	nse every conclusion. Chapter J, page 1103.
+35302	L	L.2.6 — Respond
+35330	N	me width, representing MATH N\,m. Case A has MATH N\
+35330	m	width, representing MATH N\,m. Case A has MATH N\,m
+35330	N	MATH N\,m. Case A has MATH N\,m greater positive and
+35330	m	H N\,m. Case A has MATH N\,m greater positive and opp
+35330	B	opposing components than case B; both give the same net
+35361	F	the stability range. Chapter F, page 1058.
+35365	L	L.3 Index by operation
+35507	L	L.4 Complete figure regist
+35631	M	M.1 The exact construction

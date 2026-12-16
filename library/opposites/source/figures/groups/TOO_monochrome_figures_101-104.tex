@@ -1,0 +1,177 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array,booktabs}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns,decorations.pathreplacing,fit}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.80}
+\definecolor{softgray}{gray}{0.95}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.43em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{18pt}{\sffamily\bfseries\Large #3}\par\vspace{7pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% FIGURE 101
+\figurehead{101}{121}{One activity record, two different receipt answers}
+The activity record can classify who speaks and listens, but it does not alone establish a completed transfer. Two extensions retain every activity membership and disagree about receipt.
+\[
+\begin{gathered}
+ h(s_0)=h(s_1)=\text{the EX19 activity record},\\
+ T(s_0)=\varnothing,\qquad T(s_1)=\{(\mathrm{Mira},\mathrm{Sol},m,e)\},\\
+ r(s_0)=0,\quad r(s_1)=1.
+\end{gathered}
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\tikzset{case/.style={draw=black,rounded corners=2pt,minimum width=3.05cm,minimum height=1.05cm,fill=gray!5,align=center}}
+\node[case] (s0) at (1.65,4.12) {$s_0$ \\ $T=\varnothing$};
+\node[case] (s1) at (1.65,1.48) {$s_1$ \\ $T=\{(\mathrm{Mira},\mathrm{Sol},m,e)\}$};
+\node[case,minimum width=3.23cm,fill=gray!13] (act) at (6.00,2.78) {$h(s_0)=h(s_1)$\\\textsf{same activity report}};
+\node[case,minimum width=2.0cm] (r0) at (10.13,4.12) {$r(s_0)=0$};
+\node[case,minimum width=2.0cm] (r1) at (10.13,1.48) {$r(s_1)=1$};
+\draw[-{Stealth[length=3mm]},thick] (s0.east) -- (act.north west);
+\draw[-{Stealth[length=3mm]},thick] (s1.east) -- (act.south west);
+\draw[-{Stealth[length=3mm]},thick] (s0.east) to[out=5,in=175] (r0.west);
+\draw[-{Stealth[length=3mm]},thick] (s1.east) to[out=-5,in=185] (r1.west);
+\node[font=\footnotesize\sffamily,fill=white] at (6.70,4.65) {receipt readout $r$};
+\node[font=\footnotesize\sffamily,fill=white] at (6.30,0.66) {The same $h$ cannot decode two different values of $r$.};
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+The shared activity report contains no completed-transfer relation. A decoder $d$ with $d\circ h=r$ would need to give both $0$ and $1$ for the same report; no such decoder exists for these extensions.
+\scope{Chapter 121.3--121.5, constructed EX19. The extra transfer in $s_1$ is stipulated, not inferred from Sol's listening membership. Neither extension alone establishes understanding, consent, or an observed real-world event.}
+\xref{FIGURE 22: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 46: A REPORT IS SUFFICIENT ONLY RELATIVE TO ITS TASK}
+\xref{FIGURE 100: THE MINIMUM REPORT DEPENDS ON THE QUESTIONS ASKED}
+\newpage
+% FIGURE 102
+\figurehead{102}{122}{A recorded absence is not an unfilled entry}
+The printed entry ``Mira speaks'' can belong to a complete record or an incomplete report. The former rules out Sol at cue one; the latter retains two possible completions.
+\[
+ S_1^{\mathrm{complete}}=\{\mathrm{Mira}\},\qquad
+ S_1^{\mathrm{incomplete}}\in\bigl\{\{\mathrm{Mira}\},\{\mathrm{Mira},\mathrm{Sol}\}\bigr\}.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+\node[font=\sffamily\bfseries] at (2.65,5.25) {Complete source record};
+\node[font=\sffamily\bfseries] at (8.46,5.25) {Incomplete copied report};
+\draw[gray!65] (5.55,0.6)--(5.55,5.05);
+\foreach \xx in {0,5.8}{\draw[gray!45] (\xx+0.35,2.85) rectangle (\xx+5.0,4.48);}
+\node[anchor=west] at (0.64,4.07) {Mira};\node[anchor=west] at (0.64,3.43) {Sol};
+\node[anchor=west] at (6.44,4.07) {Mira};\node[anchor=west] at (6.44,3.43) {Sol};
+\draw[fill=black] (4.55,4.08) circle (0.13);
+\draw[fill=white,line width=1.0pt] (4.55,3.44) circle (0.13);
+\draw[fill=black] (10.35,4.08) circle (0.13);
+\node[font=\large] at (10.35,3.44) {?};
+\node[align=center,font=\small] at (2.65,2.38) {Exactly one permitted completion\\$S_1=\{\mathrm{Mira}\}$};
+\node[align=center,font=\small] at (8.45,2.38) {Two permitted completions\\$\{\mathrm{Mira}\}$ or $\{\mathrm{Mira},\mathrm{Sol}\}$};
+\draw[gray!60] (0.66,1.60)--(10.55,1.60);
+\node[font=\small,align=center] at (2.65,1.02) {At most one speaker?\\\textbf{YES}};
+\node[font=\small,align=center] at (8.45,1.02) {At most one speaker?\\\textbf{UNDETERMINED}};
+\node[font=\footnotesize] at (5.58,0.12) {\textbullet\ stipulated present\quad $\circ$ stipulated absent\quad ? unknown};
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+Both columns record Mira speaking at cue one. Only the complete column supplies Sol's nonmembership. The incomplete column must preserve both completions until additional evidence selects one.
+\scope{Chapter 122.6. An omitted entry can mean unknown, absent, inapplicable, or unreported depending on its source convention. Here those conventions are explicitly stipulated for comparison, not inferred from typography alone.}
+\xref{FIGURE 53: ONE GRADED PREDICATE, SEVERAL CRISP QUESTIONS}
+\xref{FIGURE 75: TWO SUMMARIES TOGETHER CAN STILL CONCEAL AN ASSIGNMENT}
+\xref{FIGURE 101: ONE ACTIVITY RECORD, TWO DIFFERENT RECEIPT ANSWERS}
+\newpage
+% FIGURE 103
+\figurehead{103}{123}{A typed map can derive a sole-speaker answer}
+A person-by-cue relation preserves identities and simultaneous membership. The \emph{sole-speaker} relation is calculated from the stipulated speaking table, not added as an observation.
+\[
+\begin{gathered}
+P=\{\text{Mira},\text{Sol}\},\qquad C=\{1,2,3,4\},\\
+\mathrm{Sole}(p,c)\iff \mathrm{Sp}(p,c)\ \wedge\ \bigl(\forall q\in P:\ \mathrm{Sp}(q,c)\Rightarrow q=p\bigr).
+\end{gathered}
+\]
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\def\gx{0.70}\def\gy{0.65}
+\foreach \x/\title in {0.7/Sp: speaking,4.55/Li: listening,8.40/Sole: derived}{
+  \node[font=\sffamily\bfseries\small] at (\x+1.45,4.50) {\title};
+  \foreach \i in {0,1}{\foreach \j in {0,1,2,3}{
+     \draw[gray!50] (\x+\j*0.65,3.20-\i*0.65) rectangle ++(0.65,0.65);
+  }}
+  \foreach \j in {0,1,2,3}{\node[font=\footnotesize] at (\x+\j*0.65+0.325,4.05) {\number\numexpr\j+1\relax};}
+  \node[font=\footnotesize,anchor=east] at (\x-0.15,3.525) {Mira};
+  \node[font=\footnotesize,anchor=east] at (\x-0.15,2.875) {Sol};
+}
+% Speaking M 1,2,3 and S 2
+\foreach \i/\j in {0/0,0/1,0/2,1/1}{\fill[black] (0.70+\j*0.65+0.325,3.2-\i*0.65+0.325) circle (0.10);}
+% Listening M 2,3 S 1,2
+\foreach \i/\j in {0/1,0/2,1/0,1/1}{\fill[black] (4.55+\j*0.65+0.325,3.2-\i*0.65+0.325) circle (0.10);}
+% Sole M 1,3
+\foreach \j in {0,2}{\fill[black] (8.40+\j*0.65+0.325,3.2+0.325) circle (0.10);}
+% nonmembers open circles all other cells
+\foreach \x/\coords in {0.70/{0/3,1/0,1/2,1/3},4.55/{0/0,0/3,1/2,1/3},8.40/{0/1,0/3,1/0,1/1,1/2,1/3}}{ }
+\foreach \i/\j in {0/3,1/0,1/2,1/3}{\draw[black] (0.70+\j*0.65+0.325,3.2-\i*0.65+0.325) circle (0.10);}
+\foreach \i/\j in {0/0,0/3,1/2,1/3}{\draw[black] (4.55+\j*0.65+0.325,3.2-\i*0.65+0.325) circle (0.10);}
+\foreach \i/\j in {0/1,0/3,1/0,1/1,1/2,1/3}{\draw[black] (8.40+\j*0.65+0.325,3.2-\i*0.65+0.325) circle (0.10);}
+\draw[gray!65,->] (3.39,3.17)--(4.20,3.17);
+\draw[gray!65,->] (7.24,3.17)--(8.06,3.17);
+\node[font=\footnotesize,align=center] at (2.10,1.96) {$N_{\mathrm{sp}}(\text{Mira})=3$\\$N_{\mathrm{sp}}(\text{Sol})=1$};
+\node[font=\footnotesize,align=center] at (9.80,1.96) {$N_{\mathrm{sole}}(\text{Mira})=2$\\$N_{\mathrm{sole}}(\text{Sol})=0$};
+\node[font=\small,align=center] at (5.63,0.88) {Claim: ``Each participant speaks alone at least once.''\\\textbf{False}: Sol has no sole-speaker witness.};
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+The speaking relation distinguishes one speaker from two speakers at cue two and from no speakers at cue four. The derived relation singles out Mira at cues one and three, but never Sol.
+\scope{Chapter 123.1--123.4, complete stipulated EX19 record. Filled dots are memberships; hollow dots are declared nonmemberships. Counts do not measure duration, opportunity, willingness, or the fairness of the exchange.}
+\xref{FIGURE 75: TWO SUMMARIES TOGETHER CAN STILL CONCEAL AN ASSIGNMENT}
+\xref{FIGURE 102: A RECORDED ABSENCE IS NOT AN UNFILLED ENTRY}
+\xref{FIGURE 30: INCLUSIVE OR AND EXCLUSIVE OR}
+\newpage
+% FIGURE 104
+\figurehead{104}{124}{Two reported steps need not form one real path}
+If edges in a coarse graph are witnessed by different fine-state transitions, their concatenation need not describe any possible fine trajectory. Consecutive steps must agree on the intervening state.
+\[
+\begin{gathered}
+f(a)=b,\quad f(b)=b,\quad f(c)=d,\quad f(d)=d,\\
+h(a)=0,\quad h(b)=h(c)=1,\quad h(d)=2.
+\end{gathered}
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+\tikzset{state/.style={circle,draw=black,fill=gray!6,minimum size=0.92cm,inner sep=1pt}, obs/.style={circle,draw=black,line width=0.85pt,fill=gray!12,minimum size=0.75cm,inner sep=1pt}}
+\node[font=\sffamily\bfseries\small,anchor=west] at (0.35,5.65) {Coarse report edges};
+\node[obs] (z0) at (2.14,4.72) {$0$};
+\node[obs] (z1) at (5.20,4.72) {$1$};
+\node[obs] (z2) at (8.28,4.72) {$2$};
+\draw[-{Stealth[length=2.8mm]},thick] (z0) -- node[above,font=\footnotesize] {witness $a\to b$} (z1);
+\draw[-{Stealth[length=2.8mm]},thick] (z1) -- node[above,font=\footnotesize] {witness $c\to d$} (z2);
+\node[font=\footnotesize,align=center,anchor=west] at (9.08,4.72) {No one fine\\path witnesses\\$0\to1\to2$};
+\draw[gray!60,densely dashed] (0.30,3.85)--(11.2,3.85);
+\node[font=\sffamily\bfseries\small,anchor=west] at (0.35,3.44) {Fine states and actual transitions};
+\node[state] (a) at (2.14,2.52) {$a$};
+\node[state] (b) at (5.20,2.52) {$b$};
+\node[state] (c) at (6.80,0.95) {$c$};
+\node[state] (d) at (9.13,0.95) {$d$};
+\draw[-{Stealth[length=2.8mm]},thick] (a)--(b);
+\draw[-{Stealth[length=2.8mm]},thick] (c)--(d);
+% Self-loops f(b)=b and f(d)=d are given in equations above; omitted from graph to reduce clutter.
+\node[font=\footnotesize,gray] at (2.14,1.76) {$h=0$};
+\node[font=\footnotesize,gray] at (5.20,1.76) {$h=1$};
+\node[font=\footnotesize,gray] at (6.80,0.15) {$h=1$};
+\node[font=\footnotesize,gray] at (9.13,0.15) {$h=2$};
+\draw[gray!65,densely dashed,line width=0.8pt] (b.-30)--(c.150);
+\node[font=\footnotesize,fill=white,inner sep=1pt] at (8.43,2.72) {same report $\ne$ same state};
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+The edge $0\to1$ is realized by $a\to b$; the edge $1\to2$ by $c\to d$. But $b\ne c$ despite $h(b)=h(c)=1$. Starting at $a$, the actual report sequence is $0,1,1,\ldots$, never $0,1,2$.
+\scope{Chapter 124.3, separate constructed EX05 fine-state system. The dashed connector denotes equal reports, \emph{not} an admissible transition. A valid coarse sequence requires compatible fine witnesses or stronger closure conditions.}
+\xref{FIGURE 23: LOST DETAIL CAN COEXIST WITH EXACT PREDICTION}
+\xref{FIGURE 47: A POSSIBLE STATE IS NOT YET A REACHABLE STATE}
+\xref{FIGURE 99: FINITE AGREEMENT DOES NOT IDENTIFY AN UNRESTRICTED RULE}
+\end{document}

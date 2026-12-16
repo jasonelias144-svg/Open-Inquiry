@@ -1,0 +1,56 @@
+line	kind	before (in the proposed line)	after
+9364	repair: bar(z) is the conjugate z-bar	\(z\mapsto\operatorname{bar}(z)\)	\(z\mapsto\bar{z}\)
+9554	repair: h^{-1}g, broken in an earlier markup round	\(h^{−1g}\) fixes x, so \(g=h(h^{-1g})\)	\(h^{-1}g\) fixes x, so \(g=h(h^{-1}g)\)
+9769	repair: subscript i lost	\(xi=1-xi\)	\(x_i=1-x_i\)
+11233	keep	zero\(=\)false and one\(=\)true	zero=false and one=true
+11233	repair: not-B written as a word	\(A=\)not-B	\(A=\neg B\)
+11582	repair: blackboard R and Z lost	\(T=R/(2\pi Z)\)	\(T=\mathbb{R}/(2\pi\mathbb{Z})\)
+11639	repair: subscript j lost	\(zj=\exp(i\theta j)\)	\(z_j=\exp(i\theta_j)\)
+11639	repair: subscripts lost	\(S=z1+z2+z3\)	\(S=z_1+z_2+z_3\)
+11679	repair: subscript j lost	\(\theta j\mapsto-\theta j\)	\(\theta_j\mapsto-\theta_j\)
+11761	repair: subscripts j lost	\(\sum j\partial jQ=0\)	\(\sum_j\partial_j Q=0\)
+12440	repair: subscript theta lost	\(D\theta\subseteq K\theta\times U\theta\)	\(D_\theta\subseteq K_\theta\times U_\theta\)
+12440	repair: subscript theta lost	Φθ:\(D\theta\to K\theta\)	\(\Phi_\theta:D_\theta\to K_\theta\)
+12440	repair: subscript theta lost	\(G\theta\subseteq K\theta\)	\(G_\theta\subseteq K_\theta\)
+12440	repair: subscript theta lost	Uθ the action	\(U_\theta\) the action
+12440	repair: subscript theta lost	observation hθ	observation \(h_\theta\)
+12475	repair: subscript R lost	\(KR=BR\) and \(GR=FR\)	\(K_R=B_R\) and \(G_R=F_R\)
+13308	repair: sum written as a word	\(K=sum\) \(B_{j}\)	\(K=\sum_{j}B_{j}\)
+13909	repair: hat written as a word	hat\xi	\hat{\xi}
+13918	repair: hat written as a word	hat\xi	\hat{\xi}
+13918	repair: exponent broken in an earlier markup round	\(e^{ω_0(τ−s})\)	\(e^{\omega_0(\tau-s)}\)
+13918	markup	\(e^{ω_0τ}\)	\(e^{\omega_0\tau}\)
+14691	repair: t pulled into the subscript	x_{0}/(1-x_{0t})	x_{0}/(1-x_{0}t)
+14710	repair: sqrt written as a word	\(r=\)sqrt\((\mu/g)\)	\(r=\sqrt{\mu/g}\)
+15139	repair: sqrt written as a word	\(d((x,v),(x',v'))=\)sqrt\([(x-x')^{2}+((v-v')/\omega_{0})^{2}]\)	\(d((x,v),(x',v'))=\sqrt{(x-x')^{2}+((v-v')/\omega_{0})^{2}}\)
+15369	repair: cos pulled into the subscript	\(x=r_{*cos}\) θ	\(x=r_{*}\cos\theta\)
+15369	repair: span broken in an earlier markup round	\(\dot{x}=-\omega r_*sin\) θ	\(\dot{x}=-\omega r_{*}\sin\theta\)
+15715	markup	\(\alpha+2\pi\ell/q, \ell=0\),…,\(q-1\)	\(\alpha+2\pi\ell/q\), \(\ell=0,\ldots,q-1\)
+18002	repair: blackboard C lost	\(H=C^{n}\)	\(H=\mathbb{C}^{n}\)
+18067	markup	\(s=|\langle u\),\(v\rangle|/(||u||||v||)\)	\(s=|\langle u,v\rangle|/(\|u\|\,\|v\|)\)
+18100	markup	\(|\langle\varphi\),\(\psi\rangle|^{2}\)	\(|\langle\varphi,\psi\rangle|^{2}\)
+18100	repair: blackboard C lost	\(C^{3}\)	\(\mathbb{C}^{3}\)
+18309	keep	meet-zero\(/\)join-top	meet-zero/join-top
+18309	repair: blackboard C lost	\(C^{2}\)	\(\mathbb{C}^{2}\)
+18598	repair: square pulled into the subscript	\(\operatorname{tr}(\rho_{\Phi^{2}})=1\)	\(\operatorname{tr}(\rho_{\Phi}^{2})=1\)
+18598	repair: square pulled into the subscript	\(\operatorname{tr}(\rho_{mix^{2}})=1/2\)	\(\operatorname{tr}(\rho_{\mathrm{mix}}^{2})=1/2\)
+18809	markup	\(|a\),b⟩⟨c,\(d|\) to \(|a\),d⟩⟨c,\(b|\)	\(|a,b\rangle\langle c,d|\) to \(|a,d\rangle\langle c,b|\)
+18886	markup	\(\Gamma=\{0,1\),□}	\(\Gamma=\{0,1,\square\}\)
+19985	repair: blackboard C lost	\(H=C^{2}\)	\(H=\mathbb{C}^{2}\)
+20188	repair: blackboard R lost	\(\Omega=R^{3}\)\\(\{+a e_{x},-a e_{x}\}\)	\(\Omega=\mathbb{R}^{3}\setminus\{+a e_{x},-a e_{x}\}\)
+20527	markup	\(dP/dt=F_{net}^ext\)	\(dP/dt=F_{\mathrm{net}}^{\mathrm{ext}}\)
+20644	keep	| \(J=N\cdot m\) |	| J=N·m |
+20645	keep	| \(W=J/s\) |	| W=J/s |
+20711	markup	Δp \(Q=LW\mu\int(U')^{2}dy\)	\(\Delta p\,Q=LW\mu\int(U')^{2}\,dy\)
+21202	repair: anti- written as a word	\(n\to p+e^{-}+\)anti-\(\nu_{e}\)	\(n\to p+e^{-}+\bar{\nu}_{e}\)
+21786	markup	\(u=V(\sin\) kz,cos kz,0)	\(u=V(\sin kz,\cos kz,0)\)
+22680	markup	\(m'\xi_-=s\) \(m\xi_-\)	\(m'\xi_-=s\,m\xi_-\)
+22829	repair: brackets under the root	\sqrt{(c_{0}/(2u_{0}))}	\sqrt{c_{0}/(2u_{0})}
+23005	repair: root written as a sign	\(√(c_{0}/(2u_{0}))/\ell_{\mathrm{ref}}\)	\(\sqrt{c_{0}/(2u_{0})}/\ell_{\mathrm{ref}}\)
+30626	markup	\((-k_{e}/a^{2}\),\(+k_{e}/a^{2})\)	\((-k_{e}/a^{2},+k_{e}/a^{2})\)
+30626	markup	\(-2k_e\) \(q/a^{2}\)	\(-2k_e q/a^{2}\)
+32718	keep	\(0=yin\) and \(1=\)yang	0=yin and 1=yang
+32830	keep	\(0=yin\) and \(1=\)yang	0=yin and 1=yang
+33199	markup	\(e_{-}_{1}=24,e_{0}=1\)	\(e_{-1}=24\), \(e_{0}=1\)
+33286	markup	\(\dot{u}=2K(1-\)cosu)	\(\dot{u}=2K(1-\cos u)\)
+33890	markup	\(X'=\{\mathrm{Mira}\),Sol,Rao}	\(X'=\{\mathrm{Mira},\mathrm{Sol},\mathrm{Rao}\}\)

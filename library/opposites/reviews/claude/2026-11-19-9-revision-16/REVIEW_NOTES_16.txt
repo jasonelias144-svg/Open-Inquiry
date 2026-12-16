@@ -1,0 +1,150 @@
+REVISION 16: CLAIM LABELS. Claude's reading notes, rules and checks.
+2026-11-19.
+
+THE DECISION
+The project labels definitions and proved results in the chapters.
+
+WHAT MASTER 16 IS
+Master 15 (SHA-256 1e3056e5...0089) with these changes and no others:
+- 348 label lines: 189 definitions and 159 results. Results 22 of them
+  carry their Appendix G number.
+- 21 paragraphs split before a label, where the labelled statement
+  begins in the middle of a paragraph. No words change in a split.
+- Three old labels renamed, with every reference to them:
+  Proposition 20.A -> Result 20.5.3, Proposition 20.B -> Result 20.7.1,
+  Proposition 21.A -> Result 21.4.2.
+- Three repairs of slips from Revision 15 (repairs16.tsv):
+  line 1249 "complementary pair A and" -> "complementary pair \(A\) and"
+  (the set name A had been taken for an article);
+  line 12394 "It contains" -> "\(I_t\) contains" and "In is nonempty" ->
+  "\(I_n\) is nonempty" (two subscripts lost). I searched the whole book
+  for both patterns. I found no other case.
+- One new paragraph, the key, in the Introduction before "Part I".
+- One sentence in Section 20.3 rewritten so that the status key says how
+  the chapters use the labels.
+- Each Appendix G "Location:" line ends with the label of its result,
+  for example "; Result 12.3.1." G08 has two: "; Results 20.5.3 and
+  45.2.1."
+Master 16 SHA-256: 7ec9d6229daeac364e58dbd8f785496a57f060064b259cede76337e037c29ec7
+
+RULES
+D (Definition): a sentence that fixes the meaning of a symbol, function,
+  predicate, class or technical term by an explicit act of defining
+  (define, call, denote, write ... for, :=, "means" with a precise
+  condition), where the defined thing is used beyond that sentence.
+  Not labelled: fixing an arbitrary object ("Fix a carrier"), naming the
+  data of a worked example, ordinary-language glosses, other authors'
+  definitions quoted for discussion, remarks about definitions.
+R (Result): a definite general claim that the same section establishes
+  by an argument given there (proof, derivation, exhaustive finite check,
+  or an explicit counterexample to a stated general claim).
+  Not labelled: steps inside a worked example, interpretations, empirical
+  or practical claims, claims cited without proof, advice about method.
+  Statements about one constructed example object are not labelled,
+  except the register results and the results of the main parametric
+  models. A "does not establish" claim is labelled only when it is in
+  the register.
+Placement: the label stands on its own line directly before the line
+  that opens the labelled statement. In print it runs into that
+  paragraph: "Definition 14.1.1. Define the exclusion flag ...". If the
+  statement begins in the middle of a paragraph, the paragraph is split
+  there.
+Numbering: one counter per section for both kinds, in reading order.
+  Definition 14.1.1 is the first labelled statement of Section 14.1.
+No new prose apart from the key and the sentence in 20.3. A statement
+  with no sentence of its own stays unlabelled.
+
+HOW I READ
+- Part II (Chapters 10-20) I read in full, paragraph by paragraph.
+- In the other chapters I searched for defining cues: define, is/are
+  called, we call, call it/this/such, is said to, denote, stands for, by
+  definition, to mean, is/are defined, :=, means, abbreviates, refers
+  to, we write, is termed, will be called, "A/An/The X is a ...", and
+  "X is Y when / if and only if / exactly when / whenever / provided".
+  And for result cues: proof, prove, derive, it follows, follows
+  from/that, therefore, hence, consequently, equivalent, if and only if,
+  exactly when, impossible, theorem, counterexample, establish, unique,
+  \iff. I read every hit in its section and decided there.
+- At the end I reread the list of all labels with the opening words of
+  each (LABELS_16.tsv). Where the opening words raised a doubt, I went
+  back to the text: nine labels. I also went back to every labelled
+  result whose paragraph cites a source or names a theorem, to see that
+  the text proves it: six labels, one of them among the nine. Three of
+  the nine changed:
+  - Definition 40.3.1 now stands on the defining sentence ("The
+    interpretation of a code word can be recorded ..."), not on the
+    sentence before it.
+  - Section 43.4: the paragraph opened with a derivation, so it now
+    carries Result 43.4.2 (the chain identity), and Definition 43.4.3
+    stands on "Mutual information is".
+  - The containments P in BPP in BQP in PSPACE (72.3) lost their label:
+    the last one is cited, not proved in the text.
+  Of the six results that cite a source or name a theorem, five cite a
+  source (43.4.4, 76.2.2, 77.3.1, 80.5.2, 93.9.2). Each is proved in its
+  section; the source supports a remark or the result's name. The sixth,
+  79.7.1, applies the divergence theorem. All six keep their labels.
+- The decisions, with a short note on each, are in decisions16.tsv.
+
+WHAT I DID NOT CHECK
+- Outside Part II I found the candidates by those searches, not by
+  reading every paragraph. A definition or result phrased without any
+  of those cues can still be unlabelled. The labels that are there I
+  read in context.
+- Whether every proof in the book is correct. The labels say where a
+  result is proved, not that I have checked each proof again in this
+  round.
+
+CHECKS (check16.py, all passed)
+1. Word by word, Master 16 without its label lines equals Master 15
+   except for the repairs, the renames, the key, the 20.3 sentence and
+   the Location suffixes. Every other difference fails the check.
+2. Paragraph breaks: Master 16 without labels has those of Master 15
+   plus one per split plus the key (12,221 + 21 + 1 = 12,243).
+3. Every label is well formed, lies in the section its number names, is
+   numbered 1, 2, 3 in reading order, has a blank line before it and a
+   prose line after it, and lies between Chapter 1 and Appendix A.
+4. All 22 register entries have a labelled result, and each Location
+   line names it.
+5. Every "Definition s.n.k" or "Result s.n.k" mentioned in the text
+   exists, and no "Proposition 20.A/20.B/21.A" remains.
+I tested the check by planting three faults in copies of Master 16: a
+changed word, a misnumbered label and a lost paragraph break. It caught
+each one.
+PATCH_16.diff applied to Master 15 gives Master 16 byte for byte.
+
+BUILD (here: pandoc 3.1.3, XeLaTeX from TeX Live 2023)
+Your Revision 15b pipeline and settings, pointed at Master 16. All four
+editions: no "Overfull \hbox", no "Missing character", no errors.
+Complete edition 1,177 pages (1,175 in Revision 15b); Volumes I, II, III
+351, 431 and 409 pages. The plain-text edition only adds lines to
+Master 16 and carries its SHA-256.
+Local differences, not for your build: \afterpage{\includepdf...} is
+replaced by \clearpage\includepdf...; DejaVu Serif Italic is not
+installed here, so the one \emph in the machine note prints upright.
+Your Revision 15b log shows the italic is present in your setup.
+
+FOUND IN THE BUILD: BOLD GREEK PRINTS IN THE REGULAR WEIGHT
+This fault was already in Revision 15b; the labels did not cause it. Your 15b
+Complete_Master.log has three warnings "Font shape
+`TU/STIXTwoMath-Regular.otf(n)/b/n' undefined". STIX Two Math has no
+bold weight, so \boldsymbol falls back to the regular weight. In print, the
+bold Greek vectors and tensors of Chapters 76-81 (tau, sigma, omega)
+and the bold ell of the line element are not bold, while the Latin
+vectors beside them are. The torque formula in 76.5 reads with a
+regular tau beside bold L, r, p and F.
+Fix, in the pipeline header (PIPELINE_16.diff): \boldsymbol is mapped
+to unicode-math's \symbf, and \ell, which has no bold Unicode letter,
+to \pmb. With it the three warnings are gone. I looked at all eight
+places at 150 dpi (BOLD_GREEK_16.png): each symbol prints bold.
+
+NOTES FOR REVISION 17 (one term per concept)
+- Converse: R⌣ in 15.4 against R^op in 21.2.
+- The reciprocal map: R_{a,b} in 18.5 against R_K in 27.3.
+- Entropy defined twice (34.7 and 43.2); fiber defined twice (20.5 and
+  44.2); Lyapunov stability and attraction defined twice (24.7 and
+  52.2-52.3).
+- r^* and r_*, and Δ*: check that each has one meaning.
+- 76.5: the displayed vectors are bold, the same vectors in the running
+  text are not (r_i, F_i, L_O, tau_O).
+- Stress: "-pI + 2μD" with italic I and D in one display, "-p𝐈 + τ"
+  with bold I and sans-serif D in the next.

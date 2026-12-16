@@ -1,0 +1,115 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\usepackage{xcolor}
+\input{style/too_figure_style.tex}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.27em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\newcommand{\keybox}[1]{\begin{center}\fbox{\parbox{.89\textwidth}{\small\centering\textbf{#1}}}\end{center}}
+\begin{document}
+\figurehead{1}{12}{Four regions of a predicate pair}
+For a carrier $X=\{a,b,c,d\}$ and predicates with extensions $A=\{a,b\}$ and $B=\{b,c\}$, every admitted bearer occupies exactly one membership region.
+\[
+R_{10}=A\setminus B,\quad R_{01}=B\setminus A,\quad R_{11}=A\cap B,\quad R_{00}=X\setminus(A\cup B).
+\]
+\vspace{.5cm}
+\begin{center}\begin{tikzpicture}[every node/.style={font=\normalsize}]
+\foreach \x/\y/\name/\who/\desc in {0/3/10/a/{P holds; Q fails},6/3/01/c/{P fails; Q holds},0/0/11/b/{Both hold},6/0/00/d/{Both fail}}{
+ \fill[softgray] (\x,\y) rectangle ++(5.1,2.5);
+ \draw[line width=1pt] (\x,\y) rectangle ++(5.1,2.5);
+ \node[font=\bfseries\Large] at (\x+2.55,\y+1.82) {$R_{\name}$};
+ \node at (\x+2.55,\y+1.20) {\desc};
+ \node[font=\bfseries\large] at (\x+2.55,\y+.50) {$\who$};
+}
+\end{tikzpicture}\end{center}
+\vspace{.6cm}
+\keybox{The four regions partition $X$; particular regions need not be occupied in other models.}
+\capline{Reading the figure}\par
+The four panels record the four possible truth-value pairs for $P$ and $Q$. In this model, $a$, $c$, $b$, and $d$ respectively witness the four membership regions; the regions are disjoint and together cover the carrier.
+\scope{Chapter 12.1: classical two-predicate membership, complete on the stipulated carrier. No graded or three-valued interpretation is asserted. See also Chapter 126.}
+\xref{FIGURE 30: INCLUSIVE OR AND EXCLUSIVE OR}
+\newpage
+\figurehead{3}{25}{Six-line rotation: one orbit of length six}
+Let $H=\{0,1\}^{6}$ and rotate the word one position:
+\[
+T(x_1,x_2,x_3,x_4,x_5,x_6)=(x_6,x_1,x_2,x_3,x_4,x_5),\qquad T^6=\mathrm{id}_H.
+\]
+\vspace{.45cm}
+\begin{center}\begin{tikzpicture}[>=Stealth,every node/.style={font=\bfseries\normalsize},scale=1.12]
+\foreach \i/\word in {0/100000,1/010000,2/001000,3/000100,4/000010,5/000001}{
+ \pgfmathsetmacro{\ang}{90-60*\i}
+ \node[draw,rounded corners=2pt,fill=white,minimum width=2.8cm,minimum height=.8cm] (n\i) at ({4.05*cos(\ang)},{4.05*sin(\ang)}) {$\word$};
+}
+\foreach \i in {0,...,5}{\pgfmathtruncatemacro{\next}{mod(\i+1,6)}\draw[->,thick] (n\i) to[bend left=8] (n\next);}
+\node[draw,circle,fill=softgray,minimum size=1.7cm,align=center,font=\small] at (0,0) {$T$\\rotation};
+\end{tikzpicture}\end{center}
+\vspace{.6cm}
+\keybox{Six distinct states occur before this word returns. A different word can have a shorter orbit.}
+\capline{Reading the figure}\par
+Follow the arrows from $100000$: the single $1$ moves one position at each step. The sixth rotation returns to the starting word, while the five earlier rotations produce different words.
+\scope{Chapter 25.4: one six-bit orbit under cyclic position rotation. This does not establish that all words have orbit length six or that six-line transformations are interchangeable.}
+\xref{FIGURE 2: TWO-STEP RETURN DOES NOT REQUIRE EXCHANGE}
+\newpage
+\figurehead{22}{53}{Amplitude recovery with phase retention}
+The attracting periodic orbit may recover radius while leaving phase offsets intact. Compare solutions of $\dot r=r(\mu-g r^2)$ and $\dot\theta=\omega$ for $\mu,g,\omega>0$.
+\[
+r_*=\sqrt{\mu/g},\qquad r(t)\to r_*\ (r(0)>0),\qquad \theta(t)=\theta_0+\omega t.
+\]
+\vspace{.3cm}
+\begin{center}\begin{tikzpicture}[>=Stealth,scale=1.20]
+\draw[->](-5.2,0)--(5.3,0) node[below=3pt] {$\operatorname{Re} z$};
+\draw[->](0,-4.3)--(0,4.5) node[left=3pt] {$\operatorname{Im} z$};
+\draw[dashed,very thick] (0,0) circle (3.05);
+\node[align=center] at (4.0,3.6) {attracting orbit\\$\Gamma=\{|z|=r_*\}$};
+\draw[very thick,domain=0:680,samples=170,smooth,variable=\t]
+ plot ({(3.05+1.0*exp(-.006*\t))*cos(\t)},{(3.05+1.0*exp(-.006*\t))*sin(\t)});
+\draw[thick,domain=110:780,samples=170,smooth,variable=\t]
+ plot ({(3.05-.86*exp(-.006*(\t-110)))*cos(\t)},{(3.05-.86*exp(-.006*(\t-110)))*sin(\t)});
+\draw[->,thick] (3.92,.4)--(3.15,1.22);
+\node[font=\small,align=center] at (-3.55,-3.82) {Different initial phases\\may remain offset};
+\end{tikzpicture}\end{center}
+\keybox{Attraction to an orbit as a set does not imply convergence to a prescribed phase.}
+\capline{Reading the figure}\par
+Both paths approach the same dashed circle, one from outside and one from inside. Their radial difference decays, while their initial phase offset can persist because both phases advance at the same rate.
+\scope{Chapter 53.7: the paths illustrate the radial/phase equations; they are geometrically schematic spirals, not numerical trajectories of a particular calibrated system. The origin remains a separate equilibrium.}
+\xref{FIGURE 23: LOCKING IS NOT THE SAME AS STABILITY}
+\newpage
+\figurehead{96}{125}{Opposite charges: canceling scalar, reinforcing field}
+Fix $+q$ at $+a\mathbf e_x$ and $-q$ at $-a\mathbf e_x$. The origin is an observation point, not a third charge.
+\vspace{.9cm}
+\begin{center}\begin{tikzpicture}[>=Stealth,scale=1.1,every node/.style={font=\normalsize}]
+\draw[->,very thick](-5.8,0)--(5.9,0) node[right] {$x$};
+\fill (-4.4,0) circle (4pt); \fill (4.4,0) circle (4pt);\draw[fill=white,thick](0,0) circle (3.4pt);
+\node[below=7pt] at (-4.4,0) {$-q$ at $-a$};
+\node[below=7pt] at (4.4,0) {$+q$ at $+a$};
+\node[below=7pt] at (0,0) {midpoint};
+\draw[->,very thick] (0,.85)--(-2.5,.85) node[midway,above] {$\mathbf E_{+}(0)$};
+\draw[->,very thick] (0,1.75)--(-2.5,1.75) node[midway,above] {$\mathbf E_{-}(0)$};
+\draw[->,very thick] (0,3.15)--(-5.0,3.15) node[midway,above] {$\mathbf E_{\text{total}}(0)$};
+\end{tikzpicture}\end{center}
+\vspace{.75cm}
+\[
+\mathbf E_{+}(0)=\mathbf E_{-}(0)=-\frac{k_e q}{a^2}\mathbf e_x,\qquad
+\mathbf E_{\rm total}(0)=-\frac{2k_e q}{a^2}\mathbf e_x.
+\]
+\[
+Q_{\rm total}=0,\qquad \varphi(0)=0,\qquad \mathbf E_{\rm total}(0)\ne\mathbf 0.
+\]
+\keybox{Zero source-charge total and zero midpoint potential do not imply a zero midpoint field.}
+\capline{Reading the figure}\par
+At the midpoint, the field of the positive charge points away from that charge and the field of the negative charge points toward that charge. Both contributions therefore point left and add, while the two scalar potential contributions cancel.
+\scope{Chapter 125: ideal fixed point charges in vacuum, Coulomb electrostatics, zero reference potential at infinity. Does not imply source-charge motion or an additional midpoint charge.}
+\xref{FIGURE 97: ONE CANCELED CHARGE TOTAL, FOUR DIFFERENT FIELD RESULTS}
+\end{document}

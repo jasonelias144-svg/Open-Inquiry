@@ -1,0 +1,142 @@
+REVISION 19 all BUILD STARTED
+Verifying the supplied patch chain (15, 16, 17, 18, 19).
+TEMP_DIR/base14.txt: OK
+changed lines 2391
+{'markup-letter': 1844, 'markup-hyphen': 72, 'markup-mathy': 346, 'markup-predicate': 39, 'markup-symbol': 256, 'repair': 138, 'unicode-in-formula': 114, 'joined': 45, 'markup-join': 21, 'markup-glued': 10, 'bracket-inside': 11}
+PASS same number of lines: 35259 vs 35259
+PASS changes only between Chapter 1 and Appendix L: 2391 lines changed
+PASS code blocks and multi-line displays untouched
+PASS every changed line keeps its characters, apart from listed repairs: unlisted: []
+PASS no sentence the atlas quotes is changed: []
+PASS braces balance in every formula of the book: []
+PASS no doubled subscript or superscript in the book: []
+PASS pandoc reads every formula of the book: 4915 distinct formulas, 0 failures 
+PASS no function word or ket left raw inside any formula: []
+PASS no Unicode sign inside any formula of the book: []
+PASS no accent written as a word in a subscript: []
+PASS no square pulled into a subscript: []
+PASS no unescaped set braces in any formula: []
+PASS round brackets balance in every formula, half-open intervals apart: []
+PASS no unit typed inside any formula: []
+PASS no article or word swallowed at the end of a formula: []
+PASS no formula broken in two by a space: []
+PASS no word glued to a formula: []
+PASS no mathematical sign or Greek letter left outside markup: []
+RESULT all checks pass
+PATCH_15.diff and the original formula tools reproduce Master 15 byte for byte
+source/A_Mathematical_Theory_of_Opposites_Master_16.txt: OK
+PATCH_17.diff replays Master 16 to Master 17 byte for byte
+PATCH_18.diff replays Master 17 to Master 18 byte for byte
+PATCH_19.diff replays Master 18 to Master 19 byte for byte
+Checking the locked Master 19 against its supplied read log and Revision 18 atlas locators.
+PASS C1 line count and patch list (1118 lines changed)
+PASS C2 every changed line names a read_log row (rows 2-121)
+PASS C3 formula delimiters and braces on changed lines
+PASS C4 no formula split or run together by the patch
+PASS C5 no plain-text sets, intervals, tuples or number lists in prose
+PASS C6 names of people in formulas
+PASS C7 American spelling outside references and quoted titles
+PASS C8 Appendix L page numbers (L.2 = L.4 = locator file)
+PASS C9 web addresses
+PASS C10 small rules (BWV, yin/yang, appendix locators, units, register, glossary)
+PASS C11 game letters in Chapters 36, 39, 109
+PASS C12 emphasis markers pair up on changed lines
+RESULT: all checks pass
+/usr/local/lib/python3.11/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+RUN atlas_only_verify_before_build_19: /usr/local/bin/python3 -I tools/atlas_writeback.py --verify <work>/r19k/source/A_Mathematical_Theory_of_Opposites_Master_19.txt <work>/r19k/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt reports/FIGURE_PAGE_LOCATORS_19.json
+PASS atlas_only_verify_before_build_19 (0.1s)
+verified: 198 lines differ, all Appendix L page numbers; 116 figures x 2 equal the locator file
+XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023/Debian)
+pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)
+pandoc 3.1.3
+pdffonts version 24.02.0
+PyMuPDF 2.1; MuPDF 1.28.6
+RUN asset_TOO_taijitu_upright_11: xelatex -interaction=nonstopmode -halt-on-error TOO_taijitu_upright_11.tex
+PASS asset_TOO_taijitu_upright_11 (4.9s)
+RUN asset_TOO_taijitu_construction_plate_11: xelatex -interaction=nonstopmode -halt-on-error TOO_taijitu_construction_plate_11.tex
+PASS asset_TOO_taijitu_construction_plate_11 (2.7s)
+RUN covers: /usr/local/bin/python3 build_covers_15.py
+PASS covers (2.0s)
+RUN figure_source_build: /usr/local/bin/python3 figures/rebuild_all_figures.py --jobs 2
+PASS figure_source_build (19.8s)
+RUN figure_public_build: /usr/local/bin/python3 figures/rebuild_public_19.py
+PASS figure_public_build (11.2s)
+RUN figure_label_audit: /usr/local/bin/python3 figures/audit_labels_08.py
+PASS figure_label_audit (4.0s)
+RUN figure_records_prepare_19: /usr/local/bin/python3 tools/synchronize_figure_records_19.py --write
+PASS figure_records_prepare_19 (0.1s)
+RUN pipeline_prepare: /usr/local/bin/python3 TOO_retypeset_pipeline_15.py
+PASS pipeline_prepare (1.0s)
+RUN exports_prepare: /usr/local/bin/python3 generate_machine_exports_15.py
+PASS exports_prepare (14.9s)
+RUN figure_records_typeset_19: /usr/local/bin/python3 tools/synchronize_figure_records_19.py --write
+PASS figure_records_typeset_19 (0.1s)
+RUN pipeline_typeset: /usr/local/bin/python3 TOO_retypeset_pipeline_15.py
+PASS pipeline_typeset (0.9s)
+RUN exports_typeset: /usr/local/bin/python3 generate_machine_exports_15.py
+PASS exports_typeset (15.5s)
+RUN Volume_I_initial_pandoc: pandoc <work>/r19k/build/Volume_I.md -f markdown+raw_tex+tex_math_single_backslash+autolink_bare_uris -t latex -s --number-sections -V documentclass=book -V classoption=twoside,openany -V fontsize=11pt -V geometry:paperwidth=8.5in -V geometry:paperheight=11in -V geometry:inner=1.20in -V geometry:outer=0.88in -V geometry:top=0.95in -V geometry:bottom=0.94in --include-in-header=<work>/r19k/build/header.tex -o <work>/r19k/build/Volume_I.tex
+RUN Volume_II_initial_pandoc: pandoc <work>/r19k/build/Volume_II.md -f markdown+raw_tex+tex_math_single_backslash+autolink_bare_uris -t latex -s --number-sections -V documentclass=book -V classoption=twoside,openany -V fontsize=11pt -V geometry:paperwidth=8.5in -V geometry:paperheight=11in -V geometry:inner=1.20in -V geometry:outer=0.88in -V geometry:top=0.95in -V geometry:bottom=0.94in --include-in-header=<work>/r19k/build/header.tex -o <work>/r19k/build/Volume_II.tex
+PASS Volume_I_initial_pandoc (2.9s)
+RUN Volume_I_initial_adjustments: /usr/local/bin/python3 typeset_adjustments_15.py <work>/r19k/build/Volume_I.tex
+PASS Volume_I_initial_adjustments (0.0s)
+RUN Volume_I_initial_layout19: /usr/local/bin/python3 postprocess_layout_19.py <work>/r19k/build/Volume_I.tex
+PASS Volume_I_initial_layout19 (0.1s)
+RUN Volume_I_initial_pass1: xelatex -interaction=nonstopmode -halt-on-error Volume_I.tex
+PASS Volume_II_initial_pandoc (3.4s)
+RUN Volume_II_initial_adjustments: /usr/local/bin/python3 typeset_adjustments_15.py <work>/r19k/build/Volume_II.tex
+PASS Volume_II_initial_adjustments (0.0s)
+RUN Volume_II_initial_layout19: /usr/local/bin/python3 postprocess_layout_19.py <work>/r19k/build/Volume_II.tex
+PASS Volume_II_initial_layout19 (0.1s)
+RUN Volume_II_initial_pass1: xelatex -interaction=nonstopmode -halt-on-error Volume_II.tex
+PASS Volume_I_initial_pass1 (7.1s)
+RUN Volume_I_initial_pass2: xelatex -interaction=nonstopmode -halt-on-error Volume_I.tex
+PASS Volume_II_initial_pass1 (8.7s)
+RUN Volume_II_initial_pass2: xelatex -interaction=nonstopmode -halt-on-error Volume_II.tex
+PASS Volume_I_initial_pass2 (5.9s)
+RUN Volume_I_initial_pass3: xelatex -interaction=nonstopmode -halt-on-error Volume_I.tex
+PASS Volume_II_initial_pass2 (6.5s)
+RUN Volume_II_initial_pass3: xelatex -interaction=nonstopmode -halt-on-error Volume_II.tex
+PASS Volume_I_initial_pass3 (5.6s)
+BUILT Volume_I initial: 343 pages, three XeLaTeX passes
+RUN Volume_III_initial_pandoc: pandoc <work>/r19k/build/Volume_III.md -f markdown+raw_tex+tex_math_single_backslash+autolink_bare_uris -t latex -s --number-sections -V documentclass=book -V classoption=twoside,openany -V fontsize=11pt -V geometry:paperwidth=8.5in -V geometry:paperheight=11in -V geometry:inner=1.20in -V geometry:outer=0.88in -V geometry:top=0.95in -V geometry:bottom=0.94in --include-in-header=<work>/r19k/build/header.tex -o <work>/r19k/build/Volume_III.tex
+PASS Volume_III_initial_pandoc (3.1s)
+RUN Volume_III_initial_adjustments: /usr/local/bin/python3 typeset_adjustments_15.py <work>/r19k/build/Volume_III.tex
+PASS Volume_III_initial_adjustments (0.0s)
+RUN Volume_III_initial_layout19: /usr/local/bin/python3 postprocess_layout_19.py <work>/r19k/build/Volume_III.tex
+PASS Volume_III_initial_layout19 (0.1s)
+RUN Volume_III_initial_pass1: xelatex -interaction=nonstopmode -halt-on-error Volume_III.tex
+PASS Volume_II_initial_pass3 (6.8s)
+BUILT Volume_II initial: 413 pages, three XeLaTeX passes
+RUN Complete_Master_initial_pandoc: pandoc <work>/r19k/build/Complete_Master_math.md -f markdown+raw_tex+tex_math_single_backslash+autolink_bare_uris -t latex -s --number-sections --template=too_latex_template.tex -V documentclass=book -V classoption=twoside,openany -V fontsize=11pt -V geometry:paperwidth=8.5in -V geometry:paperheight=11in -V geometry:inner=1.20in -V geometry:outer=0.88in -V geometry:top=0.95in -V geometry:bottom=0.94in --include-in-header=<work>/r19k/build/header.tex -o <work>/r19k/build/Complete_Master.tex
+PASS Volume_III_initial_pass1 (5.6s)
+RUN Volume_III_initial_pass2: xelatex -interaction=nonstopmode -halt-on-error Volume_III.tex
+PASS Complete_Master_initial_pandoc (8.8s)
+RUN Complete_Master_initial_adjustments: /usr/local/bin/python3 typeset_adjustments_15.py <work>/r19k/build/Complete_Master.tex
+PASS Complete_Master_initial_adjustments (0.0s)
+RUN Complete_Master_initial_layout19: /usr/local/bin/python3 postprocess_layout_19.py <work>/r19k/build/Complete_Master.tex
+PASS Complete_Master_initial_layout19 (0.3s)
+RUN Complete_Master_initial_pass1: xelatex -interaction=nonstopmode -halt-on-error Complete_Master.tex
+PASS Volume_III_initial_pass2 (5.5s)
+RUN Volume_III_initial_pass3: xelatex -interaction=nonstopmode -halt-on-error Volume_III.tex
+PASS Volume_III_initial_pass3 (5.8s)
+BUILT Volume_III initial: 383 pages, three XeLaTeX passes
+PASS Complete_Master_initial_pass1 (12.0s)
+RUN Complete_Master_initial_pass2: xelatex -interaction=nonstopmode -halt-on-error Complete_Master.tex
+PASS Complete_Master_initial_pass2 (11.7s)
+RUN Complete_Master_initial_pass3: xelatex -interaction=nonstopmode -halt-on-error Complete_Master.tex
+PASS Complete_Master_initial_pass3 (12.2s)
+BUILT Complete_Master initial: 1125 pages, three XeLaTeX passes
+Traceback (most recent call last):
+  File "<work>/r19k/run_revision19_build.py", line 379, in <module>
+    main()
+  File "<work>/r19k/run_revision19_build.py", line 375, in main
+    typeset()
+  File "<work>/r19k/run_revision19_build.py", line 296, in typeset
+    write_overlay_check(overlay_check, 'Final-master initial PDF locators differ from the selected master or input atlas; no overlay repair is permitted')
+  File "<work>/r19k/run_revision19_build.py", line 124, in write_overlay_check
+    raise RuntimeError(failure)
+RuntimeError: Final-master initial PDF locators differ from the selected master or input atlas; no overlay repair is permitted
+REVISION 19 all BUILD FAILED (exit 1)
+exit 1

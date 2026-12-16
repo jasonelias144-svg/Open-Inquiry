@@ -1,0 +1,35 @@
+line	old	new	why
+2800	 the declared positional restrictions.	 the declared positional constraints.	E3 restriction (limiting condition) -> constraint
+2978	path restrictions, and releva	path constraints, and releva	E3 restriction (limiting condition) -> constraint
+4758	Those additional restrictions	Those additional constraints	E3 restriction (limiting condition) -> constraint
+5319	to vary without further restrictions,	to vary without further constraints,	E3 restriction (limiting condition) -> constraint
+6328	Additional restrictions can exclude	Additional constraints can exclude	E3 restriction (limiting condition) -> constraint
+11517	s can still omit a joint restriction. Every pair	s can still omit a joint constraint. Every pair	E3 restriction (limiting condition) -> constraint
+14393	ucture, measurements, or restrictions can be deci	ucture, measurements, or constraints can be deci	E3 restriction (limiting condition) -> constraint
+16340	 without a corresponding restriction on angular-	 without a corresponding constraint on angular-	E3 restriction (limiting condition) -> constraint
+16603	ation, or rate-of-change restriction is imposed.	ation, or rate-of-change constraint is imposed.	E3 restriction (limiting condition) -> constraint
+16625	 boundary gives the same restriction. Define	 boundary gives the same constraint. Define	E3 restriction (limiting condition) -> constraint
+16706	rough duration or energy restrictions, this argum	rough duration or energy constraints, this argum	E3 restriction (limiting condition) -> constraint
+17119	get. No rate or duration restriction is imposed 	get. No rate or duration constraint is imposed 	E3 restriction (limiting condition) -> constraint
+17206	hile ceilings and action restrictions determine w	hile ceilings and action constraints determine w	E3 restriction (limiting condition) -> constraint
+17346	tered record, or binding restriction on later ac	tered record, or binding constraint on later ac	E3 restriction (limiting condition) -> constraint
+21974	uld impose an additional restriction.	uld impose an additional constraint.	E3 restriction (limiting condition) -> constraint
+25263	bout the incoming cue or restrictions excluding o	bout the incoming cue or constraints excluding o	E3 restriction (limiting condition) -> constraint
+25719	The same-kind restriction also differ	The same-kind constraint also differ	E3 restriction (limiting condition) -> constraint
+25883	rmability. Its same-kind restriction asks what r	rmability. Its same-kind constraint asks what r	E3 restriction (limiting condition) -> constraint
+26437	t empty. It identifies a restriction on the rout	t empty. It identifies a constraint on the rout	E3 restriction (limiting condition) -> constraint
+27003	xed commitment, physical restriction, lack of au	xed commitment, physical constraint, lack of au	E3 restriction (limiting condition) -> constraint
+28530	r own terms. A numerical restriction, an unavail	r own terms. A numerical constraint, an unavail	E3 restriction (limiting condition) -> constraint
+30591	Some restrictions concern com	Some constraints concern com	E3 restriction (limiting condition) -> constraint
+30602	patibility. It loses the restriction selecting t	patibility. It loses the constraint selecting t	E3 restriction (limiting condition) -> constraint
+30612	, with no single-speaker restriction imposed on 	, with no single-speaker constraint imposed on 	E3 restriction (limiting condition) -> constraint
+31692	ne, omit a consequential restriction.	ne, omit a consequential constraint.	E3 restriction (limiting condition) -> constraint
+32621	 types, units, parameter restrictions, and the or	 types, units, parameter constraints, and the or	E3 restriction (limiting condition) -> constraint
+17081	are different restrictions.	are different kinds of limit.	E3: a preference is not a constraint; the sentence names both
+20062	For the quantum restriction,	For the quantum lower bound,	E3: the restriction meant here is the query lower bound
+25681	the restriction to the same kind	the same-kind constraint	E3
+25703	The Same-Kind Restriction	The Same-Kind Constraint	E3 (heading 98.3)
+25705	makes a significant restriction:	imposes a significant constraint:	E3
+31385	additional amplitude restriction	additional amplitude constraint	E3
+31385	Solving the restricted optimization requires a new argument or a corresponding restriction and	Solving the constrained optimization requires a new argument or a corresponding constraint and	E3
+28320	The constraint, rather than a property	The restriction, rather than a property	E3: the complementary-pair restriction is sense (a); the next sentence named it differently

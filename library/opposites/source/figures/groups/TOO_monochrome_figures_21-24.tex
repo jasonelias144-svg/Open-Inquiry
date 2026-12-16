@@ -1,0 +1,221 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,backgrounds}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.85}
+\definecolor{softgray}{gray}{0.945}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.30em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+
+% --------------------------------------------------------------------
+\figurehead{21}{35}{Every pair can work while the whole cannot}
+For three labeled phases, each edge demands antiphase:
+\[
+ C_{12}:\ \theta_2-\theta_1\equiv\pi,\qquad
+ C_{23}:\ \theta_3-\theta_2\equiv\pi,\qquad
+ C_{31}:\ \theta_1-\theta_3\equiv\pi\pmod{2\pi}.
+\]
+\vspace{0.55cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+ \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0,4.65) {THREE CONDITIONS ON THE SAME COORDINATES};
+ \coordinate (a) at (3,3.68); \coordinate (b) at (0.88,0.10); \coordinate (c) at (5.12,0.10);
+ \draw[line width=1.2pt] (a)--(b)--(c)--cycle;
+ \foreach \p in {a,b,c}{\fill (\p) circle (2.8pt);}
+ \node[font=\small\sffamily,above=4pt] at (a) {$\theta_1$};
+ \node[font=\small\sffamily,below left=4pt] at (b) {$\theta_2$};
+ \node[font=\small\sffamily,below right=4pt] at (c) {$\theta_3$};
+ \node[font=\small,fill=white,inner sep=2pt] at (1.58,1.90) {$\pi$};
+ \node[font=\small,fill=white,inner sep=2pt] at (4.42,1.90) {$\pi$};
+ \node[font=\small,anchor=north,inner sep=2pt] at (3,-0.08) {$\pi$};
+ \draw[palegray,thick] (6.1,-0.05)--(6.1,4.25);
+ \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (6.56,4.08) {EVERY TWO HAVE A WITNESS};
+ \node[anchor=west] at (6.55,3.31) {$C_{12}\cap C_{23}$\quad $(0,\pi,0)$};
+ \node[anchor=west] at (6.55,2.38) {$C_{23}\cap C_{31}$\quad $(0,0,\pi)$};
+ \node[anchor=west] at (6.55,1.45) {$C_{31}\cap C_{12}$\quad $(0,\pi,\pi)$};
+ \draw[midgray] (6.56,0.82)--(14.00,0.82);
+ \node[font=\small,anchor=west] at (6.56,0.29) {$C_{12}\cap C_{23}\cap C_{31}=\varnothing$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.33cm}
+The directed phase differences around a closed cycle must sum to zero. But the proposed requirements sum to
+\[
+ (\theta_2-\theta_1)+(\theta_3-\theta_2)+(\theta_1-\theta_3)
+ \equiv 3\pi\equiv \pi\not\equiv0\pmod{2\pi}.
+\]
+\vspace{0.16cm}
+\begin{center}
+\fbox{\parbox{0.89\textwidth}{\small\centering
+ \textbf{A different question:} If antiphase is a \emph{preference}, minimize
+ $Q=\sum_{i<j}(1+\cos(\theta_i-\theta_j))$ instead.
+ The attainable optimum is $Q_{\min}=3/2$ at equal spacing; it satisfies none of the hard antiphase equations exactly.
+}}
+\end{center}
+\vspace{0.35cm}
+\capline{Reading the figure}\par
+Each pair of conditions admits a configuration, but the witnesses differ. Compatibility of all pairs does not supply one witness satisfying the conjunction. A soft optimum repairs the optimization problem, not the impossible hard conjunction.
+\scope{The exact three-phase antiphase model in Chapter 35; the edges are supplied constraints, not projections of a joint feasible set.}
+\xref{FIGURE 17: TWO-STEP RETURN DOES NOT REQUIRE EXCHANGE}
+\xref{FIGURE 19: A CONSERVED PRODUCT DOES NOT BOUND THE STATE}
+
+\newpage
+% --------------------------------------------------------------------
+\figurehead{22}{44}{One report can hide a relevant difference}
+For Chapter 44's fine carrier $X=\mathbb R$, report only the sign $h(x)=\operatorname{sign}(x)$. Let the fine target be $G=\{x:|x|\le1\}$.
+\[
+ h:\mathbb R\longrightarrow\{-1,0,1\},\qquad
+ -2\sim-\tfrac12\ (\text{same sign}),\qquad -2\notin G,\ -\tfrac12\in G.
+\]
+\vspace{0.50cm}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
+  \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0,4.55) {FINE STATES AND THE TARGET $G$};
+  \fill[softgray] (5.0,2.34) rectangle (9.2,4.06);
+  \draw[palegray,thin] (5.0,2.34)--(5.0,4.06);
+  \draw[palegray,thin] (9.2,2.34)--(9.2,4.06);
+  \node[font=\footnotesize\sffamily,align=center] at (7.1,3.85) {$G:\ |x|\le1$};
+  \draw[->,line width=0.9pt] (0.50,3.12)--(13.75,3.12);
+  \node[font=\small,anchor=west] at (13.78,3.12) {$x$};
+  \foreach \x/\v in {2.9/-2,6.05/-\frac12,7.1/0,8.15/\frac12,11.3/2}{
+    \fill (\x,3.12) circle (2.6pt);
+    \node[font=\small,anchor=north] at (\x,2.96) {$\v$};
+  }
+  \node[font=\footnotesize\sffamily\bfseries,anchor=west,align=left,text width=2.1cm] at (0,1.60) {COARSE REPORT:\\ $h(x)$};
+  \node[draw=black,rounded corners=2pt,minimum width=2.32cm,minimum height=0.84cm] (neg) at (3.52,0) {$-1$};
+  \node[draw=black,rounded corners=2pt,minimum width=2.32cm,minimum height=0.84cm] (zero) at (7.1,0) {$0$};
+  \node[draw=black,rounded corners=2pt,minimum width=2.32cm,minimum height=0.84cm] (pos) at (10.68,0) {$1$};
+  \draw[->,midgray,line width=0.85pt] (2.9,2.37) -- (neg.north);
+  \draw[->,midgray,line width=0.85pt] (6.05,2.37) -- (neg.north east);
+  \draw[->,midgray,line width=0.85pt] (7.1,2.37) -- (zero.north);
+  \draw[->,midgray,line width=0.85pt] (8.15,2.37) -- (pos.north west);
+  \draw[->,midgray,line width=0.85pt] (11.3,2.37) -- (pos.north);
+  \node[font=\footnotesize,text=midgray,align=center] at (3.52,-0.89) {negative\\fiber};
+  \node[font=\footnotesize,text=midgray,align=center] at (7.1,-0.89) {singleton\\fiber};
+  \node[font=\footnotesize,text=midgray,align=center] at (10.68,-0.89) {positive\\fiber};
+\end{tikzpicture}
+\end{center}
+\vspace{0.44cm}
+The sign report supports the question $x>0$ exactly. It cannot determine whether $|x|\le1$, because a positive or negative fiber straddles that target's boundary.
+\[
+ E_h(G)=\{-1,0,1\},\qquad A_h(G)=\{0\},
+\]
+\noindent where $E_h$ means \emph{some} compatible fine state meets $G$, while $A_h$ means \emph{every} compatible fine state meets $G$.
+\par\par\vspace{0.42cm}
+\capline{Reading the figure}\par
+The shaded band identifies the target at the fine level. The arrows show what the coarse report retains. Different fine values may reach the same label even when one belongs to the target and the other does not.
+\scope{The arrows depict selected points of infinite fibers; the boxes are realized coarse labels, not unique reconstructions. No probability distribution over compatible fine states is assumed.}
+\xref{FIGURE 23: LOST DETAIL CAN COEXIST WITH EXACT PREDICTION}
+
+\newpage
+% --------------------------------------------------------------------
+\figurehead{23}{45}{Lost detail can coexist with exact prediction}
+Keep Chapter 44's sign report, and use the Chapter 45 fine update and coarse update:
+\[
+ F_a(x)=-ax\quad(a>0),\qquad h(x)=\operatorname{sign}(x),\qquad T(s)=-s.
+\]
+\vspace{0.35cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+ \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0,2.67) {TWO PATHS TO THE SAME NEXT REPORT};
+ \node[draw,rounded corners=2pt,minimum width=2.6cm,minimum height=0.75cm] (x) at (2.5,1.77) {$x$};
+ \node[draw,rounded corners=2pt,minimum width=2.6cm,minimum height=0.75cm] (fx) at (11.45,1.77) {$-ax$};
+ \node[draw,rounded corners=2pt,minimum width=2.6cm,minimum height=0.75cm] (hx) at (2.5,-0.10) {$\operatorname{sign}(x)$};
+ \node[draw,rounded corners=2pt,minimum width=2.6cm,minimum height=0.75cm] (thx) at (11.45,-0.10) {$-\operatorname{sign}(x)$};
+ \draw[->,line width=1pt] (x)--node[above] {$F_a$} (fx);
+ \draw[->,line width=1pt] (x)--node[left] {$h$} (hx);
+ \draw[->,line width=1pt] (fx)--node[right] {$h$} (thx);
+ \draw[->,line width=1pt] (hx)--node[above] {$T$} (thx);
+ \node[font=\small] at (7.0,-0.96) {$h\circ F_a = T\circ h$ for \emph{every} $x\in\mathbb R$.};
+\end{tikzpicture}
+\end{center}
+\vspace{0.34cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ width=0.91\textwidth,height=7.0cm,
+ xmin=-0.2,xmax=4.4,ymin=-4.7,ymax=4.7,
+ xlabel={$n\quad\text{(discrete step)}$},ylabel={$\log_2|x_n|$},
+ xtick={0,1,2,3,4},ytick={-4,-2,0,2,4},
+ tick label style={font=\small},axis lines=left,grid=major,major grid style={palegray},clip=false]
+ \addplot[black,line width=1.1pt,mark=*,mark size=1.9pt] coordinates {(0,0)(1,1)(2,2)(3,3)(4,4)};
+ \addplot[midgray,densely dashed,line width=1.4pt,mark=square*,mark size=1.8pt] coordinates {(0,0)(1,-1)(2,-2)(3,-3)(4,-4)};
+ \node[font=\small,anchor=west,fill=white,inner sep=2pt] at (axis cs:2.15,3.5) {$a=2$: growth};
+ \node[font=\small,anchor=west,fill=white,inner sep=2pt] at (axis cs:2.15,-3.42) {$a=\frac12$: decay};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{0.13cm}
+\begin{center}
+\fbox{\parbox{0.91\textwidth}{\small\centering
+ For either $a$ and $x_0=1$, the coarse sequence is exactly
+ $\quad +1\ \to\ -1\ \to\ +1\ \to\ -1\ \to\ +1\ \to\cdots$.
+}}
+\end{center}
+\vspace{0.28cm}
+\capline{Reading the figure}\par
+The commuting square makes report-level prediction exact; the plot reveals different fine magnitudes under different positive gains. Identical sign sequences do not imply identical fine trajectories, boundedness, or convergence.
+\scope{The plot records $n=0,\ldots,4$, with $x_0=1$. It compares two distinct fine updates, both of which induce the same exact sign update; the log magnitude excludes the zero orbit.}
+\xref{FIGURE 22: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 19: A CONSERVED PRODUCT DOES NOT BOUND THE STATE}
+
+\newpage
+% --------------------------------------------------------------------
+\figurehead{24}{77}{Stationary action need not be least action}
+For Chapter 77's undamped oscillator, fix zero endpoints and choose $m=k=1$ in compatible normalized units, so $\omega_0=1$ and $T=2\pi$. The stationary path $x_*(t)=0$ admits endpoint-preserving variations $x_{\varepsilon}=\varepsilon\eta_n$ with $\eta_n(t)=\sin(n\pi t/T)$.
+\[
+ S[x]=\int_0^{T}\!\left(\tfrac12\dot x^2-\tfrac12 x^2\right)dt,
+ \quad \delta S[0;\eta_n]=0,\quad
+ \Delta S_n=S[\varepsilon\eta_n]-S[0].
+\]
+\vspace{0.3cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ width=0.90\textwidth,height=9cm,
+ xmin=-1.16,xmax=1.16,ymin=-1.6,ymax=2.32,
+ xlabel={$\varepsilon\quad\text{(variation amplitude)}$},
+ ylabel={$\Delta S_n\quad\text{(action difference)}$},
+ xtick={-1,-0.5,0,0.5,1},ytick={-1,0,1,2},
+ tick label style={font=\small},axis lines=left,
+ grid=major,major grid style={palegray},clip=false,
+ every axis x label/.style={at={(axis description cs:0.55,-0.09)},anchor=north},
+ every axis y label/.style={at={(axis description cs:-0.085,0.54)},rotate=90,anchor=south}]
+ \addplot[black,line width=1.4pt,domain=-1.07:1.07,samples=120] {5*pi/8*x^2};
+ \addplot[midgray,densely dashed,line width=1.4pt,domain=-1.07:1.07,samples=120] {-3*pi/8*x^2};
+ \addplot[only marks,mark=*,mark size=2.5pt,black] coordinates {(0,0)};
+ \node[font=\small,anchor=south,fill=white,inner sep=2pt] at (axis cs:0,1.72) {$n=3$: action rises};
+ \node[font=\small,anchor=north,fill=white,inner sep=2pt] at (axis cs:0,-1.14) {$n=1$: action falls};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{0.12cm}
+\[
+ \underbrace{\Delta S_1}_{n=1}=-\frac{3\pi}{8}\,\varepsilon^2<0,
+ \qquad
+ \underbrace{\Delta S_3}_{n=3}=\frac{5\pi}{8}\,\varepsilon^2>0
+ \qquad(\varepsilon\ne0).
+\]
+\vspace{0.34cm}
+\capline{Reading the figure}\par
+Both directions have zero first variation at the central path. Yet arbitrarily small allowed departures can either decrease or increase the action. The zero path is stationary but is a saddle of this functional, not a minimum.
+\scope{Fixed endpoints and time, smooth path variations, and the specified quadratic oscillator. A saddle of the path action is not a claim that the oscillator's initial-value equilibrium is dynamically unstable; the questions use different comparison spaces.}
+\xref{FIGURE 18: STABILITY INCLUDES STATES THAT DO NOT ATTRACT}
+\xref{FIGURE 21: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\end{document}

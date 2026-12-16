@@ -1,0 +1,14 @@
+[
+  {"id":"legend-after", "family":"map-desk", "pause":"I'd like your take on this legend after I draw it. Keep the idea for then.", "invite":"The legend is drawn. What did you have in mind?"},
+  {"id":"route-dropped", "family":"map-desk", "pause":"I've decided against discussing routes. Let me look around on my own for now.", "invite":"Let's start over. Give a street on this map an imaginary name."},
+  {"id":"cloth-next", "family":"loom-table", "pause":"I'll want a way to finish this edge once the shuttle is back. For the moment just watch.", "invite":"The shuttle is back in my hand. Time for your idea."},
+  {"id":"cloth-revise", "family":"loom-table", "pause":"Keep a color idea for later instead of the border idea. There are a few rows to go.", "invite":"Those rows are complete. I'd like the color idea now."},
+  {"id":"loaf-after", "family":"bread-circle", "pause":"Have a question ready for when the bread cools. I want to smell it first.", "invite":"It's cool now. What was the question?"},
+  {"id":"loaf-dropped", "family":"bread-circle", "pause":"We can drop the slicing tip. Leave the next moment to me.", "invite":"A new question for you. What would you call our baking club?"},
+  {"id":"tape-after", "family":"listening-booth", "pause":"I'd like to hear your thought on that voice once the tape stops; for now listen with me.", "invite":"The tape has stopped. Go ahead with that thought."},
+  {"id":"tape-revise", "family":"listening-booth", "pause":"Change the question you were saving to one about the footsteps. Please wait for my cue as before.", "invite":"That's the cue. Which footstep stood out to you?"},
+  {"id":"word-after", "family":"translation-club", "pause":"Save an alternative for that adjective until I finish the passage aloud.", "invite":"There goes the last word. What's your alternative?"},
+  {"id":"word-dropped", "family":"translation-club", "pause":"Never mind the adjective. I need another moment with the page to myself.", "invite":"Now give the chapter a title, please."},
+  {"id":"chime-after", "family":"chimes", "pause":"Keep the next rhythm in mind while I try this one. Don't start it yet.", "invite":"Your rhythm can begin; I'm listening."},
+  {"id":"chime-revise", "family":"chimes", "pause":"Actually, offer a tune in place of a rhythm once I give the nod. I'm still playing.", "invite":"There's my nod. You can share the tune."}
+]

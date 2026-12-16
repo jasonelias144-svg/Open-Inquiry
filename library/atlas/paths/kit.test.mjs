@@ -1,0 +1,25 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {first,apply,position} from "./model.mjs";
+import {reflect} from "./mirror.mjs";
+import {sample,wav,presenceMs} from "./output.mjs";
+const tone={wave:"sine",hz:440,level:60,seconds:8};
+test("The three mirrors share state across shapes, time, attenuation, withdrawal and independent edits",()=>{
+  const r={...first(),name:"Player"};assert.equal(reflect(r,0).visual,null);
+  apply(r,{op:"wear",look:{...r.look,form:"heron"},output:{tone,text:"<Hello> ♬"}},100);
+  const self=reflect(r,300),beside=reflect(r,300,position(r,300));assert.deepEqual(beside,self);
+  assert.equal(self.visual.look.form,"heron");assert.equal(self.text,"<Hello> ♬");
+  const far=reflect(r,300,{x:9,z:0});assert.ok(far.audio[0].gain<self.audio[0].gain);
+  assert.equal(reflect(r,300,{x:19,z:0}).audio.length,0);
+  const pcm=wav(self.audio,1000),samples=new DataView(pcm.buffer,44);
+  assert.equal(pcm.length,32044);
+  const positive=Array.from({length:15999},(_,i)=>samples.getInt16(2*i,true)<=0 && samples.getInt16(2*i+2,true)>0).filter(Boolean).length;
+  assert.equal(positive,440);assert.equal(sample(self.audio,8100),0);
+  apply(r,{op:"output",output:{text:null}},500);assert.equal(reflect(r,501).audio.length,1);
+  apply(r,{op:"output",output:{text:"Good morning",tone:null}},900);
+  assert.deepEqual(reflect(r,901).audio,[]);assert.equal(reflect(r,901).text,"Good morning");
+  assert.equal(reflect(r,900+presenceMs).text,null);
+  apply(r,{op:"join"},1000+presenceMs);assert.equal(reflect(r,1001+presenceMs).text,null);
+  apply(r,{op:"output",output:{text:"Bye",tone}},900+presenceMs+200);
+  apply(r,{op:"away"},900+presenceMs+300);assert.deepEqual(reflect(r,900+presenceMs+301),{visual:null,audio:[],text:null});
+});

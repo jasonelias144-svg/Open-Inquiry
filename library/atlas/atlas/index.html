@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wooley Creek · Field atlas</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><p class="place">Marble Mountain Wilderness · California</p><h1>Wooley Creek</h1><p class="intro">Three miles around one point in the Klamath Mountains. Follow a creek or inspect the rock beneath it.</p></header>
+<div class="spread"><section class="plate"><div id="map" tabindex="0" role="group" aria-label="District map. Select a point by touch, click or arrow keys."><div id="layers"></div><div class="ring"></div><div class="cursor" id="pin"></div><div class="me" id="me" hidden></div><div id="square" hidden></div></div><div class="caption"><span>↑ True north</span><span>WGS84 · 9.656 km across</span></div>
+<section class="readout"><h2>Selected point</h2><output id="gps"></output><p id="metres"></p><p id="ground"></p></section></section>
+<aside><h2>Map layers</h2><label>Base map<select id="base"></select></label><p id="legend"></p><div id="toggles"></div></aside></div>
+<section id="survey"><h2>Survey grid</h2><p>Each click opens the next 250-metre square in an outward spiral. The outer squares stop at the district boundary.</p><p id="field">Opening the field book…</p><button id="pick">Find the next square</button>
+</section>
+<p role="status" id="status"></p><details><summary>Survey sources and map scale</summary><p>The center is the Wooley Creek nomination. This survey does not decide the Land Assembly ballot. The frozen field data has its own resolution and publication dates.</p><ul id="credits"></ul></details></main><script src="offline.js"></script><script defer src="offline-app.js"></script></body></html>

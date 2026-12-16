@@ -1,0 +1,23 @@
+name: verify
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  hashes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Every recorded file matches its hash
+        run: tools/verify.sh
+      - name: Reader links, glossary and illustrations
+        run: python3 tools/check_wiki.py
+      - name: Rebuild the reader from the accepted digital sources
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc
+          python3 -m venv "$RUNNER_TEMP/wiki-tools"
+          "$RUNNER_TEMP/wiki-tools/bin/pip" install PyMuPDF==1.26.6
+          "$RUNNER_TEMP/wiki-tools/bin/python" tools/build_wiki.py --check

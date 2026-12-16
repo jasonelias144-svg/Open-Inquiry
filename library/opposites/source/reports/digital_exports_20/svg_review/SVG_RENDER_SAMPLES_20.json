@@ -1,0 +1,114 @@
+{
+  "source_html_sha256": "9362ea01d62bafb17379a0751753d6a1f323bd5d8eeee5e802dc576d4bbf1bda",
+  "renderer": "PyMuPDF 1.26.6",
+  "sample_count": 15,
+  "samples": [
+    {
+      "id": "plate-4",
+      "svg_sha256": "55be578501fdf6e905c51e4ce91de5d1c7c3891664b394ccb612fae312ff0788",
+      "png_sha256": "12fc8ae226b735450e846d1245fc52134bc3cd47899367a109f28c7224e07af3",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "plate-5",
+      "svg_sha256": "7e6e19359ed41f73979dea1b6881052ff0796c89b51ac5e8639c9aaffbd54ed2",
+      "png_sha256": "70603cc2d3914a1816e3a0dd86c5f3d3b3d08548097266b9591d1cdf3b16377a",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "plate-14",
+      "svg_sha256": "57f86507f47dbfe7bc61809b6feaeced820417d9917c1ee61fc0d6ea2ee5c520",
+      "png_sha256": "d6d87c5b873d31b722a2a9a1f85415d153a6c99558d6b3827390723f09dd3942",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "plate-15",
+      "svg_sha256": "28f21095b81e752922d63089cb816a73cff702051e91efe7f3d5d63aed9ec6f7",
+      "png_sha256": "29f7d2e6e1c3db1da64728e33fd5f457a8d8131498ff965d5b33e0015c31a587",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "plate-33",
+      "svg_sha256": "c8fa5feca0c2aeb93ca41693f4cc405a3b27487a76b6c2c48454832fb72c35b3",
+      "png_sha256": "3f4da96e30fe4816d3c480c77c37556b63d00077a4b5ab6dca17229d1a939ac6",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "plate-34",
+      "svg_sha256": "3124d649f7c956fa9d0820b1a8acf4c400b3651bf934fc04c3ac5fee4433a4c1",
+      "png_sha256": "f818019e8d2168b721d53e8565254df890a50ff48db7d0efbdb52fc733f80731",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "plate-37",
+      "svg_sha256": "b48578b5e1528745d0d8fec46eb835d30fccb414cdf85f0af92d28fc9ca4108e",
+      "png_sha256": "09c1beb0f0053f4ed5b8c4bd0257fb17495720d35926dde3d9c230a42d690aa4",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "plate-86",
+      "svg_sha256": "4000c4a675490a2d415fe7c43e56985655ef744b6fbcdc748e5915995908c982",
+      "png_sha256": "6eaf084bda8cb718d9d4be97be7d206dc2ffb30d1f2e52e4fb95074bc39e2db4",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "plate-96",
+      "svg_sha256": "b245ea46407acc496e1b4261f9afff81e6a6458171f30d20e368bece76590ef9",
+      "png_sha256": "039d90cf030f380d66dacc852bd39b8633facec287b58f1bcaae20d862cf9b8a",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "plate-116",
+      "svg_sha256": "ae1d62d42c93417e2502177cce39173ccd0cda1226b78a8ea8ad54ce0a1d8717",
+      "png_sha256": "6aba4bd52542228be4049ebf78041401ac663d38552895957e1b470c061ec875",
+      "width": 918,
+      "height": 1188
+    },
+    {
+      "id": "inline-diagram-32-5",
+      "svg_sha256": "08b036164190801195f597abd7e4d21d5a07230506a2a53c2a02044422a456bd",
+      "png_sha256": "477696d9b4569eb8f55a1fd45d068c5525d7a97d0101539467bd90cbaa4ed41f",
+      "width": 372,
+      "height": 214
+    },
+    {
+      "id": "inline-diagram-36-2",
+      "svg_sha256": "110cd0150f056fb9485173887c4de5de63d02c76022fc26da3299aa52f075641",
+      "png_sha256": "04321e76531ed97de204e620a4400ae3a593938a6477344ad74b039daa394aad",
+      "width": 366,
+      "height": 163
+    },
+    {
+      "id": "inline-diagram-67-4",
+      "svg_sha256": "5ddfd99f137f5095b80742ac4e8b319b6eda6dbac0e623fba5b3e9b872a3287f",
+      "png_sha256": "f59804b6c5bf4fa85f7d64c4bc229742bcb7b317d4bd008c9d13af3c4e1e935a",
+      "width": 274,
+      "height": 174
+    },
+    {
+      "id": "inline-diagram-93-8",
+      "svg_sha256": "ede104983a9952fa9ce26556ff0fae1948c09f6685da1b8a0dd4f13b0e741f09",
+      "png_sha256": "3dc5f25023be3da0997f120fef2c3ff5f7e0ed59be84533b5ecd6d9250fb433d",
+      "width": 553,
+      "height": 172
+    },
+    {
+      "id": "construction-plate",
+      "svg_sha256": "4c93c56d6ee1bd587a988357769df93e6fd7aae11d9a75c8e5d81e61c2940e38",
+      "png_sha256": "3674be49ca5a35344e200bc5a561353569aad71374b6dda3d3f89567e612f21f",
+      "width": 708,
+      "height": 695
+    }
+  ],
+  "scope": "Actual embedded SVG asset rendering only; this does not render or certify HTML/EPUB page layout or MathML.",
+  "manual_visual_review": "All 15 actual embedded SVG samples inspected in retained contact sheets. No missing drawing, clipped overall image, displaced label, or missing construction-plate caption/equation was observed. Four standalone inline diagrams were also inspected at a larger scale in the preliminary proof. This is asset inspection, not HTML/EPUB layout certification."
+}

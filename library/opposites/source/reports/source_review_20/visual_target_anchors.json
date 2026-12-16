@@ -1,0 +1,166 @@
+[
+  [
+    "log_first",
+    "18.2",
+    "Composition Checks the Intermediate Value"
+  ],
+  [
+    "mi_log",
+    "43.4",
+    "Expanding the entropy expressions with the natural logarithm"
+  ],
+  [
+    "ket_index",
+    "70.3",
+    "Compute, Retain the Output, Then Uncompute"
+  ],
+  [
+    "gain_offset",
+    "85.8",
+    "A Measured Ratio Retains Its Measurement Conditions"
+  ],
+  [
+    "superscript_i",
+    "101.4",
+    "A Formal Record of Access"
+  ],
+  [
+    "bell_table",
+    "68.5",
+    "Complementary Correlations Expose the Difference"
+  ],
+  [
+    "bell_signs",
+    "68.7",
+    "Four Bell States, Different Joint Signs"
+  ],
+  [
+    "singlet",
+    "68.8",
+    "The Singlet and Geometric Opposition"
+  ],
+  [
+    "chsh_factors",
+    "68.12",
+    "Bell Inequalities Add a Different Set of Assumptions"
+  ],
+  [
+    "young_modulus",
+    "82.9",
+    "Keep the Governing Operators Distinct"
+  ],
+  [
+    "halfwidth",
+    "101.7",
+    "Executable Controls Can Have Different Continuation Effects"
+  ],
+  [
+    "follett",
+    "104.2",
+    "Investigate Without Inventing a Hidden Motive"
+  ],
+  [
+    "follett_note",
+    "note104",
+    "The window passage was consulted"
+  ],
+  [
+    "split_inline",
+    "22.5",
+    "Partial Operations and Composite Domains"
+  ],
+  [
+    "exp_error_1",
+    "46.7",
+    "Dated Information and Current Uncertainty"
+  ],
+  [
+    "exp_error_2",
+    "50.9",
+    "Exact Sampling and Numerical Updates"
+  ],
+  [
+    "exp_error_3",
+    "59.3",
+    "Deriving the Possible Interval"
+  ],
+  [
+    "upright_rho",
+    "49.8",
+    "What a Joint Measurement Adds"
+  ],
+  [
+    "sum_1",
+    "55.8",
+    "The Three-Phase Objective"
+  ],
+  [
+    "sum_2",
+    "55.11",
+    "A Stability Result for the Three-Phase Shape"
+  ],
+  [
+    "q_star",
+    "F.5",
+    "An attracting circle with a persistent phase"
+  ],
+  [
+    "f_star",
+    "C.11",
+    "Constrained variation and a proved minimum"
+  ],
+  [
+    "interval_K",
+    "F.8",
+    "Disturbance reserve under an explicit feedback"
+  ],
+  [
+    "natural_log_key",
+    "B.6",
+    "Shannon entropy uses"
+  ],
+  [
+    "emphasis_wait",
+    "Appendix L",
+    "the common policy action wait",
+    {
+      "minimum_page": 1080
+    }
+  ],
+  [
+    "lukasiewicz",
+    "Appendix L",
+    "Łukasiewicz",
+    {
+      "minimum_page": 1080
+    }
+  ],
+  [
+    "entropy_bits_context",
+    "43.2",
+    "Entropy and the Information of an Outcome"
+  ],
+  [
+    "halfwidth_numeric",
+    "101.8",
+    "Thus this holding contract permits a gap"
+  ],
+  [
+    "interval_K_report",
+    "F.9",
+    "An uncertainty interval does not implement a controller"
+  ],
+  [
+    "interval_K_hold",
+    "F.10",
+    "All candidates remain in"
+  ],
+  [
+    "hilbert_H_G1",
+    "Appendix L Figure37",
+    "Every distinct middle ray meets another middle ray",
+    {
+      "minimum_page": 1080
+    }
+  ]
+]

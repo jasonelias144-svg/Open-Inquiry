@@ -1,0 +1,276 @@
+{
+  "manifest": {
+    "entries": 39,
+    "passed": 39,
+    "checks": [
+      {
+        "path": "2026-11-20-4-for-chatgpt.txt",
+        "expected": "682ecc506dd76698d722c06b0151e64a42f6dc15191b976b33231c88a8a2c9b2",
+        "actual": "682ecc506dd76698d722c06b0151e64a42f6dc15191b976b33231c88a8a2c9b2",
+        "matches": true
+      },
+      {
+        "path": "A_Mathematical_Theory_of_Opposites_Master_20.txt",
+        "expected": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+        "actual": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+        "matches": true
+      },
+      {
+        "path": "CHANGES_20.tsv",
+        "expected": "864223ff19b0a9af577c80c7f0f926ada9ef5877f86dc8309982589aeb497636",
+        "actual": "864223ff19b0a9af577c80c7f0f926ada9ef5877f86dc8309982589aeb497636",
+        "matches": true
+      },
+      {
+        "path": "EDIT_LOG_20.tsv",
+        "expected": "26ddfe8cf83a5ef1b7882dcaffe15e0ca7c3bf871d9cb134069bdf67f7b4cb48",
+        "actual": "26ddfe8cf83a5ef1b7882dcaffe15e0ca7c3bf871d9cb134069bdf67f7b4cb48",
+        "matches": true
+      },
+      {
+        "path": "READ_19_REPORT.txt",
+        "expected": "779676c48987f7ee2d8637ef1f3b7cfc7700033f6ab2edb206b0f4d2d17c4ad9",
+        "actual": "779676c48987f7ee2d8637ef1f3b7cfc7700033f6ab2edb206b0f4d2d17c4ad9",
+        "matches": true
+      },
+      {
+        "path": "READ_LOG_20.tsv",
+        "expected": "acdd89f07931f28f1cfbf9e4e3d2dd523a41090f165b882e236c6953b4f6e7ba",
+        "actual": "acdd89f07931f28f1cfbf9e4e3d2dd523a41090f165b882e236c6953b4f6e7ba",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/check20.py",
+        "expected": "6565402c58cbc3b5384ad53dbb602e41ce4d5aea5f2f88e148d6bac42ae6b04c",
+        "actual": "6565402c58cbc3b5384ad53dbb602e41ce4d5aea5f2f88e148d6bac42ae6b04c",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/noteindent2.py",
+        "expected": "d2ab847ae349828cc137b35c30f75dc34575b47ca2a7018e2ca2061b21cc5df7",
+        "actual": "d2ab847ae349828cc137b35c30f75dc34575b47ca2a7018e2ca2061b21cc5df7",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/patch/edits_a.py",
+        "expected": "682ce1a245536acdea946e2c7e5536b1815fae3d141c5f1f02f091638faedbe2",
+        "actual": "682ce1a245536acdea946e2c7e5536b1815fae3d141c5f1f02f091638faedbe2",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/patch/edits_b.py",
+        "expected": "a4f114c850ee378918827195845a9d58184d65a6d00c6f647c6c81f85692934e",
+        "actual": "a4f114c850ee378918827195845a9d58184d65a6d00c6f647c6c81f85692934e",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/patch/edits_c.py",
+        "expected": "ed7a30f9cf828f336cab54888589eb52dc5abc42b2a648caa6dd35cb9c357d53",
+        "actual": "ed7a30f9cf828f336cab54888589eb52dc5abc42b2a648caa6dd35cb9c357d53",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/patch/edits_d.py",
+        "expected": "79b788530504c23e86f6ae92727b9a986068b915e94164a623e17fe6c42ea629",
+        "actual": "79b788530504c23e86f6ae92727b9a986068b915e94164a623e17fe6c42ea629",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/patch/make20.py",
+        "expected": "3f1f723dcc18ec7c05e84a32589668415ff5a5f93fa620d3fa87b16ba804c876",
+        "actual": "3f1f723dcc18ec7c05e84a32589668415ff5a5f93fa620d3fa87b16ba804c876",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/patch/renumber_figures_20.py",
+        "expected": "274e547688ddc49b28c28d48076d981eabe98de6571dc04939bd83bd7026df11",
+        "actual": "274e547688ddc49b28c28d48076d981eabe98de6571dc04939bd83bd7026df11",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/planted20.py",
+        "expected": "5f989d4f8155e587c7d7d295046779bbe59d25c8a775a0056442ce9ae69ae5b3",
+        "actual": "5f989d4f8155e587c7d7d295046779bbe59d25c8a775a0056442ce9ae69ae5b3",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/calplain.py",
+        "expected": "2bfea4769ff1d2e27b02bf864221c49595e04d3caf209c25e6a84192d09b9100",
+        "actual": "2bfea4769ff1d2e27b02bf864221c49595e04d3caf209c25e6a84192d09b9100",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/ctx.py",
+        "expected": "0e292d795ab30d06c3643cacf70fdc58cbd84f8e83367dbace8fa0fe426ebb6f",
+        "actual": "0e292d795ab30d06c3643cacf70fdc58cbd84f8e83367dbace8fa0fe426ebb6f",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/hexgroup.py",
+        "expected": "c6a0bbc68788aeb881c0beaa48b13e800826a4edb69757ffdb667ebd63a0c61a",
+        "actual": "c6a0bbc68788aeb881c0beaa48b13e800826a4edb69757ffdb667ebd63a0c61a",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/linediff.py",
+        "expected": "74cc1bf2ae688a2b6c014c1abe17751bd0308a58f7596fb0aa44727e42db6d97",
+        "actual": "74cc1bf2ae688a2b6c014c1abe17751bd0308a58f7596fb0aa44727e42db6d97",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/notes.py",
+        "expected": "31ac2d56abd364611c83fef2f5c41bc529763ff2b85cc87eccc4e2dcad94f590",
+        "actual": "31ac2d56abd364611c83fef2f5c41bc529763ff2b85cc87eccc4e2dcad94f590",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/numeq.py",
+        "expected": "cefe533e0dee66bcd123ba2959fbccc0f7db09890f0377c20644657594e9898d",
+        "actual": "cefe533e0dee66bcd123ba2959fbccc0f7db09890f0377c20644657594e9898d",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/pagetexts.py",
+        "expected": "7ef3f4fdcefc472f65ac4002b73929f79060bc5a1753ff543a76d55547196d6a",
+        "actual": "7ef3f4fdcefc472f65ac4002b73929f79060bc5a1753ff543a76d55547196d6a",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/pdfscan.py",
+        "expected": "5686058efbf35c05e3873316b81fb904de99d6d465d114300a390e4900c4a6d9",
+        "actual": "5686058efbf35c05e3873316b81fb904de99d6d465d114300a390e4900c4a6d9",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/prose.py",
+        "expected": "8ac7d46569ac8be1036e0cbdd07e3208161b5ee50375f49dc0cc941dcf80637b",
+        "actual": "8ac7d46569ac8be1036e0cbdd07e3208161b5ee50375f49dc0cc941dcf80637b",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/show.py",
+        "expected": "b5fda57221870c2f6e357cbb91142c3e4c850ae3e9fb871755cff4f06a320e8b",
+        "actual": "b5fda57221870c2f6e357cbb91142c3e4c850ae3e9fb871755cff4f06a320e8b",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/spell.py",
+        "expected": "de4c9efb7cfc93831c8dddb648aa0ba231ae775f9df7c29da508c5ff22cdc1c3",
+        "actual": "de4c9efb7cfc93831c8dddb648aa0ba231ae775f9df7c29da508c5ff22cdc1c3",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/structure.py",
+        "expected": "0b9a5ba69c9903550612b5aa46cd3361b4807b4bc3f45efdc79dbc0b5d85299c",
+        "actual": "0b9a5ba69c9903550612b5aa46cd3361b4807b4bc3f45efdc79dbc0b5d85299c",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/substyle.py",
+        "expected": "82a1447d4fdc591dc2151d1f75823ad2ad2d3ab88375ad3088de1a8efd1e50e6",
+        "actual": "82a1447d4fdc591dc2151d1f75823ad2ad2d3ab88375ad3088de1a8efd1e50e6",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/read/xrefs.py",
+        "expected": "6c49bfdd091ec9c106987acbaf899e725f479032b90fd04b4ccf30014ac5b7a9",
+        "actual": "6c49bfdd091ec9c106987acbaf899e725f479032b90fd04b4ccf30014ac5b7a9",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/urlgaps.py",
+        "expected": "3fa43d494f772804ecebc255243aaa343e545700b6ed24e12dc9f65ea4fa7b06",
+        "actual": "3fa43d494f772804ecebc255243aaa343e545700b6ed24e12dc9f65ea4fa7b06",
+        "matches": true
+      },
+      {
+        "path": "claude_tools_20/urlocc.py",
+        "expected": "e9b101f3dc99260322a60d59dbd816e89515f2bc3b9d563fd29554424ecebaba",
+        "actual": "e9b101f3dc99260322a60d59dbd816e89515f2bc3b9d563fd29554424ecebaba",
+        "matches": true
+      },
+      {
+        "path": "logs/noteindent_r19_vs_master20_TL2023.txt",
+        "expected": "23fd1a335a37391e2a77ae6bbed23a56de61989b235d985a2943b4b6a58d1b3b",
+        "actual": "23fd1a335a37391e2a77ae6bbed23a56de61989b235d985a2943b4b6a58d1b3b",
+        "matches": true
+      },
+      {
+        "path": "logs/test_build_20_TL2023_Complete_Master_xelatex.log",
+        "expected": "018302ca6d04def86e6a946c1eb601a150a5f4047c33c4b7c811654451b1c8ff",
+        "actual": "018302ca6d04def86e6a946c1eb601a150a5f4047c33c4b7c811654451b1c8ff",
+        "matches": true
+      },
+      {
+        "path": "logs/test_build_20_TL2023_console.log",
+        "expected": "83d3751397314e3e3826520c46279a9463da1fa6192034b8d7a76f4a8448d8ae",
+        "actual": "83d3751397314e3e3826520c46279a9463da1fa6192034b8d7a76f4a8448d8ae",
+        "matches": true
+      },
+      {
+        "path": "logs/urlgaps_master20_TL2023.txt",
+        "expected": "b5a5f99717fbbf6a71c0b522821259aa91b30d63c7ba0bac8478650041d4552d",
+        "actual": "b5a5f99717fbbf6a71c0b522821259aa91b30d63c7ba0bac8478650041d4552d",
+        "matches": true
+      },
+      {
+        "path": "logs/urlgaps_revision19_yourPDF.txt",
+        "expected": "3505fbf545994373de9a3a9ccd2ea0888ea489fd11ff6151d12fadf75e09f455",
+        "actual": "3505fbf545994373de9a3a9ccd2ea0888ea489fd11ff6151d12fadf75e09f455",
+        "matches": true
+      },
+      {
+        "path": "logs/urlocc_master20_TL2023.txt",
+        "expected": "ce3c36e864a972d2bc6b3ecf16c53d9706c3902df636d7d0b55f8176ec69d7fa",
+        "actual": "ce3c36e864a972d2bc6b3ecf16c53d9706c3902df636d7d0b55f8176ec69d7fa",
+        "matches": true
+      },
+      {
+        "path": "logs/urlocc_revision19_yourPDF.txt",
+        "expected": "5f5f52b7967b9c48b78fd7b16a1fe476a5227a23a9ff4b0a25d19efdb0fcef9d",
+        "actual": "5f5f52b7967b9c48b78fd7b16a1fe476a5227a23a9ff4b0a25d19efdb0fcef9d",
+        "matches": true
+      },
+      {
+        "path": "patches/PIPELINE_20.diff",
+        "expected": "a913fb56d18b4623f28523aff2786144f4c89889c5053e2e6b54f459a0f907bb",
+        "actual": "a913fb56d18b4623f28523aff2786144f4c89889c5053e2e6b54f459a0f907bb",
+        "matches": true
+      }
+    ],
+    "unlisted": [
+      "SHA256SUMS_CLAUDE_20.txt"
+    ]
+  },
+  "masters": {
+    "base_sha256": "04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8",
+    "incoming_sha256": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+    "base_bytes": 2255085,
+    "incoming_bytes": 2255295,
+    "base_lines_splitlines": 35648,
+    "incoming_lines_splitlines": 35648,
+    "base_trailing_newline": true,
+    "incoming_trailing_newline": true,
+    "changed_lines": 221,
+    "edits": 238,
+    "read_log_rows": 53,
+    "change_ledger_exact": true,
+    "change_ledger_no_duplicates": true
+  },
+  "pre_execution_review": {
+    "files_fully_read": [
+      "2026-11-20-4-for-chatgpt.txt",
+      "READ_LOG_20.tsv",
+      "READ_19_REPORT.txt",
+      "claude_tools_20/patch/make20.py",
+      "claude_tools_20/patch/edits_a.py",
+      "claude_tools_20/patch/edits_b.py",
+      "claude_tools_20/patch/edits_c.py",
+      "claude_tools_20/patch/edits_d.py",
+      "claude_tools_20/check20.py",
+      "claude_tools_20/planted20.py"
+    ],
+    "safe_for_requested_isolated_work": true,
+    "notes": "Scripts read specified masters and write explicitly supplied output; run from copies in review_source and use -I -B. No network or arbitrary shell call in patch/check scripts."
+  }
+}

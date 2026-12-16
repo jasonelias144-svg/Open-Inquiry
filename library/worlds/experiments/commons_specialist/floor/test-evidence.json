@@ -1,0 +1,58 @@
+[
+  {
+    "id": "east-dial",
+    "family": "station-clock",
+    "topic": "A station clock has an east face and a west face.",
+    "question": "What can we tell a passenger about the two faces?",
+    "observations": [
+      "From the east platform I compared the east face to the time service; it was a minute fast. The west face was hidden from me.",
+      "I checked both faces against the time service. Each was a minute fast."
+    ],
+    "continuations": [
+      "The east face ran a minute fast. We have no comparison for the west face.",
+      "The east and west faces both ran a minute fast."
+    ]
+  },
+  {
+    "id": "drawer",
+    "family": "type-cabinet",
+    "topic": "A printer is taking stock of the accented letters in two drawers.",
+    "question": "What belongs in the inventory note?",
+    "observations": [
+      "I emptied the top drawer and counted six accented letters. I left the bottom drawer locked.",
+      "I emptied both drawers. The top held six accented letters and the bottom held none."
+    ],
+    "continuations": [
+      "The top drawer held six accented letters. The bottom drawer is uncounted.",
+      "There were six accented letters across both drawers; the bottom drawer was empty."
+    ]
+  },
+  {
+    "id": "level",
+    "family": "fountain-yard",
+    "topic": "An old fountain has a low spillway and a high one.",
+    "question": "Which spillways did the water reach?",
+    "observations": [
+      "The water ran over the low lip. I left before it rose any further.",
+      "I watched the water run over the low lip and then the high one."
+    ],
+    "continuations": [
+      "The water reached the low spillway. Its later level is unknown.",
+      "The water reached both the low and the high spillways."
+    ]
+  },
+  {
+    "id": "fruit",
+    "family": "orchard-supper",
+    "topic": "The supper club is deciding what can go on the harvest card.",
+    "question": "What do we know about the pears on the tree?",
+    "observations": [
+      "I tasted a ripe pear from the sunny side. I never sampled the shady side.",
+      "I tasted a ripe pear from the sunny side and a ripe pear from the shady side."
+    ],
+    "continuations": [
+      "A pear from the sunny side was ripe. The shady side was unsampled.",
+      "We found a ripe pear on each side of the tree."
+    ]
+  }
+]

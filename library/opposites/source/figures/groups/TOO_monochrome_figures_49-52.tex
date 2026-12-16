@@ -1,0 +1,223 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.43}
+\definecolor{palegray}{gray}{0.85}
+\definecolor{softgray}{gray}{0.925}
+\definecolor{halfgray}{gray}{0.42}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.27em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% FIGURE 49
+\figurehead{49}{58}{Disturbance and uncertainty consume different margins}
+The certified interval shrinks as the admitted disturbance grows. A bounded observation interval uses further room inside it; membership and an implementable controller remain distinct claims.
+\[
+K=[-R,R],\quad R=b-\frac{D}{\omega_0},\qquad
+I=[\hat\xi-\varepsilon,\hat\xi+\varepsilon],\qquad
+m_I=R-|\hat\xi|-\varepsilon.
+\]
+\vspace{0.12cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+ \node[font=\scriptsize\sffamily\bfseries,anchor=west] at (0.6,5.65) {ONE COORDINATE SYSTEM, TWO DISTURBANCE BOUNDS};
+ % common x axis: x=7+60*xi, xi in [-0.1,0.1]
+ \foreach \y/\dd/\R/\margin in {4.14/0/0.100/0.050,2.23/0.100/0.06807/0.01807}{
+    \draw[halfgray,line width=0.48pt] (0.55,\y)--(13.45,\y);
+    \foreach \x/\lbl in {1/{-0.10},7/{0},13/{+0.10}} {
+      \draw[halfgray,line width=0.65pt] (\x,\y-0.11)--(\x,\y+0.11);
+    }
+    \fill[softgray] ({7-60*\R},\y-0.17) rectangle ({7+60*\R},\y+0.17);
+    \draw[black,line width=1.55pt] ({7-60*\R},\y)--({7+60*\R},\y);
+    \draw[black,line width=0.95pt] ({7-60*\R},\y-0.19)--({7-60*\R},\y+0.19);
+    \draw[black,line width=0.95pt] ({7+60*\R},\y-0.19)--({7+60*\R},\y+0.19);
+    % fixed candidate interval [0.03,0.05]
+    \draw[halfgray,line width=4.2pt] (8.8,\y+0.31)--(10,\y+0.31);
+    \draw[halfgray,line width=0.95pt] (8.8,\y+0.22)--(8.8,\y+0.40);
+    \draw[halfgray,line width=0.95pt] (10,\y+0.22)--(10,\y+0.40);
+    \draw[<->,line width=0.7pt] (10,\y-0.43)--({7+60*\R},\y-0.43);
+    \node[font=\scriptsize,anchor=west] at (0.55,\y+0.64) {$D=\dd\ \mathrm{m/s}$};
+    \node[font=\scriptsize,anchor=west,color=midgray] at (3.75,\y+0.64) {$I=[0.030,0.050]\ \mathrm{m}$};
+    \node[font=\scriptsize,anchor=west] at (8.6,\y-0.71) {$m_I\approx\margin\ \mathrm m$};
+ }
+ \node[font=\scriptsize,color=midgray,anchor=west] at (1.5,3.29) {$R=b=0.100\ \mathrm m$};
+ \node[font=\scriptsize,color=midgray,anchor=west] at (1.5,1.35) {$R\approx0.06807\ \mathrm m$};
+ \foreach \xx/\lab in {1/{-0.10},7/{0},13/{+0.10}} \node[font=\scriptsize] at (\xx,0.60) {$\lab$};
+ \node[font=\scriptsize,color=midgray] at (7,0.22) {state coordinate $\xi$ (m); shared scale};
+\end{tikzpicture}
+\end{center}
+\vspace{0.20cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Same estimated state, less certified room.}\quad
+$|\hat\xi|+\varepsilon+D/\omega_0\le b$ is a geometric membership test, not a proof that estimate-based feedback preserves $K$.
+}}\end{center}
+\vspace{0.14cm}
+\capline{Reading the figure}\par
+The dark interval marks $K$, the upper gray segment is the unchanged candidate set $I$, and the arrow marks the nearest remaining margin. Increasing $D$ reduces $R$ while leaving this reported $I$ unchanged.
+\scope{Chapter 58.3, 58.8--58.11: $b=0.100\,$m, $\omega_0=\sqrt{9.81}\,$s$^{-1}$, $\hat\xi=0.040\,$m, $\varepsilon=0.010\,$m, and either $D=0$ or $0.100\,$m/s. The certificate assumes exact-state feedback for invariance; uncertain-state implementation is a separate problem. Displayed decimals are rounded.}
+\xref{FIGURE 28: SEPARATE BOUNDS DO NOT GIVE JOINT REACHABILITY}
+\xref{FIGURE 46: A REPORT IS SUFFICIENT ONLY RELATIVE TO ITS TASK}
+\newpage
+% FIGURE 50
+\figurehead{50}{59}{One uncertainty growth, two different deadlines}
+While a held control is unchanged, the possible-state interval expands. The same expanding interval reaches the robust handover boundary before it reaches the nominal boundary.
+\[
+ w(t)=\varepsilon e^{\omega_0t}+\frac{D}{\omega_0}(e^{\omega_0t}-1),\qquad
+ \underbrace{|\hat\xi|+w(t)\le R}_{\text{robust handover}}
+ \quad\text{or}\quad
+ \underbrace{|\hat\xi|+w(t)\le b}_{\text{nominal membership}}.
+\]
+\vspace{0.10cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+ \node[font=\scriptsize\sffamily\bfseries,anchor=west] at (1.35,6.10) {AGE OF THE HELD OBSERVATION AND UNCERTAINTY WIDTH};
+ \draw[->,line width=0.85pt] (1.48,0.86)--(12.55,0.86) node[anchor=west] {$t$ (s)};
+ \draw[->,line width=0.85pt] (1.48,0.86)--(1.48,5.18) node[above] {$w(t)$ (m)};
+ % grid y=0.86+58*w, t x=1.48+35*t
+ \foreach \v/\lbl in {0/0,0.02/{0.02},0.04/{0.04},0.06/{0.06}} {
+   \pgfmathsetmacro{\yy}{0.86+58*\v}
+   \draw[palegray,dashed,line width=0.48pt] (1.48,\yy)--(11.95,\yy);
+   \node[anchor=east,font=\scriptsize] at (1.27,\yy) {$\lbl$};
+ }
+ \foreach \v/\lbl in {0/0,0.1/{0.10},0.2/{0.20},0.3/{0.30}} {
+   \pgfmathsetmacro{\xx}{1.48+35*\v}
+   \draw[palegray,line width=0.6pt] (\xx,0.86)--(\xx,0.97);
+   \node[font=\scriptsize] at (\xx,0.53) {$\lbl$};
+ }
+ \pgfmathsetmacro{\wr}{0.06807245715929497-0.04}
+ \pgfmathsetmacro{\yn}{0.86+58*0.06}
+ \pgfmathsetmacro{\yr}{0.86+58*\wr}
+ \pgfmathsetmacro{\xr}{1.48+35*0.11442882572860455}
+ \pgfmathsetmacro{\xn}{1.48+35*0.25064964336520995}
+ \draw[halfgray,dashed,line width=1pt] (1.48,\yn)--(11.95,\yn);
+ \draw[black,dotted,line width=1.3pt] (1.48,\yr)--(11.95,\yr);
+ \draw[black,densely dashed,line width=0.65pt] (\xr,0.86)--(\xr,\yr);
+ \draw[black,densely dashed,line width=0.65pt] (\xn,0.86)--(\xn,\yn);
+ \begin{scope}[shift={(1.48,0.86)},xscale=35,yscale=58]
+    \draw[black,line width=1.5pt,smooth,samples=160,domain=0:0.30]
+      plot (\x,{0.01*exp(3.132091953*\x)+(0.1/3.132091953)*(exp(3.132091953*\x)-1)});
+ \end{scope}
+ \fill[black] (\xr,\yr) circle (2.5pt);
+ \fill[white,draw=black,line width=1.1pt] (\xn,\yn) circle (3pt);
+ \node[anchor=west,font=\scriptsize] at (11.92,\yn+0.19) {$b-|\hat\xi|$};
+ \node[anchor=west,font=\scriptsize] at (11.92,\yr-0.24) {$R-|\hat\xi|$};
+ \node[font=\scriptsize,anchor=west,fill=white,inner sep=2pt] at (\xr+0.22,\yr-0.48) {$\tau_R\approx0.114$};
+ \node[font=\scriptsize,anchor=east,color=midgray] at (\xn-0.15,\yn+0.3) {$\tau_b\approx0.251$};
+ \node[font=\scriptsize,anchor=west] at (6.55,1.46) {$w(0)=\varepsilon$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.17cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{The deadline depends on what must remain true.} The nominal interval can still contain every candidate after the robust handover guarantee has expired.
+}}\end{center}
+\vspace{0.13cm}
+\capline{Reading the figure}\par
+The solid curve is the exact worst-case half-width for the stipulated hold. The lower dotted threshold is $R-|\hat\xi|$ and the upper dashed threshold is $b-|\hat\xi|$. Their intersections determine two different time budgets.
+\scope{Chapter 59.2--59.8: $p=\hat\xi=0.040\,$m held constant, $\varepsilon=0.010\,$m, $D=0.100\,$m/s, $b=0.100\,$m, $\omega_0=\sqrt{9.81}\,$s$^{-1}$. The robust handover assumes a suitable subsequent exact-state controller; the deadlines are not universal human reaction times or generic sampling limits.}
+\xref{FIGURE 49: DISTURBANCE AND UNCERTAINTY CONSUME DIFFERENT MARGINS}
+\xref{FIGURE 38: REGULAR SAMPLES CAN CONCEAL DIFFERENT MOTION}
+\newpage
+% FIGURE 51
+\figurehead{51}{60}{A soft penalty is not a hard boundary}
+A preferred limit can be assigned a cost while still being exceeded by the optimizer. Excluding those actions as inadmissible is a different mathematical operation.
+\[
+F_\lambda(u)=(u-2)^2+\lambda\max(0,u-1)^2,\quad 0\le u\le2;
+\qquad u_\lambda^*=1+\frac{1}{1+\lambda}>1.
+\]
+\vspace{0.13cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+ \node[font=\scriptsize\sffamily\bfseries,anchor=west] at (1.55,5.79) {ONE PREFERRED LIMIT, TWO FINITE PENALTIES};
+ % x=1.55+5.58*u y=0.87+1.04*F
+ \fill[softgray] (1.55,0.87) rectangle (7.13,5.22);
+ \draw[->,line width=0.85pt] (1.55,0.87)--(13.35,0.87) node[anchor=west] {$u$};
+ \draw[->,line width=0.85pt] (1.55,0.87)--(1.55,5.36) node[above] {$F_\lambda$};
+ \foreach \uu in {0,0.5,1,1.5,2} {
+  \pgfmathsetmacro{\xx}{1.55+5.58*\uu}
+  \draw[halfgray,line width=0.5pt] (\xx,0.87)--(\xx,0.98);
+  \node at (\xx,0.56) {$\uu$};
+ }
+ \foreach \v in {1,2,3,4} {
+  \pgfmathsetmacro{\yy}{0.87+1.04*\v}
+  \draw[palegray,dashed] (1.55,\yy)--(12.75,\yy);
+  \node[anchor=east] at (1.38,\yy) {$\v$};
+ }
+ \draw[black,dashed,line width=0.95pt] (7.13,0.87)--(7.13,5.28);
+ \begin{scope}[shift={(1.55,0.87)},xscale=5.58,yscale=1.04]
+    \draw[black,line width=1.5pt,smooth,samples=150,domain=0:2]
+        plot (\x,{(\x-2)*(\x-2)+(max(0,\x-1))*(max(0,\x-1))});
+    \draw[halfgray,line width=1.3pt,dashed,dash pattern=on 4pt off 2.3pt,smooth,samples=150,domain=0:2]
+        plot (\x,{(\x-2)*(\x-2)+4*(max(0,\x-1))*(max(0,\x-1))});
+ \end{scope}
+ \fill[black] ({1.55+5.58*1.5},{0.87+1.04*0.5}) circle (3pt);
+ \draw[black,fill=white,line width=1.1pt] ({1.55+5.58*1.2},{0.87+1.04*0.8}) circle (3pt);
+ \fill[black] (7.13,{0.87+1.04*1}) rectangle ++(0.10,0.10);
+ \node[anchor=west,font=\scriptsize] at (8.55,3.83) {$\lambda=1:\ u^*=1.5$};
+ \node[anchor=west,font=\scriptsize,color=midgray] at (8.55,3.16) {$\lambda=4:\ u^*=1.2$};
+ \node[font=\scriptsize,color=midgray] at (4.25,5.45) {hard-admissible $u\le1$};
+ \node[font=\scriptsize,anchor=west] at (7.31,4.89) {preferred cap $u=1$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.17cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{All finite positive $\lambda$ violate the preferred cap at the optimum.} Enforcing $u\le1$ as a hard constraint instead yields the constrained optimum $u=1$.
+}}\end{center}
+\vspace{0.14cm}
+\capline{Reading the figure}\par
+The gray half of the graph is the range admissible under a hypothetical hard cap. Both plotted penalties still optimize to its right. Greater penalty weight reduces, but does not eliminate, the violation in this example.
+\scope{Chapter 60.3's dimensionless scalar example, with the physical range $0\le u\le2$. The black curve is $F_1$ and the dashed gray curve is $F_4$. These optima are exact; not every penalty construction behaves this way.}
+\xref{FIGURE 24: STATIONARY ACTION NEED NOT BE LEAST ACTION}
+\xref{FIGURE 27: THE AVAILABLE REPAIR DEPENDS ON THE BOUNDARY}
+\newpage
+% FIGURE 52
+\figurehead{52}{61}{Waiting can preserve the state while closing its options}
+With a fixed deadline, unchanged visible state need not mean unchanged possibilities. A single remaining update permits either of two goals, but spending it on waiting leaves neither goal attained.
+\[
+\mathcal O_N(N-1,s)=\{\mathrm{Work},\mathrm{Departure}\},\qquad
+\mathcal O_N(N,s)=\varnothing\quad\text{after Wait}.
+\]
+\vspace{0.18cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+ \node[font=\scriptsize\sffamily\bfseries] at (2.80,5.75) {TIME $N-1$};
+ \node[font=\scriptsize\sffamily\bfseries] at (10.80,5.75) {DEADLINE $N$};
+ \draw[palegray,dashed] (6.87,0.42)--(6.87,5.65);
+ \node[draw,circle,line width=1.1pt,fill=softgray,minimum size=14mm] (start) at (2.45,3.1) {$s$};
+ \node[align=center,anchor=north] at (2.45,2.25) {both goals reachable\\before choosing};
+ \node[draw,circle,minimum size=11mm,fill=softgray] (wait) at (9.55,4.75) {$s$};
+ \node[draw,circle,minimum size=11mm] (work) at (9.55,3.1) {$g$};
+ \node[draw,circle,minimum size=11mm] (exit) at (9.55,1.45) {$e$};
+ \draw[->,line width=1.25pt] (start.38) -- node[above,sloped,fill=white,inner sep=2pt] {Wait} (wait.205);
+ \draw[->,line width=1.0pt] (start.east) -- node[above,fill=white,inner sep=2pt] {Complete} (work.west);
+ \draw[->,line width=1.0pt] (start.322) -- node[below,sloped,fill=white,inner sep=2pt] {Exit} (exit.155);
+ \node[draw=halfgray,rounded corners=2pt,inner sep=5pt,anchor=west] at (10.13,4.75) {$\varnothing$};
+ \node[draw=halfgray,rounded corners=2pt,inner sep=5pt,anchor=west] at (10.13,3.1) {$\{\mathrm{Work}\}$};
+ \node[draw=halfgray,rounded corners=2pt,inner sep=5pt,anchor=west] at (10.13,1.45) {$\{\mathrm{Departure}\}$};
+ \node[font=\scriptsize,color=midgray] at (11.53,0.55) {goals met by deadline};
+\end{tikzpicture}
+\end{center}
+\vspace{0.15cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Identical state labels can hide a changed time state.} The pair $(t,z)$, not $z$ alone, determines the remaining goal profile under a fixed deadline.
+}}\end{center}
+\vspace{0.16cm}
+\capline{Reading the figure}\par
+From $s$ with one update left, completing reaches $g$ and exiting reaches $e$. Waiting returns to the same visible $s$, but at $N$ no update remains for either goal. The endpoint boxes show goal sets, not new states.
+\scope{Chapter 61.1--61.3's deterministic three-state example: $s,g,e$ lie in the admitted path region; $g$ and $e$ satisfy Work and Departure respectively, and waiting at the endpoint does not count as either goal. A different deadline or available repertoire changes the conclusion.}
+\xref{FIGURE 47: A POSSIBLE STATE IS NOT YET A REACHABLE STATE}
+\xref{FIGURE 48: REACHING ZERO DOES NOT DETERMINE WHAT HAPPENS NEXT}
+\xref{FIGURE 50: ONE UNCERTAINTY GROWTH, TWO DIFFERENT DEADLINES}
+\end{document}

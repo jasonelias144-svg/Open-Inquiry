@@ -1,0 +1,22 @@
+/usr/local/lib/python3.11/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023/Debian)
+pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)
+pandoc 3.1.3
+pdffonts version 24.02.0
+RUN pipeline_r19test: /usr/local/bin/python3 TOO_retypeset_pipeline_15.py
+PASS pipeline_r19test (0.8s)
+RUN exports_r19test: /usr/local/bin/python3 generate_machine_exports_15.py
+PASS exports_r19test (15.3s)
+RUN Complete_Master_r19test_pandoc: pandoc build/Complete_Master_math.md -f markdown+raw_tex+tex_math_single_backslash+autolink_bare_uris -t latex -s --number-sections --template=too_latex_template.tex -V documentclass=book -V classoption=twoside,openany -V fontsize=11pt -V geometry:paperwidth=8.5in -V geometry:paperheight=11in -V geometry:inner=1.20in -V geometry:outer=0.88in -V geometry:top=0.95in -V geometry:bottom=0.94in --include-in-header=build/header.tex -o build/Complete_Master.tex
+PASS Complete_Master_r19test_pandoc (7.1s)
+RUN Complete_Master_r19test_adjustments: /usr/local/bin/python3 typeset_adjustments_15.py build/Complete_Master.tex
+PASS Complete_Master_r19test_adjustments (0.0s)
+RUN Complete_Master_r19test_pass1: xelatex -interaction=nonstopmode -halt-on-error Complete_Master.tex
+PASS Complete_Master_r19test_pass1 (11.2s)
+RUN Complete_Master_r19test_pass2: xelatex -interaction=nonstopmode -halt-on-error Complete_Master.tex
+PASS Complete_Master_r19test_pass2 (11.3s)
+RUN Complete_Master_r19test_pass3: xelatex -interaction=nonstopmode -halt-on-error Complete_Master.tex
+PASS Complete_Master_r19test_pass3 (11.5s)
+BUILT Complete_Master r19test: 1125 pages, three XeLaTeX passes
+{'name': 'Complete_Master', 'phase': 'r19test', 'pages': 1125, 'console': 'logs/Complete_Master_r19test_pass3.console.log'}

@@ -1,0 +1,558 @@
+{
+  "plots": [
+    {
+      "seed": 271127,
+      "condition": "open",
+      "added_per_60": [
+        3748,
+        6570,
+        7278,
+        7066,
+        7182,
+        7274,
+        6287,
+        7114,
+        7485,
+        6676,
+        6807,
+        7347
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 80,
+        "planes": [
+          37,
+          43
+        ],
+        "mobile": 10,
+        "bank": [
+          100,
+          100
+        ],
+        "living_segments": 14375,
+        "deepest_fork": 6,
+        "furthest_landing": 105.16,
+        "rooted_opening": 30,
+        "segments": 80834,
+        "contact_opportunities": 6128,
+        "hybrids": 307,
+        "forks": 17255,
+        "rooted_bank": 7,
+        "gardener_turns": 16,
+        "learning_updates": 8535,
+        "rooted_landing": 297,
+        "rooted_gardener": 2,
+        "composted": 256
+      },
+      "signature": "ab9a73b43556a626baf35d8eaa5fe7cb565ebd984163456c0a47e1367f5c7813"
+    },
+    {
+      "seed": 271127,
+      "condition": "still",
+      "added_per_60": [
+        3644,
+        6178,
+        7083,
+        7105,
+        6864,
+        7106,
+        6448,
+        6469,
+        6659,
+        7051,
+        6817,
+        6654
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 72,
+        "planes": [
+          32,
+          40
+        ],
+        "mobile": 17,
+        "bank": [
+          100,
+          100
+        ],
+        "living_segments": 11635,
+        "deepest_fork": 6,
+        "furthest_landing": 1.11,
+        "rooted_opening": 30,
+        "segments": 78078,
+        "contact_opportunities": 6500,
+        "hybrids": 305,
+        "forks": 17459,
+        "rooted_bank": 8,
+        "gardener_turns": 16,
+        "learning_updates": 9949,
+        "rooted_landing": 288,
+        "rooted_gardener": 2,
+        "composted": 256
+      },
+      "signature": "fec83d0e8255346279825603ec5d0766bba0000aa41ef29bb75adc2de9766211"
+    },
+    {
+      "seed": 271127,
+      "condition": "separate",
+      "added_per_60": [
+        3334,
+        4015,
+        2370,
+        1427,
+        1815,
+        1627,
+        1289,
+        1699,
+        1815,
+        1499,
+        1589,
+        1752
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 21,
+        "planes": [
+          11,
+          10
+        ],
+        "mobile": 0,
+        "bank": [
+          28,
+          37
+        ],
+        "living_segments": 3791,
+        "deepest_fork": 6,
+        "furthest_landing": 0.0,
+        "rooted_opening": 30,
+        "segments": 24231,
+        "forks": 5513,
+        "gardener_turns": 16,
+        "rooted_bank": 62,
+        "rooted_gardener": 8,
+        "composted": 79
+      },
+      "signature": "48652993fd0ee332666ce6fde3b78e6ef8bb768679b93528544a63dc1eb9fb1a"
+    },
+    {
+      "seed": 271127,
+      "condition": "untended",
+      "added_per_60": [
+        3777,
+        6270,
+        7390,
+        7006,
+        6573,
+        7140,
+        6743,
+        6557,
+        7218,
+        7109,
+        6641,
+        6840
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 83,
+        "planes": [
+          45,
+          38
+        ],
+        "mobile": 7,
+        "bank": [
+          100,
+          100
+        ],
+        "living_segments": 13357,
+        "deepest_fork": 6,
+        "furthest_landing": 105.53,
+        "rooted_opening": 30,
+        "segments": 79264,
+        "contact_opportunities": 6891,
+        "hybrids": 307,
+        "forks": 17756,
+        "rooted_bank": 8,
+        "learning_updates": 8986,
+        "rooted_landing": 300,
+        "composted": 255
+      },
+      "signature": "1ad811f4e71116b11a5d3cf211d57490e5ff83602af4051f7601ec38d398bdde"
+    },
+    {
+      "seed": 271128,
+      "condition": "open",
+      "added_per_60": [
+        4087,
+        7132,
+        7596,
+        7023,
+        6818,
+        7410,
+        7114,
+        6834,
+        6710,
+        7141,
+        7487,
+        7194
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 78,
+        "planes": [
+          45,
+          33
+        ],
+        "mobile": 12,
+        "bank": [
+          100,
+          100
+        ],
+        "living_segments": 14088,
+        "deepest_fork": 6,
+        "furthest_landing": 103.63,
+        "rooted_opening": 30,
+        "segments": 82546,
+        "contact_opportunities": 6459,
+        "hybrids": 314,
+        "forks": 20262,
+        "rooted_bank": 9,
+        "gardener_turns": 16,
+        "learning_updates": 8670,
+        "rooted_landing": 302,
+        "rooted_gardener": 1,
+        "composted": 264
+      },
+      "signature": "eed0070eb1f400e839bb881c6ef3567b8c92c4f9d8f0da559179112aec06720f"
+    },
+    {
+      "seed": 271128,
+      "condition": "still",
+      "added_per_60": [
+        3765,
+        6269,
+        7529,
+        7217,
+        6393,
+        6423,
+        7080,
+        7108,
+        6303,
+        6952,
+        8114,
+        6961
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 78,
+        "planes": [
+          36,
+          42
+        ],
+        "mobile": 12,
+        "bank": [
+          100,
+          100
+        ],
+        "living_segments": 15147,
+        "deepest_fork": 6,
+        "furthest_landing": 0.0,
+        "rooted_opening": 30,
+        "segments": 80114,
+        "contact_opportunities": 6087,
+        "hybrids": 298,
+        "forks": 20215,
+        "rooted_bank": 7,
+        "gardener_turns": 16,
+        "learning_updates": 9847,
+        "rooted_landing": 286,
+        "rooted_gardener": 5,
+        "composted": 250
+      },
+      "signature": "eb362b178ae125d4d5bc6981010eb017612925a5d820aac869c991c8da6deec6"
+    },
+    {
+      "seed": 271128,
+      "condition": "separate",
+      "added_per_60": [
+        3347,
+        3809,
+        1997,
+        1545,
+        2039,
+        1696,
+        1545,
+        2042,
+        1830,
+        1692,
+        2146,
+        1922
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 20,
+        "planes": [
+          9,
+          11
+        ],
+        "mobile": 0,
+        "bank": [
+          29,
+          36
+        ],
+        "living_segments": 3831,
+        "deepest_fork": 6,
+        "furthest_landing": 0.0,
+        "rooted_opening": 30,
+        "segments": 25610,
+        "forks": 6232,
+        "gardener_turns": 16,
+        "rooted_bank": 66,
+        "rooted_gardener": 8,
+        "composted": 84
+      },
+      "signature": "f9970b41d26c9bcfb61bfbecb40746995ce39005646bed7c9194461cb0f889e4"
+    },
+    {
+      "seed": 271128,
+      "condition": "untended",
+      "added_per_60": [
+        3931,
+        6288,
+        7171,
+        7120,
+        6701,
+        6547,
+        6951,
+        7205,
+        6301,
+        6562,
+        7270,
+        6944
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 77,
+        "planes": [
+          39,
+          38
+        ],
+        "mobile": 13,
+        "bank": [
+          100,
+          100
+        ],
+        "living_segments": 13053,
+        "deepest_fork": 6,
+        "furthest_landing": 96.6,
+        "rooted_opening": 30,
+        "segments": 78991,
+        "contact_opportunities": 5942,
+        "hybrids": 309,
+        "forks": 19033,
+        "rooted_bank": 6,
+        "learning_updates": 9149,
+        "rooted_landing": 296,
+        "composted": 255
+      },
+      "signature": "c3a75955b6b4feda4c76f30bc686b07bef6087d995d52b9a8f2eec3644955839"
+    },
+    {
+      "seed": 271129,
+      "condition": "open",
+      "added_per_60": [
+        3530,
+        5335,
+        6264,
+        7091,
+        7090,
+        7018,
+        7127,
+        7592,
+        6611,
+        6648,
+        7387,
+        7211
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 80,
+        "planes": [
+          36,
+          44
+        ],
+        "mobile": 10,
+        "bank": [
+          100,
+          100
+        ],
+        "living_segments": 14113,
+        "deepest_fork": 6,
+        "furthest_landing": 82.8,
+        "rooted_opening": 30,
+        "segments": 78904,
+        "contact_opportunities": 6591,
+        "hybrids": 303,
+        "forks": 18959,
+        "rooted_bank": 5,
+        "gardener_turns": 16,
+        "learning_updates": 8588,
+        "rooted_landing": 293,
+        "rooted_gardener": 2,
+        "composted": 250
+      },
+      "signature": "28702bdfa629857af0106ccdfe397c820563251fb2d9d5c94259c872f3c68e3c"
+    },
+    {
+      "seed": 271129,
+      "condition": "still",
+      "added_per_60": [
+        3637,
+        5408,
+        5645,
+        6656,
+        7093,
+        6627,
+        6572,
+        6612,
+        6666,
+        7245,
+        6876,
+        6951
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 74,
+        "planes": [
+          35,
+          39
+        ],
+        "mobile": 15,
+        "bank": [
+          100,
+          100
+        ],
+        "living_segments": 12116,
+        "deepest_fork": 6,
+        "furthest_landing": 0.0,
+        "rooted_opening": 30,
+        "segments": 75988,
+        "contact_opportunities": 6473,
+        "hybrids": 294,
+        "forks": 18221,
+        "rooted_bank": 7,
+        "gardener_turns": 16,
+        "learning_updates": 10222,
+        "rooted_landing": 279,
+        "rooted_gardener": 5,
+        "composted": 247
+      },
+      "signature": "80aea932b09d5aaa16717f4f1e110c3d945af299220c5b5367c6f33e0a80a558"
+    },
+    {
+      "seed": 271129,
+      "condition": "separate",
+      "added_per_60": [
+        3578,
+        4325,
+        2795,
+        1615,
+        1956,
+        1748,
+        1726,
+        1851,
+        2084,
+        1729,
+        1690,
+        1763
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 21,
+        "planes": [
+          9,
+          12
+        ],
+        "mobile": 0,
+        "bank": [
+          29,
+          35
+        ],
+        "living_segments": 3334,
+        "deepest_fork": 6,
+        "furthest_landing": 0.0,
+        "rooted_opening": 30,
+        "segments": 26860,
+        "forks": 6707,
+        "rooted_bank": 74,
+        "gardener_turns": 16,
+        "rooted_gardener": 8,
+        "composted": 91
+      },
+      "signature": "c39e6fa952e3267e3eb643408ddaa6964eb15dc3f65b6102e718bb58ccb7d5d3"
+    },
+    {
+      "seed": 271129,
+      "condition": "untended",
+      "added_per_60": [
+        3393,
+        4842,
+        5631,
+        6080,
+        6671,
+        6660,
+        5775,
+        6193,
+        6779,
+        6837,
+        5970,
+        6873
+      ],
+      "summary": {
+        "tick": 720,
+        "rooted": 78,
+        "planes": [
+          43,
+          35
+        ],
+        "mobile": 12,
+        "bank": [
+          100,
+          100
+        ],
+        "living_segments": 10830,
+        "deepest_fork": 6,
+        "furthest_landing": 88.48,
+        "rooted_opening": 30,
+        "segments": 71704,
+        "contact_opportunities": 6993,
+        "hybrids": 296,
+        "forks": 17190,
+        "rooted_bank": 4,
+        "learning_updates": 10183,
+        "rooted_landing": 284,
+        "composted": 240
+      },
+      "signature": "e7ed2bfefb09b73d551f4fa09c560670ef47a87504c558a049447ae6272fc36e"
+    }
+  ],
+  "steering": {
+    "learn": {
+      "samples": 48,
+      "early_reward": 0.403,
+      "late_reward": 0.511,
+      "mean_displacement": 126.16
+    },
+    "random": {
+      "samples": 48,
+      "early_reward": 0.028,
+      "late_reward": 0.013,
+      "mean_displacement": 31.39
+    },
+    "still": {
+      "samples": 48,
+      "early_reward": 0.0,
+      "late_reward": 0.0,
+      "mean_displacement": 0.0
+    }
+  }
+}

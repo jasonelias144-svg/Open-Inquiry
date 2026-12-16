@@ -1,0 +1,142 @@
+[
+  {
+    "id": "map-copy",
+    "family": "map-desk",
+    "topic": "Which side roads are on the pocket map?",
+    "question": "What can I put in the legend?",
+    "observations": [
+      "I walked Elm Lane and found the painted markers. I did not go down Fir Lane.",
+      "I walked Elm Lane and Fir Lane. I found the painted markers on each."
+    ],
+    "continuations": [
+      "We found painted markers on Elm Lane. Fir Lane is still open.",
+      "We found painted markers on both Elm Lane and Fir Lane."
+    ]
+  },
+  {
+    "id": "cloth-edge",
+    "family": "loom-table",
+    "topic": "We are labeling a cloth sample after a wash.",
+    "question": "What did the wash establish?",
+    "observations": [
+      "I washed the little border swatch. The finished cloth is still folded on the shelf. The swatch kept its shape.",
+      "I washed the swatch and the finished cloth. Both kept their shape."
+    ],
+    "continuations": [
+      "The border swatch held its shape. We still have the finished cloth to try.",
+      "The swatch and the finished cloth both held their shape in the wash."
+    ]
+  },
+  {
+    "id": "oven",
+    "family": "bread-circle",
+    "topic": "The baking circle wants a temperature note for the recipe.",
+    "question": "Where did we measure the temperature?",
+    "observations": [
+      "I set a thermometer on the top rack. I didn’t put one on the bottom. The upper reading was 190.",
+      "I set a thermometer on each rack. They both read 190."
+    ],
+    "continuations": [
+      "The top rack read 190. We have no reading for the bottom rack.",
+      "The top and bottom racks both read 190."
+    ]
+  },
+  {
+    "id": "reader",
+    "family": "translation-club",
+    "topic": "A translator asks if an unfamiliar idiom travelled well.",
+    "question": "What did the reader tell us?",
+    "observations": [
+      "The reader highlighted the idiom and promised to send their interpretation tomorrow.",
+      "The reader sent their interpretation today. It matches the meaning we intended."
+    ],
+    "continuations": [
+      "The reader noticed the idiom. We’re still waiting for their interpretation.",
+      "The reader’s interpretation matches the meaning we intended."
+    ]
+  },
+  {
+    "id": "tape",
+    "family": "listening-booth",
+    "topic": "We are returning a recording to its narrator.",
+    "question": "What can we say about the narrator’s review?",
+    "observations": [
+      "The narrator downloaded the recording and has yet to listen to it.",
+      "The narrator listened to the recording and sent a note approving it as it stands."
+    ],
+    "continuations": [
+      "The narrator has a copy. Their review is still to come.",
+      "The narrator listened and approved the recording as it stands."
+    ]
+  },
+  {
+    "id": "bells",
+    "family": "chimes",
+    "topic": "A museum lists the sounds its chimes make.",
+    "question": "Which notes did the group hear?",
+    "observations": [
+      "We struck the small bell and heard a clear E. The larger bell stayed in its case.",
+      "We struck both bells. The small one sounded E and the large one sounded B."
+    ],
+    "continuations": [
+      "We heard E from the small bell. The larger bell’s note is still unknown.",
+      "We heard E from the small bell and B from the large bell."
+    ]
+  },
+  {
+    "id": "stairs",
+    "family": "map-desk",
+    "topic": "An illustrator is drawing steps between terraces.",
+    "question": "Which connection belongs on the drawing?",
+    "observations": [
+      "From the street I saw the staircase meet the first terrace. The hedge hid everything above it.",
+      "I walked the staircase. It reaches the first terrace and then continues all the way to the upper terrace."
+    ],
+    "continuations": [
+      "Draw the staircase to the first terrace. Its course above that is still unknown.",
+      "Draw the staircase to the first terrace and on to the upper terrace."
+    ]
+  },
+  {
+    "id": "voices",
+    "family": "translation-club",
+    "topic": "Two voices alternate in a translated poem.",
+    "question": "What do the notes let us attribute?",
+    "observations": [
+      "The poet identified the first voice as the older sister. The page is silent about the second.",
+      "The poet identified the first voice as the older sister and the second as her neighbor."
+    ],
+    "continuations": [
+      "The poet names the older sister. The second voice is unnamed here.",
+      "The poet names the older sister and her neighbor as the two voices."
+    ]
+  },
+  {
+    "id": "dough",
+    "family": "bread-circle",
+    "topic": "Two bowls of dough are rising overnight.",
+    "question": "What has risen by morning?",
+    "observations": [
+      "The clear cover let me see the rye dough had doubled. The bowl of oat dough was still covered with a cloth.",
+      "I lifted both covers. The rye dough and the oat dough had each doubled."
+    ],
+    "continuations": [
+      "I can report that the rye dough doubled. The oat dough was out of sight.",
+      "Both the rye dough and the oat dough doubled."
+    ]
+  },
+  {
+    "id": "indigo",
+    "family": "loom-table",
+    "topic": "A visitor left two dye samples on the worktable.",
+    "question": "What did we learn in daylight?",
+    "observations": [
+      "I looked at the wool by the window: dark blue. The linen stayed inside its opaque envelope.",
+      "I took the wool and the linen to the window. Both looked dark blue in daylight."
+    ],
+    "continuations": [
+      "The wool looked dark blue. The linen’s color in daylight remains open.",
+      "The wool and the linen both looked dark blue in daylight."
+    ]
+  }
+]

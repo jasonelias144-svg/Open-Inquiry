@@ -1,0 +1,415 @@
+id	line	chapter	kind	letters	old	proposed	context
+1	10603	28	inline	T	R,S,T	R,S,\mathsf T	The line-position permutations \( ⟦R,S,T⟧ \) are linear: rearranging coordinates commutes wi
+2	10603	28	inline	T	T^{-1}=T^{5}	\mathsf T^{-1}=\mathsf T^{5}	 scalar multiplication. They are invertible, with \(R^{-1}=R, S^{-1}=S\), and \( ⟦T^{-1}=T^{5}⟧ \). Their finite-word operations agree with Chapte
+3	10641	28	display	T	\langle Sx,Sy\rangle=x^\mathsf TGy,	\langle Sx,Sy\rangle=x^\mathsf \mathsf{T}Gy,	
+4	10642	28	display	T	\qquad G=S^\mathsf TS.	\qquad G=S^\mathsf \mathsf{T}S.	
+5	11056	31	inline	e	+a e_{x}	+a \mathbf e_{x}	Use EX13's ideal electrostatic model. In vacuum, put a point charge \(+q\) at \( ⟦+a e_{x}⟧ \) and \(-q\) at \(-a e_{x}\), with \(q,a>0\). Hol
+6	11056	31	inline	e	-a e_{x}	-a \mathbf e_{x}	tic model. In vacuum, put a point charge \(+q\) at \(+a e_{x}\) and \(-q\) at \( ⟦-a e_{x}⟧ \), with \(q,a>0\). Hold their positions fixed by 
+7	11080	31	inline	e	\pm2a e_{x}	\pm2a \mathbf e_{x}	Compare a second fixed configuration with the same charges at \( ⟦\pm2a e_{x}⟧ \). The midpoint field has one quarter of its form
+8	11112	31	inline	e	e	\mathbf e	 a shared transfer. Add, as a further stipulation, one message \(m\) in event \( ⟦e⟧ \) at cue one, with Mira sending it to Sol and Sol
+9	11115	31	display	e	\operatorname{Sends}(\mathrm{Mira},\mathrm{Sol},m,e),	\operatorname{Sends}(\mathrm{Mira},\mathrm{Sol},m,\mathbf e),	
+10	11117	31	display	e	\operatorname{Receives}(\mathrm{Sol},\mathrm{Mira},m,e).	\operatorname{Receives}(\mathrm{Sol},\mathrm{Mira},m,\mathbf e).	
+11	11764	35	inline	T	T=\mathbb{R}/(2\pi\mathbb{Z})	\mathsf T=\mathbb{R}/(2\pi\mathbb{Z})	Let each phase belong to the circle \( ⟦T=\mathbb{R}/(2\pi\mathbb{Z})⟧ \), with complete carrier \(X=T^{3}\). The coordin
+12	11764	35	inline	T	X=T^{3}	X=\mathsf T^{3}	belong to the circle \(T=\mathbb{R}/(2\pi\mathbb{Z})\), with complete carrier \( ⟦X=T^{3}⟧ \). The coordinates remain labelled. Require
+13	11789	35	inline	T	T	\mathsf T	Each antiphase edge rule is a nonempty binary relation on \( ⟦T⟧ \). These are supplied requirements whose common r
+14	11907	35	inline	T	T^{3}	\mathsf T^{3}	ely. Exclude every zero-sum configuration while retaining all other points of \( ⟦T^{3}⟧ \). Then \(Q>3/2\) everywhere in the remaining car
+15	12247	37	display	e	\begin{aligned}	\begin{align\mathbf{e}d}	
+16	12250	37	display	e	\end{aligned}	\end{align\mathbf{e}d}	
+17	12370	37	inline	e	+a e_{x}	+a \mathbf e_{x}	the separate electrostatic case, let a now denote a distance. Place \(+q\) at \( ⟦+a e_{x}⟧ \) and \(-q\) at \(-a e_{x}\), with \(q,a>0\), in 
+18	12370	37	inline	e	-a e_{x}	-a \mathbf e_{x}	case, let a now denote a distance. Place \(+q\) at \(+a e_{x}\) and \(-q\) at \( ⟦-a e_{x}⟧ \), with \(q,a>0\), in vacuum. Exclude source poin
+19	14225	47	inline	e	e:M\to S	\mathbf e:M\to S	transmitter assigns each alternative an admissible signal through an encoding \( ⟦e:M\to S⟧ \). Here \(S\) is a chosen family of physical sign
+20	14230	47	display	e	D(R(C(e(m))))=m\qquad\text{for every }m\in M.	D(R(C(\mathbf e(m))))=m\qquad\text{for every }m\in M.	
+21	14233	47	inline	e	e	\mathbf e	xtends the decoding criterion of Chapter 41 to the whole path. Injectivity of \( ⟦e⟧ \) is necessary, but transmission or readout can s
+22	14233	47	inline	e	e	\mathbf e	ssion or readout can still merge its distinct outputs. An abstract inverse of \( ⟦e⟧ \) does not establish that a particular detector i
+23	14241	47	inline	E	E(r,t)	\mathbf E(r,t)	A classical electromagnetic field is represented by vector fields \( ⟦E(r,t)⟧ \) and \(B(r,t)\). A field configuration at one ti
+24	14241	47	inline	B	B(r,t)	\mathbf B(r,t)	lassical electromagnetic field is represented by vector fields \(E(r,t)\) and \( ⟦B(r,t)⟧ \). A field configuration at one time differs from
+25	14243	47	inline	e	e_{j}	\mathbf e_{j}	ng in the positive \(z\) direction in vacuum, choose a transverse unit vector \( ⟦e_{j}⟧ \). An illustrative family is
+26	14265	47	inline	e	e_{0} = e_{x}	\mathbf e_{0} = \mathbf e_{x}	| Linear polarization | \( ⟦e_{0} = e_{x}⟧ \) | \(e_{1} = e_{y}\) | Two perpendicular transve
+27	14265	47	inline	e	e_{1} = e_{y}	\mathbf e_{1} = \mathbf e_{y}	| Linear polarization | \(e_{0} = e_{x}\) | \( ⟦e_{1} = e_{y}⟧ \) | Two perpendicular transverse axes |
+28	14283	47	inline	e	e_{x}	\mathbf e_{x}	_{\mathrm{out}}=I_{\mathrm{in}}\cos^{2}\theta\).[11] A polarizer aligned with \( ⟦e_{x}⟧ \) separates the table's \(e_{x}\) and \(e_{y}\) m
+29	14283	47	inline	e	e_{x}	\mathbf e_{x}	cos^{2}\theta\).[11] A polarizer aligned with \(e_{x}\) separates the table's \( ⟦e_{x}⟧ \) and \(e_{y}\) messages into transmitted and blo
+30	14283	47	inline	e	e_{y}	\mathbf e_{y}	).[11] A polarizer aligned with \(e_{x}\) separates the table's \(e_{x}\) and \( ⟦e_{y}⟧ \) messages into transmitted and blocked outputs u
+31	20435	74	inline	r	C={(q_{i},r_{i})}	C={(q_{i},\mathbf r_{i})}	te collection of distinct source positions, record the labelled configuration \( ⟦C={(q_{i},r_{i})}⟧ \). The observation point \(r\) is an independent 
+32	20435	74	inline	r	r	\mathbf r	ecord the labelled configuration \(C={(q_{i},r_{i})}\). The observation point \( ⟦r⟧ \) is an independent argument. The domain is
+33	20447	74	inline	r	r	\mathbf r	A field can be evaluated at \( ⟦r⟧ \) without placing a charge there. If a probe of c
+34	20462	74	inline	r	r_{i}	\mathbf r_{i}	| Position or separation | \( ⟦r_{i}⟧ \), \(r\), a | Metre, m |
+35	20462	74	inline	r	r	\mathbf r	| Position or separation | \(r_{i}\), \( ⟦r⟧ \), a | Metre, m |
+36	20463	74	inline	F	F	\mathbf F	| Electric force | \( ⟦F⟧ \) | Newton, N |
+37	20464	74	inline	E	E	\mathbf E	| Electric field | \( ⟦E⟧ \) | N/C, equivalently V/m |
+38	20472	74	inline	r	d_{i}=r-r_{i}	d_{i}=\mathbf r-\mathbf r_{i}	For each source, form the displacement from source to observation point, \( ⟦d_{i}=r-r_{i}⟧ \). Its length is positive on \(\Omega\). Coulomb'
+39	20512	74	inline	e	+a e_{x}	+a \mathbf e_{x}	Let \(q,a>0\) and place \(+q\) at \( ⟦+a e_{x}⟧ \) and \(-q\) at \(-a e_{x}\), where \(e_{x}\) is 
+40	20512	74	inline	e	-a e_{x}	-a \mathbf e_{x}	Let \(q,a>0\) and place \(+q\) at \(+a e_{x}\) and \(-q\) at \( ⟦-a e_{x}⟧ \), where \(e_{x}\) is the unit vector along the \
+41	20512	74	inline	e	e_{x}	\mathbf e_{x}	 \(q,a>0\) and place \(+q\) at \(+a e_{x}\) and \(-q\) at \(-a e_{x}\), where \( ⟦e_{x}⟧ \) is the unit vector along the \(x\)-axis. Their 
+42	20514	74	inline	r	r=(x,y,z)	\mathbf r=(x,y,z)	For \( ⟦r=(x,y,z)⟧ \), define
+43	20522	74	inline	e	\Omega=\mathbb{R}^{3}\setminus\{+a e_{x},-a e_{x}\}	\Omega=\mathbb{R}^{3}\setminus\{+a \mathbf e_{x},-a \mathbf e_{x}\}	On \( ⟦\Omega=\mathbb{R}^{3}\setminus\{+a e_{x},-a e_{x}\}⟧ \), the exact point-source potential and field are
+44	20560	74	inline	r	r/a	\mathbf r/a	| \( ⟦r/a⟧ \) | \(a\varphi/(k_{e}q)\) | \(a^{2}E/(k_{e}q)\) |
+45	20560	74	inline	E	a^{2}E/(k_{e}q)	a^{2}\mathbf E/(k_{e}q)	| \(r/a\) | \(a\varphi/(k_{e}q)\) | \( ⟦a^{2}E/(k_{e}q)⟧ \) |
+46	20567	74	inline	er	r=2a e_{x}	\mathbf r=2a \mathbf e_{x}	For instance, at \( ⟦r=2a e_{x}⟧ \) the distances are \(a\) and \(3a\). The potenti
+47	20573	74	inline	e	+a e_{x}	+a \mathbf e_{x}	At \( ⟦+a e_{x}⟧ \), the negative source is \(2a\) away and its fie
+48	20573	74	inline	Fe	F_{+}=-k_{e}q^{2}e_{x}/(4a^{2})	\mathbf F_{+}=-k_{e}q^{2}\mathbf e_{x}/(4a^{2})	 away and its field points toward negative \(x\). Multiplying by \(+q\) gives \( ⟦F_{+}=-k_{e}q^{2}e_{x}/(4a^{2})⟧ \). At \(-a e_{x}\), the positive source's field p
+49	20573	74	inline	e	-a e_{x}	-a \mathbf e_{x}	ve \(x\). Multiplying by \(+q\) gives \(F_{+}=-k_{e}q^{2}e_{x}/(4a^{2})\). At \( ⟦-a e_{x}⟧ \), the positive source's field points toward nega
+50	20589	74	inline	r	|r|	|\mathbf r|	The chosen Coulomb sum tends to zero as \( ⟦|r|⟧ \) tends to infinity. It describes the specified s
+51	20599	74	inline	E	Q E=-Q\nabla\varphi	Q \mathbf E=-Q\nabla\varphi	The work identity follows by integrating \( ⟦Q E=-Q\nabla\varphi⟧ \) along a path avoiding the source points. Potent
+52	20607	74	inline	b	b	\mathbf b	 repositioning can be described by an orthogonal matrix \(R\) and translation \( ⟦b⟧ \), with \(r_{i}'=R r_{i}+b\). Keep each charge va
+53	20607	74	inline	br	r_{i}'=R r_{i}+b	\mathbf r_{i}'=R \mathbf r_{i}+\mathbf b	ng can be described by an orthogonal matrix \(R\) and translation \(b\), with \( ⟦r_{i}'=R r_{i}+b⟧ \). Keep each charge value attached to its source.
+54	20642	75	inline	dr	d=r_{1}-r_{2}	\mathbf d=\mathbf r_{1}-\mathbf r_{2}	Let \( ⟦d=r_{1}-r_{2}⟧ \) point from source 2 to source 1, with \(r=|d|>0
+55	20642	75	inline	dr	r=|d|>0	\mathbf r=|\mathbf d|>0	Let \(d=r_{1}-r_{2}\) point from source 2 to source 1, with \( ⟦r=|d|>0⟧ \) and \(\hat{d}=d/r\). The force on 1 due to 2 is
+56	20642	75	inline	dr	\hat{d}=d/r	\hat{\mathbf d}=\mathbf d/\mathbf r	Let \(d=r_{1}-r_{2}\) point from source 2 to source 1, with \(r=|d|>0\) and \( ⟦\hat{d}=d/r⟧ \). The force on 1 due to 2 is
+57	20646	75	display	r	=\frac{k_eq_1q_2}{r^2}\widehat{\mathbf d},	=\frac{k_eq_1q_2}{\mathbf r^2}\widehat{\mathbf d},	
+58	20653	75	inline	d	\hat{d}	\hat{\mathbf d}	| \(q_{1}\) | \(q_{2}\) | Product sign | Force on 1 relative to \( ⟦\hat{d}⟧ \) |
+59	20655	75	inline	d	\hat{d}	\hat{\mathbf d}	| Positive | Positive | Positive | Along \( ⟦\hat{d}⟧ \): repulsive |
+60	20656	75	inline	d	\hat{d}	\hat{\mathbf d}	| Negative | Negative | Positive | Along \( ⟦\hat{d}⟧ \): repulsive |
+61	20657	75	inline	d	\hat{d}	\hat{\mathbf d}	| Positive | Negative | Negative | Opposite \( ⟦\hat{d}⟧ \): attractive |
+62	20658	75	inline	d	\hat{d}	\hat{\mathbf d}	| Negative | Positive | Negative | Opposite \( ⟦\hat{d}⟧ \): attractive |
+63	20660	75	inline	Fdr	F_{\parallel}=F_{1\leftarrow2}\cdot\hat{d}=k_{e}q_{1}q_{2}/r^{2}	\mathbf F_{\parallel}=\mathbf F_{1\leftarrow2}\cdot\hat{\mathbf d}=k_{e}q_{1}q_{2}/\mathbf r^{2}	The radial scalar \( ⟦F_{\parallel}=F_{1\leftarrow2}\cdot\hat{d}=k_{e}q_{1}q_{2}/r^{2}⟧ \) has units of force. Its sign describes this rel
+64	20660	75	inline	Fd	F_{x}=F_{\parallel}(\hat{d})_{x}	\mathbf F_{x}=\mathbf F_{\parallel}(\hat{\mathbf d})_{x}	 describes this relational direction. A Cartesian component instead satisfies \( ⟦F_{x}=F_{\parallel}(\hat{d})_{x}⟧ \); its sign also depends on the geometry and coor
+65	20693	75	inline	r	\varphi(r)=0	\varphi(\mathbf r)=0	| Zero potential | \( ⟦\varphi(r)=0⟧ \) | Scalar value at a point under a chosen refere
+66	20694	75	inline	Er	E(r)=0	\mathbf E(\mathbf r)=0	| Zero field | \( ⟦E(r)=0⟧ \) | Vector cancellation at a point |
+67	20695	75	inline	F	F_{i}^{\mathrm{total}}=0	\mathbf F_{i}^{\mathrm{total}}=0	| Point-particle force balance | \( ⟦F_{i}^{\mathrm{total}}=0⟧ \) for each relevant \(i\) | Balance of all forces
+68	20699	75	inline	E	E=-\nabla\varphi	\mathbf E=-\nabla\varphi	sto \varphi+C\) changes where the numerical value zero occurs while retaining \( ⟦E=-\nabla\varphi⟧ \). Neutrality does not depend on that shift. Neit
+69	20705	75	inline	e	\pm a e_{x}	\pm a \mathbf e_{x}	Keep sources at \( ⟦\pm a e_{x}⟧ \), with \(q,a>0\). Compare \((+q,-q)\) with \((+q
+70	20705	75	inline	F	F_{0}=k_{e} q^{2}/(4a^{2})	\mathbf F_{0}=k_{e} q^{2}/(4a^{2})	ompare \((+q,-q)\) with \((+q,+q)\), and evaluate both at their midpoint. Let \( ⟦F_{0}=k_{e} q^{2}/(4a^{2})⟧ \).
+71	20707	75	inline	E	E(0)	\mathbf E(0)	| Charges at \((+a,-a)\) | Total charge | \(\varphi(0)\) | \( ⟦E(0)⟧ \) | Mutual force on source at \(+a\) |
+72	20709	75	inline	e	-2k_e q e_{x}/a^{2}	-2k_e q \mathbf e_{x}/a^{2}	| \((+q,-q)\) | 0 | 0 | \( ⟦-2k_e q e_{x}/a^{2}⟧ \) | \(-F_{0} e_{x}\) |
+73	20709	75	inline	Fe	-F_{0} e_{x}	-\mathbf F_{0} \mathbf e_{x}	| \((+q,-q)\) | 0 | 0 | \(-2k_e q e_{x}/a^{2}\) | \( ⟦-F_{0} e_{x}⟧ \) |
+74	20710	75	inline	Fe	+F_{0} e_{x}	+\mathbf F_{0} \mathbf e_{x}	| \((+q,+q)\) | \(2q\) | \(2k_e q/a\) | 0 | \( ⟦+F_{0} e_{x}⟧ \) |
+75	20721	75	inline	v	K(v)=v/|v|^{3}	K(\mathbf v)=\mathbf v/|\mathbf v|^{3}	finite field-zero point outside its sources. Define the Coulomb vector kernel \( ⟦K(v)=v/|v|^{3}⟧ \) for \(v\ne0\). It is injective: equality \(K(u)
+76	20721	75	inline	v	v\ne0	\mathbf v\ne0	 outside its sources. Define the Coulomb vector kernel \(K(v)=v/|v|^{3}\) for \( ⟦v\ne0⟧ \). It is injective: equality \(K(u)=K(v)\) first 
+77	20721	75	inline	v	K(u)=K(v)	K(u)=K(\mathbf v)	omb vector kernel \(K(v)=v/|v|^{3}\) for \(v\ne0\). It is injective: equality \( ⟦K(u)=K(v)⟧ \) first gives \(|u|=|v|\) from the norms, then \(
+78	20721	75	inline	v	|u|=|v|	|u|=|\mathbf v|	/|v|^{3}\) for \(v\ne0\). It is injective: equality \(K(u)=K(v)\) first gives \( ⟦|u|=|v|⟧ \) from the norms, then \(u=v\) by multiplying by 
+79	20721	75	inline	v	u=v	u=\mathbf v	njective: equality \(K(u)=K(v)\) first gives \(|u|=|v|\) from the norms, then \( ⟦u=v⟧ \) by multiplying by the common cubed length.
+80	20730	75	inline	er	r-a e_{x}=r+a e_{x}	\mathbf r-a \mathbf e_{x}=\mathbf r+a \mathbf e_{x}	Injectivity would give \( ⟦r-a e_{x}=r+a e_{x}⟧ \), contradicting \(a>0\). The field can approach 
+81	20732	75	inline	v	K(-v)=-K(v)	K(-\mathbf v)=-K(\mathbf v)	The like pair does have zero field at its midpoint. Since \( ⟦K(-v)=-K(v)⟧ \), the same injectivity argument shows that its f
+82	20732	75	inline	er	r-a e_{x}=-(r+a e_{x})	\mathbf r-a \mathbf e_{x}=-(\mathbf r+a \mathbf e_{x})	v)\), the same injectivity argument shows that its field can vanish only when \( ⟦r-a e_{x}=-(r+a e_{x})⟧ \), hence \(r=0\). This cancellation is local. On 
+83	20732	75	inline	r	r=0	\mathbf r=0	t shows that its field can vanish only when \(r-a e_{x}=-(r+a e_{x})\), hence \( ⟦r=0⟧ \). This cancellation is local. On the perpendicul
+84	20773	75	inline	E	Q E'	Q \mathbf E'	A fixed external probe \(Q\) would experience the reversed force \( ⟦Q E'⟧ \). If its sign were reversed too, its force would
+85	20785	75	inline	E	E	\mathbf E	The potential is odd under this reflection. The \(x\)-component of \( ⟦E⟧ \) is even, while the y- and \(z\)-components are 
+86	20793	75	inline	e	+e	+\mathbf e	 alone do not uniquely identify a species: the proton and positron both carry \( ⟦+e⟧ \). The scalar operation \(q\mapsto-q\) therefore 
+87	20804	75	display	r	\dot r=\widehat{\mathbf d}\cdot	\dot \mathbf r=\widehat{\mathbf d}\cdot	
+88	20835	76	inline	r	r_{i}	\mathbf r_{i}	\). No particles enter or leave this set. In an inertial Cartesian frame, let \( ⟦r_{i}⟧ \) be position, \(v_{i}\) velocity, and \(p_{i}=m_
+89	20835	76	inline	v	v_{i}	\mathbf v_{i}	or leave this set. In an inertial Cartesian frame, let \(r_{i}\) be position, \( ⟦v_{i}⟧ \) velocity, and \(p_{i}=m_{i}v_{i}\) mechanical m
+90	20835	76	inline	pv	p_{i}=m_{i}v_{i}	\mathbf p_{i}=m_{i}\mathbf v_{i}	 inertial Cartesian frame, let \(r_{i}\) be position, \(v_{i}\) velocity, and \( ⟦p_{i}=m_{i}v_{i}⟧ \) mechanical momentum. Write \(F_{i\leftarrow j}\
+91	20835	76	inline	F	F_{i\leftarrow j}	\mathbf F_{i\leftarrow j}	tion, \(v_{i}\) velocity, and \(p_{i}=m_{i}v_{i}\) mechanical momentum. Write \( ⟦F_{i\leftarrow j}⟧ \) for the force on \(i\) from \(j\), and \(F_{i}^
+92	20835	76	inline	F	F_{i}^{\mathrm{ext}}	\mathbf F_{i}^{\mathrm{ext}}	 momentum. Write \(F_{i\leftarrow j}\) for the force on \(i\) from \(j\), and \( ⟦F_{i}^{\mathrm{ext}}⟧ \) for the sum of forces on \(i\) from outside the
+93	20847	76	inline	v	v(t)=v_{0}	\mathbf v(t)=\mathbf v_{0}	For one free particle with zero force, the equation gives \( ⟦v(t)=v_{0}⟧ \) and \(r(t)=r_{0}+v_{0}t\). Its velocity can be 
+94	20847	76	inline	rv	r(t)=r_{0}+v_{0}t	\mathbf r(t)=\mathbf r_{0}+\mathbf v_{0}t	For one free particle with zero force, the equation gives \(v(t)=v_{0}\) and \( ⟦r(t)=r_{0}+v_{0}t⟧ \). Its velocity can be nonzero. Force determines 
+95	20854	76	inline	Pp	P=\sum_i p_i	\mathbf P=\sum_i \mathbf p_i	Define total mechanical momentum \( ⟦P=\sum_i p_i⟧ \). Summing the particle equations and grouping ea
+96	20864	76	inline	F	F_{i\leftarrow j}=-F_{j\leftarrow i}	\mathbf F_{i\leftarrow j}=-\mathbf F_{j\leftarrow i}	Now assume the instantaneous Newtonian pair rule \( ⟦F_{i\leftarrow j}=-F_{j\leftarrow i}⟧ \). Each parenthesis vanishes, leaving \(dP/dt=F_{
+97	20864	76	inline	FP	dP/dt=F_{\mathrm{net}}^{\mathrm{ext}}	d\mathbf P/dt=\mathbf F_{\mathrm{net}}^{\mathrm{ext}}	 \(F_{i\leftarrow j}=-F_{j\leftarrow i}\). Each parenthesis vanishes, leaving \( ⟦dP/dt=F_{\mathrm{net}}^{\mathrm{ext}}⟧ \). Consequently, a vanishing external resultant t
+98	20864	76	inline	P	P	\mathbf P	\). Consequently, a vanishing external resultant throughout an interval makes \( ⟦P⟧ \) constant throughout that interval.[47]
+99	20872	76	inline	Rr	R=(\sum_i m_i r_i)/M	\mathbf R=(\sum_i m_i \mathbf r_i)/M	For \(M=\sum_i m_i\) and center of mass \( ⟦R=(\sum_i m_i r_i)/M⟧ \), differentiation gives
+100	20882	76	inline	ev	+v e_{x}	+\mathbf v \mathbf e_{x}	For example, two equal masses \(m\) with velocities \( ⟦+v e_{x}⟧ \) and \(-v e_{x}\) have \(P=0\) while their total
+101	20882	76	inline	ev	-v e_{x}	-\mathbf v \mathbf e_{x}	For example, two equal masses \(m\) with velocities \(+v e_{x}\) and \( ⟦-v e_{x}⟧ \) have \(P=0\) while their total kinetic energy i
+102	20882	76	inline	P	P=0	\mathbf P=0	le, two equal masses \(m\) with velocities \(+v e_{x}\) and \(-v e_{x}\) have \( ⟦P=0⟧ \) while their total kinetic energy is \(mv^{2}>0\
+103	20882	76	inline	v	mv^{2}>0	m\mathbf v^{2}>0	(+v e_{x}\) and \(-v e_{x}\) have \(P=0\) while their total kinetic energy is \( ⟦mv^{2}>0⟧ \) for \(v\ne0\). Their center of mass is at rest 
+104	20882	76	inline	v	v\ne0	\mathbf v\ne0	(-v e_{x}\) have \(P=0\) while their total kinetic energy is \(mv^{2}>0\) for \( ⟦v\ne0⟧ \). Their center of mass is at rest even though bo
+105	20913	76	inline	r	r_{i}	\mathbf r_{i}	Here \( ⟦r_{i}⟧ \) is measured from \(O\) and \(F_{i}\) is the tot
+106	20913	76	inline	F	F_{i}	\mathbf F_{i}	Here \(r_{i}\) is measured from \(O\) and \( ⟦F_{i}⟧ \) is the total force on particle \(i\). Different
+107	20913	76	inline	L\tau	dL_{O}/dt=\tau_{O}	d\mathbf L_{O}/dt=\boldsymbol\tau_{O}	O\) and \(F_{i}\) is the total force on particle \(i\). Differentiation gives \( ⟦dL_{O}/dt=\tau_{O}⟧ \), because each term \(v_{i}\times m_{i} v_{i}\) 
+108	20913	76	inline	v	v_{i}\times m_{i} v_{i}	\mathbf v_{i}\times m_{i} \mathbf v_{i}	rticle \(i\). Differentiation gives \(dL_{O}/dt=\tau_{O}\), because each term \( ⟦v_{i}\times m_{i} v_{i}⟧ \) vanishes.[47]
+109	20924	76	inline	r	r_{i} - r_{j}	\mathbf r_{i} - \mathbf r_{j}	For central forces, whose line is along \( ⟦r_{i} - r_{j}⟧ \), this is zero. Under this central-pair model, \
+110	20924	76	inline	L\tau	dL_O/dt=\tau_O^{\mathrm{ext}}	d\mathbf L_O/dt=\boldsymbol\tau_O^{\mathrm{ext}}	line is along \(r_{i} - r_{j}\), this is zero. Under this central-pair model, \( ⟦dL_O/dt=\tau_O^{\mathrm{ext}}⟧ \). A vanishing external torque then preserves ang
+111	20932	76	display	F	\mathbf F_+=F\mathbf e_x,	\mathbf F_+=\mathbf F\mathbf e_x,	
+112	20935	76	display	F	\mathbf F_-=-F\mathbf e_x,	\mathbf F_-=-\mathbf F\mathbf e_x,	
+113	20936	76	display	F	\qquad a,F>0.	\qquad a,\mathbf F>0.	
+114	20939	76	inline	e	e_{y}\times e_{x}=-e_{z}	\mathbf e_{y}\times \mathbf e_{x}=-\mathbf e_{z}	Assume these are the only external loads. With \( ⟦e_{y}\times e_{x}=-e_{z}⟧ \), their contributions are:
+115	20943	76	inline	F	F_{+}	\mathbf F_{+}	| \( ⟦F_{+}⟧ \) alone | \(F e_{x}\) | \(-aF e_{z}\) |
+116	20943	76	inline	Fe	F e_{x}	\mathbf F \mathbf e_{x}	| \(F_{+}\) alone | \( ⟦F e_{x}⟧ \) | \(-aF e_{z}\) |
+117	20943	76	inline	Fe	-aF e_{z}	-a\mathbf F \mathbf e_{z}	| \(F_{+}\) alone | \(F e_{x}\) | \( ⟦-aF e_{z}⟧ \) |
+118	20944	76	inline	F	F_{-}	\mathbf F_{-}	| \( ⟦F_{-}⟧ \) alone | \(-F e_{x}\) | \(-aF e_{z}\) |
+119	20944	76	inline	Fe	-F e_{x}	-\mathbf F \mathbf e_{x}	| \(F_{-}\) alone | \( ⟦-F e_{x}⟧ \) | \(-aF e_{z}\) |
+120	20944	76	inline	Fe	-aF e_{z}	-a\mathbf F \mathbf e_{z}	| \(F_{-}\) alone | \(-F e_{x}\) | \( ⟦-aF e_{z}⟧ \) |
+121	20945	76	inline	Fe	-2aF e_{z}	-2a\mathbf F \mathbf e_{z}	| Both together | 0 | \( ⟦-2aF e_{z}⟧ \) |
+122	20952	76	inline	F\tau	\tau_{\mathrm{new}} = \tau_{\mathrm{old}}-b\times F_{\mathrm{net}}	\boldsymbol\tau_{\mathrm{new}} = \boldsymbol\tau_{\mathrm{old}}-b\times \mathbf F_{\mathrm{net}}	For a shift of origin by \(b\), the moment changes according to \( ⟦\tau_{\mathrm{new}} = \tau_{\mathrm{old}}-b\times F_{\mathrm{net}}⟧ \). Therefore the couple's moment is origin indepe
+123	20958	76	inline	v	K=\sum_i m_i|v_i|^2/2	K=\sum_i m_i|\mathbf v_i|^2/2	For the particles, \( ⟦K=\sum_i m_i|v_i|^2/2⟧ \). Taking the scalar product of each equation of 
+124	20964	76	inline	Fv	F_{1\leftarrow2}\cdot v_{1}+F_{2\leftarrow1}\cdot v_{2}=F_{1\leftarrow2}\cdot(v_{1}-v_{2})	\mathbf F_{1\leftarrow2}\cdot \mathbf v_{1}+\mathbf F_{2\leftarrow1}\cdot \mathbf v_{2}=\mathbf F_{1\leftarrow2}\cdot(\mathbf v_{1}-\mathbf v_{2})	Even if two internal forces sum to zero, their powers generally do not: \( ⟦F_{1\leftarrow2}\cdot v_{1}+F_{2\leftarrow1}\cdot v_{2}=F_{1\leftarrow2}\cdot(v_{1}-v_{2})⟧ \). The separate application-point velocities matt
+125	20966	76	inline	r	U(r_{1},\ldots,r_{N})	U(\mathbf r_{1},\ldots,\mathbf r_{N})	ected forces are conservative and represented by a time-independent potential \( ⟦U(r_{1},\ldots,r_{N})⟧ \), with \(F_{i}^{\mathrm{cons}}=-\nabla_{i}U\). P
+126	20966	76	inline	F	F_{i}^{\mathrm{cons}}=-\nabla_{i}U	\mathbf F_{i}^{\mathrm{cons}}=-\nabla_{i}U	d represented by a time-independent potential \(U(r_{1},\ldots,r_{N})\), with \( ⟦F_{i}^{\mathrm{cons}}=-\nabla_{i}U⟧ \). Put all remaining forces in \(F_{i}^{\mathrm{o
+127	20966	76	inline	F	F_{i}^{\mathrm{other}}	\mathbf F_{i}^{\mathrm{other}}	)\), with \(F_{i}^{\mathrm{cons}}=-\nabla_{i}U\). Put all remaining forces in \( ⟦F_{i}^{\mathrm{other}}⟧ \). Then the chain rule gives
+128	20991	76	inline	V\omegarv	v_{\pm} = V_{C}+\omega\times r_{\pm}	\mathbf v_{\pm} = \mathbf V_{C}+\boldsymbol\omega\times \mathbf r_{\pm}	For rigid-body motion, the velocity at a load point is \( ⟦v_{\pm} = V_{C}+\omega\times r_{\pm}⟧ \). Substitution into the two force powers gives
+129	20999	76	display	F\omega	=-2aF\omega_z.	=-2a\mathbf F\boldsymbol\omega_z.	
+130	21002	76	inline	\omega	\omega_{z}<0	\boldsymbol\omega_{z}<0	The translational term vanishes, but rotational power need not. For \( ⟦\omega_{z}<0⟧ \) the couple supplies positive power; for \(\omeg
+131	21002	76	inline	\omega	\omega_{z}>0	\boldsymbol\omega_{z}>0	 power need not. For \(\omega_{z}<0\) the couple supplies positive power; for \( ⟦\omega_{z}>0⟧ \) it removes mechanical energy. At an instant of 
+132	21008	76	inline	r	r=|r_{1}-r_{2}|>0	\mathbf r=|\mathbf r_{1}-\mathbf r_{2}|>0	l forces, no external forces, and no radiation or retardation. For separation \( ⟦r=|r_{1}-r_{2}|>0⟧ \), put \(\kappa=k_{e} q_{1}q_{2}\). Their interac
+133	21008	76	inline	r	U=\kappa/r	U=\kappa/\mathbf r	}-r_{2}|>0\), put \(\kappa=k_{e} q_{1}q_{2}\). Their interaction potential is \( ⟦U=\kappa/r⟧ \), with zero reference at infinite separation.[45
+134	21010	76	inline	rv	\dot{r} = \hat{d}\cdot(v_{1}-v_{2})	\dot{\mathbf r} = \hat{d}\cdot(\mathbf v_{1}-\mathbf v_{2})	Since \( ⟦\dot{r} = \hat{d}\cdot(v_{1}-v_{2})⟧ \), their combined force power is
+135	21013	76	display	r	\dot K=\frac{\kappa}{r^2}\dot r,	\dot K=\frac{\kappa}{\mathbf r^2}\dot \mathbf r,	
+136	21015	76	display	r	\dot U=-\frac{\kappa}{r^2}\dot r,	\dot U=-\frac{\kappa}{\mathbf r^2}\dot \mathbf r,	
+137	21022	76	inline	r	r=0	\mathbf r=0	er force nor its energy differences. The formulas exclude the collision point \( ⟦r=0⟧ \) and assign no finite point-charge self-energy.
+138	21030	76	inline	p	\partial p/\partial x=-G_{p}	\partial \mathbf p/\partial x=-G_{p}	loped velocity \(u=(U(y),0,0)\), no streamwise gravity, and pressure gradient \( ⟦\partial p/\partial x=-G_{p}⟧ \) with \(G_{p}>0\). The streamwise momentum equat
+139	21042	76	inline	L	L	\mathbf L	For developed length \( ⟦L⟧ \) and unit spanwise width, let \(J=\int_{-h}^{h}U
+140	21051	76	inline	Lp	\Delta p=G_{p}L	\Delta \mathbf p=G_{p}\mathbf L	For an ideal spanwise-uniform segment of width \(W\), \(Q=WJ\) and \( ⟦\Delta p=G_{p}L⟧ \). The supplied pressure power is \(\Delta p\,Q=L
+141	21051	76	inline	Lp	\Delta p\,Q=LW\mu\int(U')^{2}\,dy	\Delta \mathbf p\,Q=\mathbf{L}W\mu\int(U')^{2}\,dy	width \(W\), \(Q=WJ\) and \(\Delta p=G_{p}L\). The supplied pressure power is \( ⟦\Delta p\,Q=LW\mu\int(U')^{2}\,dy⟧ \), in watts. A wide finite channel approximates t
+142	21090	77	inline	r	r_{i}(q,t)	\mathbf r_{i}(q,t)	For particle positions \( ⟦r_{i}(q,t)⟧ \), the chain rule gives
+143	21098	77	inline	r	K=\sum_i m_i|\dot r_i|^2/2	K=\sum_i m_i|\dot \mathbf r_i|^2/2	The kinetic energy \( ⟦K=\sum_i m_i|\dot r_i|^2/2⟧ \) can consequently depend on \(q\), \(\dot{q}\), 
+144	21151	77	inline	r	m_i\ddot r_i=-\nabla_i U	m_i\ddot \mathbf r_i=-\nabla_i U	tesian particles with constant masses and position-dependent \(U\), they give \( ⟦m_i\ddot r_i=-\nabla_i U⟧ \). The path comparison and local force equation a
+145	21276	77	inline	F	Q=F_{0} \cos(\Omega t)-c \dot{x}	Q=\mathbf F_{0} \cos(\Omega t)-c \dot{x}	For EX16, take the same oscillator \(L\) but now set \( ⟦Q=F_{0} \cos(\Omega t)-c \dot{x}⟧ \), with \(c>0\). Then
+146	21279	77	display	F	m\ddot x+c\dot x+kx=F_0\cos(\Omega t),	m\ddot x+c\dot x+kx=\mathbf F_0\cos(\Omega t),	
+147	21282	77	display	F	=F_0\cos(\Omega t)\dot x-c\dot x^2.	=\mathbf F_0\cos(\Omega t)\dot x-c\dot x^2.	
+148	21353	78	inline	r	-\kappa/r	-\kappa/\mathbf r	{0})>0\) denotes the positive coupling magnitude; the attractive potential is \( ⟦-\kappa/r⟧ \). Thus \(\kappa\) has units J·m. Positive inerti
+149	21358	78	inline	R	R	\mathbf R	Define \(M=m_{e} + m_{p}\), the center of mass \( ⟦R⟧ \), relative position \(r\), and reduced mass \(\m
+150	21358	78	inline	r	r	\mathbf r	Define \(M=m_{e} + m_{p}\), the center of mass \(R\), relative position \( ⟦r⟧ \), and reduced mass \(\mu\) by
+151	21368	78	inline	r	r=|r|	\mathbf r=|\mathbf r|	With \( ⟦r=|r|⟧ \), the quantum Hamiltonian separates:
+152	21374	78	display	r	H=-\frac{\hbar^2}{2\mu}\nabla_r^2-\frac{\kappa}{r}.	H=-\frac{\hbar^2}{2\mu}\nabla_r^2-\frac{\kappa}{\mathbf r}.	
+153	21384	78	inline	r	\int|\psi|^{2}d^{3}r=1	\int|\psi|^{2}d^{3}\mathbf r=1	tate is a normalized wavefunction \(\psi\) in \(L^{2}(\mathbb{R}^{3})\), with \( ⟦\int|\psi|^{2}d^{3}r=1⟧ \). Its units are \(\mathrm{m}^{-3/2}\). Use the s
+154	21386	78	inline	r	\psi(r,t)=\exp(-iEt/\hbar)\varphi(r)	\psi(\mathbf r,t)=\exp(-iEt/\hbar)\varphi(\mathbf r)	H\psi\). An energy eigenfunction \(\varphi\) with \(H\varphi=E\varphi\) gives \( ⟦\psi(r,t)=\exp(-iEt/\hbar)\varphi(r)⟧ \), so its probability density is time independent
+155	21400	78	inline	r	\int_{0}^\infty r^{n}e^{-\beta r}dr=n!/\beta^{n+1}	\int_{0}^\infty \mathbf r^{n}e^{-\beta r}d\mathbf r=n!/\beta^{n+1}	Using \( ⟦\int_{0}^\infty r^{n}e^{-\beta r}dr=n!/\beta^{n+1}⟧ \) for integers \(n\geq0\) and \(\beta>0\), direct
+156	21400	78	inline	r	\langle1/r\rangle=1/a	\langle1/\mathbf r\rangle=1/a	 integers \(n\geq0\) and \(\beta>0\), direct integration gives normalization, \( ⟦\langle1/r\rangle=1/a⟧ \), and \(\int|\nabla\psi_{a}|^{2}d^{3}r=1/a^{2}\)
+157	21400	78	inline	r	\int|\nabla\psi_{a}|^{2}d^{3}r=1/a^{2}	\int|\nabla\psi_{a}|^{2}d^{3}\mathbf r=1/a^{2}	a>0\), direct integration gives normalization, \(\langle1/r\rangle=1/a\), and \( ⟦\int|\nabla\psi_{a}|^{2}d^{3}r=1/a^{2}⟧ \). Hence
+158	21438	78	display	r	\left|\nabla\psi+\frac{\widehat{\mathbf r}}{a_H}\psi\right|^2d^3r.	\left|\nabla\psi+\frac{\widehat{\mathbf r}}{a_H}\psi\right|^2d^3\mathbf r.	
+159	21441	78	inline	r	\operatorname{div}(\hat{r})=2/r	\operatorname{div}(\hat{\mathbf r})=2/\mathbf r	The cross term uses \( ⟦\operatorname{div}(\hat{r})=2/r⟧ \) for \(r>0\). Integration by parts turns it into
+160	21441	78	inline	r	r>0	\mathbf r>0	The cross term uses \(\operatorname{div}(\hat{r})=2/r\) for \( ⟦r>0⟧ \). Integration by parts turns it into \(-(2/a_{H}
+161	21441	78	inline	r	-(2/a_{H})\langle1/r\rangle	-(2/a_{H})\langle1/\mathbf r\rangle	ratorname{div}(\hat{r})=2/r\) for \(r>0\). Integration by parts turns it into \( ⟦-(2/a_{H})\langle1/r\rangle⟧ \). The boundary contributions vanish with the app
+162	21444	78	inline	r	\nabla\psi=-\hat{r} \psi/a_{H}	\nabla\psi=-\hat{\mathbf r} \psi/a_{H}	ving \(\langle H\rangle\geq E_{1}\) throughout that domain. Equality requires \( ⟦\nabla\psi=-\hat{r} \psi/a_{H}⟧ \), whose normalized spatial solution is \(\psi_{a
+163	21446	78	inline	r	r>0	\mathbf r>0	The eigenvalue equation can also be checked directly: for \( ⟦r>0⟧ \), \(\nabla^{2}e^{-r/a}=(a^{-2}-2/(ar))e^{-r/a}\)
+164	21446	78	inline	r	\nabla^{2}e^{-r/a}=(a^{-2}-2/(ar))e^{-r/a}	\nabla^{2}e^{-r/a}=(a^{-2}-2/(a\mathbf r))e^{-r/a}	The eigenvalue equation can also be checked directly: for \(r>0\), \( ⟦\nabla^{2}e^{-r/a}=(a^{-2}-2/(ar))e^{-r/a}⟧ \). At \(a=a_{H}\) the remaining \(1/r\) coefficie
+165	21446	78	inline	r	1/r	1/\mathbf r	 \(\nabla^{2}e^{-r/a}=(a^{-2}-2/(ar))e^{-r/a}\). At \(a=a_{H}\) the remaining \( ⟦1/r⟧ \) coefficient cancels, leaving \(H\psi_{a_H}=E_{1
+166	21457	78	display	r	P(r)=\frac{4r^2}{a_H^3}e^{-2r/a_H},	P(\mathbf r)=\frac{4\mathbf r^2}{a_H^3}e^{-2r/a_H},	
+167	21459	78	display	r	\int_0^\infty P(r)\,dr=1.	\int_0^\infty P(\mathbf r)\,d\mathbf r=1.	
+168	21462	78	inline	r	r=0	\mathbf r=0	The density per volume is largest at \( ⟦r=0⟧ \). The shell density \(P(r)\), whose units are m⁻
+169	21462	78	inline	r	P(r)	P(\mathbf r)	The density per volume is largest at \(r=0\). The shell density \( ⟦P(r)⟧ \), whose units are m⁻¹, includes the spherical-vo
+170	21462	78	inline	r	r=a_{H}	\mathbf r=a_{H}	, whose units are m⁻¹, includes the spherical-volume factor and is largest at \( ⟦r=a_{H}⟧ \). Its mean separation is \(3a_H/2\). A single po
+171	21500	78	inline	S	F=S_{e} + S_{p}	F=\mathbf S_{e} + \mathbf S_{p}	l effective interaction, not a derivation of \(A\) from proton structure. Put \( ⟦F=S_{e} + S_{p}⟧ \). Since \(S_{e}^{2}=S_{p}^{2}=3\hbar^{2}/4\), th
+172	21500	78	inline	S	S_{e}^{2}=S_{p}^{2}=3\hbar^{2}/4	\mathbf S_{e}^{2}=\mathbf S_{p}^{2}=3\hbar^{2}/4	t a derivation of \(A\) from proton structure. Put \(F=S_{e} + S_{p}\). Since \( ⟦S_{e}^{2}=S_{p}^{2}=3\hbar^{2}/4⟧ \), the identity \(S_{e}\cdot S_{p}=(F^{2}-S_{e}^{
+173	21500	78	inline	S	S_{e}\cdot S_{p}=(F^{2}-S_{e}^{2}-S_{p}^{2})/2	\mathbf S_{e}\cdot \mathbf S_{p}=(F^{2}-\mathbf S_{e}^{2}-\mathbf S_{p}^{2})/2	\(F=S_{e} + S_{p}\). Since \(S_{e}^{2}=S_{p}^{2}=3\hbar^{2}/4\), the identity \( ⟦S_{e}\cdot S_{p}=(F^{2}-S_{e}^{2}-S_{p}^{2})/2⟧ \) gives a singlet with total-spin quantum number 
+174	21509	78	display	pr	X=\begin{pmatrix}0&1\\1&0\end{pmatrix},	X=\begin{\mathbf{p}mat\mathbf{r}ix}0&1\\1&0\end{\mathbf{p}mat\mathbf{r}ix},	
+175	21511	78	display	pr	Y=\begin{pmatrix}0&-i\\i&0\end{pmatrix},	Y=\begin{\mathbf{p}mat\mathbf{r}ix}0&-i\\i&0\end{\mathbf{p}mat\mathbf{r}ix},	
+176	21513	78	display	pr	Z=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.	Z=\begin{\mathbf{p}mat\mathbf{r}ix}1&0\\0&-1\end{\mathbf{p}mat\mathbf{r}ix}.	
+177	21552	78	inline	p	n\to p+e^{-}+\bar{\nu}_{e}	n\to \mathbf p+e^{-}+\bar{\nu}_{e}	Weak interactions permit processes such as neutron beta decay, \( ⟦n\to p+e^{-}+\bar{\nu}_{e}⟧ \), changing particle content through an allowed r
+178	21604	79	inline	u	u(x,t)	\mathbf u(x,t)	In a spatial domain \(\Omega\), let \( ⟦u(x,t)⟧ \) be velocity and \(p(x,t)\) pressure. Use consta
+179	21604	79	inline	g	f_{b}=\rho g	f_{b}=\rho \mathbf g	cosity. A body force acts throughout a volume; gravity supplies force density \( ⟦f_{b}=\rho g⟧ \).
+180	21608	79	inline	u	u	\mathbf u	| \( ⟦u⟧ \) | Velocity | m/s |
+181	21613	79	inline	g	g	\mathbf g	| \( ⟦g⟧ \) | Gravitational acceleration | m/s² |
+182	21620	79	inline	X	X(t)	\mathbf X(t)	Let \( ⟦X(t)⟧ \) be the trajectory of a material parcel. It sati
+183	21625	79	display	D	\frac{Df}{Dt}=\frac{\partial f}{\partial t}+\mathbf u\cdot\nabla f.	\frac{\mathsf{D}f}{\mathsf{D}t}=\frac{\partial f}{\partial t}+\mathbf u\cdot\nabla f.	
+184	21628	79	inline	X	f(X(t),t)	f(\mathbf X(t),t)	The second identity follows by applying the chain rule to any scalar field \( ⟦f(X(t),t)⟧ \). Its partial derivative measures change at a fi
+185	21630	79	inline	Du	Du/Dt=\partial_t u+(u\cdot\nabla)u	\mathsf D\mathbf u/\mathsf{D}t=\partial_t \mathbf u+(\mathbf u\cdot\nabla)\mathbf u	g the identity component by component to velocity gives material acceleration \( ⟦Du/Dt=\partial_t u+(u\cdot\nabla)u⟧ \). Both terms have units m/s². The derivatives co
+186	21647	79	inline	u	\partial_t u=0	\partial_t \mathbf u=0	The constant \(\alpha\) has units s⁻¹. Although \( ⟦\partial_t u=0⟧ \), the material acceleration is generally nonzero
+187	21647	79	inline	X	X(t)=X_{0}e^(\alpha(t-t_{0}))	\mathbf X(t)=\mathbf X_{0}e^(\alpha(t-t_{0}))	), the material acceleration is generally nonzero. Parcel coordinates satisfy \( ⟦X(t)=X_{0}e^(\alpha(t-t_{0}))⟧ \) and \(Y(t)=Y_{0}e^(-\alpha(t-t_{0}))\), so thei
+188	21660	79	display	D	\frac{D\rho}{Dt}+\rho\nabla\cdot\mathbf u=0.	\frac{\mathsf D\rho}{\mathsf{D}t}+\rho\nabla\cdot\mathbf u=0.	
+189	21665	79	inline	u	\operatorname{div} u=0	\operatorname{div} \mathbf u=0	For the present uniform constant-density model, the equation reduces to \( ⟦\operatorname{div} u=0⟧ \). More generally, preserving each parcel's densi
+190	21679	79	inline	D	D	\mathsf D	The symmetric rate-of-strain tensor \( ⟦D⟧ \) has units s⁻¹. Multiplication by \(\mu\) produc
+191	21681	79	inline	D\sigmau	\rho Du/Dt=\operatorname{div} \sigma+f_{b}	\rho \mathsf D\mathbf u/\mathsf{D}t=\operatorname{div} \boldsymbol\sigma+f_{b}	Momentum balance is \( ⟦\rho Du/Dt=\operatorname{div} \sigma+f_{b}⟧ \). For constant \(\mu\) and \(\operatorname{div} 
+192	21681	79	inline	u	\operatorname{div} u=0	\operatorname{div} \mathbf u=0	e is \(\rho Du/Dt=\operatorname{div} \sigma+f_{b}\). For constant \(\mu\) and \( ⟦\operatorname{div} u=0⟧ \), differentiating the stress gives \(\operatorna
+193	21681	79	inline	\sigmau	\operatorname{div} \sigma=-\nabla p+\mu\Delta u	\operatorname{div} \boldsymbol\sigma=-\nabla p+\mu\Delta \mathbf u	tant \(\mu\) and \(\operatorname{div} u=0\), differentiating the stress gives \( ⟦\operatorname{div} \sigma=-\nabla p+\mu\Delta u⟧ \). With gravity as the only body force, the equat
+194	21699	79	inline	g	g	\mathbf g	For a smooth solution with constant \(\rho\), \(\mu\), and spatially uniform \( ⟦g⟧ \), take the divergence of the momentum equation. 
+195	21704	79	display	u	\frac{\partial u_j}{\partial x_i}	\frac{\partial \mathbf u_j}{\partial x_i}	
+196	21705	79	display	u	\frac{\partial u_i}{\partial x_j}.	\frac{\partial \mathbf u_i}{\partial x_j}.	
+197	21714	79	inline	u	u(x,t_{0})=u_{0}(x)	\mathbf u(x,t_{0})=\mathbf u_{0}(x)	A time-dependent problem needs an initial velocity \( ⟦u(x,t_{0})=u_{0}(x)⟧ \). It must satisfy \(\operatorname{div} u_{0}=0\)
+198	21714	79	inline	u	\operatorname{div} u_{0}=0	\operatorname{div} \mathbf u_{0}=0	nt problem needs an initial velocity \(u(x,t_{0})=u_{0}(x)\). It must satisfy \( ⟦\operatorname{div} u_{0}=0⟧ \) and the relevant boundary compatibility. Those 
+199	21716	79	inline	nu	(u-U_{w})\cdot n=0	(\mathbf u-U_{w})\cdot \mathbf n=0	t an impermeable moving wall with velocity \(U_{w}\), no penetration requires \( ⟦(u-U_{w})\cdot n=0⟧ \). The no-slip condition additionally matches tan
+200	21716	79	inline	u	u=U_{w}	\mathbf u=U_{w}	n=0\). The no-slip condition additionally matches tangential velocity, giving \( ⟦u=U_{w}⟧ \). For a stationary wall this becomes \(u=0\). No
+201	21716	79	inline	u	u=0	\mathbf u=0	s tangential velocity, giving \(u=U_{w}\). For a stationary wall this becomes \( ⟦u=0⟧ \). No slip is supplied as a boundary condition; i
+202	21733	79	inline	g	g	\mathbf g	x p=-G_{p}\), with \(G_{p}>0\). Let gravity point along \(-y\) with magnitude \( ⟦g⟧ \), so it has no streamwise component. A compatibl
+203	21736	79	display	g	p=p_* -G_px-\rho gy,	p=p_* -G_px-\rho \mathbf{g}y,	
+204	21747	79	inline	u	\operatorname{div} u=\partial_{x}U(y)=0	\operatorname{div} \mathbf u=\partial_{x}U(y)=0	The ansatz automatically satisfies \( ⟦\operatorname{div} u=\partial_{x}U(y)=0⟧ \). It is steady, and its advective acceleration a
+205	21747	79	inline	u	(u\cdot\nabla)u=U(y)\partial_x u=0	(\mathbf u\cdot\nabla)\mathbf u=U(y)\partial_x \mathbf u=0	tial_{x}U(y)=0\). It is steady, and its advective acceleration also vanishes: \( ⟦(u\cdot\nabla)u=U(y)\partial_x u=0⟧ \). This cancellation follows from the chosen geom
+206	21836	80	inline	\sigma	\sigma	\boldsymbol\sigma	Here \( ⟦\sigma⟧ \) is total stress, \(\tau\) is viscous stress, an
+207	21836	80	inline	\tau	\tau	\boldsymbol\tau	Here \(\sigma\) is total stress, \( ⟦\tau⟧ \) is viscous stress, and the symmetric tensor \(D
+208	21836	80	inline	D	D	\mathsf D	sigma\) is total stress, \(\tau\) is viscous stress, and the symmetric tensor \( ⟦D⟧ \) is the rate of strain. Stress has units Pa; \(D
+209	21836	80	inline	D	D	\mathsf D	s, and the symmetric tensor \(D\) is the rate of strain. Stress has units Pa; \( ⟦D⟧ \) has units s⁻¹. The constitutive law relates vis
+210	21838	80	inline	u	u=(-\Omega y,\Omega x,0)	\mathbf u=(-\Omega y,\Omega x,0)	For a direct comparison, rigid rotation about the \(z\) axis has \( ⟦u=(-\Omega y,\Omega x,0)⟧ \), with constant angular speed \(\Omega\). Its ve
+211	21838	80	inline	D	D=0	\mathsf D=0	ular speed \(\Omega\). Its velocity gradient is nonzero but antisymmetric, so \( ⟦D=0⟧ \). This ideal motion has no bulk viscous dissipat
+212	21840	80	inline	u	-u	-\mathbf u	t. The symmetric part matters. Nor is viscosity a local force proportional to \( ⟦-u⟧ \): in the present model its force density is \(\m
+213	21840	80	inline	u	\mu\nabla^{2}u	\mu\nabla^{2}\mathbf u	local force proportional to \(-u\): in the present model its force density is \( ⟦\mu\nabla^{2}u⟧ \), which redistributes momentum according to spat
+214	21844	80	inline	n	n	\mathbf n	Let \( ⟦n⟧ \) be the outward unit normal of the fluid domain 
+215	21844	80	inline	u	u_{B}	\mathbf u_{B}	Let \(n\) be the outward unit normal of the fluid domain and \( ⟦u_{B}⟧ \) the velocity of an impermeable wall. No penetra
+216	21844	80	inline	nu	(u-u_{B})\cdot n=0	(\mathbf u-\mathbf u_{B})\cdot \mathbf n=0	in and \(u_{B}\) the velocity of an impermeable wall. No penetration requires \( ⟦(u-u_{B})\cdot n=0⟧ \). Adding no slip fixes the tangential relative v
+217	21844	80	inline	u	u=u_{B}	\mathbf u=\mathbf u_{B}	 n=0\). Adding no slip fixes the tangential relative velocity as well, giving \( ⟦u=u_{B}⟧ \). Zero fluid velocity follows only when that wal
+218	21846	80	inline	nu	u\cdot n=0	\mathbf u\cdot \mathbf n=0	ies zero tangential traction. With \(t\) any unit tangent, its conditions are \( ⟦u\cdot n=0⟧ \) and \(t\cdot\sigma n=0\). Normal pressure tract
+219	21846	80	inline	\sigman	t\cdot\sigma n=0	t\cdot\boldsymbol\sigma \mathbf n=0	 traction. With \(t\) any unit tangent, its conditions are \(u\cdot n=0\) and \( ⟦t\cdot\sigma n=0⟧ \). Normal pressure traction can remain nonzero.
+220	21850	80	inline	u	u=0	\mathbf u=0	| Stationary impermeable no-slip wall | \( ⟦u=0⟧ \) | Tangential traction and velocity gradient |
+221	21851	80	inline	u	u=u_{B}	\mathbf u=\mathbf u_{B}	| Moving impermeable no-slip wall | \( ⟦u=u_{B}⟧ \) | Fluid velocity and boundary power |
+222	21852	80	inline	nu	u\cdot n=0	\mathbf u\cdot \mathbf n=0	| Fixed impermeable free-slip boundary | \( ⟦u\cdot n=0⟧ \); \(t\cdot\sigma n=0\) for every tangent \(t\) |
+223	21852	80	inline	\sigman	t\cdot\sigma n=0	t\cdot\boldsymbol\sigma \mathbf n=0	| Fixed impermeable free-slip boundary | \(u\cdot n=0\); \( ⟦t\cdot\sigma n=0⟧ \) for every tangent \(t\) | Tangential velocity a
+224	21854	80	inline	u	\partial_{t}F+u\cdot\nabla F=0	\partial_{t}F+\mathbf u\cdot\nabla F=0	nterface. Without phase transfer its defining function \(F(x,t)=0\) satisfies \( ⟦\partial_{t}F+u\cdot\nabla F=0⟧ \). Normal velocity need not vanish in the laborat
+225	21856	80	inline	u	u=(U(y),0,0)	\mathbf u=(U(y),0,0)	ction can be tested without solving a new complex flow. In the channel ansatz \( ⟦u=(U(y),0,0)⟧ \), ideal free slip at both fixed plates would req
+226	21892	80	inline	\tau	\tau_{xy}=\mu U'=-G_{p}y	\boldsymbol\tau_{xy}=\mu U'=-G_{p}y	iating the profile gives \(U'=-G_{p}y/\mu\). The shear component is therefore \( ⟦\tau_{xy}=\mu U'=-G_{p}y⟧ \). It vanishes at the center and has opposite sig
+227	21894	80	inline	\sigman	\sigma n	\boldsymbol\sigma \mathbf n	The traction acting on the fluid is \( ⟦\sigma n⟧ \). At the upper wall \(n=+e_{y}\), so its streamw
+228	21894	80	inline	n	n=+e_{y}	\mathbf n=+e_{y}	The traction acting on the fluid is \(\sigma n\). At the upper wall \( ⟦n=+e_{y}⟧ \), so its streamwise component is \(\tau_{xy}(h)=
+229	21894	80	inline	\tau	\tau_{xy}(h)=-G_{p}h	\boldsymbol\tau_{xy}(h)=-G_{p}h	 \(\sigma n\). At the upper wall \(n=+e_{y}\), so its streamwise component is \( ⟦\tau_{xy}(h)=-G_{p}h⟧ \). At the lower wall \(n=-e_{y}\), it is \(-\tau_
+230	21894	80	inline	n	n=-e_{y}	\mathbf n=-e_{y}	), so its streamwise component is \(\tau_{xy}(h)=-G_{p}h\). At the lower wall \( ⟦n=-e_{y}⟧ \), it is \(-\tau_{xy}(-h)=-G_{p}h\). Both wall fo
+231	21894	80	inline	\tau	-\tau_{xy}(-h)=-G_{p}h	-\boldsymbol\tau_{xy}(-h)=-G_{p}h	 component is \(\tau_{xy}(h)=-G_{p}h\). At the lower wall \(n=-e_{y}\), it is \( ⟦-\tau_{xy}(-h)=-G_{p}h⟧ \). Both wall forces oppose the positive flow, alt
+232	21898	80	inline	\tau	\partial_y\tau_{xy}=-G_{p}	\partial_y\boldsymbol\tau_{xy}=-G_{p}	Locally, the viscous force density is \( ⟦\partial_y\tau_{xy}=-G_{p}⟧ \). This balances the pressure-force density \(+G_
+233	21900	80	inline	\tau	\tau_{xy}	\boldsymbol\tau_{xy}	Reflection \(y\mapsto-y\) leaves \(U\) unchanged, reverses \(U'\) and \( ⟦\tau_{xy}⟧ \), and leaves \(\partial_y\tau_{xy}\) unchanged. 
+234	21900	80	inline	\tau	\partial_y\tau_{xy}	\partial_y\boldsymbol\tau_{xy}	sto-y\) leaves \(U\) unchanged, reverses \(U'\) and \(\tau_{xy}\), and leaves \( ⟦\partial_y\tau_{xy}⟧ \) unchanged. The same spatial operation has diffe
+235	21911	80	display	D	\mathsf D:\mathsf D=\sum_{i,j}D_{ij}^{\,2}.	\mathsf D:\mathsf D=\sum_{i,j}\mathsf D_{ij}^{\,2}.	
+236	21917	80	inline	D	D_{xy} = D_{yx}=U'/2	\mathsf D_{xy} = \mathsf D_{yx}=U'/2	For this channel the only nonzero strain components are \( ⟦D_{xy} = D_{yx}=U'/2⟧ \). Substitution yields \(\varphi=\mu(U')^{2}=G_{p
+237	21928	80	inline	D	D[U]	\mathsf D[U]	The units of \( ⟦D[U]⟧ \) are W/m². It is power divided by both a streamw
+238	21932	80	inline	u	k=\rho|u|^{2}/2	k=\rho|\mathbf u|^{2}/2	The mechanical budget follows directly from momentum balance. Set \( ⟦k=\rho|u|^{2}/2⟧ \), the kinetic energy per volume, and \(K=\int_{V
+239	21932	80	inline	u	u	\mathbf u	in a fixed control volume. Taking the scalar product of momentum balance with \( ⟦u⟧ \) and integrating by parts gives
+240	21942	80	inline	\sigmau	u\cdot(\nabla\cdot\sigma)=\nabla\cdot(\sigma u)-\sigma:\nabla u	\mathbf u\cdot(\nabla\cdot\boldsymbol\sigma)=\nabla\cdot(\boldsymbol\sigma \mathbf u)-\boldsymbol\sigma:\nabla \mathbf u	 uses constant density, incompressibility, and the stress law. In particular, \( ⟦u\cdot(\nabla\cdot\sigma)=\nabla\cdot(\sigma u)-\sigma:\nabla u⟧ \); pressure contributes no local strain work beca
+241	21942	80	inline	u	\nabla\cdot u=0	\nabla\cdot \mathbf u=0	sigma u)-\sigma:\nabla u\); pressure contributes no local strain work because \( ⟦\nabla\cdot u=0⟧ \).[48]
+242	21944	80	inline	u	u=0	\mathbf u=0	 gravity does no work on the streamwise motion. Stationary no-slip walls have \( ⟦u=0⟧ \), hence zero wall power despite nonzero traction
+243	21965	80	inline	D	D[U]=(2/3)\times10^{-6}	\mathsf D[U]=(2/3)\times10^{-6}	The dissipation is \( ⟦D[U]=(2/3)\times10^{-6}⟧ \) W/m², giving total power \(P_{\mathrm{diss}}=(2
+244	22005	80	inline	D	D_{\min}=3\mu J^{2}/(2h^{3})	\mathsf D_{\min}=3\mu J^{2}/(2h^{3})	The minimum value is \( ⟦D_{\min}=3\mu J^{2}/(2h^{3})⟧ \). The result is global within the declared one-d
+245	22014	80	display	f	\langle f,g\rangle_{\mathcal D}	\langle \mathbf f,g\rangle_{\mathcal D}	
+246	22015	80	display	f	=\mu\int_{-h}^{h}f'g'\,dy.	=\mu\int_{-h}^{h}\mathbf f'g'\,dy.	
+247	22067	80	inline	D	D	\mathsf D	| Double \(h\), keep \(\mu\) fixed | \(J\) and \( ⟦D⟧ \) multiply by 8 | \(G_{p}\) and \(D\) divide by 8
+248	22067	80	inline	D	D	\mathsf D	ble \(h\), keep \(\mu\) fixed | \(J\) and \(D\) multiply by 8 | \(G_{p}\) and \( ⟦D⟧ \) divide by 8 |
+249	22068	80	inline	D	D	\mathsf D	| Double \(\mu\), keep \(h\) fixed | \(J\) and \( ⟦D⟧ \) divide by 2 | \(G_{p}\) and \(D\) multiply by 2
+250	22068	80	inline	D	D	\mathsf D	ouble \(\mu\), keep \(h\) fixed | \(J\) and \(D\) divide by 2 | \(G_{p}\) and \( ⟦D⟧ \) multiply by 2 |
+251	22070	80	inline	D	D	\mathsf D	In this table \( ⟦D⟧ \) is power per streamwise length and width. The s
+252	22076	80	inline	\tau	\tau_{xy}\mapsto-\tau_{xy}	\boldsymbol\tau_{xy}\mapsto-\boldsymbol\tau_{xy}	e transformation \(G_{p}\mapsto-G_{p}\) gives \(U\mapsto-U, J\mapsto-J\), and \( ⟦\tau_{xy}\mapsto-\tau_{xy}⟧ \). The pressure drop and volume flow both reverse
+253	22120	81	inline	u	u	\mathbf u	For a sufficiently smooth velocity field \( ⟦u⟧ \), define vorticity and circulation by
+254	22130	81	inline	\omega	\Gamma_{C}=\int_{S}\omega\cdot n\,dA	\Gamma_{C}=\int_{S}\boldsymbol\omega\cdot n\,dA	ng surface \(S\) lies within the regular fluid domain, Stokes's theorem gives \( ⟦\Gamma_{C}=\int_{S}\omega\cdot n\,dA⟧ \). The surface, regularity, and domain conditions
+255	22138	81	inline	u	u	\mathbf u	| Streamline | Tangent to \( ⟦u⟧ \) at a fixed time | Snapshot of the velocity fiel
+256	22139	81	inline	u	dX/dt=u(X(t),t)	dX/dt=\mathbf u(X(t),t)	| Parcel trajectory | \( ⟦dX/dt=u(X(t),t)⟧ \) | History of one material parcel |
+257	22140	81	inline	\omega	\omega	\boldsymbol\omega	| Vortex line | Tangent to \( ⟦\omega⟧ \) at a fixed time | Snapshot of the vorticity fie
+258	22144	81	inline	u	u=V(\sin kz,\cos kz,0)	\mathbf u=V(\sin kz,\cos kz,0)	nd vortex lines need not be perpendicular. As a direct kinematic example, let \( ⟦u=V(\sin kz,\cos kz,0)⟧ \), with constants \(V\) and \(k>0\). Then \(\oper
+259	22144	81	inline	u	\operatorname{div} u=0	\operatorname{div} \mathbf u=0	ample, let \(u=V(\sin kz,\cos kz,0)\), with constants \(V\) and \(k>0\). Then \( ⟦\operatorname{div} u=0⟧ \) and \(\omega=ku\), so their tangent directions 
+260	22144	81	inline	\omegau	\omega=ku	\boldsymbol\omega=k\mathbf u	z,0)\), with constants \(V\) and \(k>0\). Then \(\operatorname{div} u=0\) and \( ⟦\omega=ku⟧ \), so their tangent directions coincide wherever 
+261	22150	81	inline	eu	u=v_{\theta}(r)e_{\theta}	\mathbf u=v_{\theta}(r)\mathbf e_{\theta}	,\theta,z)\), constant density \(\rho>0\), and a steady axisymmetric velocity \( ⟦u=v_{\theta}(r)e_{\theta}⟧ \). There is no radial or axial velocity. A parcel
+262	22150	81	inline	e	de_{\theta}/dt=-(v_{\theta}/r)e_{r}	d\mathbf e_{\theta}/dt=-(v_{\theta}/r)\mathbf e_{r}	parcel keeps its radius but continually changes its velocity direction. Since \( ⟦de_{\theta}/dt=-(v_{\theta}/r)e_{r}⟧ \),
+263	22170	81	display	e	\begin{cases}	\begin{cas\mathbf{e}s}	
+264	22173	81	display	e	\end{cases}	\end{cas\mathbf{e}s}	
+265	22178	81	inline	\omega	\omega_{z}=(1/r)d(rv_{\theta})/dr	\boldsymbol\omega_{z}=(1/r)d(rv_{\theta})/dr	For an axisymmetric circular velocity, \( ⟦\omega_{z}=(1/r)d(rv_{\theta})/dr⟧ \). Therefore \(\omega_{z}=2U/R_{c}\) inside the c
+266	22178	81	inline	\omega	\omega_{z}=2U/R_{c}	\boldsymbol\omega_{z}=2U/R_{c}	symmetric circular velocity, \(\omega_{z}=(1/r)d(rv_{\theta})/dr\). Therefore \( ⟦\omega_{z}=2U/R_{c}⟧ \) inside the core and zero outside. On a circular
+267	22182	81	display	e	\begin{cases}	\begin{cas\mathbf{e}s}	
+268	22185	81	display	e	\end{cases}	\end{cas\mathbf{e}s}	
+269	22198	81	display	e	\begin{cases}	\begin{cas\mathbf{e}s}	
+270	22201	81	display	e	\end{cases}	\end{cas\mathbf{e}s}	
+271	22225	81	display	\ell	\frac{K(R_o)}{\ell_z}	\frac{K(R_o)}{\boldsymbol\ell_z}	
+272	22234	81	inline	\omegau	\operatorname{div} u=\operatorname{div} \omega=0	\operatorname{div} \mathbf u=\operatorname{div} \boldsymbol\omega=0	mentum balance eliminates the pressure gradient and conservative force. Using \( ⟦\operatorname{div} u=\operatorname{div} \omega=0⟧ \) gives
+273	22248	81	inline	u	(u_{x}(x,y,t),u_{y}(x,y,t),0)	(\mathbf u_{x}(x,y,t),\mathbf u_{y}(x,y,t),0)	For a planar velocity \( ⟦(u_{x}(x,y,t),u_{y}(x,y,t),0)⟧ \), vorticity is axial and the stretching term van
+274	22248	81	inline	u	\partial_z u=0	\partial_z \mathbf u=0	_{y}(x,y,t),0)\), vorticity is axial and the stretching term vanishes because \( ⟦\partial_z u=0⟧ \). In three dimensions, stretching can amplify vo
+275	22264	81	display	\omega	\omega_z(r,t)=\frac{\Gamma_\infty}{\pi a(t)^2}	\boldsymbol\omega_z(r,t)=\frac{\Gamma_\infty}{\pi a(t)^2}	
+276	22265	81	display	e	e^{-r^2/a(t)^2},	\mathbf e^{-r^2/a(t)^2},	
+277	22268	81	display	e	\left(1-e^{-r^2/a(t)^2}\right).	\left(1-\mathbf e^{-r^2/a(t)^2}\right).	
+278	22273	81	inline	\omega	\omega_{z}	\boldsymbol\omega_{z}	There is no axial stretching. Axisymmetry makes azimuthal advection of \( ⟦\omega_{z}⟧ \) vanish, so its evolution reduces to
+279	22276	81	display	\omega	\partial_t\omega_z	\partial_t\boldsymbol\omega_z	
+280	22277	81	display	\omega	=\nu\left(\partial_r^2\omega_z	=\nu\left(\partial_r^2\boldsymbol\omega_z	
+281	22278	81	display	\omega	+\frac1r\partial_r\omega_z\right).	+\frac1r\partial_r\boldsymbol\omega_z\right).	
+282	22281	81	inline	\omega	2\pi\int_{0}^{\infty}r\omega_{z}\,dr	2\pi\int_{0}^{\infty}r\boldsymbol\omega_{z}\,dr	substitution verifies the solution because \(d(a^{2})/dt=4\nu\). The integral \( ⟦2\pi\int_{0}^{\infty}r\omega_{z}\,dr⟧ \) remains \(\Gamma_\infty\), while circulation in
+283	22281	81	inline	e	\Gamma_\infty(1-e^{-r^{2}/a^{2}})	\Gamma_\infty(1-\mathbf e^{-r^{2}/a^{2}})	}\,dr\) remains \(\Gamma_\infty\), while circulation inside a fixed radius is \( ⟦\Gamma_\infty(1-e^{-r^{2}/a^{2}})⟧ \) and generally changes.
+284	22290	81	display	u	u_r=-\frac{\alpha r}{2},	\mathbf u_r=-\frac{\alpha r}{2},	
+285	22292	81	display	u	u_z=\alpha z,	\mathbf u_z=\alpha z,	
+286	22297	81	inline	u	\operatorname{div} u=-\alpha/2-\alpha/2+\alpha=0	\operatorname{div} \mathbf u=-\alpha/2-\alpha/2+\alpha=0	Its radial contraction and axial extension give \( ⟦\operatorname{div} u=-\alpha/2-\alpha/2+\alpha=0⟧ \). The Burgers vortex has
+287	22300	81	display	\omegae	\omega_z(r)=\frac{\Gamma_\infty}{\pi a^2}e^{-r^2/a^2},	\boldsymbol\omega_z(r)=\frac{\Gamma_\infty}{\pi a^2}\mathbf e^{-r^2/a^2},	
+288	22303	81	display	e	\left(1-e^{-r^2/a^2}\right).	\left(1-\mathbf e^{-r^2/a^2}\right).	
+289	22311	81	display	\omega	-\frac{\alpha r}{2}\omega_z'	-\frac{\alpha r}{2}\boldsymbol\omega_z'	
+290	22312	81	display	\omega	=\alpha\omega_z	=\alpha\boldsymbol\omega_z	
+291	22313	81	display	\omega	+\nu\left(\omega_z''+\frac{\omega_z'}{r}\right).	+\nu\left(\boldsymbol\omega_z''+\frac{\boldsymbol\omega_z'}{r}\right).	
+292	22316	81	inline	\omega	\omega_{z}'=-2r\omega_z/a^{2}	\boldsymbol\omega_{z}'=-2r\boldsymbol\omega_z/a^{2}	For the Gaussian, \( ⟦\omega_{z}'=-2r\omega_z/a^{2}⟧ \) and its radial Laplacian is \((4r^{2}/a^{4}-4/a
+293	22316	81	inline	\omega	(4r^{2}/a^{4}-4/a^{2})\omega_{z}	(4r^{2}/a^{4}-4/a^{2})\boldsymbol\omega_{z}	r the Gaussian, \(\omega_{z}'=-2r\omega_z/a^{2}\) and its radial Laplacian is \( ⟦(4r^{2}/a^{4}-4/a^{2})\omega_{z}⟧ \). Using \(a^{2}=4\nu/\alpha\) makes both sides e
+294	22316	81	inline	\omega	\alpha r^{2}\omega_z/a^{2}	\alpha r^{2}\boldsymbol\omega_z/a^{2}	^{4}-4/a^{2})\omega_{z}\). Using \(a^{2}=4\nu/\alpha\) makes both sides equal \( ⟦\alpha r^{2}\omega_z/a^{2}⟧ \). At the axis, stretching and diffusion cancel. 
+295	22332	81	inline	e	e^{\alpha t}	\mathbf e^{\alpha t}	A material axial segment in the prescribed strain has length proportional to \( ⟦e^{\alpha t}⟧ \), while transverse material distances contract a
+296	22332	81	inline	e	e^{-\alpha t/2}	\mathbf e^{-\alpha t/2}	ortional to \(e^{\alpha t}\), while transverse material distances contract as \( ⟦e^{-\alpha t/2}⟧ \). Their volume product remains constant. The ste
+297	23583	87	inline	r	r_{i}	\mathbf r_{i}	For a segment model with masses \(m_{i}\) and segment centers \( ⟦r_{i}⟧ \), define
+298	23625	87	inline	g	g=9.81	\mathbf g=9.81	As an assigned static two-point example, take \(M=70\) kg, \( ⟦g=9.81⟧ \) m/s², \(x_{L}=-0.10\) m, \(x_{R}=0.10\) m, and 
+299	23652	87	inline	g	g>0	\mathbf g>0	et \(x\) be horizontal center-of-mass position, \(h>0\) its fixed height, and \( ⟦g>0⟧ \) gravitational acceleration. Neglect the rate of
+300	23656	87	display	g	\omega_0=\sqrt{g/h}.	\omega_0=\sqrt{\mathbf g/h}.	
+301	23691	87	inline	g	g=9.81	\mathbf g=9.81	Take \(h=1\) m, \( ⟦g=9.81⟧ \) m/s² and \(b=0.10\) m, giving \(\omega_{0}\appr
+302	23710	87	display	R	R=b-\frac{D}{\omega_0}>0.	\mathbf R=b-\frac{D}{\omega_0}>0.	
+303	23713	87	inline	R	p=(b/R)\xi	p=(b/\mathbf R)\xi	Here \(d\) has units of length/time. With exact state information, \( ⟦p=(b/R)\xi⟧ \) preserves the inner interval \([-R,R]\): its bo
+304	23713	87	inline	R	[-R,R]	[-\mathbf R,\mathbf R]	me. With exact state information, \(p=(b/R)\xi\) preserves the inner interval \( ⟦[-R,R]⟧ \): its boundary derivatives point inward or tange
+305	23715	87	inline	R	|\hat{\xi}|+\varepsilon\leq R	|\hat{\xi}|+\varepsilon\leq \mathbf R	}-\varepsilon,\hat{\xi}+\varepsilon], \varepsilon\geq0\), membership requires \( ⟦|\hat{\xi}|+\varepsilon\leq R⟧ \). To examine a specified observation gap, hold \
+306	23722	87	inline	R	|\hat{\xi}|+w(\tau)\leq R	|\hat{\xi}|+w(\tau)\leq \mathbf R	A sufficient certificate for handover to the exact-state feedback is \( ⟦|\hat{\xi}|+w(\tau)\leq R⟧ \). This is a result for the specified holding pol
+307	23724	87	inline	R	R\approx0.0840	\mathbf R\approx0.0840	sign \(D=0.05\) m/s, \(\hat{\xi}=0.040\) m, and \(\varepsilon=0.005\) m. Then \( ⟦R\approx0.0840⟧ \) m. At \(\tau=0.20\) s, \(w\approx0.0233\) m and
+308	23815	88	inline	v	v	\mathbf v	For a specified point-mass coordinate with velocity \( ⟦v⟧ \), a force perpendicular to that velocity has zer
+309	23849	88	inline	v	\Delta v=0.10	\Delta \mathbf v=0.10	n by a constant horizontal net force 5 N for 0.20 s. The impulse is 1 N·s and \( ⟦\Delta v=0.10⟧ \) m/s:
+310	23862	88	inline	J	J_{c}(q)	\mathbf J_{c}(q)	In a declared joint-coordinate model \(q\), let \( ⟦J_{c}(q)⟧ \) map joint velocities to a contact-point velocit
+311	23865	88	display	J	\mathbf v_c=J_c\dot q,\qquad	\mathbf v_c=\mathbf J_c\dot q,\qquad	
+312	23866	88	display	J	\tau_c=J_c^T\mathbf F_c,\qquad	\tau_c=\mathbf J_c^T\mathbf F_c,\qquad	
+313	23872	88	inline	v	v_{c}=0	\mathbf v_{c}=0	At an ideal stationary foot contact, \( ⟦v_{c}=0⟧ \) and that contact's mechanical power is zero eve
+314	23906	88	inline	v	\xi=x+v/\omega_{0}	\xi=x+\mathbf v/\omega_{0}	The preceding chapter's fixed-height model uses \( ⟦\xi=x+v/\omega_{0}⟧ \) and nominal capture condition \(|\xi|\leq b\). 
+315	30238	121	inline	e	e	\mathbf e	er question: did Sol receive a particular message \(m\) from Mira in an event \( ⟦e⟧ \) at cue one?
+316	30242	121	inline	e	e	\mathbf e	ne, \(T\) is empty. In the other, \(T\) contains exactly (Mira,Sol,m,e), with \( ⟦e⟧ \) assigned to cue one. No rule of the activity-on
+317	30280	121	inline	e	+a e_{x}	+a \mathbf e_{x}	The identified model places \(+q\) at \( ⟦+a e_{x}⟧ \) and \(-q\) at \(-a e_{x}\), with \(q,a>0\), in 
+318	30280	121	inline	e	-a e_{x}	-a \mathbf e_{x}	The identified model places \(+q\) at \(+a e_{x}\) and \(-q\) at \( ⟦-a e_{x}⟧ \), with \(q,a>0\), in vacuum. The sources are hel
+319	30866	125	inline	e	+a e_{x}	+a \mathbf e_{x}	Place a point source with charge \(+q\) at \( ⟦+a e_{x}⟧ \) and a point source with charge \(-q\) at \(-a e
+320	30866	125	inline	e	-a e_{x}	-a \mathbf e_{x}	e with charge \(+q\) at \(+a e_{x}\) and a point source with charge \(-q\) at \( ⟦-a e_{x}⟧ \), with \(q,a>0\). Here \(e_{x}\) is a unit vecto
+321	30866	125	inline	e	e_{x}	\mathbf e_{x}	) and a point source with charge \(-q\) at \(-a e_{x}\), with \(q,a>0\). Here \( ⟦e_{x}⟧ \) is a unit vector along a fixed Cartesian axis. 
+322	30881	125	inline	e	+a e_{x}	+a \mathbf e_{x}	| Position vectors \( ⟦+a e_{x}⟧ \) and \(-a e_{x}\) | Opposite vectors | The state
+323	30881	125	inline	e	-a e_{x}	-a \mathbf e_{x}	| Position vectors \(+a e_{x}\) and \( ⟦-a e_{x}⟧ \) | Opposite vectors | The stated origin supplies
+324	30891	125	inline	r	r_{i}	\mathbf r_{i}	For a point charge \(q_{i}\) at position \( ⟦r_{i}⟧ \), the electric-field contribution at \(r\) is \(
+325	30891	125	inline	r	r	\mathbf r	nt charge \(q_{i}\) at position \(r_{i}\), the electric-field contribution at \( ⟦r⟧ \) is \(k_{e} q_{i}(r-r_{i})/|r-r_{i}|^{3}\). Supe
+326	30891	125	inline	r	k_{e} q_{i}(r-r_{i})/|r-r_{i}|^{3}	k_{e} q_{i}(\mathbf r-\mathbf r_{i})/|\mathbf r-\mathbf r_{i}|^{3}	 \(q_{i}\) at position \(r_{i}\), the electric-field contribution at \(r\) is \( ⟦k_{e} q_{i}(r-r_{i})/|r-r_{i}|^{3}⟧ \). Superposition adds these vector contributions.
+327	30902	125	inline	e	+a e_{x}	+a \mathbf e_{x}	The positive source's contribution points away from \( ⟦+a e_{x}⟧ \), toward the negative \(x\)-direction. The negat
+328	30902	125	inline	e	-a e_{x}	-a \mathbf e_{x}	he negative \(x\)-direction. The negative source's contribution points toward \( ⟦-a e_{x}⟧ \), also in the negative \(x\)-direction. Hence
+329	30916	125	inline	r	k_{e} q_{i}/|r-r_{i}|	k_{e} q_{i}/|\mathbf r-\mathbf r_{i}|	With the chosen reference, a point charge contributes \( ⟦k_{e} q_{i}/|r-r_{i}|⟧ \) to the scalar potential. Potentials add as scal
+330	30916	125	inline	E	E=-\nabla\varphi	\mathbf E=-\nabla\varphi	Potentials add as scalars; the field is related to their spatial variation by \( ⟦E=-\nabla\varphi⟧ \).[7] Here,
+331	30938	125	display	E	E_x(0)=-\left.\frac{d\varphi(x,0,0)}{dx}\right|_{x=0}	\mathbf E_x(0)=-\left.\frac{d\varphi(x,0,0)}{dx}\right|_{x=0}	
+332	30963	125	inline	E	E_{*}=2k_e q/a^{2}	\mathbf E_{*}=2k_e q/a^{2}	Let \( ⟦E_{*}=2k_e q/a^{2}⟧ \) denote the original positive midpoint field mag
+333	30967	125	inline	e	\pm a e_{x}	\pm a \mathbf e_{x}	| Move the same signed sources from \( ⟦\pm a e_{x}⟧ \) to \(\pm2a e_{x}\) | Origin | \(-(E_{*}/4)e_{x}
+334	30967	125	inline	e	\pm2a e_{x}	\pm2a \mathbf e_{x}	| Move the same signed sources from \(\pm a e_{x}\) to \( ⟦\pm2a e_{x}⟧ \) | Origin | \(-(E_{*}/4)e_{x}\) |
+335	30967	125	inline	Ee	-(E_{*}/4)e_{x}	-(\mathbf E_{*}/4)\mathbf e_{x}	ve the same signed sources from \(\pm a e_{x}\) to \(\pm2a e_{x}\) | Origin | \( ⟦-(E_{*}/4)e_{x}⟧ \) |
+336	30968	125	inline	Ee	+E_{*} e_{x}	+\mathbf E_{*} \mathbf e_{x}	| Exchange which signed source occupies each original position | Origin | \( ⟦+E_{*} e_{x}⟧ \) |
+337	30969	125	inline	e	e_{x}	\mathbf e_{x}	| Rotate the entire pair by 90° so \( ⟦e_{x}⟧ \) maps to \(e_{y}\) | Origin | \(-E_{*} e_{y}\) |
+338	30969	125	inline	e	e_{y}	\mathbf e_{y}	| Rotate the entire pair by 90° so \(e_{x}\) maps to \( ⟦e_{y}⟧ \) | Origin | \(-E_{*} e_{y}\) |
+339	30969	125	inline	Ee	-E_{*} e_{y}	-\mathbf E_{*} \mathbf e_{y}	| Rotate the entire pair by 90° so \(e_{x}\) maps to \(e_{y}\) | Origin | \( ⟦-E_{*} e_{y}⟧ \) |
+340	30970	125	inline	Ee	-E_{*} e_{x}	-\mathbf E_{*} \mathbf e_{x}	ate both sources and the observation point by the same vector \(d\) | \(d\) | \( ⟦-E_{*} e_{x}⟧ \) |
+341	30980	125	inline	r	\varphi(-r)=-\varphi(r)	\varphi(-\mathbf r)=-\varphi(\mathbf r)	tes the original functions at opposite observation points. Substitution gives \( ⟦\varphi(-r)=-\varphi(r)⟧ \) and \(E(-r)=E(r)\), with vector components comp
+342	30980	125	inline	Er	E(-r)=E(r)	\mathbf E(-\mathbf r)=\mathbf E(\mathbf r)	posite observation points. Substitution gives \(\varphi(-r)=-\varphi(r)\) and \( ⟦E(-r)=E(r)⟧ \), with vector components compared in the fixed a
+343	30998	125	inline	e	+a e_{x}	+a \mathbf e_{x}	ce values and a specified linear readout. Order the sources so \(q_{1}=q\) at \( ⟦+a e_{x}⟧ \) and \(q_{2}=-q\) at \(-a e_{x}\). For scalar we
+344	30998	125	inline	e	-a e_{x}	-a \mathbf e_{x}	readout. Order the sources so \(q_{1}=q\) at \(+a e_{x}\) and \(q_{2}=-q\) at \( ⟦-a e_{x}⟧ \). For scalar weights \(w_{1}\),\(w_{2}\),
+345	31042	125	inline	E	E=-\nabla\varphi	\mathbf E=-\nabla\varphi	e, vector superposition, point-charge potential, the potential reference, and \( ⟦E=-\nabla\varphi⟧ \). EX13 fixes the configuration; the axis derivat
+346	32505	AppB	inline	u	\langle u,v\rangle	\langle \mathbf u,v\rangle	| \( ⟦\langle u,v\rangle⟧ \); \(\lVert v\rVert\) | Inner product; its induce
+347	32514	AppB	display	u	\langle u,v\rangle=\sum_j\overline{u_j}v_j,	\langle \mathbf u,v\rangle=\sum_j\overline{\mathbf u_j}v_j,	
+348	32529	AppB	inline	u	x_{n+1}=F(x_{n},u_{n})	x_{n+1}=F(x_{n},\mathbf u_{n})	| \( ⟦x_{n+1}=F(x_{n},u_{n})⟧ \) | Discrete controlled update | The admissible s
+349	32530	AppB	inline	u	\dot{x}=f(x,u,t)	\dot{x}=f(x,\mathbf u,t)	| \( ⟦\dot{x}=f(x,u,t)⟧ \) | Differential state equation | Regularity, exi
+350	32535	AppB	inline	u	\nabla\cdot u	\nabla\cdot \mathbf u	| \(\nabla f\); \( ⟦\nabla\cdot u⟧ \); \(\nabla\times u\) | Gradient; divergence; thr
+351	32535	AppB	inline	u	\nabla\times u	\nabla\times \mathbf u	| \(\nabla f\); \(\nabla\cdot u\); \( ⟦\nabla\times u⟧ \) | Gradient; divergence; three-dimensional curl 
+352	32539	AppB	inline	u	u	\mathbf u	For a scalar field carried along a trajectory with velocity \( ⟦u⟧ \),
+353	32584	AppB	inline	u	u	\mathbf u	| \( ⟦u⟧ \) | Velocity field | m/s |
+354	32670	AppC	inline	x	f(x)=x^{2}	f(\mathbf x)=\mathbf x^{2}	For example, \( ⟦f(x)=x^{2}⟧ \) from \(\mathbb{R}\) to \([0,\infty)\) is surjec
+355	32676	AppC	inline	x	P(x)\Rightarrow Q(x)	P(\mathbf x)\Rightarrow Q(\mathbf x)	A universal implication \( ⟦P(x)\Rightarrow Q(x)⟧ \) says that every admitted case satisfying \(P\) 
+356	32676	AppC	inline	x	\mathbb{R}, x>1	\mathbb{R}, \mathbf x>1	ing \(P\) also satisfies \(Q\). Its converse requires a separate argument. On \( ⟦\mathbb{R}, x>1⟧ \) implies \(x>0\), while \(x=1/2\) defeats the co
+357	32676	AppC	inline	x	x>0	\mathbf x>0	\). Its converse requires a separate argument. On \(\mathbb{R}, x>1\) implies \( ⟦x>0⟧ \), while \(x=1/2\) defeats the converse.
+358	32676	AppC	inline	x	x=1/2	\mathbf x=1/2	e requires a separate argument. On \(\mathbb{R}, x>1\) implies \(x>0\), while \( ⟦x=1/2⟧ \) defeats the converse.
+359	32681	AppC	display	x	\forall x\in X\ \exists y\in X:\ y=x	\forall \mathbf x\in X\ \exists y\in X:\ y=\mathbf x	
+360	32684	AppC	inline	x	x	\mathbf x	is true, because the witness can depend on \( ⟦x⟧ \). The statement \(\exists y\in X\ \forall x\in X
+361	32684	AppC	inline	x	\exists y\in X\ \forall x\in X:y=x	\exists y\in X\ \forall \mathbf x\in X:y=\mathbf x	is true, because the witness can depend on \(x\). The statement \( ⟦\exists y\in X\ \forall x\in X:y=x⟧ \) is false: neither candidate equals both element
+362	32700	AppC	inline	u	n(u)=1-u	n(\mathbf u)=1-\mathbf u	An ordered grade interval permits further choices. With standard negation \( ⟦n(u)=1-u⟧ \) and min/max as conjunction/disjunction, \(u=0.3
+363	32700	AppC	inline	u	u=0.3	\mathbf u=0.3	. With standard negation \(n(u)=1-u\) and min/max as conjunction/disjunction, \( ⟦u=0.3⟧ \) gives \(\min(u,n(u))=0.3\) and \(\max(u,n(u))=0
+364	32700	AppC	inline	u	\min(u,n(u))=0.3	\min(\mathbf u,n(\mathbf u))=0.3	negation \(n(u)=1-u\) and min/max as conjunction/disjunction, \(u=0.3\) gives \( ⟦\min(u,n(u))=0.3⟧ \) and \(\max(u,n(u))=0.7\). These are the specifi
+365	32700	AppC	inline	u	\max(u,n(u))=0.7	\max(\mathbf u,n(\mathbf u))=0.7	 min/max as conjunction/disjunction, \(u=0.3\) gives \(\min(u,n(u))=0.3\) and \( ⟦\max(u,n(u))=0.7⟧ \). These are the specified graded operations, not
+366	32711	AppC	display	x	e\cdot x=x,\qquad (gh)\cdot x=g\cdot(h\cdot x).	e\cdot \mathbf x=\mathbf x,\qquad (gh)\cdot \mathbf x=g\cdot(h\cdot \mathbf x).	
+367	32714	AppC	inline	x	x	\mathbf x	The orbit of \( ⟦x⟧ \) collects its images under the group. Its stabil
+368	32718	AppC	inline	x	r(x)=x+1	r(\mathbf x)=\mathbf x+1	The group concept is broader than pairing. On {0,1,2,3}, rotation \( ⟦r(x)=x+1⟧ \) modulo four returns after four applications. It
+369	32726	AppC	inline	u	L(\alpha u+\beta v)=\alpha L(u)+\beta L(v)	L(\alpha \mathbf u+\beta v)=\alpha L(\mathbf u)+\beta L(v)	A linear map satisfies \( ⟦L(\alpha u+\beta v)=\alpha L(u)+\beta L(v)⟧ \). Its matrix records its action on a chosen basi
+370	32731	AppC	display	x	M=\begin{pmatrix}1&1\\1&-1\end{pmatrix},	M=\begin{pmatri\mathbf x}1&1\\1&-1\end{pmatri\mathbf x},	
+371	32733	AppC	display	x	M\binom{x}{y}=\binom{x+y}{x-y},	M\binom{\mathbf x}{y}=\binom{\mathbf x+y}{\mathbf x-y},	
+372	32737	AppC	inline	x	x=(s+d)/2	\mathbf x=(s+d)/2	ver \(\mathbb{R}, M^{-1}=M/2\). Given sum \(s\) and difference \(d\), recover \( ⟦x=(s+d)/2⟧ \) and \(y=(s-d)/2\).
+373	32739	AppC	inline	x	x+y	\mathbf x+y	athbb{F}_{2}\), however, \(-1=1\) and \(2=0\). Both output coordinates become \( ⟦x+y⟧ \). The distinct inputs (0,0) and (1,1) both map t
+374	32752	AppC	display	u	\langle u,v\rangle=\sum_j\overline{u_j}v_j,	\langle \mathbf u,v\rangle=\sum_j\overline{\mathbf u_j}v_j,	
+375	32760	AppC	inline	x	\mathbb{R}^{2}, P(x,y)=(x,0)	\mathbb{R}^{2}, P(\mathbf x,y)=(\mathbf x,0)	Projection extracts a component. On \( ⟦\mathbb{R}^{2}, P(x,y)=(x,0)⟧ \) projects onto the first coordinate axis, and \(
+376	32760	AppC	inline	x	(I-P)(x,y)=(0,y)	(I-P)(\mathbf x,y)=(0,y)	\(\mathbb{R}^{2}, P(x,y)=(x,0)\) projects onto the first coordinate axis, and \( ⟦(I-P)(x,y)=(0,y)⟧ \) extracts the other component. Applying \(P\) tw
+377	32760	AppC	inline	x	x^{2}+y^{2}	\mathbf x^{2}+y^{2}	lying \(P\) twice changes nothing: \(P^{2}=P\). The squared norm separates as \( ⟦x^{2}+y^{2}⟧ \) because the components are orthogonal.
+378	32803	AppC	inline	u	u=(u_{x},u_{y},u_{z})	\mathbf u=(\mathbf u_{x},\mathbf u_{y},\mathbf u_{z})	The divergence of a vector field \( ⟦u=(u_{x},u_{y},u_{z})⟧ \) is the scalar
+379	32807	AppC	display	u	=\partial_xu_x+\partial_yu_y+\partial_zu_z.	=\partial_x\mathbf u_x+\partial_y\mathbf u_y+\partial_z\mathbf u_z.	
+380	32814	AppC	display	x	\begin{pmatrix}	\begin{pmatri\mathbf x}	
+381	32815	AppC	display	u	\partial_yu_z-\partial_zu_y\\	\partial_y\mathbf u_z-\partial_z\mathbf u_y\\	
+382	32816	AppC	display	u	\partial_zu_x-\partial_xu_z\\	\partial_z\mathbf u_x-\partial_x\mathbf u_z\\	
+383	32817	AppC	display	u	\partial_xu_y-\partial_yu_x	\partial_x\mathbf u_y-\partial_y\mathbf u_x	
+384	32818	AppC	display	x	\end{pmatrix}.	\end{pmatri\mathbf x}.	
+385	32823	AppC	inline	ux	q=x^{2}+y^{2}, u=(x,-y,0)	q=\mathbf x^{2}+y^{2}, \mathbf u=(\mathbf x,-y,0)	For dimensionless polynomial examples, take \( ⟦q=x^{2}+y^{2}, u=(x,-y,0)⟧ \), and \(w=(-y,x,0)\). Direct differentiation giv
+386	32823	AppC	inline	x	w=(-y,x,0)	w=(-y,\mathbf x,0)	or dimensionless polynomial examples, take \(q=x^{2}+y^{2}, u=(x,-y,0)\), and \( ⟦w=(-y,x,0)⟧ \). Direct differentiation gives \(\nabla q=(2x,2y
+387	32823	AppC	inline	x	\nabla q=(2x,2y,0)	\nabla q=(2\mathbf x,2y,0)	q=x^{2}+y^{2}, u=(x,-y,0)\), and \(w=(-y,x,0)\). Direct differentiation gives \( ⟦\nabla q=(2x,2y,0)⟧ \), \(\operatorname{div} u=0\), and \(\operatornam
+388	32823	AppC	inline	u	\operatorname{div} u=0	\operatorname{div} \mathbf u=0	)\), and \(w=(-y,x,0)\). Direct differentiation gives \(\nabla q=(2x,2y,0)\), \( ⟦\operatorname{div} u=0⟧ \), and \(\operatorname{curl} u=0\). But \(\operat
+389	32823	AppC	inline	u	\operatorname{curl} u=0	\operatorname{curl} \mathbf u=0	differentiation gives \(\nabla q=(2x,2y,0)\), \(\operatorname{div} u=0\), and \( ⟦\operatorname{curl} u=0⟧ \). But \(\operatorname{div} w=0\) while \(\operat
+390	32833	AppC	inline	ux	\dot{x}(t)=u(x(t),t)	\dot{\mathbf x}(t)=\mathbf u(\mathbf x(t),t)	Let a trajectory satisfy \( ⟦\dot{x}(t)=u(x(t),t)⟧ \). Applying the chain rule to a scalar field \(f\
+391	32843	AppC	inline	x	f(x,t)=x^{2}+t	f(\mathbf x,t)=\mathbf x^{2}+t	For a dimensionless one-dimensional example, let \( ⟦f(x,t)=x^{2}+t⟧ \) and \(x(t)=2+3t\). The composite is \(4+13t+9t^
+392	32843	AppC	inline	x	x(t)=2+3t	\mathbf x(t)=2+3t	For a dimensionless one-dimensional example, let \(f(x,t)=x^{2}+t\) and \( ⟦x(t)=2+3t⟧ \). The composite is \(4+13t+9t^{2}\), so its deri
+393	32843	AppC	inline	x	3\cdot2x=12+18t	3\cdot2\mathbf x=12+18t	ime derivative is only 1. The advective contribution supplies the difference: \( ⟦3\cdot2x=12+18t⟧ \) along the trajectory.
+394	32845	AppC	inline	ux	u=(x,-y,0)	\mathbf u=(\mathbf x,-y,0)	For the steady field \( ⟦u=(x,-y,0)⟧ \), the partial time derivative of \(u\) vanishes,
+395	32845	AppC	inline	u	u	\mathbf u	For the steady field \(u=(x,-y,0)\), the partial time derivative of \( ⟦u⟧ \) vanishes, while \((u\cdot\nabla)u=(x,y,0)\). Ap
+396	32845	AppC	inline	ux	(u\cdot\nabla)u=(x,y,0)	(\mathbf u\cdot\nabla)\mathbf u=(\mathbf x,y,0)	dy field \(u=(x,-y,0)\), the partial time derivative of \(u\) vanishes, while \( ⟦(u\cdot\nabla)u=(x,y,0)⟧ \). Applying the chain rule to velocity components
+397	32845	AppC	inline	x	x=y=0	\mathbf x=y=0	y components therefore gives nonzero material acceleration away from the axis \( ⟦x=y=0⟧ \).
+398	32856	AppC	display	x	\dot x=-kx,\quad k>0,\quad x(0)=x_0,	\dot \mathbf x=-k\mathbf x,\quad k>0,\quad \mathbf x(0)=\mathbf x_0,	
+399	32857	AppC	display	x	\qquad x(t)=x_0e^{-kt},\quad t\ge0,	\qquad \mathbf x(t)=\mathbf x_0e^{-kt},\quad t\ge0,	
+400	32862	AppC	inline	x	|x(t)|\leq|x_{0}|	|\mathbf x(t)|\leq|\mathbf x_{0}|	Moreover, \( ⟦|x(t)|\leq|x_{0}|⟧ \) and \(x(t)\to0\). Given any tolerance \(\vareps
+401	32862	AppC	inline	x	x(t)\to0	\mathbf x(t)\to0	Moreover, \(|x(t)|\leq|x_{0}|\) and \( ⟦x(t)\to0⟧ \). Given any tolerance \(\varepsilon>0\), an init
+402	32864	AppC	inline	x	x_{n+1}=-2x_n	\mathbf x_{n+1}=-2\mathbf x_n	fixed point alone would not establish either conclusion. For the discrete map \( ⟦x_{n+1}=-2x_n⟧ \), zero is fixed while nonzero magnitudes double.
+403	34185	AppH	inline	e	+a e_{x}	+a \mathbf e_{x}	Specification: place \(+q\) at \( ⟦+a e_{x}⟧ \) and \(-q\) at \(-a e_{x}\), with \(q,a>0\). Wor
+404	34185	AppH	inline	e	-a e_{x}	-a \mathbf e_{x}	Specification: place \(+q\) at \(+a e_{x}\) and \(-q\) at \( ⟦-a e_{x}⟧ \), with \(q,a>0\). Work in vacuum, set \(k_{e}=1/
+405	34193	AppH	inline	E	E:D\to \mathbb{R}^{3}	\mathbf E:D\to \mathbb{R}^{3}	n, not another source. Potential \(\varphi:D\to \mathbb{R}\) is scalar; field \( ⟦E:D\to \mathbb{R}^{3}⟧ \) is vector-valued.
+406	34198	AppH	display	e	\begin{aligned}	\begin{align\mathbf{e}d}	
+407	34207	AppH	display	e	\end{aligned}	\end{align\mathbf{e}d}	
+408	34218	AppH	inline	E	E_{x}(0)=-2k_{e}q/a^{2}	\mathbf E_{x}(0)=-2k_{e}q/a^{2}	ng axis, \(\varphi(x,0,0)=2k_e q x/(a^2-x^2)\); its derivative at zero checks \( ⟦E_{x}(0)=-2k_{e}q/a^{2}⟧ \).
+409	34220	AppH	inline	E	E=-\nabla\varphi	\mathbf E=-\nabla\varphi	e different reports. The full potential function retains the gradient through \( ⟦E=-\nabla\varphi⟧ \); the single number \(\varphi(0)\) does not.
+410	34231	AppH	inline	E	E	\mathbf E	q\) is measured in coulombs and \(a\) in metres; \(k_{e}\) has units N·m²/C². \( ⟦E⟧ \) has units N/C, \(\varphi\) has units J/C, and e
+411	34267	AppH	inline	e	e	\mathbf e	ntrol: add a separate completed-transfer premise with message \(m\) and event \( ⟦e⟧ \):
+412	34270	AppH	display	e	\operatorname{Receives}(b,a,m,e)	\operatorname{Receives}(b,a,m,\mathbf e)	
+413	34271	AppH	display	e	\iff\operatorname{Sends}(a,b,m,e).	\iff\operatorname{Sends}(a,b,m,\mathbf e).	
+414	34309	AppH	inline	F	hF=Th	h\mathbf F=Th	est. If \(h:X\to Y\) is meant to preserve an update, the relevant equation is \( ⟦hF=Th⟧ \). Relation preservation and reflection require t

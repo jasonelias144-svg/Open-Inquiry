@@ -1,0 +1,15 @@
+{
+  "revision": 20,
+  "edition": "Complete_Master",
+  "counts": {
+    "drawn_mermaid_blocks": 4,
+    "diagram_source_comments_excluded": 4,
+    "table_leadins_kept": 190,
+    "short_tables_boxed": 301,
+    "display_leadins_joined": 1328,
+    "display_continuations_joined": 107,
+    "standalone_url_lines": 27,
+    "long_tables_retained": 50
+  },
+  "generated_markdown_sha256": "03342d5e22c7eccfcdaa7a156fcfea3cbfad982d763a2275c80b8ee0734e0377"
+}

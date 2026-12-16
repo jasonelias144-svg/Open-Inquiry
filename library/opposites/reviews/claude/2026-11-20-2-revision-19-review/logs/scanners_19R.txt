@@ -1,0 +1,29 @@
+# my scanners (tools/ of the Revision 19 package) on ChatGPT's complete edition
+## folioclash
+0 clashes
+## inkhits
+0 words touched on 0 figure pages
+## hiddenlines
+0 text-bearing white fills over earlier line art
+## textclash
+29 overlapping glyph pairs on 11 figure pages
+## splittables
+25 split tables; 351 tables in master
+## leadins
+4 lead-ins cut off
+495	Seek	Step
+1038	𝑇𝑥	𝑛
+1070	time coordinate	Selected completed
+1081	convention	Working reading and
+## widows
+text block width 462 pt
+widows 1
+  W 445 𝑝 𝑞 𝑝∧𝑞 𝑝∨𝑞 𝑝⊕𝑞 𝑝→𝑞
+orphans 1
+  O 187 For 𝐶, each coordinate would have to satisfy 𝑥𝑖= 1−𝑥𝑖. There
+pages ending in a broken word 0
+## monofont
+11	1	['04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8']
+702	16	['000', '000', '001', '001', '010']
+## xrefnames
+entries 256 | figures referred to 89 | named more than one way 0 | entries equal to the title in capitals 256

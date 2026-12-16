@@ -1,0 +1,238 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.43}
+\definecolor{palegray}{gray}{0.85}
+\definecolor{softgray}{gray}{0.925}
+\definecolor{halfgray}{gray}{0.42}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.27em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% -------- FIGURE 13 --------
+\figurehead{13}{46}{The same position, two recoverable velocities}
+A single position report merges two possible motions. With an exact constant-velocity law, one earlier position and the known interval distinguish them.
+\[
+ x_{n+1}=x_n+\Delta v_n,\qquad v_{n+1}=v_n,\qquad
+ v_n=\frac{y_n-y_{n-1}}{\Delta},\quad y_n=x_n.
+\]
+\vspace{0.32cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\footnotesize}]
+  \node[font=\scriptsize\sffamily\bfseries,anchor=west] at (0.7,5.63) {TWO HISTORIES WITH ONE PRESENT REPORT};
+  \draw[->,line width=0.9pt] (1.55,0.70)--(13.57,0.70) node[anchor=west] {$t/\Delta$};
+  \draw[->,line width=0.9pt] (7.46,0.15)--(7.46,5.45) node[anchor=west,xshift=6pt,yshift=-6pt] {$x$};
+  \foreach \yy/\text in {1.43/{$-1$},3.02/{$0$},4.61/{$+1$}} {
+     \draw[palegray,dashed,line width=0.58pt] (1.55,\yy)--(11.41,\yy);
+     \node[anchor=east,font=\scriptsize] at (1.30,\yy) {\text};
+  }
+  \foreach \xx/\t in {3.51/-1,7.46/0,11.41/1} {
+    \draw[palegray,dashed,line width=0.55pt] (\xx,0.70)--(\xx,5.17);
+    \node[font=\scriptsize] at (\xx,-0.10) {$\t$};
+  }
+  % solid: from past -1, current 0, future +1
+  \draw[black,line width=1.45pt] (3.51,1.43)--(11.41,4.61);
+  % dashed: past +1, current 0, future -1
+  \draw[halfgray,dashed,line width=1.4pt,dash pattern=on 4pt off 2.4pt] (3.51,4.61)--(11.41,1.43);
+  \fill[white,draw=black,line width=1.0pt] (7.46,3.02) circle (3.1pt);
+  \fill[black] (3.51,1.43) circle (2.5pt);
+  \fill[halfgray] (3.51,4.61) circle (2.5pt);
+  \node[anchor=west,font=\scriptsize] at (11.56,4.61) {$v=+1/\Delta$};
+  \node[anchor=west,font=\scriptsize,color=halfgray] at (11.56,1.43) {$v=-1/\Delta$};
+  \node[anchor=west,font=\scriptsize] at (8.12,5.03) {same $y_n=0$};
+  \node[font=\scriptsize,anchor=east] at (3.28,1.09) {$y_{n-1}=-1$};
+  \node[font=\scriptsize,anchor=east,color=halfgray] at (3.28,4.95) {$y_{n-1}=+1$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.20cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{History resolves the missing state variable only through the motion law.}
+Both trajectories have present position $0$; their previous positions imply velocities $+1/\Delta$ and $-1/\Delta$ respectively, with position measured in the plotted units.
+}}\end{center}
+\vspace{0.14cm}
+\capline{Reading the figure}\par
+Line style identifies the candidate trajectory. The open marker is their shared present report. Knowing just that marker does not determine the next position; retaining the earlier report does so under the stipulated model.
+\scope{The exact discrete constant-velocity model of Chapter 46.5, with $\Delta>0$ and plotted time and position normalized by the indicated units. For changing velocity, a two-position quotient need not equal instantaneous velocity.}
+\xref{FIGURE 52: THE SAME INITIAL SHAPE CAN HAVE OPPOSED FUTURES}
+\xref{FIGURE 11: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+
+\newpage
+% -------- FIGURE 14 --------
+\figurehead{14}{47}{A reference turns phase into a readable distinction}
+Two opposite carrier phases are distinct as waves but identical to an intensity-only receiver. An aligned phase reference changes which distinction reaches the record.
+\[
+ v_{\varphi}(t)=A\cos(\omega t+\varphi),\qquad
+ \langle v_{\varphi}^{\,2}\rangle=\frac{A^2}{2},\qquad
+ (Y_c,Y_s)=(A\cos\varphi,A\sin\varphi).
+\]
+\vspace{0.25cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\footnotesize}]
+ \node[font=\scriptsize\sffamily\bfseries] at (3.70,5.54) {TWO CARRIER PHASES};
+ \node[font=\scriptsize\sffamily\bfseries] at (11.10,5.54) {TWO OBSERVATION CONTRACTS};
+ \draw[palegray,line width=0.6pt] (7.39,0.40)--(7.39,5.71);
+ % carrier wave comparison time 0..2 periods
+ \foreach \base/\pol in {3.85/1,1.67/-1} {
+   \draw[palegray] (0.83,\base)--(6.55,\base);
+   \begin{scope}[shift={(0.9,\base)},xscale=1.42,yscale=0.57]
+     \ifnum\pol=1
+       \draw[line width=1.25pt,smooth,samples=110,domain=0:4] plot (\x,{cos(180*\x)});
+     \else
+       \draw[line width=1.25pt,color=halfgray,dashed,dash pattern=on 4pt off 2pt,smooth,samples=110,domain=0:4] plot (\x,{-cos(180*\x)});
+     \fi
+   \end{scope}
+ }
+ \node[anchor=west,font=\scriptsize] at (1.03,4.64) {$\varphi=0$};
+ \node[anchor=west,font=\scriptsize,color=halfgray] at (1.03,2.46) {$\varphi=\pi$};
+ \node[font=\scriptsize,color=midgray] at (3.76,0.55) {equal amplitude, opposite phase};
+ % readout one: same intensity
+ \node[font=\scriptsize\sffamily] at (11.10,5.05) {INTENSITY ONLY};
+ \draw[->,line width=0.75pt] (9.1,4.25)--(13.27,4.25) node[anchor=west] {$I$};
+ \draw[line width=3pt,color=palegray] (10.2,4.25)--(12.2,4.25);
+ \fill[black] (11.2,4.25) circle (2.6pt);
+ \draw[halfgray,line width=0.9pt] (11.2,4.25) circle (5.0pt);
+ \node[font=\scriptsize] at (11.20,3.79) {$A^2/2$ for both};
+ % readout two: phase sensitive quadratures
+ \node[font=\scriptsize\sffamily] at (11.10,3.02) {ALIGNED REFERENCE};
+ \draw[->,line width=0.77pt] (8.80,1.28)--(13.55,1.28) node[anchor=west] {$Y_c$};
+ \draw[->,line width=0.77pt] (11.15,0.46)--(11.15,2.62) node[anchor=west,xshift=5pt,yshift=-5pt] {$Y_s$};
+ \draw[->,line width=1.15pt] (11.15,1.28)--(12.90,1.28);
+ \draw[->,line width=1.15pt,color=halfgray,dashed,dash pattern=on 3pt off 2pt] (11.15,1.28)--(9.40,1.28);
+ \fill[black] (12.90,1.28) circle (2.4pt);
+ \fill[halfgray] (9.40,1.28) circle (2.4pt);
+ \node[font=\scriptsize] at (12.88,0.82) {$(A,0)$};
+ \node[font=\scriptsize,color=halfgray] at (9.35,0.82) {$(-A,0)$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.18cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{The waves were distinct before the reference was added.}
+The new receiver makes that distinction observable; it does not retrieve it from the original intensity number.
+}}\end{center}
+\vspace{0.13cm}
+\capline{Reading the figure}\par
+Opposite phases produce the same mean squared field, but opposite in-phase quadratures. A shared time origin and calibrated reference determine which sign is assigned to each message.
+\scope{Exactly $\varphi\in\{0,\pi\}$, $A>0$, known carrier frequency and gain, and averaging over an integer number of periods. The reference must be phase aligned; an unknown offset can interchange the labels. This is not a claim of phase recovery by intensity alone.}
+\xref{FIGURE 39: EQUAL LOCAL STATES, UNEQUAL JOINT CORRELATIONS}
+\xref{FIGURE 44: THE FOURIER TRANSFORM TESTS RETAINED COHERENCE}
+
+\newpage
+% -------- FIGURE 15 --------
+\figurehead{15}{47}{Resonance is a response, not a guaranteed reception}
+A driven coordinate can have a frequency-selective steady response. The peak depends on damping; even a matching drive cannot excite a coordinate when its coupling is zero.
+\[
+ m\ddot x+c\dot x+kx=gF_0\cos(\Omega t),\qquad
+ X(\Omega)=\frac{|g|F_0}{\sqrt{(k-m\Omega^2)^2+c^2\Omega^2}}.
+\]
+\vspace{0.18cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\footnotesize}]
+ % chart x 1.45..13.4, y 0.76..5.54. units 2.5 f range 0..3 amp
+ \node[font=\scriptsize\sffamily\bfseries,anchor=west] at (1.42,5.70) {NORMALIZED DISPLACEMENT AMPLITUDE: $m=k=gF_0=1$};
+ \draw[->,line width=0.88pt] (1.43,0.83)--(13.90,0.83) node[anchor=west] {$\Omega$};
+ \draw[->,line width=0.88pt] (1.43,0.83)--(1.43,5.29) node[above] {$X$};
+ \foreach \om/\lab in {0/0,0.5/{0.5},1/1,1.5/{1.5},2/2,2.5/{2.5}} {
+   \pgfmathsetmacro{\xx}{1.43+4.35*\om}
+   \draw[palegray] (\xx,0.83)--(\xx,0.95);
+   \node[font=\scriptsize] at (\xx,0.53) {$\lab$};
+ }
+ \foreach \val in {1,2,3} {
+   \pgfmathsetmacro{\yy}{0.83+1.18*\val}
+   \draw[palegray,dashed] (1.43,\yy)--(13.0,\yy);
+   \node[font=\scriptsize,anchor=east] at (1.26,\yy) {$\val$};
+ }
+ % natural frequency
+ \draw[halfgray,dotted,line width=1.0pt] (5.78,0.83)--(5.78,5.18);
+ \node[font=\scriptsize,color=midgray,anchor=west] at (5.93,5.18) {$\omega_0=1$};
+ \begin{scope}[shift={(1.43,0.83)},xscale=4.35,yscale=1.18]
+   \draw[black,line width=1.45pt,smooth,samples=260,domain=0:2.55] plot (\x,{1/sqrt((1-\x*\x)^2+0.3*0.3*\x*\x)});
+   \draw[halfgray,line width=1.3pt,dashed,dash pattern=on 4pt off 2.3pt,smooth,samples=260,domain=0:2.55] plot (\x,{1/sqrt((1-\x*\x)^2+0.8*0.8*\x*\x)});
+ \end{scope}
+ \node[font=\scriptsize,anchor=west] at (7.90,4.62) {solid: $c=0.3$};
+ \node[font=\scriptsize,color=halfgray,anchor=west] at (7.90,4.20) {dashed: $c=0.8$};
+ \node[font=\scriptsize,color=midgray,anchor=west] at (8.10,3.64) {different peak frequencies};
+\end{tikzpicture}
+\end{center}
+\vspace{0.12cm}
+\[
+\Omega_{\mathrm{peak}}^2=\frac{k}{m}-\frac{c^2}{2m^2}>0
+\quad\text{(condition for a nonzero displacement peak).}
+\]
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{A resonant frequency does not guarantee a detected signal.}
+When $g=0$, $X=0$; if the chosen output is $y=\lambda x$ with $\lambda=0$, motion may occur but the recorded output is zero.
+}}\end{center}
+\vspace{0.12cm}
+\capline{Reading the figure}\par
+The solid and dashed curves use the same axes and forcing scale, changing only damping. Their peak locations lie below $\omega_0$; greater damping broadens the response and can eliminate a nonzero displacement peak entirely.
+\scope{Linear steady-state forced oscillator from Chapter 47.8, with $m=k=F_0=g=1$ and two stipulated positive damping coefficients. The curves exclude transients and do not demonstrate that a detector can decode a message. Coupling and readout must both be specified.}
+\xref{FIGURE 24: A MISSING FIRST HARMONIC IS NOT MISSING ORDER}
+\xref{FIGURE 14: A REFERENCE TURNS PHASE INTO A READABLE DISTINCTION}
+
+\newpage
+% -------- FIGURE 16 --------
+\figurehead{16}{47}{Interference reveals phase only to the extent measured}
+A coherent reference makes relative phase affect an intensity. But one interference intensity need not identify an unknown phase uniquely; changing the reference can add a needed distinction.
+\[
+ I_V(U)=|U+V|^2=|U|^2+|V|^2+2\operatorname{Re}(U\overline V).
+\]
+\vspace{0.18cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\footnotesize}]
+ \node[font=\scriptsize\sffamily\bfseries] at (2.64,6.05) {TWO ADMITTED PHASORS};
+ \node[font=\scriptsize\sffamily\bfseries] at (9.48,6.05) {TWO REFERENCE CHOICES};
+ \draw[palegray,line width=0.7pt] (5.67,0.46)--(5.67,5.78);
+ % Argand figure
+ \draw[->,line width=0.87pt] (0.70,3.00)--(5.15,3.00);
+ \node[anchor=north east] at (5.15,2.78) {$\operatorname{Re}U$};
+ \draw[->,line width=0.87pt] (2.55,0.63)--(2.55,5.10) node[above] {$\operatorname{Im}U$};
+ \draw[->,line width=1.35pt] (2.55,3.00)--(2.55,4.67);
+ \draw[->,line width=1.35pt,dashed,color=halfgray,dash pattern=on 4pt off 2pt] (2.55,3.00)--(2.55,1.33);
+ \fill[black] (2.55,4.67) circle (2.9pt);
+ \fill[halfgray] (2.55,1.33) circle (2.9pt);
+ \node[font=\scriptsize,anchor=west] at (3.05,4.94) {$U=+i$};
+ \node[font=\scriptsize,anchor=west,color=halfgray] at (3.05,1.00) {$U=-i$};
+ \draw[palegray] (2.55,3.00) circle (1.67cm);
+ \node[font=\scriptsize,color=midgray] at (2.75,0.57) {$|U|^2=1$ for both};
+ % right readout boxes
+ \node[anchor=west,font=\scriptsize\sffamily] at (6.35,4.96) {REFERENCE $V=1$};
+ \draw[line width=0.72pt] (6.38,4.42)--(12.65,4.42);
+ \node[anchor=west,font=\scriptsize] at (6.46,4.00) {$I_1(+i)=2$};
+ \node[anchor=west,font=\scriptsize,color=halfgray] at (9.80,4.00) {$I_1(-i)=2$};
+ \fill[black] (9.27,4.42) circle (3pt);
+ \draw[halfgray,line width=0.8pt] (9.27,4.42) circle (5.0pt);
+ \node[font=\scriptsize,color=midgray] at (9.46,3.53) {same output};
+ \node[anchor=west,font=\scriptsize\sffamily] at (6.35,2.79) {CHANGED REFERENCE $V=i$};
+ \draw[->,line width=0.74pt] (6.37,1.87)--(12.82,1.87) node[anchor=west] {$I_i$};
+ \fill[halfgray] (6.55,1.87) circle (3pt);
+ \fill[black] (12.37,1.87) circle (3pt);
+ \node[font=\scriptsize,color=halfgray] at (6.88,1.44) {$I_i(-i)=0$};
+ \node[font=\scriptsize] at (11.68,1.44) {$I_i(+i)=4$};
+ \node[font=\scriptsize,color=midgray] at (9.43,0.69) {different outputs};
+\end{tikzpicture}
+\end{center}
+\vspace{0.16cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{A new measurement separates these two candidates; it does not invert every intensity map.}
+With $U\in\{+i,-i\}$, reference $V=1$ merges the alternatives. Reference $V=i$ separates them by intensities $4$ and $0$.
+}}\end{center}
+\vspace{0.15cm}
+\capline{Reading the figure}\par
+The reference changes the cross term, not the underlying candidate phasors. In the left complex plane both have equal modulus; on the right the two receiver configurations retain different distinctions.
+\scope{The $U=\pm i$, $V=1$ ambiguity appears in Chapter 47.11. The second choice $V=i$ is an explicit constructed extension for this restricted two-candidate problem, not a claim that two arbitrary intensity readings reconstruct every complex field. Phase stability and coherent superposition are assumed.}
+\xref{FIGURE 14: A REFERENCE TURNS PHASE INTO A READABLE DISTINCTION}
+\xref{FIGURE 44: THE FOURIER TRANSFORM TESTS RETAINED COHERENCE}
+\end{document}

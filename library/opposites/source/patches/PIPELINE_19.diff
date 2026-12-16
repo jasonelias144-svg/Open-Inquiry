@@ -1,0 +1,31 @@
+--- a/TOO_retypeset_pipeline_15.py	2026-11-20 01:49:36.787248654 +0000
++++ b/TOO_retypeset_pipeline_15.py	2026-11-20 01:49:36.803350255 +0000
+@@ -55,7 +55,7 @@
+     seen_by_family=set(); seen_register=set()
+     new_atlas=[]
+     for line in atlas_lines:
+-        m=re.match(r'^(Figure (\d+)\. .*?\. Chapter [A-Z0-9., ]+, page )(\d+)(\.\s*)$',line)
++        m=re.match(r'^(Figure (\d+)\. .*?\. (?:Chapter|Appendix) [A-Z0-9., ]+, page )(\d+)(\.\s*)$',line)
+         if m:
+             num=int(m.group(2));line=m.group(1)+str(page_lookup[num])+m.group(4);seen_by_family.add(num)
+         m2=re.match(r'^(\| (\d+) \| .* \| )(\d+)( \|\s*)$',line)
+--- a/generate_machine_exports_15.py	2026-11-20 01:49:36.790567178 +0000
++++ b/generate_machine_exports_15.py	2026-11-20 01:49:36.803533086 +0000
+@@ -54,7 +54,7 @@
+ ls=master.splitlines()
+ patterns={
+ 'Definition':r'\bDefinition\b', 'Result':r'\bResult\b','Example':r'\bExample\b', 'Remark':r'\bRemark\b', 'Interpretation':r'\bInterpretation\b',
+-'Statement and conditions:':r'Statement and conditions:', 'Location:':r'(?m)^Location:',
++'Statement and conditions:':r'Statement and conditions:', 'Location:':r'(?m)^\*?Location:',
+ 'EX-identifier':r'\bEX\d\d\b', 'R-identifier':r'\bR\d{1,2}\b',
+ 'G-status':r'\b(?:RES|EMP|APP|INT|DEF|MOD|PRO)\b',
+ 'Proof':r'\bProof\b','Proposition':r'\bProposition\b','Lemma':r'\bLemma\b',
+@@ -84,7 +84,7 @@
+ gloss=ls[start:end]
+ entries=[]
+ for idx,line in enumerate(gloss):
+- m=re.match(r'^([A-Z][A-Za-z0-9 /()\-]+?)\s+—\s+(.+)$',line)
++ m=re.match(r'^(?:\*\*)?([A-Z][A-Za-z0-9 /()\-]+?)(?:\*\*)?\s+—\s+(.+)$',line)
+  if m:entries.append((m.group(1).strip(),m.group(2).strip(),start+idx+1))
+ # Common alternative phrasing must be explicitly supported by text rather than dictionary guessing.
+ manual={

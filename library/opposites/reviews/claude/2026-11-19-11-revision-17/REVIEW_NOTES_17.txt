@@ -1,0 +1,107 @@
+REVISION 17: ONE TERM PER CONCEPT. Claude's review notes.
+Base: Master 16 (SHA-256 7ec9d6229daeac364e58dbd8f785496a57f060064b259cede76337e037c29ec7).
+Result: Master 17 (SHA-256 be929bd50e9d857b28a192388916007fcf8e748eed73c1b33555ba4abe165df3).
+237 edits on 210 lines of Master 16; 5 label lines removed; 4 lines added
+(a glossary entry and two Appendix B rows). Every edit, with its reason, is in
+CHANGES_17.tsv.
+
+THE RULE (guideline G3)
+Choose one word for each idea and keep it; the glossary names the words the
+text avoids. A reader of one passage cannot know that two words mean one
+thing, or that one word means two things.
+
+WHAT CHANGED, BY KIND
+A. One concept defined twice (15 edits). The first definition stands; the
+   later one becomes a recall in the same words and symbols, without a label,
+   its display kept so the paragraph still reads alone (G2).
+   - Converse: 15.4.1 stands; 21.2.1 becomes a recall.
+   - Entropy in bits: 34.7.1 stands; 43.2.1 becomes a recall ("also called
+     Shannon entropy").
+   - Fiber: 20.5.1 stands; 44.2.1 becomes a recall. 44.2.2 -> 44.2.1 and
+     Result 44.2.3 -> 44.2.2.
+   - Lyapunov stability: 24.7.1 stands; 52.2.2 becomes a recall. 52.2.1 (the
+     metric) keeps its label.
+   - Attraction and asymptotic stability: 24.7.2 stands. 52.3.2 keeps its
+     label for the new notion, global asymptotic stability, and recalls the
+     local ones from 24.7.2.
+   - Reciprocal map: the one-parameter form wins. 18.5.1 now defines
+     R_K(x) = K/x with K = ab; 27.3.1 becomes a recall; Result 27.3.2 ->
+     27.3.1.
+   - Exclusion and coverage: 40.5 and 129.3 now name Definitions 13.1.1 and
+     13.1.2, which they apply.
+   Labels: 184 definitions (was 189) and 159 results. No text reference named
+   a removed or renumbered label. The Lean names follow (result_27_3_1,
+   result_44_2_2), and lean/PROOF_REGISTER.tsv gives Master 17 lines.
+B. One concept, two notations (43 edits).
+   - Converse: R^{\mathrm{op}} -> R^{\smile} (the notation of 15.4.1), 9 lines.
+   - Reciprocal map: R_{a,b} and the appendix's rho_K -> R_K.
+   - Stationary radius: r^{*} -> r_{*} (the first and most used form), 12 lines
+     and two plain r* in 33.x.
+   - Stress law: the display in 79.5 is written as in 80.1 (-p I + 2 mu D with
+     bold I and sans-serif D; D also names the material derivative there).
+C. One name, two concepts.
+   - Cov: kept for the coverage flag in 40.5, because C names the six-bit
+     complement in that chapter (40.2, 40.6); the sentence now says so and
+     writes Cov as math. Appendix B gains rows for C and Cov, as it already
+     does for X, H, R, T, mu, rho and P.
+   - Standard names with several senses (kernel, reflection, recovery,
+     extension, symmetry, order, independence) are kept, with their
+     qualifiers.
+D. Glossary and Appendix B (18 edits). The note says the entries name the
+   words the text now avoids; Fixed point, Carrier, Configuration, Constraint,
+   Restriction, Aggregation, Converse, Entropy and Reciprocal say so; the
+   locators point to the one definition; a new entry, Admissible.
+E1. Fixed point (104 edits). The glossary's own term (D.1-D.3) replaces
+   "fixed state", "fixed word", "fixed value" and "fixed input" (98 places).
+   Six places meant "held fixed", not a fixed point, and are reworded
+   (28750 30115 "an input held fixed"; 29230; 29326; 13414 "a single word";
+   14569 "one word of fixed length").
+E2. State carrier (9 edits). "State space" -> "state carrier", the book's own
+   term, except in the quantum models of Chapters 67, 77 and 78.
+E3. Restriction (34 edits). "Restriction" keeps the set sense (retaining
+   assignments on a subset, Definition D.5); a limiting condition becomes a
+   constraint (32 lines). Special cases: 20062 "the quantum lower bound";
+   17081 "different kinds of limit"; 28320 keeps "restriction" (a subdomain)
+   and its next sentence follows. Kept on purpose: the five lines in Chapters
+   103-106 and Appendix L where a coordinator restricts the admitted actions,
+   which is the set sense.
+E4. Configuration (9 edits). "Arrangement" keeps its everyday sense; where
+   the text names the analytic unit of Definition 1.2.1 (1.3, the Part IV
+   opening, 31.1 and 31.4 with their headings, 31.8), it says configuration.
+E5. Aggregation (4 edits). The atlas operation "Coarse-graining and
+   Thresholding" becomes "Aggregation and Thresholding", the chapters' term.
+P. Result 72.6.1 (1 edit). The proof states the fact it used: "since outcome
+   probabilities of two unit vectors differ by at most their distance" (the
+   founder, 2026-11-19; proved in Lean as prob_diff_le).
+
+HOW IT WAS MADE AND CHECKED
+- apply17.py applies every edit to Master 16. Each edit names a line, an exact
+  text that occurs once on it, and the replacement; overlapping changes fail.
+- check17.py, written separately, passed all six checks:
+  1. nothing changed outside the edits (every other line of Master 16 is in
+     Master 17 unchanged and in order; each edited line, rebuilt with difflib,
+     matches);
+  2. every label well formed, in its section, numbered 1, 2, 3;
+  3. every "Definition s.n.k" and "Result s.n.k" in the text exists;
+  4. the retired forms are gone (second converse notation, R_{a,b}, rho_K,
+     r^{*}, fixed state/word/value/input, coarse-graining; "state space" only
+     in 67, 77, 78; Cov only in its declared uses);
+  5. "restriction" only on lines sorted as the set sense or kept;
+  6. retired labels gone, renumbered ones present, 184 and 159, the new
+     glossary entry in order.
+  Planted faults in copies of Master 17 (a changed word, a broken reference,
+  a retired form, a wrong label number, a reverted constraint) each failed.
+- PATCH_17.diff replays Master 16 to Master 17 byte for byte
+  (verify_patch_17.sh).
+- The four editions were built here from Master 17 with your Revision 16
+  pipeline (see the letter for the result and the one local change).
+
+WHAT I DID NOT CHECK
+- The synonym search covers the candidates in TERMS_15.tsv, the terms of the
+  189 labelled definitions and the glossary headwords, and the words found
+  while reading them. A pair of synonyms outside those can remain.
+- "Case", "state" and "element" were counted, not read one by one: ordinary
+  words here, with no technical double use found.
+- Vectors and tensors in running text are italic where the displays beside
+  them are bold, in Chapters 74-81 and elsewhere. That is typography, not
+  terms, and needs a reading of each symbol's type; it is the next round.

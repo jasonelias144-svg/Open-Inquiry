@@ -1,0 +1,2114 @@
+[
+  {
+    "number": 1,
+    "stable_id": 1,
+    "title": "Four regions of a predicate pair",
+    "chapter": "12",
+    "family": "Distinguish",
+    "operations": [
+      "52",
+      "55"
+    ],
+    "key_point": "The four regions partition \\(X\\); particular regions need not be occupied in other models.",
+    "scope": "Chapter 12.1: classical two-predicate membership, complete on the stipulated carrier. No graded or three-valued interpretation is asserted. See also Chapter 126.",
+    "opening": "For a carrier \\(X=\\{a,b,c,d\\}\\) and predicates with extensions \\(A=\\{a,b\\}\\) and \\(B=\\{b,c\\}\\), every admitted bearer occupies exactly one membership region. \\[ R_{10}=A\\setminus B,\\quad R_{01}=B\\setminus A,\\quad R_{11}=A\\cap B,\\quad R_{00}=X\\setminus(A\\cup B). \\]",
+    "reading": "The four panels record the four possible truth-value pairs for \\(P\\) and \\(Q\\). In this model, \\(a\\), \\(c\\), \\(b\\), and \\(d\\) respectively witness the four membership regions; the regions are disjoint and together cover the carrier.",
+    "source_file": "pilot_redraw_1-4.tex",
+    "source_verbatim": true,
+    "page": 97
+  },
+  {
+    "number": 3,
+    "stable_id": 2,
+    "title": "Six-line rotation: one orbit of length six",
+    "chapter": "25",
+    "family": "Transform",
+    "operations": [
+      "2"
+    ],
+    "key_point": "Six distinct states occur before this word returns. A different word can have a shorter orbit.",
+    "scope": "Chapter 25.4: one six-bit orbit under cyclic position rotation. This does not establish that all words have orbit length six or that six-line transformations are interchangeable.",
+    "opening": "Let \\(H=\\{0,1\\}^{6}\\) and rotate the word one position: \\[ T(x_1,x_2,x_3,x_4,x_5,x_6)=(x_6,x_1,x_2,x_3,x_4,x_5),\\qquad T^6=\\mathrm{id}_H. \\]",
+    "reading": "Follow the arrows from \\(100000\\): the single \\(1\\) moves one position at each step. The sixth rotation returns to the starting word, while the five earlier rotations produce different words.",
+    "source_file": "pilot_redraw_1-4.tex",
+    "source_verbatim": true,
+    "page": 181
+  },
+  {
+    "number": 22,
+    "stable_id": 3,
+    "title": "Amplitude recovery with phase retention",
+    "chapter": "53",
+    "family": "Preserve",
+    "operations": [
+      "44"
+    ],
+    "key_point": "Attraction to an orbit as a set does not imply convergence to a prescribed phase.",
+    "scope": "Chapter 53.7: the paths illustrate the radial/phase equations; they are geometrically schematic spirals, not numerical trajectories of a particular calibrated system. The origin remains a separate equilibrium.",
+    "opening": "The attracting periodic orbit may recover radius while leaving phase offsets intact. Compare solutions of \\(\\dot r=r(\\mu-g r^2)\\) and \\(\\dot\\theta=\\omega\\) for \\(\\mu,g,\\omega>0\\). \\[ r_*=\\sqrt{\\mu/g},\\qquad r(t)\\to r_*\\ (r(0)>0),\\qquad \\theta(t)=\\theta_0+\\omega t. \\]",
+    "reading": "Both paths approach the same dashed circle, one from outside and one from inside. Their radial difference decays, while their initial phase offset can persist because both phases advance at the same rate.",
+    "source_file": "pilot_redraw_1-4.tex",
+    "source_verbatim": true,
+    "page": 373
+  },
+  {
+    "number": 96,
+    "stable_id": 4,
+    "title": "Opposite charges: canceling scalar, reinforcing field",
+    "chapter": "125",
+    "family": "Distinguish",
+    "operations": [
+      "51"
+    ],
+    "key_point": "Zero source-charge total and zero midpoint potential do not imply a zero midpoint field.",
+    "scope": "Chapter 125: ideal fixed point charges in vacuum, Coulomb electrostatics, zero reference potential at infinity. Does not imply source-charge motion or an additional midpoint charge.",
+    "opening": "Fix \\(+q\\) at \\(+a\\mathbf e_x\\) and \\(-q\\) at \\(-a\\mathbf e_x\\). The origin is an observation point, not a third charge.",
+    "reading": "At the midpoint, the field of the positive charge points away from that charge and the field of the negative charge points toward that charge. Both contributions therefore point left and add, while the two scalar potential contributions cancel.",
+    "source_file": "pilot_redraw_1-4.tex",
+    "source_verbatim": true,
+    "page": 947
+  },
+  {
+    "number": 23,
+    "stable_id": 13,
+    "title": "Locking is not the same as stability",
+    "chapter": "54",
+    "family": "Respond",
+    "operations": [
+      "12",
+      "44"
+    ],
+    "key_point": "The filled point attracts nearby relative phases. The open point is a fixed phase too, but nearby phases move away. At either exact fixed point both oscillators advance at the same instantaneous rate, even though their uncoupled natural frequencies differ. The common phase continues to advance.",
+    "scope": "This is the chapter's sinusoidally coupled, phase-only model, not a universal law of coupled oscillators. Outside the plotted cycle the relative phase is periodic modulo \\(2\\pi\\).",
+    "opening": "The two-oscillator phase model, with the chapter's assigned values \\(\\omega_1=1.6\\), \\(\\omega_2=1.0\\), and \\(K=0.5\\), reduces to \\[ \\dot\\Delta=\\delta-2K\\sin\\Delta=0.6-\\sin\\Delta,\\qquad \\Delta=\\theta_1-\\theta_2. \\]",
+    "reading": "The filled point attracts nearby relative phases. The open point is a fixed phase too, but nearby phases move away. At either exact fixed point both oscillators advance at the same instantaneous rate, even though their uncoupled natural frequencies differ. The common phase continues to advance.",
+    "source_file": "TOO_monochrome_figures_13-16.tex",
+    "source_verbatim": true,
+    "page": 380
+  },
+  {
+    "number": 50,
+    "stable_id": 14,
+    "title": "One reflection, three different responses",
+    "chapter": "80",
+    "family": "Respond",
+    "operations": [
+      "2"
+    ],
+    "key_point": "At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear *component* changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow.",
+    "scope": "Exact profiles under the chapter's incompressible Newtonian, constant-viscosity, no-slip, fully developed plane-channel assumptions. The plots do not describe an entrance region or moving walls.",
+    "opening": "In fully developed pressure-driven flow between stationary plates, let \\(\\xi=y/h\\in[-1,1]\\). Normalize velocity, shear stress, and local dissipation by their positive reference magnitudes: \\[ \\frac{U}{U_0}=1-\\xi^2,\\qquad \\frac{\\tau_{xy}}{G_ph}=-\\xi,\\qquad \\frac{\\varphi}{G_p^2h^2/\\mu}=\\xi^2. \\]",
+    "reading": "At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear *component* changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow.",
+    "source_file": "TOO_monochrome_figures_13-16.tex",
+    "source_verbatim": true,
+    "page": 585
+  },
+  {
+    "number": 51,
+    "stable_id": 15,
+    "title": "Reversal changes signs, not every observable",
+    "chapter": "81",
+    "family": "Transform",
+    "operations": [
+      "2",
+      "51"
+    ],
+    "key_point": "The vertical dotted lines mark the core boundary \\(s=1\\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the *same* pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone.",
+    "scope": "The sharp-core Rankine profile is an inviscid idealization. It is not an unforced, smooth stationary viscous solution across the core edge.",
+    "opening": "For the finite-core Rankine vortex, write \\(s=r/R_c\\geq 0\\) and \\(V=|U|>0\\). Reverse the signed edge speed from \\(U=+V\\) to \\(U=-V\\) while retaining the same pressure boundary condition. \\[ \\frac{v_\\theta}{V}=\\pm\\begin{cases}s,&s\\leq1\\\\s^{-1},&s\\geq1,\\end{cases} \\qquad \\frac{p-p_\\infty}{\\rho V^2}=\\begin{cases}s^2/2-1,&s\\leq1\\\\-1/(2s^2),&s\\geq1.\\end{cases} \\]",
+    "reading": "The vertical dotted lines mark the core boundary \\(s=1\\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the *same* pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone.",
+    "source_file": "TOO_monochrome_figures_13-16.tex",
+    "source_verbatim": true,
+    "page": 593
+  },
+  {
+    "number": 53,
+    "stable_id": 16,
+    "title": "A vanishing displacement is not a node",
+    "chapter": "82",
+    "family": "Observe",
+    "operations": [
+      "29"
+    ],
+    "key_point": "The same standing mode reverses its displacement profile after half a period. At a quarter period the entire string crosses the equilibrium line, but only the three marked positions remain at zero displacement for the complete motion. The zero-displacement instant instead has maximal total kinetic energy in the ideal mode. \\[ A\\sin(k_2x)\\cos(\\omega_2t) =\\frac A2\\bigl[\\sin(k_2x-\\omega_2t)+\\sin(k_2x+\\omega_2t)\\bigr]. \\]",
+    "scope": "The identity decomposes the mode into counterpropagating components of a linear ideal string; those individual components do not separately obey both fixed-end conditions.",
+    "opening": "A fixed-end string's second spatial mode is \\[ \\frac{y(x,t)}{A}=\\sin\\!\\left(\\frac{2\\pi x}{L_s}\\right)\\cos(\\omega_2t), \\qquad P_2=\\frac{2\\pi}{\\omega_2}. \\]",
+    "reading": "The same standing mode reverses its displacement profile after half a period. At a quarter period the entire string crosses the equilibrium line, but only the three marked positions remain at zero displacement for the complete motion. The zero-displacement instant instead has maximal total kinetic energy in the ideal mode. \\[ A\\sin(k_2x)\\cos(\\omega_2t) =\\frac A2\\bigl[\\sin(k_2x-\\omega_2t)+\\sin(k_2x+\\omega_2t)\\bigr]. \\]",
+    "source_file": "TOO_monochrome_figures_13-16.tex",
+    "source_verbatim": true,
+    "page": 603
+  },
+  {
+    "number": 2,
+    "stable_id": 17,
+    "title": "Two-step return does not require exchange",
+    "chapter": "23",
+    "family": "Transform",
+    "operations": [
+      "2",
+      "17",
+      "40",
+      "54",
+      "56",
+      "58",
+      "62",
+      "63"
+    ],
+    "key_point": "The same two-step law permits both two-element orbits and singletons. Here \\(R\\) fixes exactly the eight palindromic words; \\(C\\) fixes none. A word may be fixed under one operation and exchanged under another.",
+    "scope": "Examples display selected words, not the full orbit partitions. The counts apply to the binary six-coordinate carrier, not graded coordinates.",
+    "opening": "On the same carrier \\(H=\\{0,1\\}^{6}\\), bit complementation \\(C\\) and coordinate reversal \\(R\\) are both involutions: \\[ C(x_1,\\ldots,x_6)=(1-x_1,\\ldots,1-x_6),\\qquad R(x_1,\\ldots,x_6)=(x_6,\\ldots,x_1),\\qquad C^2=R^2=\\operatorname{id}_H. \\]",
+    "reading": "The same two-step law permits both two-element orbits and singletons. Here \\(R\\) fixes exactly the eight palindromic words; \\(C\\) fixes none. A word may be fixed under one operation and exchanged under another.",
+    "source_file": "TOO_monochrome_figures_17-20.tex",
+    "source_verbatim": true,
+    "page": 169
+  },
+  {
+    "number": 21,
+    "stable_id": 18,
+    "title": "Stability includes states that do not attract",
+    "chapter": "52",
+    "family": "Respond",
+    "operations": [
+      "40",
+      "44",
+      "64"
+    ],
+    "key_point": "The boundary gains \\(k=0\\) and \\(k=2\\) preserve small initial errors in magnitude, but do not draw nonzero errors toward zero. The strict interior attracts; outside the closed interval, arbitrarily small errors grow beyond any fixed tolerance.",
+    "scope": "Exactly the chapter's discrete linear feedback model, without delays or external inputs. At \\(k=0\\), every state is fixed; at \\(k=2\\), nonzero errors have period two.",
+    "opening": "Chapter 52 classifies the scalar feedback update on \\(\\mathbb R\\): \\[ e_{n+1}=(1-k)e_n,\\quad e_n=(1-k)^ne_0,\\quad \\underbrace{|1-k|\\le 1}_{\\text{stable at }e=0},\\quad \\underbrace{|1-k|<1}_{\\text{attracting and stable at }e=0}. \\]",
+    "reading": "The boundary gains \\(k=0\\) and \\(k=2\\) preserve small initial errors in magnitude, but do not draw nonzero errors toward zero. The strict interior attracts; outside the closed interval, arbitrarily small errors grow beyond any fixed tolerance.",
+    "source_file": "TOO_monochrome_figures_17-20.tex",
+    "source_verbatim": true,
+    "page": 365
+  },
+  {
+    "number": 7,
+    "stable_id": 19,
+    "title": "A conserved product does not bound the state",
+    "chapter": "30",
+    "family": "Bound",
+    "operations": [
+      "25"
+    ],
+    "key_point": "Every point on the curve shares the value \\(I=1\\). That equality neither bounds \\(x\\) nor supplies access between arbitrary points. The particular update visits a discrete subset: \\((3,1/3)\\) lies on the level curve but is not reached from \\((1,1)\\) by any nonnegative integer iterate.",
+    "scope": "The continuous curve is a *level set*, not the continuous-time trajectory of \\(F_2\\). The display shows the first four forward iterates; the orbit extends without an upper bound in \\(x\\).",
+    "opening": "Consider the positive-quadrant update and its conserved observable from Chapter 30: \\[ F_2(x,z)=(2x,z/2),\\qquad I(x,z)=xz,\\qquad I(F_2(x,z))=I(x,z). \\]",
+    "reading": "Every point on the curve shares the value \\(I=1\\). That equality neither bounds \\(x\\) nor supplies access between arbitrary points. The particular update visits a discrete subset: \\((3,1/3)\\) lies on the level curve but is not reached from \\((1,1)\\) by any nonnegative integer iterate.",
+    "source_file": "TOO_monochrome_figures_17-20.tex",
+    "source_verbatim": true,
+    "page": 220
+  },
+  {
+    "number": 47,
+    "stable_id": 20,
+    "title": "Opposed forces can preserve a net moment",
+    "chapter": "76",
+    "family": "Preserve",
+    "operations": [
+      "11",
+      "25",
+      "51",
+      "59"
+    ],
+    "key_point": "The two force vectors cancel as a resultant, but their moments add. Zero net force preserves center-of-mass momentum; it does not force angular momentum about \\(C\\) to remain unchanged. The separation of the two lines of action is essential.",
+    "scope": "Instantaneous planar force couple in Chapter 76, with the applied forces treated as external to the chosen body. The diagram does not specify the subsequent motion, actuator geometry, or constraints.",
+    "opening": "Two external forces act on one rigid body at distinct locations relative to its center \\(C\\): \\[ \\mathbf r_+=a\\mathbf e_y,\\quad \\mathbf F_+=F\\mathbf e_x,\\qquad \\mathbf r_-=-a\\mathbf e_y,\\quad \\mathbf F_-=-F\\mathbf e_x,\\qquad a,F>0. \\]",
+    "reading": "The two force vectors cancel as a resultant, but their moments add. Zero net force preserves center-of-mass momentum; it does not force angular momentum about \\(C\\) to remain unchanged. The separation of the two lines of action is essential.",
+    "source_file": "TOO_monochrome_figures_17-20.tex",
+    "source_verbatim": true,
+    "page": 554
+  },
+  {
+    "number": 8,
+    "stable_id": 21,
+    "title": "Every pair can work while the whole cannot",
+    "chapter": "35",
+    "family": "Bound",
+    "operations": [
+      "20",
+      "23",
+      "61",
+      "65"
+    ],
+    "key_point": "Each pair of conditions admits a configuration, but the witnesses differ. Compatibility of all pairs does not supply one witness satisfying the conjunction. A soft optimum repairs the optimization problem, not the impossible hard conjunction.",
+    "scope": "The exact three-phase antiphase model in Chapter 35; the edges are supplied constraints, not projections of a joint feasible set.",
+    "opening": "For three labeled phases, each edge demands antiphase: \\[ C_{12}:\\ \\theta_2-\\theta_1\\equiv\\pi,\\qquad C_{23}:\\ \\theta_3-\\theta_2\\equiv\\pi,\\qquad C_{31}:\\ \\theta_1-\\theta_3\\equiv\\pi\\pmod{2\\pi}. \\]",
+    "reading": "Each pair of conditions admits a configuration, but the witnesses differ. Compatibility of all pairs does not supply one witness satisfying the conjunction. A soft optimum repairs the optimization problem, not the impossible hard conjunction.",
+    "source_file": "TOO_monochrome_figures_21-24.tex",
+    "source_verbatim": true,
+    "page": 247
+  },
+  {
+    "number": 11,
+    "stable_id": 22,
+    "title": "One report can hide a relevant difference",
+    "chapter": "44",
+    "family": "Preserve",
+    "operations": [
+      "5",
+      "16",
+      "21",
+      "24",
+      "37",
+      "42",
+      "46",
+      "47"
+    ],
+    "key_point": "The shaded band identifies the target at the fine level. The arrows show what the coarse report retains. Different fine values may reach the same label even when one belongs to the target and the other does not.",
+    "scope": "The arrows depict selected points of infinite fibers; the boxes are realized coarse labels, not unique reconstructions. No probability distribution over compatible fine states is assumed.",
+    "opening": "For Chapter 44's fine carrier \\(X=\\mathbb R\\), report only the sign \\(h(x)=\\operatorname{sign}(x)\\). Let the fine target be \\(G=\\{x:|x|\\le1\\}\\). \\[ h:\\mathbb R\\longrightarrow\\{-1,0,1\\},\\qquad -2\\sim-\\tfrac12\\ (\\text{same sign}),\\qquad -2\\notin G,\\ -\\tfrac12\\in G. \\]",
+    "reading": "The shaded band identifies the target at the fine level. The arrows show what the coarse report retains. Different fine values may reach the same label even when one belongs to the target and the other does not.",
+    "source_file": "TOO_monochrome_figures_21-24.tex",
+    "source_verbatim": true,
+    "page": 304
+  },
+  {
+    "number": 12,
+    "stable_id": 23,
+    "title": "Lost detail can coexist with exact prediction",
+    "chapter": "45",
+    "family": "Preserve",
+    "operations": [
+      "50"
+    ],
+    "key_point": "The commuting square makes report-level prediction exact; the plot reveals different fine magnitudes under different positive gains. Identical sign sequences do not imply identical fine trajectories, boundedness, or convergence.",
+    "scope": "The plot records \\(n=0,\\ldots,4\\), with \\(x_0=1\\). It compares two distinct fine updates, both of which induce the same exact sign update; the log magnitude excludes the zero orbit.",
+    "opening": "Keep Chapter 44's sign report, and use the Chapter 45 fine update and coarse update: \\[ F_a(x)=-ax\\quad(a>0),\\qquad h(x)=\\operatorname{sign}(x),\\qquad T(s)=-s. \\]",
+    "reading": "The commuting square makes report-level prediction exact; the plot reveals different fine magnitudes under different positive gains. Identical sign sequences do not imply identical fine trajectories, boundedness, or convergence.",
+    "source_file": "TOO_monochrome_figures_21-24.tex",
+    "source_verbatim": true,
+    "page": 311
+  },
+  {
+    "number": 48,
+    "stable_id": 24,
+    "title": "Stationary action need not be least action",
+    "chapter": "77",
+    "family": "Bound",
+    "operations": [
+      "6",
+      "18"
+    ],
+    "key_point": "Both directions have zero first variation at the central path. Yet arbitrarily small allowed departures can either decrease or increase the action. The zero path is stationary but is a saddle of this functional, not a minimum.",
+    "scope": "Fixed endpoints and time, smooth path variations, and the specified quadratic oscillator. A saddle of the path action is not a claim that the oscillator's initial-value equilibrium is dynamically unstable; the questions use different comparison spaces.",
+    "opening": "For Chapter 77's undamped oscillator, fix zero endpoints and choose \\(m=k=1\\) in compatible normalized units, so \\(\\omega_0=1\\) and \\(T=2\\pi\\). The stationary path \\(x_*(t)=0\\) admits endpoint-preserving variations \\(x_{\\varepsilon}=\\varepsilon\\eta_n\\) with \\(\\eta_n(t)=\\sin(n\\pi t/T)\\). \\[ S[x]=\\int_0^{T}\\!\\left(\\tfrac12\\dot x^2-\\tfrac12 x^2\\right)dt, \\quad \\delta S[0;\\eta_n]=0,\\quad \\Delta S_n=S[\\varepsilon\\eta_n]-S[0]. \\]",
+    "reading": "Both directions have zero first variation at the central path. Yet arbitrarily small allowed departures can either decrease or increase the action. The zero path is stationary but is a saddle of this functional, not a minimum.",
+    "source_file": "TOO_monochrome_figures_21-24.tex",
+    "source_verbatim": true,
+    "page": 562
+  },
+  {
+    "number": 4,
+    "stable_id": 25,
+    "title": "The same matrix can lose its inverse",
+    "chapter": "28",
+    "family": "Transform",
+    "operations": [
+      "9",
+      "38",
+      "54",
+      "63"
+    ],
+    "key_point": "Over the reals, the image of each basis vector is distinct and the map is invertible. Over the binary field, the two inputs have the same image. Restoring an input from the output is no longer possible for all inputs.",
+    "scope": "These are two distinct linear maps defined by the stated scalar fields. The diagrams sample basis inputs; invertibility and singularity follow from the displayed determinants, not from the sample alone.",
+    "opening": "The expression of a transformation is not complete until its scalar arithmetic is declared. Consider the same written matrix in two fields: \\[ M=\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix},\\qquad M\\binom{x}{y}=\\binom{x+y}{x-y}. \\]",
+    "reading": "Over the reals, the image of each basis vector is distinct and the map is invertible. Over the binary field, the two inputs have the same image. Restoring an input from the output is no longer possible for all inputs.",
+    "source_file": "TOO_monochrome_figures_25-28.tex",
+    "source_verbatim": true,
+    "page": 203
+  },
+  {
+    "number": 6,
+    "stable_id": 26,
+    "title": "Preservation is not always equivalence",
+    "chapter": "29",
+    "family": "Preserve",
+    "operations": [
+      "23",
+      "60",
+      "67"
+    ],
+    "key_point": "The gray horizontal arrows give a one-to-one correspondence between elements. The black vertical arrow is a relation available only in the target. Every source comparison survives, but the target admits a comparison that has no source counterpart.",
+    "scope": "The absence of a vertical source edge denotes incomparability, not a failure of reflexivity. Diagrams use Hasse-cover conventions, omitting reflexive loops. An inverse bijection exists as a function but is not an order isomorphism.",
+    "opening": "A bijection can preserve a chosen relation in the forward direction without reflecting all relations present in the target. Let \\(h\\) be the identity bijection on two underlying labels, but change the order relation: \\[ X=\\{0,1\\},\\quad x\\le_X y\\iff x=y;\\qquad Y=\\{0,1\\},\\quad 0<_Y 1. \\]",
+    "reading": "The gray horizontal arrows give a one-to-one correspondence between elements. The black vertical arrow is a relation available only in the target. Every source comparison survives, but the target admits a comparison that has no source counterpart.",
+    "source_file": "TOO_monochrome_figures_25-28.tex",
+    "source_verbatim": true,
+    "page": 212
+  },
+  {
+    "number": 9,
+    "stable_id": 27,
+    "title": "The available repair depends on the boundary",
+    "chapter": "37",
+    "family": "Bound",
+    "operations": [
+      "10",
+      "26",
+      "30",
+      "33",
+      "53"
+    ],
+    "key_point": "The dashed triangles are budget-feasible configurations; the shaded portions also satisfy the target ratio. Both arrows remain within their respective budgets. Neither starts inside the target, so the repair condition is achieved at the endpoint, not at every intermediate state.",
+    "scope": "Straight-line repairs are admitted under the stated coordinate-change repertoire. The panels use identical axes. A changed resource boundary alters available repairs without changing the target ratio.",
+    "opening": "Retain the Chapter 37 counterweight model. The *budget* defines admission; the *target ratio* defines success: \\[ B_R=\\{(a,b):a\\ge1,\\ b\\ge1,\\ a+b\\le R\\},\\qquad F_R=\\{(a,b)\\in B_R:a\\le2b\\}. \\]",
+    "reading": "The dashed triangles are budget-feasible configurations; the shaded portions also satisfy the target ratio. Both arrows remain within their respective budgets. Neither starts inside the target, so the repair condition is achieved at the endpoint, not at every intermediate state.",
+    "source_file": "TOO_monochrome_figures_25-28.tex",
+    "source_verbatim": true,
+    "page": 263
+  },
+  {
+    "number": 25,
+    "stable_id": 28,
+    "title": "Separate bounds do not give joint reachability",
+    "chapter": "57",
+    "family": "Bound",
+    "operations": [
+      "10"
+    ],
+    "key_point": "Each terminal coordinate separately lies inside its marginal bound. But that does not mean every combination of admissible coordinate values can be attained by one control history. At zero terminal velocity, the maximum position is \\(1/4\\), not \\(1/2\\).",
+    "scope": "Exact finite-horizon terminal reachability for the specified double integrator with \\(T=1\\), zero initial conditions, and controls \\(|u|\\le1\\). The dashed rectangle records necessary marginal bounds; the shaded region records jointly attainable pairs \\((V,Z)\\).",
+    "opening": "For Chapter 57's dimensionless double integrator, take \\(T=1\\), \\(z(0)=v(0)=0\\), and a measurable control \\(|u(t)|\\le1\\): \\[ \\dot z=v,\\qquad \\dot v=u,\\qquad V=v(1),\\quad Z=z(1). \\] The separate necessary bounds \\(|V|\\le1\\), \\(|Z|\\le\\tfrac12\\) form the dashed rectangle. The exact reachable region is smaller: \\[ |V|\\le1,\\qquad \\left|Z-\\frac{V}{2}\\right|\\le\\frac{1-V^2}{4}. \\]",
+    "reading": "Each terminal coordinate separately lies inside its marginal bound. But that does not mean every combination of admissible coordinate values can be attained by one control history. At zero terminal velocity, the maximum position is \\(1/4\\), not \\(1/2\\).",
+    "source_file": "TOO_monochrome_figures_25-28.tex",
+    "source_verbatim": true,
+    "page": 402
+  },
+  {
+    "number": 5,
+    "stable_id": 29,
+    "title": "Opposition, orthogonality, independence",
+    "chapter": "28",
+    "family": "Distinguish",
+    "operations": [
+      "8"
+    ],
+    "key_point": "In the first panel, two arrows occupy the same line with opposite orientations, so they are dependent. The second panel shows independent perpendicular directions. The third retains independence without perpendicularity: a diagonal can be independent of a horizontal vector even when their inner product is nonzero.",
+    "scope": "The claims use nonzero vectors in Euclidean \\(\\mathbb R^2\\) with its stated inner product. Changing the scalar field or geometry can change the classification. A vector opposite is not the same as a quantum-state orthocomplement.",
+    "opening": "A shared coordinate plane can show three relations without changing the reference vectors. Write \\(e_1=(1,0)\\) and \\(e_2=(0,1)\\) in \\(\\mathbb R^2\\) with the standard inner product.",
+    "reading": "In the first panel, two arrows occupy the same line with opposite orientations, so they are dependent. The second panel shows independent perpendicular directions. The third retains independence without perpendicularity: a diagonal can be independent of a horizontal vector even when their inner product is nonzero.",
+    "source_file": "TOO_monochrome_figures_29-32.tex",
+    "source_verbatim": true,
+    "page": 205
+  },
+  {
+    "number": 30,
+    "stable_id": 30,
+    "title": "Inclusive OR and exclusive OR",
+    "chapter": "63",
+    "family": "Distinguish",
+    "operations": [
+      "4",
+      "49",
+      "52"
+    ],
+    "key_point": "The diagrams hold the regions fixed while changing only which regions are admitted. Their different treatment of the overlap corresponds exactly to the last row of the truth table. A common two-input alphabet does not determine a common operation.",
+    "scope": "These are classical Boolean operations on the declared binary carrier, and the sets are their characteristic-function representation. Shading means membership in the output set, not probability or degree of belief.",
+    "opening": "Keep the same sets \\(A\\) and \\(B\\). Only the operation changes. Inclusive OR includes the shared region; XOR removes it. \\[ p\\lor q=1\\iff p=1\\ \\text{or}\\ q=1\\quad(\\text{including both}),\\qquad p\\oplus q=(p\\land\\neg q)\\lor(\\neg p\\land q). \\]",
+    "reading": "The diagrams hold the regions fixed while changing only which regions are admitted. Their different treatment of the overlap corresponds exactly to the last row of the truth table. A common two-input alphabet does not determine a common operation.",
+    "source_file": "TOO_monochrome_figures_29-32.tex",
+    "source_verbatim": true,
+    "page": 446
+  },
+  {
+    "number": 37,
+    "stable_id": 31,
+    "title": "The join is a span, not a set union",
+    "chapter": "67",
+    "family": "Distinguish",
+    "operations": [
+      "3"
+    ],
+    "key_point": "Every distinct middle ray meets another middle ray in the zero subspace; every two distinct rays span \\(H\\). Hence \\(B\\vee C=H\\) even though neither \\(B\\) nor \\(C\\) contains \\(A\\). The upper and lower nodes are not Boolean truth values, and the zero subspace is not the empty set.",
+    "scope": "A selected finite sublattice of the full qubit-subspace lattice, not the whole lattice. For subspaces, meet is intersection, join is linear span, and orthocomplement is defined by the inner product. This example establishes failure of distributivity, not failure of all lattice laws.",
+    "opening": "Sharp quantum propositions are subspaces of \\(H=\\mathbb C^2\\), ordered by inclusion. Here the middle nodes denote four distinct one-dimensional subspaces: \\[ A=\\operatorname{span}|0\\rangle,\\quad D=\\operatorname{span}|1\\rangle,\\quad B=\\operatorname{span}|+\\rangle,\\quad C=\\operatorname{span}|-\\rangle. \\]",
+    "reading": "Every distinct middle ray meets another middle ray in the zero subspace; every two distinct rays span \\(H\\). Hence \\(B\\vee C=H\\) even though neither \\(B\\) nor \\(C\\) contains \\(A\\). The upper and lower nodes are not Boolean truth values, and the zero subspace is not the empty set.",
+    "source_file": "TOO_monochrome_figures_29-32.tex",
+    "source_verbatim": true,
+    "page": 478
+  },
+  {
+    "number": 39,
+    "stable_id": 32,
+    "title": "Equal local states, unequal joint correlations",
+    "chapter": "68",
+    "family": "Preserve",
+    "operations": [
+      "8"
+    ],
+    "key_point": "Each \\(2\\times2\\) grid gives the joint probabilities for ordered outcomes \\((A,B)\\in\\{+1,-1\\}^2\\). The upper row matches between preparations. The lower row separates them. Neither subsystem alone reveals the distinction because each local measurement is individually unbiased in both preparations.",
+    "scope": "The probabilities are for the two stated states and matched local Pauli \\(Z\\) or \\(X\\) tests on identically prepared pairs. The statistics distinguish these preparations; this comparison alone is not a universal entanglement test. Shading encodes probability, not an extra outcome.",
+    "opening": "Two preparations have exactly the same reduced density operators, \\(\\rho_A=\\rho_B=I_2/2\\), yet can be distinguished by comparing outcomes of complementary joint measurements: \\[ \\rho_{\\Phi}=|\\Phi^+\\rangle\\langle\\Phi^+|,\\quad |\\Phi^+\\rangle=\\frac{|00\\rangle+|11\\rangle}{\\sqrt2},\\qquad \\rho_{\\mathrm{mix}}=\\frac{|00\\rangle\\langle00|+|11\\rangle\\langle11|}{2}. \\]",
+    "reading": "Each \\(2\\times2\\) grid gives the joint probabilities for ordered outcomes \\((A,B)\\in\\{+1,-1\\}^2\\). The upper row matches between preparations. The lower row separates them. Neither subsystem alone reveals the distinction because each local measurement is individually unbiased in both preparations.",
+    "source_file": "TOO_monochrome_figures_29-32.tex",
+    "source_verbatim": true,
+    "page": 487
+  },
+  {
+    "number": 41,
+    "stable_id": 33,
+    "title": "One answer, two retained histories",
+    "chapter": "69",
+    "family": "Observe",
+    "operations": [
+      "12"
+    ],
+    "key_point": "The upper track records three points in a nine-transition machine run; it does not suppress the intervening steps from the count. The lower track implements the numerical successor directly, stage by stage, without simulating the machine's head motion.",
+    "scope": "The machine begins on cell 0 with the four-bit input \\(0111\\) and uses the six rules and output conventions of Chapter 69. The circuit uses the same number representation but an extra overflow wire. This is an example of function preservation, not equivalence of internal processes or physical runtimes.",
+    "opening": "The six-rule Turing incrementer and a direct ripple-carry circuit compute the same successor. What each construction retains about the computation is different. \\[ (0111)_2+1=(1000)_2,\\qquad n=4,\\quad k=3,\\quad t_{\\mathrm{machine}}=n+k+2=9. \\]",
+    "reading": "The upper track records three points in a nine-transition machine run; it does not suppress the intervening steps from the count. The lower track implements the numerical successor directly, stage by stage, without simulating the machine's head motion.",
+    "source_file": "TOO_monochrome_figures_33-36.tex",
+    "source_verbatim": true,
+    "page": 499
+  },
+  {
+    "number": 42,
+    "stable_id": 34,
+    "title": "A reversible computation retains the distinction",
+    "chapter": "70",
+    "family": "Transform",
+    "operations": [
+      "9",
+      "37",
+      "42",
+      "60"
+    ],
+    "key_point": "The left map cannot be inverted from its single output bit. The right map is the restriction of a reversible three-bit permutation to the prepared inputs \\(c=0\\). Its outputs are distinct. On the full eight-element carrier, Toffoli exchanges \\(110\\) and \\(111\\) and fixes the other six strings.",
+    "scope": "This is logical reversibility on a finite binary carrier. The gate is not a physical energy model. Copying a computational-basis value is not a license to clone an arbitrary unknown quantum state, and reversible embedding alone establishes no algorithmic speedup.",
+    "opening": "An ordinary Boolean AND gate merges inputs. The Toffoli transformation produces the AND result on a prepared target while retaining the two controls. \\[ f(a,b)=a\\land b,\\qquad T(a,b,c)=(a,b,c\\oplus(a\\land b)),\\qquad T^2=I. \\]",
+    "reading": "The left map cannot be inverted from its single output bit. The right map is the restriction of a reversible three-bit permutation to the prepared inputs \\(c=0\\). Its outputs are distinct. On the full eight-element carrier, Toffoli exchanges \\(110\\) and \\(111\\) and fixes the other six strings.",
+    "source_file": "TOO_monochrome_figures_33-36.tex",
+    "source_verbatim": true,
+    "page": 504
+  },
+  {
+    "number": 43,
+    "stable_id": 35,
+    "title": "Phase becomes an observable amplitude difference",
+    "chapter": "71",
+    "family": "Observe",
+    "operations": [
+      "7"
+    ],
+    "key_point": "The three panels share a common amplitude scale and keep all four basis labels fixed. Only the marked branch \\(11\\) changes sign under the oracle. The diffuser reflects amplitudes about their mean, canceling the other three and concentrating the normalized state at \\(11\\).",
+    "scope": "Exactly four candidates, exactly one mark, ideal coherent oracle and diffusion, and a computational-basis readout. The displayed oracle labels the mark for analysis; the algorithm is not supplied its location. A one-query result in this model does not give a full physical runtime or speedup claim.",
+    "opening": "In the four-candidate, unique-mark search problem, a phase oracle changes a sign without changing any immediate basis-state probability. Diffusion then converts that relative-phase information into a definite output. \\[ |s\\rangle=\\tfrac12\\!\\sum_{x\\in\\{00,01,10,11\\}}|x\\rangle,\\qquad O_{11}=I-2|11\\rangle\\langle11|,\\qquad D=2|s\\rangle\\langle s|-I. \\]",
+    "reading": "The three panels share a common amplitude scale and keep all four basis labels fixed. Only the marked branch \\(11\\) changes sign under the oracle. The diffuser reflects amplitudes about their mean, canceling the other three and concentrating the normalized state at \\(11\\).",
+    "source_file": "TOO_monochrome_figures_33-36.tex",
+    "source_verbatim": true,
+    "page": 513
+  },
+  {
+    "number": 45,
+    "stable_id": 36,
+    "title": "A query advantage is not a total-cost theorem",
+    "chapter": "72",
+    "family": "Bound",
+    "operations": [
+      "6"
+    ],
+    "key_point": "All bars use one common horizontal scale. With one search, setup overwhelms the stipulated quantum core. When 100 equivalent searches share setup, each receives a \\(10{,}000\\)-unit setup charge instead of \\(1{,}000{,}000\\), while the three complete runs still cost \\(30{,}000\\) per search.",
+    "scope": "The numerical costs are illustrative stipulated units from Chapter 72, not hardware measurements, implementation promises, or general lower bounds. The model assumes identical sequential runs, one shared reusable setup, and the stated equal task and access conventions. Different tasks or architectures require new accounting.",
+    "opening": "Preserve the task and the stated hypothetical cost model, then change only how many equivalent searches share a one-time setup. The resource conclusion can reverse. \\[ T_C=N,\\qquad T_Q(K)=\\frac{N}{K}+R\\,10\\sqrt N, \\qquad N=10^6,\\quad R=3. \\]",
+    "reading": "All bars use one common horizontal scale. With one search, setup overwhelms the stipulated quantum core. When 100 equivalent searches share setup, each receives a \\(10{,}000\\)-unit setup charge instead of \\(1{,}000{,}000\\), while the three complete runs still cost \\(30{,}000\\) per search.",
+    "source_file": "TOO_monochrome_figures_33-36.tex",
+    "source_verbatim": true,
+    "page": 527
+  },
+  {
+    "number": 24,
+    "stable_id": 37,
+    "title": "A missing first harmonic is not missing order",
+    "chapter": "55",
+    "family": "Observe",
+    "operations": [
+      "7"
+    ],
+    "key_point": "All circles and all bars use the same scale. Overlapping phase markers display their multiplicities explicitly. The first harmonic measures a vector sum; it is not a complete report of how the four labeled phases are arranged.",
+    "scope": "Exactly four equally weighted oscillators and the three constructed configurations of Chapter 55. Each \\(r_m\\) is a magnitude, discarding its complex direction. Harmonic signatures here describe static configurations, not stability, coupling, or future evolution.",
+    "opening": "Hold the four labeled oscillators and their equal weights fixed. Change only their phase configuration. The same first-harmonic cancellation can hide different higher-harmonic structures. \\[ Z_m=\\frac14\\sum_{j=1}^4 e^{im\\theta_j},\\qquad r_m=|Z_m|,\\qquad m=1,2,4. \\]",
+    "reading": "All circles and all bars use the same scale. Overlapping phase markers display their multiplicities explicitly. The first harmonic measures a vector sum; it is not a complete report of how the four labeled phases are arranged.",
+    "source_file": "TOO_monochrome_figures_37-40.tex",
+    "source_verbatim": true,
+    "page": 387
+  },
+  {
+    "number": 10,
+    "stable_id": 38,
+    "title": "Regular samples can conceal different motion",
+    "chapter": "42, 53",
+    "family": "Observe",
+    "operations": [
+      "14",
+      "45"
+    ],
+    "key_point": "The continuous traces complete different numbers of cycles between the same observation times. Here every observed state equals \\(1\\); a constant sampled record therefore cannot establish continuous rest or distinguish the two positive frequencies.",
+    "scope": "Exact uniform sampling at \\(t_n=n\\Delta\\) of the stipulated unit-circle model, with phase zero at \\(t=0\\). The curves display real parts; the equality of full complex sampled states follows separately from the equation. Other sampling schedules or prior frequency bounds can remove this particular ambiguity.",
+    "opening": "Keep the sample interval \\(\\Delta\\) and all sample values fixed while changing the continuous angular frequency. Even perfect samples of the full state may miss complete revolutions between observations. \\[ z_{\\omega}(t)=e^{i\\omega t},\\qquad \\omega_1=\\frac{2\\pi}{\\Delta},\\quad \\omega_2=\\frac{4\\pi}{\\Delta},\\qquad z_{\\omega_1}(n\\Delta)=z_{\\omega_2}(n\\Delta)=1. \\]",
+    "reading": "The continuous traces complete different numbers of cycles between the same observation times. Here every observed state equals \\(1\\); a constant sampled record therefore cannot establish continuous rest or distinguish the two positive frequencies.",
+    "source_file": "TOO_monochrome_figures_37-40.tex",
+    "source_verbatim": true,
+    "page": 294
+  },
+  {
+    "number": 44,
+    "stable_id": 39,
+    "title": "The Fourier transform tests retained coherence",
+    "chapter": "71",
+    "family": "Observe",
+    "operations": [
+      "7"
+    ],
+    "key_point": "Each plotted height is a probability on a shared vertical scale. A four-periodic residue class in a 16-address register produces support at frequencies \\(0,4,8,12\\). An equally weighted classical mixture of those addresses instead produces a flat distribution after the same unitary transform.",
+    "scope": "The exact \\(Q=16\\), period-four constructed example of Chapter 71, with this book's positive-exponent Fourier convention. The classical mixture is \\(\\rho=\\tfrac14\\sum_{k=0}^{3}|1+4k\\rangle\\langle1+4k|\\). Samples constrain the period; an individual outcome need not determine it.",
+    "opening": "The same four address probabilities lead to different frequency distributions depending on whether the residue-class amplitudes retain their relative phases. \\[ |C_1\\rangle=\\frac12\\bigl(|1\\rangle+|5\\rangle+|9\\rangle+|13\\rangle\\bigr),\\quad F_{16}|x\\rangle=\\frac14\\sum_{y=0}^{15}e^{2\\pi ixy/16}|y\\rangle. \\]",
+    "reading": "Each plotted height is a probability on a shared vertical scale. A four-periodic residue class in a 16-address register produces support at frequencies \\(0,4,8,12\\). An equally weighted classical mixture of those addresses instead produces a flat distribution after the same unitary transform.",
+    "source_file": "TOO_monochrome_figures_37-40.tex",
+    "source_verbatim": true,
+    "page": 516
+  },
+  {
+    "number": 52,
+    "stable_id": 40,
+    "title": "The same initial shape can have opposed futures",
+    "chapter": "82",
+    "family": "Transform",
+    "operations": [
+      "14"
+    ],
+    "key_point": "All three panels retain the same spatial and vertical scales. Solid and dashed curves denote two exact solutions of the same ideal wave equation. At one-quarter period the two displacements are opposites, despite their identical initial shape.",
+    "scope": "A constructed pair of first-mode solutions for the undamped small-slope string with fixed ends, \\(\\omega_1=\\pi c_w/L_s\\). Coefficients are stipulated and dimensionless after choosing a displacement unit. The model needs both initial displacement and initial velocity to determine the motion.",
+    "opening": "The sine modes selected by fixed endpoints admit independent displacement and velocity coefficients. Two motions can share the entire initial string shape while having different future configurations. \\[ \\Phi_1(x)=\\sin\\!\\left(\\frac{\\pi x}{L_s}\\right),\\quad y_\\pm(x,t)=\\left[\\frac12\\cos(\\omega_1t)\\pm\\frac14\\sin(\\omega_1t)\\right]\\Phi_1(x), \\quad T=\\frac{2\\pi}{\\omega_1}. \\]",
+    "reading": "All three panels retain the same spatial and vertical scales. Solid and dashed curves denote two exact solutions of the same ideal wave equation. At one-quarter period the two displacements are opposites, despite their identical initial shape.",
+    "source_file": "TOO_monochrome_figures_37-40.tex",
+    "source_verbatim": true,
+    "page": 602
+  },
+  {
+    "number": 13,
+    "stable_id": 41,
+    "title": "The same position, two recoverable velocities",
+    "chapter": "46",
+    "family": "Observe",
+    "operations": [
+      "14",
+      "29"
+    ],
+    "key_point": "Line style identifies the candidate trajectory. The open marker is their shared present report. Knowing just that marker does not determine the next position; retaining the earlier report does so under the stipulated model.",
+    "scope": "The exact discrete constant-velocity model of Chapter 46.5, with \\(\\Delta>0\\) and plotted time and position normalized by the indicated units. For changing velocity, a two-position quotient need not equal instantaneous velocity.",
+    "opening": "A single position report merges two possible motions. With an exact constant-velocity law, one earlier position and the known interval distinguish them. \\[ x_{n+1}=x_n+\\Delta v_n,\\qquad v_{n+1}=v_n,\\qquad v_n=\\frac{y_n-y_{n-1}}{\\Delta},\\quad y_n=x_n. \\]",
+    "reading": "Line style identifies the candidate trajectory. The open marker is their shared present report. Knowing just that marker does not determine the next position; retaining the earlier report does so under the stipulated model.",
+    "source_file": "TOO_monochrome_figures_41-44.tex",
+    "source_verbatim": true,
+    "page": 318
+  },
+  {
+    "number": 14,
+    "stable_id": 42,
+    "title": "A reference turns phase into a readable distinction",
+    "chapter": "47",
+    "family": "Observe",
+    "operations": [
+      "14"
+    ],
+    "key_point": "Opposite phases produce the same mean squared field, but opposite in-phase quadratures. A shared time origin and calibrated reference determine which sign is assigned to each message.",
+    "scope": "Exactly \\(\\varphi\\in\\{0,\\pi\\}\\), \\(A>0\\), known carrier frequency and gain, and averaging over an integer number of periods. The reference must be phase aligned; an unknown offset can interchange the labels. This is not a claim of phase recovery by intensity alone.",
+    "opening": "Two opposite carrier phases are distinct as waves but identical to an intensity-only receiver. An aligned phase reference changes which distinction reaches the record. \\[ v_{\\varphi}(t)=A\\cos(\\omega t+\\varphi),\\qquad \\langle v_{\\varphi}^{\\,2}\\rangle=\\frac{A^2}{2},\\qquad (Y_c,Y_s)=(A\\cos\\varphi,A\\sin\\varphi). \\]",
+    "reading": "Opposite phases produce the same mean squared field, but opposite in-phase quadratures. A shared time origin and calibrated reference determine which sign is assigned to each message.",
+    "source_file": "TOO_monochrome_figures_41-44.tex",
+    "source_verbatim": true,
+    "page": 325
+  },
+  {
+    "number": 15,
+    "stable_id": 43,
+    "title": "Resonance is a response, not a guaranteed reception",
+    "chapter": "47",
+    "family": "Observe",
+    "operations": [
+      "29"
+    ],
+    "key_point": "The solid and dashed curves use the same axes and forcing scale, changing only damping. Their peak locations lie below \\(\\omega_0\\); greater damping broadens the response and can eliminate a nonzero displacement peak entirely.",
+    "scope": "Linear steady-state forced oscillator from Chapter 47.8, with \\(m=k=F_0=g=1\\) and two stipulated positive damping coefficients. The curves exclude transients and do not demonstrate that a detector can decode a message. Coupling and readout must both be specified.",
+    "opening": "A driven coordinate can have a frequency-selective steady response. The peak depends on damping; even a matching drive cannot excite a coordinate when its coupling is zero. \\[ m\\ddot x+c\\dot x+kx=gF_0\\cos(\\Omega t),\\qquad X(\\Omega)=\\frac{|g|F_0}{\\sqrt{(k-m\\Omega^2)^2+c^2\\Omega^2}}. \\]",
+    "reading": "The solid and dashed curves use the same axes and forcing scale, changing only damping. Their peak locations lie below \\(\\omega_0\\); greater damping broadens the response and can eliminate a nonzero displacement peak entirely.",
+    "source_file": "TOO_monochrome_figures_41-44.tex",
+    "source_verbatim": true,
+    "page": 328
+  },
+  {
+    "number": 16,
+    "stable_id": 44,
+    "title": "Interference reveals phase only to the extent measured",
+    "chapter": "47",
+    "family": "Observe",
+    "operations": [
+      "8"
+    ],
+    "key_point": "The reference changes the cross term, not the underlying candidate phasors. In the left complex plane both have equal modulus; on the right the two receiver configurations retain different distinctions.",
+    "scope": "The \\(U=\\pm i\\), \\(V=1\\) ambiguity appears in Chapter 47.11. The second choice \\(V=i\\) is an explicit constructed extension for this restricted two-candidate problem, not a claim that two arbitrary intensity readings reconstruct every complex field. Phase stability and coherent superposition are assumed.",
+    "opening": "A coherent reference makes relative phase affect an intensity. But one interference intensity need not identify an unknown phase uniquely; changing the reference can add a needed distinction. \\[ I_V(U)=|U+V|^2=|U|^2+|V|^2+2\\operatorname{Re}(U\\overline V). \\]",
+    "reading": "The reference changes the cross term, not the underlying candidate phasors. In the left complex plane both have equal modulus; on the right the two receiver configurations retain different distinctions.",
+    "source_file": "TOO_monochrome_figures_41-44.tex",
+    "source_verbatim": true,
+    "page": 330
+  },
+  {
+    "number": 17,
+    "stable_id": 45,
+    "title": "A code does not carry its context for free",
+    "chapter": "48",
+    "family": "Preserve",
+    "operations": [
+      "9"
+    ],
+    "key_point": "Each square represents one codeword, not one binary digit. The two source grids contain 128 distinct pairs; the destination grid contains the 64 six-bit messages. The outlined cells illustrate two cases whose codeword is identical.",
+    "scope": "The stipulated finite model of Chapter 48.5. A known context can enable exact decoding of the source pair; an unknown or redundant label adds no new distinction. No equal-probability assumption is needed for the count.",
+    "opening": "A six-bit message can name one of sixty-four alternatives. Two contexts double the number of source cases, but not the capacity of the unchanged message alone. \\[ M=(c,j),\\quad c\\in\\{0,1\\},\\quad 0\\le j<64,\\qquad Y=e(M)=j. \\]",
+    "reading": "Each square represents one codeword, not one binary digit. The two source grids contain 128 distinct pairs; the destination grid contains the 64 six-bit messages. The outlined cells illustrate two cases whose codeword is identical.",
+    "source_file": "TOO_monochrome_figures_45-48.tex",
+    "source_verbatim": true,
+    "page": 336
+  },
+  {
+    "number": 18,
+    "stable_id": 46,
+    "title": "A report is sufficient only relative to its task",
+    "chapter": "49",
+    "family": "Distinguish",
+    "operations": [
+      "22",
+      "46",
+      "47"
+    ],
+    "key_point": "The two panels preserve the states \\(u,v\\) and their shared report. Only the acceptability sets change. The left task permits the common policy action *wait*; the right task does not permit any report-only policy guaranteed to succeed for both states.",
+    "scope": "The finite two-state, finite-action construction of Chapter 49.3, with \\(u,v\\) being the whole fiber of \\(y\\). These are stipulated task constraints, not empirical observations or a general theory of optimal choice.",
+    "opening": "Two states can share a report yet admit a common successful action. Under a stricter task they can share the same report without admitting any common action. \\[ \\pi(h(x))\\in G(x)\\ \\forall x,\\qquad \\bigcap_{x\\in h^{-1}(\\{y\\})}G(x)\\ne\\varnothing \\ \\text{for each reported }y. \\]",
+    "reading": "The two panels preserve the states \\(u,v\\) and their shared report. Only the acceptability sets change. The left task permits the common policy action *wait*; the right task does not permit any report-only policy guaranteed to succeed for both states.",
+    "source_file": "TOO_monochrome_figures_45-48.tex",
+    "source_verbatim": true,
+    "page": 341
+  },
+  {
+    "number": 19,
+    "stable_id": 47,
+    "title": "A possible state is not yet a reachable state",
+    "chapter": "50",
+    "family": "Bound",
+    "operations": [
+      "10",
+      "20",
+      "26",
+      "27",
+      "31",
+      "38",
+      "41",
+      "43",
+      "50"
+    ],
+    "key_point": "The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available *wait* action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching \\(O\\) from \\(L\\) at any horizon in this model.",
+    "scope": "Chapter 50.3--50.4's stipulated door system, with actions as single discrete updates and no additional constraints. It is a finite transition model, not a claim about every physical door.",
+    "opening": "A transition model supplies both named states and admitted actions. Reachability depends on the starting state, available transitions, and the number of steps allowed. \\[ X=\\{L,C,O\\},\\qquad R_{\\le N}(L)=\\{\\text{states reachable in at most \\(N\\) actions}\\}. \\]",
+    "reading": "The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available *wait* action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching \\(O\\) from \\(L\\) at any horizon in this model.",
+    "source_file": "TOO_monochrome_figures_45-48.tex",
+    "source_verbatim": true,
+    "page": 350
+  },
+  {
+    "number": 20,
+    "stable_id": 48,
+    "title": "Reaching zero does not determine what happens next",
+    "chapter": "51",
+    "family": "Respond",
+    "operations": [
+      "12",
+      "28",
+      "64"
+    ],
+    "key_point": "Both systems start at \\(e_0=1\\). The delayed system also starts with \\(e_{-1}=1\\). For \\(k=1\\), the immediate rule stays at zero; the delayed sequence is \\(1,0,-1,-1,0,1,1\\), returning as an ordered pair after six steps.",
+    "scope": "Exact discrete updates from Chapter 51.7--51.9; gain \\(k=1\\), no disturbances, and the supplied previous-error initialization. The figure does not claim that any real delayed controller necessarily oscillates this way.",
+    "opening": "Current-error correction and one-step-delayed correction can reach the same target at the same step, yet continue differently because the delayed controller retains an earlier error. \\[ \\underbrace{e_{n+1}=(1-k)e_n}_{\\text{current report}},\\qquad \\underbrace{e_{n+1}=e_n-ke_{n-1}}_{\\text{one-step delay}},\\qquad k=1. \\]",
+    "reading": "Both systems start at \\(e_0=1\\). The delayed system also starts with \\(e_{-1}=1\\). For \\(k=1\\), the immediate rule stays at zero; the delayed sequence is \\(1,0,-1,-1,0,1,1\\), returning as an ordered pair after six steps.",
+    "source_file": "TOO_monochrome_figures_45-48.tex",
+    "source_verbatim": true,
+    "page": 359
+  },
+  {
+    "number": 26,
+    "stable_id": 49,
+    "title": "Disturbance and uncertainty consume different margins",
+    "chapter": "58",
+    "family": "Bound",
+    "operations": [
+      "30"
+    ],
+    "key_point": "The dark interval marks \\(K\\), the upper gray segment is the unchanged candidate set \\(I\\), and the arrow marks the nearest remaining margin. Increasing \\(D\\) reduces \\(R\\) while leaving this reported \\(I\\) unchanged.",
+    "scope": "Chapter 58.3, 58.8--58.11: \\(b=0.100\\,\\)m, \\(\\omega_0=\\sqrt{9.81}\\,\\)s\\(^{-1}\\), \\(\\hat\\xi=0.040\\,\\)m, \\(\\varepsilon=0.010\\,\\)m, and either \\(D=0\\) or \\(0.100\\,\\)m/s. The certificate assumes exact-state feedback for invariance; uncertain-state implementation is a separate problem. Displayed decimals are rounded.",
+    "opening": "The certified interval shrinks as the admitted disturbance grows. A bounded observation interval uses further room inside it; membership and an implementable controller remain distinct claims. \\[ K=[-R,R],\\quad R=b-\\frac{D}{\\omega_0},\\qquad I=[\\hat\\xi-\\varepsilon,\\hat\\xi+\\varepsilon],\\qquad m_I=R-|\\hat\\xi|-\\varepsilon. \\]",
+    "reading": "The dark interval marks \\(K\\), the upper gray segment is the unchanged candidate set \\(I\\), and the arrow marks the nearest remaining margin. Increasing \\(D\\) reduces \\(R\\) while leaving this reported \\(I\\) unchanged.",
+    "source_file": "TOO_monochrome_figures_49-52.tex",
+    "source_verbatim": true,
+    "page": 413
+  },
+  {
+    "number": 27,
+    "stable_id": 50,
+    "title": "One uncertainty growth, two different deadlines",
+    "chapter": "59",
+    "family": "Observe",
+    "operations": [
+      "29",
+      "33"
+    ],
+    "key_point": "The solid curve is the exact worst-case half-width for the stipulated hold. The lower dotted threshold is \\(R-|\\hat\\xi|\\) and the upper dashed threshold is \\(b-|\\hat\\xi|\\). Their intersections determine two different time budgets.",
+    "scope": "Chapter 59.2--59.8: \\(p=\\hat\\xi=0.040\\,\\)m held constant, \\(\\varepsilon=0.010\\,\\)m, \\(D=0.100\\,\\)m/s, \\(b=0.100\\,\\)m, \\(\\omega_0=\\sqrt{9.81}\\,\\)s\\(^{-1}\\). The robust handover assumes a suitable subsequent exact-state controller; the deadlines are not universal human reaction times or generic sampling limits.",
+    "opening": "While a held control is unchanged, the possible-state interval expands. The same expanding interval reaches the robust handover boundary before it reaches the nominal boundary. \\[ w(t)=\\varepsilon e^{\\omega_0t}+\\frac{D}{\\omega_0}(e^{\\omega_0t}-1),\\qquad \\underbrace{|\\hat\\xi|+w(t)\\le R}_{\\text{robust handover}} \\quad\\text{or}\\quad \\underbrace{|\\hat\\xi|+w(t)\\le b}_{\\text{nominal membership}}. \\]",
+    "reading": "The solid curve is the exact worst-case half-width for the stipulated hold. The lower dotted threshold is \\(R-|\\hat\\xi|\\) and the upper dashed threshold is \\(b-|\\hat\\xi|\\). Their intersections determine two different time budgets.",
+    "source_file": "TOO_monochrome_figures_49-52.tex",
+    "source_verbatim": true,
+    "page": 419
+  },
+  {
+    "number": 28,
+    "stable_id": 51,
+    "title": "A soft penalty is not a hard boundary",
+    "chapter": "60",
+    "family": "Bound",
+    "operations": [
+      "6",
+      "18",
+      "26",
+      "53"
+    ],
+    "key_point": "The gray half of the graph is the range admissible under a hypothetical hard cap. Both plotted penalties still optimize to its right. Greater penalty weight reduces, but does not eliminate, the violation in this example.",
+    "scope": "Chapter 60.3's dimensionless scalar example, with the physical range \\(0\\le u\\le2\\). The black curve is \\(F_1\\) and the dashed gray curve is \\(F_4\\). These optima are exact; not every penalty construction behaves this way.",
+    "opening": "A preferred limit can be assigned a cost while still being exceeded by the optimizer. Excluding those actions as inadmissible is a different mathematical operation. \\[ F_\\lambda(u)=(u-2)^2+\\lambda\\max(0,u-1)^2,\\quad 0\\le u\\le2; \\qquad u_\\lambda^*=1+\\frac{1}{1+\\lambda}>1. \\]",
+    "reading": "The gray half of the graph is the range admissible under a hypothetical hard cap. Both plotted penalties still optimize to its right. Greater penalty weight reduces, but does not eliminate, the violation in this example.",
+    "source_file": "TOO_monochrome_figures_49-52.tex",
+    "source_verbatim": true,
+    "page": 425
+  },
+  {
+    "number": 29,
+    "stable_id": 52,
+    "title": "Waiting can preserve the state while closing its options",
+    "chapter": "61",
+    "family": "Respond",
+    "operations": [
+      "12",
+      "35",
+      "64"
+    ],
+    "key_point": "From \\(s\\) with one update left, completing reaches \\(g\\) and exiting reaches \\(e\\). Waiting returns to the same visible \\(s\\), but at \\(N\\) no update remains for either goal. The endpoint boxes show goal sets, not new states.",
+    "scope": "Chapter 61.1--61.3's deterministic three-state example: \\(s,g,e\\) lie in the admitted path region; \\(g\\) and \\(e\\) satisfy Work and Departure respectively, and waiting at the endpoint does not count as either goal. A different deadline or available repertoire changes the conclusion.",
+    "opening": "With a fixed deadline, unchanged visible state need not mean unchanged possibilities. A single remaining update permits either of two goals, but spending it on waiting leaves neither goal attained. \\[ \\mathcal O_N(N-1,s)=\\{\\mathrm{Work},\\mathrm{Departure}\\},\\qquad \\mathcal O_N(N,s)=\\varnothing\\quad\\text{after Wait}. \\]",
+    "reading": "From \\(s\\) with one update left, completing reaches \\(g\\) and exiting reaches \\(e\\). Waiting returns to the same visible \\(s\\), but at \\(N\\) no update remains for either goal. The endpoint boxes show goal sets, not new states.",
+    "source_file": "TOO_monochrome_figures_49-52.tex",
+    "source_verbatim": true,
+    "page": 432
+  },
+  {
+    "number": 31,
+    "stable_id": 53,
+    "title": "One graded predicate, several crisp questions",
+    "chapter": "64",
+    "family": "Preserve",
+    "operations": [
+      "5",
+      "24",
+      "48"
+    ],
+    "key_point": "The upper ramp assigns a grade to each selected tone. The lower three intervals are crisp subsets of the same carrier. All left endpoints are included because the cut uses \\(\\ge\\), not \\(>\\).",
+    "scope": "Chapter 64.2 and 64.7--64.8: \\(g\\in[0,1]\\) is a stipulated tonal coordinate, not a calibrated physical or perceptual brightness measure. The entire family of positive cuts reconstructs the membership function; an isolated threshold does not.",
+    "opening": "The same graded membership function generates different ordinary subsets as the acceptance threshold changes. A single cut loses the original grade; the entire positive-cut family recovers it. \\[ \\mu_F(g)=\\min\\!\\bigl(1,\\max(0,2g-\\tfrac12)\\bigr),\\qquad F_\\alpha=\\{g:\\mu_F(g)\\ge\\alpha\\}=[\\tfrac14+\\tfrac\\alpha2,1],\\quad 0<\\alpha\\le 1. \\]",
+    "reading": "The upper ramp assigns a grade to each selected tone. The lower three intervals are crisp subsets of the same carrier. All left endpoints are included because the cut uses \\(\\ge\\), not \\(>\\).",
+    "source_file": "TOO_monochrome_figures_53-56.tex",
+    "source_verbatim": true,
+    "page": 453
+  },
+  {
+    "number": 32,
+    "stable_id": 54,
+    "title": "The middle can be fully present",
+    "chapter": "64",
+    "family": "Distinguish",
+    "operations": [
+      "22"
+    ],
+    "key_point": "The three plots share the same horizontal and vertical scales. Their values at the marked middle coordinate are \\(0,1,0\\). Changing the predicate changes what “full membership” means, not where the tone lies.",
+    "scope": "Chapter 64.6: a constructed three-predicate vocabulary on \\([0,1]\\), with \\(\\mu_D+\\mu_M+\\mu_L=1\\) at each coordinate. The unit sum is designed; these grades are not automatically probabilities or mutually exclusive crisp memberships.",
+    "opening": "A position between endpoints need not have weak membership in every category. Three different predicates can assign different grades to the same coordinate without contradiction. \\[ \\mu_D(g)=\\max(0,1-2g),\\qquad \\mu_M(g)=1-|2g-1|,\\qquad \\mu_L(g)=\\max(0,2g-1). \\]",
+    "reading": "The three plots share the same horizontal and vertical scales. Their values at the marked middle coordinate are \\(0,1,0\\). Changing the predicate changes what ``full membership'' means, not where the tone lies.",
+    "source_file": "TOO_monochrome_figures_53-56.tex",
+    "source_verbatim": true,
+    "page": 456
+  },
+  {
+    "number": 33,
+    "stable_id": 55,
+    "title": "The negation stays fixed while the conjunction changes",
+    "chapter": "65",
+    "family": "Transform",
+    "operations": [
+      "4",
+      "19"
+    ],
+    "key_point": "The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses Łukasiewicz strong conjunction. Each is evaluated at \\(v=1-u\\); the coordinate and negation stay fixed.",
+    "scope": "Chapter 65.2--65.3: explicitly selected t-norms with standard negation, with dual disjunction defined by \\(S(u,v)=1-T(1-u,1-v)\\). The plotted quantities are mathematical grades, not empirical probabilities of independent events.",
+    "opening": "All three operation pairs agree on Boolean endpoints and use the same negation \\(n(u)=1-u\\). Their treatment of the pair \\((u,n(u))\\) differs at interior grades. \\[ T_{\\min}(u,v)=\\min(u,v),\\quad T_{\\Pi}(u,v)=uv,\\quad T_L(u,v)=\\max(0,u+v-1). \\]",
+    "reading": "The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses Łukasiewicz strong conjunction. Each is evaluated at \\(v=1-u\\); the coordinate and negation stay fixed.",
+    "source_file": "TOO_monochrome_figures_53-56.tex",
+    "source_verbatim": true,
+    "page": 461
+  },
+  {
+    "number": 34,
+    "stable_id": 56,
+    "title": "The same relations yield different compositions",
+    "chapter": "65",
+    "family": "Transform",
+    "operations": [
+      "4",
+      "19"
+    ],
+    "key_point": "The two highlighted paths above show how one output entry is computed. The three matrices below evaluate all four input/output pairs. No input edge weight changes between columns.",
+    "scope": "Chapter 65.7: two finite ordered intermediate cases, maximum aggregation, and respectively minimum, product, or Łukasiewicz strong conjunction. These are declared fuzzy relation-composition rules; their grades do not automatically measure observed causal effects or independent-event probabilities.",
+    "opening": "Keep both input relations fixed. Only the conjunction used along a two-step path changes; each output compares every intermediate candidate and retains their maximum. \\[ R=\\begin{pmatrix}0.8&0.3\\\\0.4&0.9\\end{pmatrix},\\quad Q=\\begin{pmatrix}0.7&0.2\\\\0.6&0.5\\end{pmatrix},\\qquad (Q\\circ_T R)(x,z)=\\max_{y\\in\\{y_1,y_2\\}}T\\!\\bigl(R(x,y),Q(y,z)\\bigr). \\]",
+    "reading": "The two highlighted paths above show how one output entry is computed. The three matrices below evaluate all four input/output pairs. No input edge weight changes between columns.",
+    "source_file": "TOO_monochrome_figures_53-56.tex",
+    "source_verbatim": true,
+    "page": 465
+  },
+  {
+    "number": 35,
+    "stable_id": 57,
+    "title": "The same coordinates can describe a different change",
+    "chapter": "66",
+    "family": "Transform",
+    "operations": [
+      "1"
+    ],
+    "key_point": "The left route changes labels used to describe \\(|0\\rangle\\), leaving its computational-zero test certain. The right route keeps the computational test fixed but actively applies \\(H_d\\), reducing that test probability to \\(1/2\\).",
+    "scope": "Chapter 66.8: \\(Z\\) denotes the computational basis and \\(X\\) the ordered \\(|+\\rangle,|-\\rangle\\) basis. The passive coordinate conversion and active unitary use the same matrix for this chosen convention, but their physical meanings differ.",
+    "opening": "A coordinate conversion describes one unchanged state in a new basis. An active unitary can produce the same numerical column in the old basis, but now describes a different state. \\[ |0\\rangle=\\begin{pmatrix}1\\\\0\\end{pmatrix}_{Z} =\\frac1{\\sqrt2}\\begin{pmatrix}1\\\\1\\end{pmatrix}_{X}, \\qquad H_d|0\\rangle=|+\\rangle=\\frac1{\\sqrt2}\\begin{pmatrix}1\\\\1\\end{pmatrix}_{Z}, \\quad H_d=\\frac1{\\sqrt2}\\begin{pmatrix}1&1\\\\1&-1\\end{pmatrix}. \\]",
+    "reading": "The left route changes labels used to describe \\(|0\\rangle\\), leaving its computational-zero test certain. The right route keeps the computational test fixed but actively applies \\(H_d\\), reducing that test probability to \\(1/2\\).",
+    "source_file": "TOO_monochrome_figures_57-60.tex",
+    "source_verbatim": true,
+    "page": 472
+  },
+  {
+    "number": 36,
+    "stable_id": 58,
+    "title": "Identical outcome counts can conceal different states",
+    "chapter": "66",
+    "family": "Preserve",
+    "operations": [
+      "5",
+      "42"
+    ],
+    "key_point": "All three rows have \\(p_Z(0)=1/2\\). In the \\(X\\) basis, the plus-outcome probabilities are \\(1\\), \\(0\\), and \\(1/2\\); the purities are \\(1\\), \\(1\\), and \\(1/2\\). The same visible balance therefore supports different underlying descriptions.",
+    "scope": "Chapter 66.9: ideal single-qubit states and projective measurements. A mixture combines density operators probabilistically; it is not an amplitude superposition. \\(\\operatorname{tr}(\\rho^2)\\) is a mathematical purity diagnostic, not an additional single-shot measurement probability.",
+    "opening": "The computational test yields the same balanced probabilities for three preparations. A complementary test and a basis-independent purity calculation expose the distinctions that the first test omits. \\[ \\rho_{+}=\\tfrac12\\begin{pmatrix}1&1\\\\1&1\\end{pmatrix},\\quad \\rho_{-}=\\tfrac12\\begin{pmatrix}1&-1\\\\-1&1\\end{pmatrix},\\quad \\rho_{\\mathrm{mix}}=\\tfrac12\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}. \\]",
+    "reading": "All three rows have \\(p_Z(0)=1/2\\). In the \\(X\\) basis, the plus-outcome probabilities are \\(1\\), \\(0\\), and \\(1/2\\); the purities are \\(1\\), \\(1\\), and \\(1/2\\). The same visible balance therefore supports different underlying descriptions.",
+    "source_file": "TOO_monochrome_figures_57-60.tex",
+    "source_verbatim": true,
+    "page": 474
+  },
+  {
+    "number": 38,
+    "stable_id": 59,
+    "title": "Changing measurement order changes the branches",
+    "chapter": "67",
+    "family": "Observe",
+    "operations": [
+      "8"
+    ],
+    "key_point": "The four labels in each panel refer to that panel's *first* and *second* tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: \\(|+\\rangle\\) after \\(P,Q\\) versus \\(|0\\rangle\\) after \\(Q,P\\).",
+    "scope": "Chapter 67.9: ideal selective L\\\"uders projection with a fresh identically prepared qubit per trial. These results are not predicted by the lattice meet alone, and different measurement instruments require separate analysis.",
+    "opening": "Use the same initial qubit preparation and the same two sharp questions in both experiments. Merely reversing the order of ideal selected projections changes the joint frequencies. \\[ \\rho=|0\\rangle\\!\\langle0|,\\quad P=|0\\rangle\\!\\langle0|,\\quad Q=|+\\rangle\\!\\langle+|,\\qquad PQ\\ne QP,\\quad \\operatorname{ran}(P)\\cap\\operatorname{ran}(Q)=\\{0_H\\}. \\]",
+    "reading": "The four labels in each panel refer to that panel's *first* and *second* tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: \\(|+\\rangle\\) after \\(P,Q\\) versus \\(|0\\rangle\\) after \\(Q,P\\).",
+    "source_file": "TOO_monochrome_figures_57-60.tex",
+    "source_verbatim": true,
+    "page": 482
+  },
+  {
+    "number": 40,
+    "stable_id": 60,
+    "title": "Four locally identical states have four joint sign profiles",
+    "chapter": "68",
+    "family": "Distinguish",
+    "operations": [
+      "8"
+    ],
+    "key_point": "Each quadrant represents one Bell state with definite \\(XX\\) and \\(ZZ\\) eigenvalues. The four states differ only in joint sign profiles here; every local single-qubit state is \\(I_2/2\\). The \\(YY\\) sign follows from the operator identity.",
+    "scope": "Chapter 68.7: ideal two-qubit Bell states and Pauli parity observables. Joint parity compatibility does not mean local \\(X\\) and \\(Z\\) commute; the figure is not a claim that the two local measurements reveal both joint parities without disturbance.",
+    "opening": "All four Bell preparations have the same two local density operators. Two commuting joint parity tests nevertheless identify four distinct patterns, whose remaining \\(Y\\) parity is determined by the first two signs. \\[ |\\Phi^\\pm\\rangle=\\frac{|00\\rangle\\pm|11\\rangle}{\\sqrt2},\\quad |\\Psi^\\pm\\rangle=\\frac{|01\\rangle\\pm|10\\rangle}{\\sqrt2},\\qquad \\rho_A=\\rho_B=\\tfrac12I_2. \\]",
+    "reading": "Each quadrant represents one Bell state with definite \\(XX\\) and \\(ZZ\\) eigenvalues. The four states differ only in joint sign profiles here; every local single-qubit state is \\(I_2/2\\). The \\(YY\\) sign follows from the operator identity.",
+    "source_file": "TOO_monochrome_figures_57-60.tex",
+    "source_verbatim": true,
+    "page": 490
+  },
+  {
+    "number": 46,
+    "stable_id": 61,
+    "title": "An exact Boolean context is not the whole quantum lattice",
+    "chapter": "73",
+    "family": "Transform",
+    "operations": [
+      "3"
+    ],
+    "key_point": "The arrows map \\(\\varnothing,\\{a\\},\\{b\\},X\\) to \\(\\{0_H\\},\\langle e_a\\rangle,\\langle e_b\\rangle,H\\). The slanted line is a valid quantum proposition but has no preimage under \\(J\\).",
+    "scope": "Chapter 73.5--73.6: the basis is fixed and orthonormal. This finite Boolean context is exact, although distributivity fails for the full lattice of subspaces. The sketch of the extra line is geometric, not a complete drawing of all complex one-dimensional subspaces.",
+    "opening": "The mapping from subsets to coordinate subspaces preserves meet, join, and complement. But the surrounding Hilbert-space lattice contains additional lines, not represented by that selected context. \\[ X=\\{a,b\\},\\quad H=\\mathbb C^2,\\quad J(A)=\\operatorname{span}\\{e_x:x\\in A\\}, \\qquad J(X\\setminus A)=J(A)^\\perp. \\]",
+    "reading": "The arrows map \\(\\varnothing,\\{a\\},\\{b\\},X\\) to \\(\\{0_H\\},\\langle e_a\\rangle,\\langle e_b\\rangle,H\\). The slanted line is a valid quantum proposition but has no preimage under \\(J\\).",
+    "source_file": "TOO_monochrome_figures_61-64.tex",
+    "source_verbatim": true,
+    "page": 533
+  },
+  {
+    "number": 49,
+    "stable_id": 62,
+    "title": "Attraction and localization together select a finite scale",
+    "chapter": "78",
+    "family": "Bound",
+    "operations": [
+      "6",
+      "13"
+    ],
+    "key_point": "The negative potential contribution keeps decreasing toward smaller \\(a\\), but the positive kinetic contribution diverges more quickly. The total reaches \\(E_1\\) at \\(a_H\\), then approaches the binding threshold \\(0\\) from below at large width.",
+    "scope": "Chapter 78.4--78.5: isolated, nonrelativistic electron--proton Coulomb model, reduced mass \\(\\mu\\), and \\(\\kappa=k_e e^2\\). The plotted minimization is over exponential trial states; this book separately proves a global lower bound for the ideal Coulomb Hamiltonian.",
+    "opening": "The Coulomb potential favors smaller width, but the quantum kinetic term grows faster as width shrinks. The combined energy has a finite minimizing width in the normalized exponential trial family. \\[ s=\\frac{a}{a_H}>0,\\quad \\frac{\\langle K\\rangle}{|E_1|}=s^{-2},\\qquad \\frac{\\langle U\\rangle}{|E_1|}=-2s^{-1},\\qquad \\frac{E(a)}{|E_1|}=s^{-2}-2s^{-1}. \\]",
+    "reading": "The negative potential contribution keeps decreasing toward smaller \\(a\\), but the positive kinetic contribution diverges more quickly. The total reaches \\(E_1\\) at \\(a_H\\), then approaches the binding threshold \\(0\\) from below at large width.",
+    "source_file": "TOO_monochrome_figures_61-64.tex",
+    "source_verbatim": true,
+    "page": 569
+  },
+  {
+    "number": 54,
+    "stable_id": 63,
+    "title": "A narrower resonance retains a longer decay",
+    "chapter": "83",
+    "family": "Respond",
+    "operations": [
+      "40"
+    ],
+    "key_point": "At \\(\\omega_0=1\\,\\mathrm{rad/s}\\) and \\(\\gamma=0.1\\,\\mathrm{s}^{-1}\\), the full width at half maximum of absorbed power is \\(0.1\\,\\mathrm{rad/s}\\); after the drive stops, the free amplitude envelope drops by \\(e^{-1}\\) in \\(20\\,\\mathrm{s}\\).",
+    "scope": "Chapter 83.5--83.8: a one-mode, linear viscously damped oscillator with constant drive amplitude; the example uses \\(m=1\\,\\mathrm{kg}\\), \\(k=1\\,\\mathrm{N/m}\\), \\(c=0.1\\,\\mathrm{kg/s}\\), and underdamped free motion. Displacement-response width is a different observable.",
+    "opening": "The width of a driven power response and the time scale of its undriven amplitude envelope measure different features of one linear damped oscillator, connected through its damping rate. \\[ m\\ddot x+c\\dot x+kx=F_d\\cos\\Omega t,\\qquad \\gamma=\\frac{c}{m},\\quad \\omega_0=\\sqrt{k/m},\\quad \\Delta\\Omega_P=\\gamma,\\quad \\tau_A=\\frac{2}{\\gamma}. \\]",
+    "reading": "At \\(\\omega_0=1\\,\\mathrm{rad/s}\\) and \\(\\gamma=0.1\\,\\mathrm{s}^{-1}\\), the full width at half maximum of absorbed power is \\(0.1\\,\\mathrm{rad/s}\\); after the drive stops, the free amplitude envelope drops by \\(e^{-1}\\) in \\(20\\,\\mathrm{s}\\).",
+    "source_file": "TOO_monochrome_figures_61-64.tex",
+    "source_verbatim": true,
+    "page": 612
+  },
+  {
+    "number": 55,
+    "stable_id": 64,
+    "title": "Opposite rates can cancel while amplitudes remain",
+    "chapter": "84",
+    "family": "Preserve",
+    "operations": [
+      "11",
+      "13",
+      "39",
+      "44"
+    ],
+    "key_point": "The plotted example takes dimensionless \\(\\varphi\\) and \\(a=a_0/f_*=1\\), \\(u=u_0/f_*=1\\), \\(c=c_0/(f_*\\ell_*^2)=2\\). Then \\(m=\\sqrt\\varepsilon\\), \\(\\xi_-/\\ell_*=1/\\sqrt\\varepsilon\\), and their product is \\(1\\). Changing \\(u\\) to \\(4\\) halves the product; changing \\(c\\) to \\(8\\) doubles it.",
+    "scope": "Chapter 84.3--84.8: scalar mean-field and Gaussian-fluctuation approximation on the selected ordered side, with a fixed field normalization, zero conjugate field, and fixed reference units \\(f_*,\\ell_*\\). The constant is model-specific and dimensional before normalization, not a universal number.",
+    "opening": "A vanishing order parameter and a diverging correlation length can form a finite product. The exponents cancel exactly in this declared mean-field model, but not every coefficient cancels. \\[ m=\\sqrt{\\frac{a_0}{u_0}}\\,\\varepsilon^{1/2},\\quad \\xi_-=\\sqrt{\\frac{c_0}{2a_0}}\\,\\varepsilon^{-1/2},\\qquad m\\xi_-=\\sqrt{\\frac{c_0}{2u_0}}. \\]",
+    "reading": "The plotted example takes dimensionless \\(\\varphi\\) and \\(a=a_0/f_*=1\\), \\(u=u_0/f_*=1\\), \\(c=c_0/(f_*\\ell_*^2)=2\\). Then \\(m=\\sqrt\\varepsilon\\), \\(\\xi_-/\\ell_*=1/\\sqrt\\varepsilon\\), and their product is \\(1\\). Changing \\(u\\) to \\(4\\) halves the product; changing \\(c\\) to \\(8\\) doubles it.",
+    "source_file": "TOO_monochrome_figures_61-64.tex",
+    "source_verbatim": true,
+    "page": 620
+  },
+  {
+    "number": 56,
+    "stable_id": 65,
+    "title": "The anchor, not just the units, controls a ratio",
+    "chapter": "85",
+    "family": "Transform",
+    "operations": [
+      "1",
+      "13",
+      "17"
+    ],
+    "key_point": "Changing the coordinate origin reassigns numbers to unchanged positions. The ratio of coordinates changes; the fraction of the distance from \\(P_0\\) to \\(P_2\\) occupied by \\(P_0P_1\\) does not.",
+    "scope": "Chapter 85.2. The selected example uses \\(x_0=0,x_1=1,x_2=2\\) and \\(x'=x+1\\). For general affine changes, the denominator \\(x_2-x_0\\) must be nonzero. This diagram does not establish that every dimensionless ratio is physically meaningful or universal.",
+    "opening": "A common change of coordinate origin alters a ratio of position coordinates. The ratio of displacements from the same specified reference stays unchanged under any common nonzero affine scaling. \\[ x'=s x+b,\\quad s\\ne0,\\qquad \\frac{x'_1}{x'_2}\\ne \\frac{x_1}{x_2}\\ \\text{in general},\\qquad \\frac{x'_1-x'_0}{x'_2-x'_0}=\\frac{x_1-x_0}{x_2-x_0}. \\]",
+    "reading": "Changing the coordinate origin reassigns numbers to unchanged positions. The ratio of coordinates changes; the fraction of the distance from \\(P_0\\) to \\(P_2\\) occupied by \\(P_0P_1\\) does not.",
+    "source_file": "TOO_monochrome_figures_65-68.tex",
+    "source_verbatim": true,
+    "page": 626
+  },
+  {
+    "number": 57,
+    "stable_id": 66,
+    "title": "Changing one relation while keeping another",
+    "chapter": "86",
+    "family": "Distinguish",
+    "operations": [
+      "15"
+    ],
+    "key_point": "The shaded upper-right cell illustrates the combined description. Merely changing position does not prove that connection was maintained; merely preserving contact does not prove that the response was suitably flexible.",
+    "scope": "Chapter 86.3--86.4. The two binary questions are an *analytical aid*, not a translation, exhaustive taxonomy, empirical assessment, or claim of competence in a named Tai Chi form. Which contact matters depends on the exercise.",
+    "opening": "The Wang-attributed Tai Chi passage links yielding and sticking. This book's analytical reading asks two separate questions: does the adjustment change the former path, and does it maintain the connection required by the task? \\[ A=\\text{``path changes''},\\qquad C=\\text{``required contact continues''}. \\]",
+    "reading": "The shaded upper-right cell illustrates the combined description. Merely changing position does not prove that connection was maintained; merely preserving contact does not prove that the response was suitably flexible.",
+    "source_file": "TOO_monochrome_figures_65-68.tex",
+    "source_verbatim": true,
+    "page": 637
+  },
+  {
+    "number": 58,
+    "stable_id": 67,
+    "title": "Balance depends on motion, not only position",
+    "chapter": "87",
+    "family": "Bound",
+    "operations": [
+      "10",
+      "15"
+    ],
+    "key_point": "The shaded strip is the set \\(|x_0+v_0/\\omega_0|\\le b\\). State \\(C\\) starts outside the static support interval but has enough inward velocity for nominal capture under the stated idealization.",
+    "scope": "Chapter 87.7--87.9; \\(h=1\\) m, \\(g=9.81\\) m/s\\(^2\\), \\(b=0.10\\) m, level ground and a constant-height point-mass model with instant pressure control \\(p\\in[-b,b]\\). No stepping, body articulation, friction limit, or human fall prediction is included.",
+    "opening": "In an ideal fixed-height inverted-pendulum model, the same center-of-mass position can correspond to different recoverability. The velocity-adjusted coordinate \\(\\xi\\) supplies the model's capture condition. \\[ \\omega_0=\\sqrt{g/h}\\approx3.132\\,\\mathrm{s}^{-1},\\qquad \\xi=x+\\frac{v}{\\omega_0},\\qquad |\\xi|\\le b,\\quad b=0.10\\,\\mathrm m. \\]",
+    "reading": "The shaded strip is the set \\(|x_0+v_0/\\omega_0|\\le b\\). State \\(C\\) starts outside the static support interval but has enough inward velocity for nominal capture under the stated idealization.",
+    "source_file": "TOO_monochrome_figures_65-68.tex",
+    "source_verbatim": true,
+    "page": 645
+  },
+  {
+    "number": 59,
+    "stable_id": 68,
+    "title": "Equal net torque can conceal different opposing efforts",
+    "chapter": "88",
+    "family": "Respond",
+    "operations": [
+      "11"
+    ],
+    "key_point": "Both open bars have the same width, representing \\(5\\,\\mathrm{N\\cdot m}\\). Case A has \\(5\\,\\mathrm{N\\cdot m}\\) greater positive and opposing components than case B; both give the same net mechanical power at the stipulated angular velocity.",
+    "scope": "Chapter 88.4. Nonnegative torques oppose within one prescribed joint coordinate. At \\(\\dot\\theta=0\\), joint-coordinate power is zero even if torques persist. This calculation does not determine stiffness, metabolism, injury risk, or how a Tai Chi practitioner should move.",
+    "opening": "In a stipulated single-joint actuator model, two positive opposing torques can produce the same net torque. Reducing both while preserving their difference changes the underlying effort record without changing this net observable. \\[ \\tau=T_1-T_2,\\qquad P_{\\rm net}=\\tau\\dot\\theta,\\qquad (T_1,T_2)=(12,7)\\ \\text{or}\\ (7,2)\\ \\mathrm{N{\\cdot}m}. \\]",
+    "reading": "Both open bars have the same width, representing \\(5\\,\\mathrm{N{\\cdot}m}\\). Case A has \\(5\\,\\mathrm{N{\\cdot}m}\\) greater positive and opposing components than case B; both give the same net mechanical power at the stipulated angular velocity.",
+    "source_file": "TOO_monochrome_figures_65-68.tex",
+    "source_verbatim": true,
+    "page": 652
+  },
+  {
+    "number": 60,
+    "stable_id": 69,
+    "title": "One transfer, several simultaneous questions",
+    "chapter": "89",
+    "family": "Respond",
+    "operations": [
+      "15",
+      "36"
+    ],
+    "key_point": "At the midpoint of this illustrative loading path, both feet supply half the vertical normal reaction. The five lower labels pose simultaneous questions about how to attempt and assess the step; they do not calculate whether the next foot lift is dynamically recoverable.",
+    "scope": "Chapter 89.2--89.4. Static, level-ground, gravity-and-normal-support assumptions are stipulated; linear interpolation in \\(\\lambda\\) is an explanatory construction, not a measured gait. Other forces, accelerations, moment balance, contact conditions and the required follow-up must be checked separately. The five modes are not mechanical variables.",
+    "opening": "The constructed slow-step example permits a simple support calculation. The five modes of attention are distinct questions that can accompany a single movement, not a prescribed succession of five physical phases. \\[ N_L+N_R=Mg,\\quad N_L,N_R\\ge0,\\qquad \\lambda=\\frac{N_R}{Mg}\\in[0,1]. \\]",
+    "reading": "At the midpoint of this illustrative loading path, both feet supply half the vertical normal reaction. The five lower labels pose simultaneous questions about how to attempt and assess the step; they do not calculate whether the next foot lift is dynamically recoverable.",
+    "source_file": "TOO_monochrome_figures_69-72.tex",
+    "source_verbatim": true,
+    "page": 658
+  },
+  {
+    "number": 61,
+    "stable_id": 70,
+    "title": "Equal vertical pitches can hide different voices",
+    "chapter": "90",
+    "family": "Preserve",
+    "operations": [
+      "16",
+      "21",
+      "25"
+    ],
+    "key_point": "In \\(P\\) both labeled voices repeat their pitches. In \\(Q\\) the voice that begins at 60 rises to 64, while the other descends to 60. The vertical collection at both positions is identical in both cases.",
+    "scope": "Chapter 90.8. This is this book's *constructed control*, not a quotation from Bach's score. Two times alone specify discrete pitch associations; they do not fix intervening sound, articulations, ties or performance. Labels and note-event histories must be retained to reconstruct counterpoint.",
+    "opening": "At each of two positions, two labeled voices can produce the same unordered sounding pitches. Retaining only the vertical multiset removes the associations needed to identify each voice's motion. \\[ H(t_0)=H(t_1)=\\{\\!\\{60,64\\}\\!\\}\\quad\\text{in both records},\\qquad P:\\ (\\Delta p_1,\\Delta p_2)=(0,0),\\quad Q:\\ (+4,-4). \\]",
+    "reading": "In \\(P\\) both labeled voices repeat their pitches. In \\(Q\\) the voice that begins at 60 rises to 64, while the other descends to 60. The vertical collection at both positions is identical in both cases.",
+    "source_file": "TOO_monochrome_figures_69-72.tex",
+    "source_verbatim": true,
+    "page": 669
+  },
+  {
+    "number": 62,
+    "stable_id": 71,
+    "title": "The carrier decides whether a reflection is exact",
+    "chapter": "91",
+    "family": "Transform",
+    "operations": [
+      "17"
+    ],
+    "key_point": "On letter positions, \\(J\\) maps the I head precisely to IV and fixes the letter position of F. On semitone numbers, the reflection that exchanges D4 with A4 maps F4 to F-sharp4, whereas IV uses F-natural4.",
+    "scope": "Chapter 91.4--91.7. These are this book's selected score heads and mathematical controls, not a claim that a complete fugue is generated by one reflection. Both \\(J\\) and \\(R_{131}\\) are involutions on their declared integer carriers; only \\(J\\) reproduces the selected four-note correspondence exactly.",
+    "opening": "An inversion may be exact in one coordinate system but not another. The opening heads of Bach's *Contrapunctus* I and IV provide a four-note test with three distinct mathematical answers. \\[ S=(D4,A4,F4,D4),\\qquad A_{\\mathrm{IV}}=(A4,D4,F4,A4). \\]",
+    "reading": "On letter positions, \\(J\\) maps the I head precisely to IV and fixes the letter position of F. On semitone numbers, the reflection that exchanges D4 with A4 maps F4 to F-sharp4, whereas IV uses F-natural4.",
+    "source_file": "TOO_monochrome_figures_69-72.tex",
+    "source_verbatim": true,
+    "page": 675
+  },
+  {
+    "number": 63,
+    "stable_id": 72,
+    "title": "A locally dissonant event can serve a continuing line",
+    "chapter": "92",
+    "family": "Bound",
+    "operations": [
+      "18"
+    ],
+    "key_point": "The source passage passes A3--B3--C4 while the Soprano moves from held C5 to A4. The edited version has no B3/C5 ninth, but it also no longer contains the original stepwise passing figure.",
+    "scope": "Chapter 92.2--92.8. Time positions are quarter-note subdivisions of the score's 2/2 meter. This figure isolates positions 6.2--6.3, not the entire measure; \\(J_D\\) is this book's full-measure duration diagnostic under its adopted classification, not a measure of acoustic roughness, pleasure, or stylistic success. The edit is constructed, not a Bach variant.",
+    "opening": "At measure 6 of *Contrapunctus* I, a half-quarter B3 passes between A3 and C4 beneath a held C5. Removing that dissonance reduces one diagnostic but destroys the particular stepwise passage. \\[ J_D(P)=\\int_0^4 D(P,u)\\,du=\\tfrac12,\\qquad J_D(P_{\\mathrm{edit}})=0\\quad\\text{for the stated interval classification.} \\]",
+    "reading": "The source passage passes A3--B3--C4 while the Soprano moves from held C5 to A4. The edited version has no B3/C5 ninth, but it also no longer contains the original stepwise passing figure.",
+    "source_file": "TOO_monochrome_figures_69-72.tex",
+    "source_verbatim": true,
+    "page": 683
+  },
+  {
+    "number": 64,
+    "stable_id": 73,
+    "title": "Operation order changes the same two frequencies",
+    "chapter": "93",
+    "family": "Transform",
+    "operations": [
+      "19",
+      "38"
+    ],
+    "key_point": "Route A's sideband peaks are \\(0.400\\) and approximately \\(0.312\\,\\mathrm V\\); route B produces approximately \\(0.354\\,\\mathrm V\\) at both frequencies. The spectrum locations agree, but their amplitudes and phases need not.",
+    "scope": "Chapter 93.6. Ideal product modulator and continuous-time linear low-pass in sinusoidal steady state. Values are constructed from the stated equations, not an audio measurement. A fixed scalar gain does commute with this linear filter; noncommutation is not universal.",
+    "opening": "The carrier and modulator are fixed: \\(x(t)=\\cos(2\\pi\\cdot440t)\\,\\mathrm V\\), \\(m(t)=\\cos(2\\pi\\cdot110t)\\), and the first-order low-pass filter \\(\\mathcal F\\) has a \\(440\\,\\mathrm{Hz}\\) cutoff. Compare multiplying before filtering with filtering before multiplying, after transients decay. \\[ y_A=\\mathcal F[mx],\\qquad y_B=m\\mathcal F[x],\\qquad |H(f)|=\\frac{1}{\\sqrt{1+(f/440)^2}}. \\]",
+    "reading": "Route A's sideband peaks are \\(0.400\\) and approximately \\(0.312\\,\\mathrm V\\); route B produces approximately \\(0.354\\,\\mathrm V\\) at both frequencies. The spectrum locations agree, but their amplitudes and phases need not.",
+    "source_file": "TOO_monochrome_figures_73-76.tex",
+    "source_verbatim": true,
+    "page": 692
+  },
+  {
+    "number": 65,
+    "stable_id": 74,
+    "title": "A valid word need not be a permitted configuration",
+    "chapter": "94",
+    "family": "Bound",
+    "operations": [
+      "20",
+      "26",
+      "32"
+    ],
+    "key_point": "Shaded cells satisfy all five declared dependencies; the unshaded ones remain syntactically possible. The marked black cell A has passed its evidence and draft conditions but not review or authorization; complementing all positions leads to C outside the stipulated fitting set.",
+    "scope": "Chapter 94.4--94.8. The report roles and prerequisites are constructed for illustration; the shaded set is not the traditional meaning of any hexagram. Changing a record's bits is not the same as performing the corresponding practical actions.",
+    "opening": "The six-line syntax admits all \\(2^6=64\\) words. A constructed report procedure admits only those satisfying five prerequisite implications. Syntax alone does not enforce the procedure. \\[ A=\\bigl\\{x\\in\\{0,1\\}^6:\\; x_3\\leq x_1,\\ x_3\\leq x_2,\\ x_5\\leq x_3,\\ x_5\\leq x_4,\\ x_6\\leq x_5\\bigr\\},\\quad |A|=12. \\]",
+    "reading": "Shaded cells satisfy all five declared dependencies; the unshaded ones remain syntactically possible. The marked black cell A has passed its evidence and draft conditions but not review or authorization; complementing all positions leads to C outside the stipulated fitting set.",
+    "source_file": "TOO_monochrome_figures_73-76.tex",
+    "source_verbatim": true,
+    "page": 700
+  },
+  {
+    "number": 66,
+    "stable_id": 75,
+    "title": "Two summaries together can still conceal an assignment",
+    "chapter": "95",
+    "family": "Preserve",
+    "operations": [
+      "21",
+      "24",
+      "34",
+      "37",
+      "45",
+      "48",
+      "49",
+      "65"
+    ],
+    "key_point": "Mira speaks at cue 1 in A but cue 2 in B; Sol occupies the other cue. Each participant speaks exactly once and exactly one participant speaks at each of the first two cues. The summaries therefore match even though \\(100010\\ne010100\\).",
+    "scope": "Chapter 95.5--95.8. This is a constructed speaking-predicate record, not an observed conversation or a judgment about communication quality. In another stipulated case, the two summaries do recover the full word; the failure demonstrated here is not a universal failure of every report.",
+    "opening": "The same six-bit report can be grouped by participant or by cue. Knowing both marginal counts does not always identify the underlying matrix of who spoke when. \\[ B(x)=(x_1+x_2+x_3,\\;x_4+x_5+x_6),\\qquad K(x)=(x_1+x_4,\\;x_2+x_5,\\;x_3+x_6). \\]",
+    "reading": "Mira speaks at cue 1 in A but cue 2 in B; Sol occupies the other cue. Each participant speaks exactly once and exactly one participant speaks at each of the first two cues. The summaries therefore match even though \\(100010\\ne010100\\).",
+    "source_file": "TOO_monochrome_figures_73-76.tex",
+    "source_verbatim": true,
+    "page": 709
+  },
+  {
+    "number": 67,
+    "stable_id": 76,
+    "title": "Useful absence depends on a present arrangement",
+    "chapter": "96",
+    "family": "Distinguish",
+    "operations": [
+      "22"
+    ],
+    "key_point": "The cross-sections share an outer width and height. The left has walls and an unoccupied region. Filling that region removes the specified internal availability without changing the outer silhouette. A functional claim about holding liquid would additionally require conditions on openings, enclosure, load, and orientation.",
+    "scope": "Chapter 96.5, in conversation with Laozi chapter 11 as rendered by Legge. These drawings are a stipulated geometric analogy, not a translation of metaphysical non-being. They do not establish that all absences are useful or that the depicted shape is a working vessel under all conditions.",
+    "opening": "The Tao Te Ching's vessel example invites a functional distinction: material occupies a supporting region, while an available interior permits a particular use. The presence of an interior is neither absence everywhere nor a guarantee of usefulness in every task. \\[ M\\ne\\varnothing,\\qquad I\\ne\\varnothing,\\qquad M\\cap I=\\varnothing. \\]",
+    "reading": "The cross-sections share an outer width and height. The left has walls and an unoccupied region. Filling that region removes the specified internal availability without changing the outer silhouette. A functional claim about holding liquid would additionally require conditions on openings, enclosure, load, and orientation.",
+    "source_file": "TOO_monochrome_figures_73-76.tex",
+    "source_verbatim": true,
+    "page": 717
+  },
+  {
+    "number": 68,
+    "stable_id": 77,
+    "title": "Reciprocal dependence is not yet contradiction",
+    "chapter": "97",
+    "family": "Distinguish",
+    "operations": [
+      "23"
+    ],
+    "key_point": "The first panel supplies a two-element model with reciprocal edges. The second adds \\(I(p)\\), defined as independence from each distinct member of \\(U\\) with respect to \\(D\\); the original edge and its required denial cannot both hold.",
+    "scope": "Chapter 97.5--97.7. The independence predicate is this inquiry's explicit reconstruction, *not* a formal definition attributed to Hegel. The diagram tests one classical inference; it does not formalize or settle Hegel's entire dialectic.",
+    "opening": "Two roles can depend on each other consistently. A conflict arises in this constructed model only after adding the stronger condition that one role is wholly independent of every distinct role under the *same* relation. \\[ U=\\{p,n\\},\\quad p\\ne n,\\qquad D=\\{(p,n),(n,p)\\},\\qquad I(p)\\Rightarrow\\neg D(p,n). \\]",
+    "reading": "The first panel supplies a two-element model with reciprocal edges. The second adds \\(I(p)\\), defined as independence from each distinct member of \\(U\\) with respect to \\(D\\); the original edge and its required denial cannot both hold.",
+    "source_file": "TOO_monochrome_figures_77-80.tex",
+    "source_verbatim": true,
+    "page": 725
+  },
+  {
+    "number": 69,
+    "stable_id": 78,
+    "title": "A signed contrast can hide two different states",
+    "chapter": "98",
+    "family": "Preserve",
+    "operations": [
+      "24",
+      "34"
+    ],
+    "key_point": "The exchange \\((c,h)\\mapsto(h,c)\\) reverses \\(d\\) but leaves \\(s\\) unchanged. Its fixed set is the line \\(c=h\\), not one privileged midpoint. The diamond records the exact allowed region of \\((d,s)\\).",
+    "scope": "Chapter 98.5. These are invented coordinates illustrating information loss, not validated measurements of care, hostility, or any person's mental state; no mental-transmutation claim follows from the geometry.",
+    "opening": "For two stipulated coordinates \\(c,h\\in[0,1]\\), changing to contrast \\(d=c-h\\) and total \\(s=c+h\\) is invertible *when both coordinates are kept*. Reporting only \\(d\\) loses the total. \\[ (d,s)=(c-h,c+h),\\qquad c=\\tfrac{s+d}{2},\\quad h=\\tfrac{s-d}{2},\\qquad |d|\\leq s\\leq 2-|d|. \\]",
+    "reading": "The exchange \\((c,h)\\mapsto(h,c)\\) reverses \\(d\\) but leaves \\(s\\) unchanged. Its fixed set is the line \\(c=h\\), not one privileged midpoint. The diamond records the exact allowed region of \\((d,s)\\).",
+    "source_file": "TOO_monochrome_figures_77-80.tex",
+    "source_verbatim": true,
+    "page": 734
+  },
+  {
+    "number": 70,
+    "stable_id": 79,
+    "title": "Contrary motion can preserve one projection",
+    "chapter": "99",
+    "family": "Transform",
+    "operations": [
+      "25"
+    ],
+    "key_point": "The simultaneous pitch sum is one selected numerical projection. Tracking the labeled voices and their directions reveals the continuing counterpoint that the invariant sum alone does not express.",
+    "scope": "Chapter 99.4. The stated score positions and pitches follow this book's selected Bach example. Semitone numbers represent symbolic score pitches, not sound pressure, performed acoustics, or conserved physical energy.",
+    "opening": "At the identified bar-line transition in Bach's *Contrapunctus I*, one voice falls by two semitones while another rises by two. Both voices remain distinct, and their difference changes. \\[ (p_S,p_A): (74,67)\\longrightarrow(72,69),\\qquad \\Delta p_S=-2,\\quad \\Delta p_A=+2. \\]",
+    "reading": "The simultaneous pitch sum is one selected numerical projection. Tracking the labeled voices and their directions reveals the continuing counterpoint that the invariant sum alone does not express.",
+    "source_file": "TOO_monochrome_figures_77-80.tex",
+    "source_verbatim": true,
+    "page": 742
+  },
+  {
+    "number": 71,
+    "stable_id": 80,
+    "title": "A target can exist without a permitted repair",
+    "chapter": "100",
+    "family": "Bound",
+    "operations": [
+      "26",
+      "27",
+      "53",
+      "57"
+    ],
+    "key_point": "The endpoint \\((2,1)\\) is in \\(G_4\\). Increasing \\(b\\) with \\(a=3\\) would require \\(b\\ge3/2\\) and total at least \\(9/2>4\\). The shaded region therefore contains valid targets but none reachable by that restricted repair.",
+    "scope": "Chapter 100.7--100.9. An explicitly constructed static target-and-action model. The ethical acceptability of reducing \\(a\\) cannot be inferred from geometric feasibility; the purpose, burdens, and admissibility rules must be defended separately.",
+    "opening": "Let \\(G_4\\) be the target configurations under a resource ceiling of four. From \\(s_0=(3,1)\\), holding \\(a=3\\) and only increasing \\(b\\) cannot reach \\(G_4\\); permitting a decrease in \\(a\\) makes a qualifying endpoint available. \\[ G_4=\\{(a,b):a\\ge1,\\ b\\ge1,\\ a\\le2b,\\ a+b\\le4\\},\\qquad s_0=(3,1). \\]",
+    "reading": "The endpoint \\((2,1)\\) is in \\(G_4\\). Increasing \\(b\\) with \\(a=3\\) would require \\(b\\ge3/2\\) and total at least \\(9/2>4\\). The shaded region therefore contains valid targets but none reachable by that restricted repair.",
+    "source_file": "TOO_monochrome_figures_77-80.tex",
+    "source_verbatim": true,
+    "page": 755
+  },
+  {
+    "number": 72,
+    "stable_id": 81,
+    "title": "A represented option may not be available",
+    "chapter": "101",
+    "family": "Distinguish",
+    "operations": [
+      "27",
+      "31"
+    ],
+    "key_point": "\\(r_1\\) is described but not feasible under the model; \\(r_4\\) is modeled as feasible but absent from the observer's list. The overlap \\(\\{r_2,r_3\\}\\) is correctly represented; \\(r_5,r_6\\) belong to neither set. Availability is not identical to permission or executability.",
+    "scope": "Chapter 101.1--101.4. The six plans and their memberships are a constructed finite illustration, not an inventory of real opportunities. The modeled set \\(K\\) may itself omit actual obstructions or alternatives.",
+    "opening": "An observer's represented option set and the modeled feasible set can disagree in both directions. Four regions arise only *after* naming the same universe of possible plan descriptions. \\[ U=\\{r_1,r_2,r_3,r_4,r_5,r_6\\},\\quad \\widehat A=\\{r_1,r_2,r_3\\},\\quad K=\\{r_2,r_3,r_4\\}. \\]",
+    "reading": "\\(r_1\\) is described but not feasible under the model; \\(r_4\\) is modeled as feasible but absent from the observer's list. The overlap \\(\\{r_2,r_3\\}\\) is correctly represented; \\(r_5,r_6\\) belong to neither set. Availability is not identical to permission or executability.",
+    "source_file": "TOO_monochrome_figures_81-84.tex",
+    "source_verbatim": true,
+    "page": 761
+  },
+  {
+    "number": 73,
+    "stable_id": 82,
+    "title": "Future consequences can reverse an incentive",
+    "chapter": "102",
+    "family": "Respond",
+    "operations": [
+      "28",
+      "32"
+    ],
+    "key_point": "The same one-round payoff matrix supports a different incentive comparison when future responses receive enough weight. Equality at \\(\\delta=1/2\\) is indifference in this specific comparison, not a unique prediction of behavior.",
+    "scope": "Chapter 102.4--102.7. Assumes infinite repetition, exact observation, feasible permanent \\(DD\\) after deviation, and the displayed discounted evaluation. This does not justify retaliation, guarantee cooperation, or assess fairness.",
+    "opening": "In the stipulated repeated two-person game, continuing cooperation yields \\(3\\) each round. A deviation now yields \\(5\\) immediately and \\(1\\) each later round if the stated response rule is followed. \\[ V_C=\\frac{3}{1-\\delta},\\qquad V_D=5+\\frac{\\delta}{1-\\delta},\\qquad V_C\\ge V_D\\ \\Longleftrightarrow\\ \\delta\\ge\\tfrac12. \\]",
+    "reading": "The same one-round payoff matrix supports a different incentive comparison when future responses receive enough weight. Equality at \\(\\delta=1/2\\) is indifference in this specific comparison, not a unique prediction of behavior.",
+    "source_file": "TOO_monochrome_figures_81-84.tex",
+    "source_verbatim": true,
+    "page": 772
+  },
+  {
+    "number": 74,
+    "stable_id": 83,
+    "title": "Acknowledging a fact does not settle its meaning",
+    "chapter": "103",
+    "family": "Observe",
+    "operations": [
+      "29",
+      "45",
+      "69"
+    ],
+    "key_point": "A reported 11:40 handover implies 12:10 completion *under the specified thirty-minute integration rule*. The file's absence at 11:00 did not establish its author's motive. The future handover remains an estimate until observed.",
+    "scope": "Chapter 103.6--103.8. Constructed two-person collaboration. Assumes uninterrupted sequential integration with no parallel work or contingency allowance. A revised deadline or method would require separate agreement and evidence.",
+    "opening": "At 11:00, a section is not visible in the agreed workspace. Its author's progress and motive are *unknown*. A report at 11:10 supplies an estimated handover time; the thirty-minute integration requirement then exposes a scheduling conflict. \\[ t_{\\mathrm{finish}}=t_{\\mathrm{handover}}+30\\ \\mathrm{min},\\qquad t_{\\mathrm{handover}}\\le 11{:}30\\ \\text{to meet noon}. \\]",
+    "reading": "A reported 11:40 handover implies 12:10 completion *under the specified thirty-minute integration rule*. The file's absence at 11:00 did not establish its author's motive. The future handover remains an estimate until observed.",
+    "source_file": "TOO_monochrome_figures_81-84.tex",
+    "source_verbatim": true,
+    "page": 779
+  },
+  {
+    "number": 75,
+    "stable_id": 84,
+    "title": "Two reserves are not one measure of success",
+    "chapter": "104",
+    "family": "Bound",
+    "operations": [
+      "30",
+      "33",
+      "34",
+      "36"
+    ],
+    "key_point": "The permitted \\(G_4\\) maps to the shaded quadrilateral in slack coordinates. \\((2,2)\\) retains more ratio slack than \\((1,1)\\) but less unused resource. \\((1,1)\\) exceeds \\((2,1)\\) in these *two* slacks, yet this does not establish that it serves every goal better.",
+    "scope": "Chapter 104.4--104.10. The inequalities are constructed task requirements, not universal measures of need or fairness. The two displayed margins are neither a complete disturbance certificate nor a complete measure of preference or ethical acceptability.",
+    "opening": "For the constrained repair model, define ratio slack \\(\\sigma\\) and unused resource slack \\(\\rho\\) at ceiling \\(R=4\\). Three qualifying endpoints preserve distinct amounts of each kind of room. \\[ G_4=\\{(a,b):a,b\\ge1,\\ a\\le2b,\\ a+b\\le4\\},\\qquad \\sigma=2b-a,\\quad\\rho=4-a-b. \\]",
+    "reading": "The permitted \\(G_4\\) maps to the shaded quadrilateral in slack coordinates. \\((2,2)\\) retains more ratio slack than \\((1,1)\\) but less unused resource. \\((1,1)\\) exceeds \\((2,1)\\) in these *two* slacks, yet this does not establish that it serves every goal better.",
+    "source_file": "TOO_monochrome_figures_81-84.tex",
+    "source_verbatim": true,
+    "page": 789
+  },
+  {
+    "number": 76,
+    "stable_id": 85,
+    "title": "Access does not extend an agreement",
+    "chapter": "105",
+    "family": "Distinguish",
+    "operations": [
+      "31"
+    ],
+    "key_point": "The difference \\(T\\setminus S=\\{N\\}\\) captures a narrow fact: reachable material need not be material one is authorized to use. Rewriting wider notes, forwarding the excerpt, or extending the review would require separately justified terms rather than an automatic enlargement of \\(S\\).",
+    "scope": "Chapter 105.4--105.8, especially the stipulated Lina--Oren case. The sets represent document reachability and document authorization only; the separate time, use, and no-disclosure terms cannot be inferred from the inclusion diagram alone.",
+    "opening": "In the constructed Lina--Oren review, Oren can technically reach the requested excerpt *and* wider notes. But the authorization covers comments on the excerpt only, within thirty minutes and without disclosure. \\[ T=\\{E,N\\},\\qquad S=\\{E\\}\\subsetneq T. \\]",
+    "reading": "The difference \\(T\\setminus S=\\{N\\}\\) captures a narrow fact: reachable material need not be material one is authorized to use. Rewriting wider notes, forwarding the excerpt, or extending the review would require separately justified terms rather than an automatic enlargement of \\(S\\).",
+    "source_file": "TOO_monochrome_figures_85-88.tex",
+    "source_verbatim": true,
+    "page": 795
+  },
+  {
+    "number": 77,
+    "stable_id": 86,
+    "title": "A rule can remove actions without changing payoffs",
+    "chapter": "106",
+    "family": "Bound",
+    "operations": [
+      "32",
+      "41"
+    ],
+    "key_point": "Dashed outlines indicate excluded cells. Under the middle rule, participant 2 still prefers \\(D\\) to \\(C\\) when participant 1 is fixed at \\(C\\) (\\(5>3\\)). Under the last rule neither modeled participant can select \\(D\\). Even if an outcome benefits both relative to \\(DD\\), that fact alone cannot authorize the coordinator's restriction.",
+    "scope": "Chapter 106.6--106.8. The coordinator's power to enforce actual restrictions is an additional stipulation. The two payoffs omit who sets rules, enforces them, bears their costs, or has legitimate authority to do so.",
+    "opening": "Retain the one-round payoff table, in participant order, while a stipulated coordinator changes which actions each participant can actually choose. A cell with a dashed outline is excluded by the rule, while its original payoff remains visible. \\[ P^r=A_1^r\\times A_2^r;\\quad A_i^0=\\{C,D\\},\\quad A_1^1=\\{C\\},\\ A_2^1=\\{C,D\\},\\quad A_1^2=A_2^2=\\{C\\}. \\]",
+    "reading": "Dashed outlines indicate excluded cells. Under the middle rule, participant 2 still prefers \\(D\\) to \\(C\\) when participant 1 is fixed at \\(C\\) (\\(5>3\\)). Under the last rule neither modeled participant can select \\(D\\). Even if an outcome benefits both relative to \\(DD\\), that fact alone cannot authorize the coordinator's restriction.",
+    "source_file": "TOO_monochrome_figures_85-88.tex",
+    "source_verbatim": true,
+    "page": 803
+  },
+  {
+    "number": 78,
+    "stable_id": 87,
+    "title": "An earlier arrival need not leave a larger reserve",
+    "chapter": "107",
+    "family": "Respond",
+    "operations": [
+      "33",
+      "35"
+    ],
+    "key_point": "At \\(t=3/4\\), plan \\(A\\) is already holding in the target while \\(B\\) still violates the ratio. At \\(t=1\\), both qualify, but \\(B\\) uses fewer resources; \\(A\\) retains \\(a=3\\). The diagram compares these two routes, not every possible repair.",
+    "scope": "Chapter 107.3--107.5. Assumes one unit of coordinate change per time unit, holding after arrival, \\(R=5\\), and no disturbances or holding cost. The initial state violates the target ratio, so neither route satisfies the complete target throughout the transition.",
+    "opening": "At \\(R=5\\), two stipulated repairs start from \\((a,b)=(3,1)\\). Plan \\(A\\) adds to \\(b\\); plan \\(B\\) reduces \\(a\\). They have different target-arrival times and different resource totals after arrival. \\[ A(t)=(3,1+\\min(t,\\tfrac12)),\\qquad B(t)=(3-\\min(t,1),1),\\qquad q(t)=a(t)-2b(t)\\le0\\text{ at target.} \\]",
+    "reading": "At \\(t=3/4\\), plan \\(A\\) is already holding in the target while \\(B\\) still violates the ratio. At \\(t=1\\), both qualify, but \\(B\\) uses fewer resources; \\(A\\) retains \\(a=3\\). The diagram compares these two routes, not every possible repair.",
+    "source_file": "TOO_monochrome_figures_85-88.tex",
+    "source_verbatim": true,
+    "page": 809
+  },
+  {
+    "number": 79,
+    "stable_id": 88,
+    "title": "Equal total shortfall does not allocate the same loss",
+    "chapter": "108",
+    "family": "Preserve",
+    "operations": [
+      "34",
+      "35"
+    ],
+    "key_point": "All three marked partial allocations satisfy \\(a,b\\ge0\\), \\(a\\le2b\\), and \\(a+b\\le3/2\\), but none satisfies the original unit lower bounds. A shared numerical shortfall does not establish equal harm, permission to impose it, or agreement among affected participants.",
+    "scope": "Chapter 108.2--108.4. This is a revised endpoint comparison, not a valid repair from \\((3,1)\\) at the smaller budget. The line is a necessary lower bound; only the three marked examples are asserted feasible here.",
+    "opening": "Under the original requirements \\(a,b\\ge1\\), any arrangement has \\(a+b\\ge2\\). At \\(R=3/2\\) no such arrangement exists. If the lower bounds are instead treated as *unmet targets*, the revised partial-allocation problem admits several equal-sum shortfalls. \\[ d_a=\\max(0,1-a),\\quad d_b=\\max(0,1-b),\\quad d_a+d_b\\ge2-(a+b)\\ge\\tfrac12. \\]",
+    "reading": "All three marked partial allocations satisfy \\(a,b\\ge0\\), \\(a\\le2b\\), and \\(a+b\\le3/2\\), but none satisfies the original unit lower bounds. A shared numerical shortfall does not establish equal harm, permission to impose it, or agreement among affected participants.",
+    "source_file": "TOO_monochrome_figures_85-88.tex",
+    "source_verbatim": true,
+    "page": 817
+  },
+  {
+    "number": 80,
+    "stable_id": 89,
+    "title": "A completed repair need not erase an incurred loss",
+    "chapter": "109",
+    "family": "Respond",
+    "operations": [
+      "35",
+      "43",
+      "57",
+      "59"
+    ],
+    "key_point": "The repair changes \\(B\\) without changing the recorded past \\(E\\). Acknowledgment, correction, restitution, changed conduct, and renewed cooperation are distinct possible contributions. The amount still owed, if any, is not determined by these numbers.",
+    "scope": "Chapter 109.8. These are stipulated accounting coordinates, not a moral valuation of a person's suffering or an automatic compensation rule. Prior effort cannot be undone by completing the late task.",
+    "opening": "A stipulated failed handover leaves two units of unfinished work and one unit of workaround effort already spent. Replacing the missing contribution can clear the backlog, but does not reverse the earlier expenditure. \\(B\\): remaining backlog; \\(E\\): effort already expended. \\[ (B,E):\\qquad (2,1)\\xrightarrow{\\text{complete 2 units}}(0,1)\\ne(0,0). \\]",
+    "reading": "The repair changes \\(B\\) without changing the recorded past \\(E\\). Acknowledgment, correction, restitution, changed conduct, and renewed cooperation are distinct possible contributions. The amount still owed, if any, is not determined by these numbers.",
+    "source_file": "TOO_monochrome_figures_89-92.tex",
+    "source_verbatim": true,
+    "page": 828
+  },
+  {
+    "number": 81,
+    "stable_id": 90,
+    "title": "Three movements across three domains",
+    "chapter": "110",
+    "family": "Distinguish",
+    "operations": [
+      "36"
+    ],
+    "key_point": "Each cell identifies a distinct line of attention, not a verdict that its work is complete. A difficult correction may express care; accepting a limit may clarify rather than terminate action. The three movements can recur within one case.",
+    "scope": "Chapter 110.2 and 110.6. The product-set notation describes an editorial grid of questions; it does not establish independence of the activities, a psychological measurement, or universal agreement about their ethical interpretation.",
+    "opening": "Seeing, accepting, and loving orient an inquiry toward the self, other people, and the conditions of life. Nine distinct questions result, without imposing a nine-stage procedure or a single numerical scale. \\[ \\mathcal{Q}=\\{\\text{self},\\text{others},\\text{life}\\}\\times \\{\\text{seeing},\\text{accepting},\\text{loving}\\}. \\]",
+    "reading": "Each cell identifies a distinct line of attention, not a verdict that its work is complete. A difficult correction may express care; accepting a limit may clarify rather than terminate action. The three movements can recur within one case.",
+    "source_file": "TOO_monochrome_figures_89-92.tex",
+    "source_verbatim": true,
+    "page": 833
+  },
+  {
+    "number": 82,
+    "stable_id": 91,
+    "title": "Combining inputs does not determine what survives",
+    "chapter": "111",
+    "family": "Preserve",
+    "operations": [
+      "37",
+      "41",
+      "42",
+      "46",
+      "49"
+    ],
+    "key_point": "The sum depends on each argument on the full input carrier but cannot recover which input supplied a one. Pairing retains both positions. On the complementary-pair subdomain \\(K\\), even the sum becomes constant, while ordered pairs remain distinct.",
+    "scope": "Chapter 111.2--111.6. Output distinctions do not themselves prove physical interaction, causality, an executable formation process, or a new practical capability. Recoverability is relative to the received report and task.",
+    "opening": "Three explicit functions accept the same four binary input pairs but retain different distinctions: a constant map, ordinary sum, and ordered pairing. \\[ f_0(a,b)=z,\\qquad f_\\Sigma(a,b)=a+b,\\qquad f_\\times(a,b)=(a,b), \\quad a,b\\in\\{0,1\\}. \\]",
+    "reading": "The sum depends on each argument on the full input carrier but cannot recover which input supplied a one. Pairing retains both positions. On the complementary-pair subdomain \\(K\\), even the sum becomes constant, while ordered pairs remain distinct.",
+    "source_file": "TOO_monochrome_figures_89-92.tex",
+    "source_verbatim": true,
+    "page": 844
+  },
+  {
+    "number": 83,
+    "stable_id": 92,
+    "title": "A boundary rule changes the law of composition",
+    "chapter": "112",
+    "family": "Bound",
+    "operations": [
+      "38",
+      "39"
+    ],
+    "key_point": "A failed intermediate admission is different from a defined output. Totality obtained by clipping does not restore associativity: both clipped bracketings exist but disagree. Similar notation therefore need not mean the same operation or license the same algebraic rearrangements.",
+    "scope": "Chapter 112.2--112.6. Values are exact on the stipulated three-element carrier. \\(\\bot\\) is a display marker for undefined pairs, not a number in \\(S\\) and not an execution policy for a device.",
+    "opening": "Take the bounded carrier \\(S=\\{-1,0,1\\}\\). Partial addition \\(p\\) admits a pair only if its ordinary sum remains in \\(S\\). Clipped addition \\(c\\) instead saturates every result at the boundary. \\[ p(a,b)=a+b\\quad\\text{if }a+b\\in S;\\qquad c(a,b)=\\max(-1,\\min(1,a+b)). \\]",
+    "reading": "A failed intermediate admission is different from a defined output. Totality obtained by clipping does not restore associativity: both clipped bracketings exist but disagree. Similar notation therefore need not mean the same operation or license the same algebraic rearrangements.",
+    "source_file": "TOO_monochrome_figures_89-92.tex",
+    "source_verbatim": true,
+    "page": 850
+  },
+  {
+    "number": 84,
+    "stable_id": 93,
+    "title": "A common boundary admits different limiting values",
+    "chapter": "113",
+    "family": "Bound",
+    "operations": [
+      "39"
+    ],
+    "key_point": "Each approach uses admitted positive \\(t\\) and nonnegative \\(\\eta\\). Along \\(\\eta=kt\\), the exact value is \\(1/(1+k)\\): a common boundary description does not determine a unique limit. The two iterated limits also disagree.",
+    "scope": "Chapter 113.9--113.10. Parameter approach is a mathematical family, not necessarily elapsed time. The formula is undefined at \\((0,0)\\); none of the displayed paths makes that corner an admitted input.",
+    "opening": "Two parameters can both approach zero without selecting one limiting value. The relative rate of approach matters, even when the expression has an elementary closed form. \\[ P_\\eta(t)=\\frac{t}{t+\\eta},\\qquad t>0,\\quad\\eta\\geq0;\\qquad P_{kt}(t)=\\frac{1}{1+k}. \\]",
+    "reading": "Each approach uses admitted positive \\(t\\) and nonnegative \\(\\eta\\). Along \\(\\eta=kt\\), the exact value is \\(1/(1+k)\\): a common boundary description does not determine a unique limit. The two iterated limits also disagree.",
+    "source_file": "TOO_monochrome_figures_93-96.tex",
+    "source_verbatim": true,
+    "page": 860
+  },
+  {
+    "number": 85,
+    "stable_id": 94,
+    "title": "A fixed point need not attract repeated exchanges",
+    "chapter": "114",
+    "family": "Transform",
+    "operations": [
+      "40",
+      "54",
+      "56",
+      "58"
+    ],
+    "key_point": "Both panels begin at \\(x_0=8\\) (so \\(d_0=\\log2\\)). Exchange alone produces \\(8,2,8,2,\\ldots\\); the weighted rule approaches \\(x=4\\). An unchanged point is not automatically an attracting point.",
+    "scope": "Chapter 114.1 and 114.10. The contraction belongs to the added update, not the reciprocal law itself. These are exact deterministic mathematical iterations, not an inferred physical relaxation mechanism.",
+    "opening": "The positive reciprocal involution fixes the midpoint but alternates every other starting value. A distinct, explicitly weighted update instead contracts logarithmic distance to that same point. \\[ R(x)=\\frac{16}{x},\\quad m=4,\\quad d=\\log(x/4),\\qquad R:\\ d\\mapsto-d. \\]",
+    "reading": "Both panels begin at \\(x_0=8\\) (so \\(d_0=\\log2\\)). Exchange alone produces \\(8,2,8,2,\\ldots\\); the weighted rule approaches \\(x=4\\). An unchanged point is not automatically an attracting point.",
+    "source_file": "TOO_monochrome_figures_93-96.tex",
+    "source_verbatim": true,
+    "page": 869
+  },
+  {
+    "number": 86,
+    "stable_id": 95,
+    "title": "A typed output can retain inputs while changing their roles",
+    "chapter": "115",
+    "family": "Respond",
+    "operations": [
+      "41",
+      "43"
+    ],
+    "key_point": "The full outcome reconstructs both input amounts, but the allocation field \\(u\\) alone generally cannot. The readout \\(L\\) deliberately retains only remaining stock for the next typed operation; no rule allows an entire \\(\\mathrm{Outcome}\\) record to serve automatically as \\(\\mathrm{Stock}\\).",
+    "scope": "Chapter 115.6--115.9. These are planned allocations on tagged nonnegative integers. The equations do not establish that real goods moved or that an actual request was fulfilled.",
+    "opening": "Stock and request carry different tags even when they use the same numerical readings. An allocation rule reorganizes their amounts into an outcome with distinct fields, and an explicit readout supplies the next step. \\[ \\begin{gathered} F:\\mathrm{Stock}\\times\\mathrm{Request}\\to\\mathrm{Outcome},\\\\ F(s,r)=(u,\\ell,w),\\qquad u=\\min(s,r),\\quad \\ell=s-u,\\quad w=r-u. \\end{gathered} \\]",
+    "reading": "The full outcome reconstructs both input amounts, but the allocation field \\(u\\) alone generally cannot. The readout \\(L\\) deliberately retains only remaining stock for the next typed operation; no rule allows an entire \\textrm{Outcome} record to serve automatically as \\textrm{Stock}.",
+    "source_file": "TOO_monochrome_figures_93-96.tex",
+    "source_verbatim": true,
+    "page": 874
+  },
+  {
+    "number": 87,
+    "stable_id": 96,
+    "title": "Joint dependence is not individual recoverability",
+    "chapter": "116",
+    "family": "Preserve",
+    "operations": [
+      "42",
+      "46"
+    ],
+    "key_point": "One held-fixed witness proves sensitivity to \\(A\\); the symmetric witness proves sensitivity to \\(B\\). Yet the output has two-element fibers. A decoder of the full input pair cannot exist from \\(Z\\) alone. Statistical independence of either input separately is an additional result requiring the declared probability law.",
+    "scope": "Chapter 116.2, 116.4, and 116.6. Functional dependence, information recovery, and statistical association are different tests. No causal mechanism or unique attribution of a joint effect follows from the truth table alone.",
+    "opening": "Exclusive OR changes when either bit changes while the other is held fixed. Nevertheless, its output alone does not reveal which input pair produced it, and under one specified sampling law it is independent of either input separately. \\[ F(A,B)=A\\oplus B,\\quad Z=F(A,B),\\quad (A,B)\\in\\{0,1\\}^2. \\]",
+    "reading": "One held-fixed witness proves sensitivity to \\(A\\); the symmetric witness proves sensitivity to \\(B\\). Yet the output has two-element fibers. A decoder of the full input pair cannot exist from \\(Z\\) alone. Statistical independence of either input separately is an additional result requiring the declared probability law.",
+    "source_file": "TOO_monochrome_figures_93-96.tex",
+    "source_verbatim": true,
+    "page": 881
+  },
+  {
+    "number": 88,
+    "stable_id": 97,
+    "title": "Formation is not the same as operation",
+    "chapter": "117",
+    "family": "Bound",
+    "operations": [
+      "43"
+    ],
+    "key_point": "The intermediate joint is a formed arrangement, not an achieved operation. The complete action inventory proves the reachable and unreachable cases under the stated initial states, costs, and resource flags.",
+    "scope": "Chapters 117.6--117.7. This is a finite stipulated assembly model. The arrows do not establish that real components can be physically joined or operated, nor that the finished arrangement remains stable after the single operation.",
+    "opening": "A complete, resource-bearing transition model distinguishes joining two parts from performing a later operation. Both actions are necessary, and each consumes a different declared allowance. \\[ \\begin{aligned} \\mathrm{join}(L,1,p)&=(J,0,p),\\\\ \\mathrm{operate}(J,c,1)&=(O,c,0). \\end{aligned} \\qquad \\text{Cost of each admitted action}=1. \\]",
+    "reading": "The intermediate joint is a formed arrangement, not an achieved operation. The complete action inventory proves the reachable and unreachable cases under the stated initial states, costs, and resource flags.",
+    "source_file": "TOO_monochrome_figures_97-100.tex",
+    "source_verbatim": true,
+    "page": 889
+  },
+  {
+    "number": 89,
+    "stable_id": 98,
+    "title": "The attracting shape need not have one amplitude",
+    "chapter": "118",
+    "family": "Respond",
+    "operations": [
+      "44"
+    ],
+    "key_point": "The two circles attract radial trajectories starting with \\(r>0\\), but their radii are \\(1\\) and \\(2\\). Both have the same physical period here because \\(\\omega=1\\). The normalized radial equation is shared, while the normalized angular speed remains parameter dependent.",
+    "scope": "Chapter 118.6--118.8. The diagram is schematic in its inward/outward arrows; the existence and radial attraction of each circle follow from the declared differential equation. Orbit attraction is not convergence to one timed phase, nor a universal amplitude claim.",
+    "opening": "A family of dynamical systems can share the existence of an attracting periodic orbit while assigning different sizes to that orbit. Radial recovery does not restore a specific phase on it. \\[ \\dot z=(\\mu-g|z|^2+i\\omega)z,\\quad r_*=\\sqrt{\\mu/g},\\quad T=\\frac{2\\pi}{\\omega}, \\qquad \\mu,g,\\omega>0. \\]",
+    "reading": "The two circles attract radial trajectories starting with \\(r>0\\), but their radii are \\(1\\) and \\(2\\). Both have the same physical period here because \\(\\omega=1\\). The normalized radial equation is shared, while the normalized angular speed remains parameter dependent.",
+    "source_file": "TOO_monochrome_figures_97-100.tex",
+    "source_verbatim": true,
+    "page": 896
+  },
+  {
+    "number": 90,
+    "stable_id": 99,
+    "title": "Finite agreement does not identify an unrestricted rule",
+    "chapter": "119",
+    "family": "Observe",
+    "operations": [
+      "45",
+      "50",
+      "61",
+      "69",
+      "70"
+    ],
+    "key_point": "For arbitrary distinct sampled real inputs \\(x_j\\), the added product vanishes at all samples but not at other real inputs. Thus finitely many exact checks do not identify an unrestricted real-valued rule.",
+    "scope": "Chapter 119.7. This counterexample does not deny finite identification under a restricted model class: two exact distinct samples determine an affine function. Nor does it deny exhaustive verification on a declared finite domain.",
+    "opening": "Two models can match every observed sample and still disagree elsewhere. Identification requires either additional evidence or a restriction on the admitted class of possible models. \\[ f(x)=x,\\qquad g(x)=x^2,\\qquad f(0)=g(0),\\quad f(1)=g(1). \\]",
+    "reading": "For arbitrary distinct sampled real inputs \\(x_j\\), the added product vanishes at all samples but not at other real inputs. Thus finitely many exact checks do not identify an unrestricted real-valued rule.",
+    "source_file": "TOO_monochrome_figures_97-100.tex",
+    "source_verbatim": true,
+    "page": 903
+  },
+  {
+    "number": 91,
+    "stable_id": 100,
+    "title": "The minimum report depends on the questions asked",
+    "chapter": "120",
+    "family": "Preserve",
+    "operations": [
+      "46",
+      "47",
+      "60",
+      "65",
+      "68"
+    ],
+    "key_point": "With only the total as task, \\(\\{00\\}\\), \\(\\{01,10\\}\\), \\(\\{11\\}\\) are three equivalence classes. The added first-bit question separates \\(01\\) from \\(10\\), requiring four distinct report values. Reporting the equivalence class attains the lower bound.",
+    "scope": "Chapter 120.3. Minimality concerns the number of distinct report values under stated task questions. It is not an estimate of bits stored, real measurement costs, physical acquisition, or the size of an implementation.",
+    "opening": "For four ordered bit pairs, a sum report is sufficient to recover the total but not the individual bits. Adding a question about the first bit forces the middle fiber to split. \\[ D=\\{00,01,10,11\\},\\qquad x\\sim x' \\iff q_i(x)=q_i(x')\\ \\text{for every required question }q_i. \\]",
+    "reading": "With only the total as task, \\(\\{00\\}\\), \\(\\{01,10\\}\\), \\(\\{11\\}\\) are three equivalence classes. The added first-bit question separates \\(01\\) from \\(10\\), requiring four distinct report values. Reporting the equivalence class attains the lower bound.",
+    "source_file": "TOO_monochrome_figures_97-100.tex",
+    "source_verbatim": true,
+    "page": 909
+  },
+  {
+    "number": 92,
+    "stable_id": 101,
+    "title": "One activity record, two different receipt answers",
+    "chapter": "121",
+    "family": "Observe",
+    "operations": [
+      "47",
+      "48"
+    ],
+    "key_point": "The shared activity report contains no completed-transfer relation. A decoder \\(d\\) with \\(d\\circ h=r\\) would need to give both \\(0\\) and \\(1\\) for the same report; no such decoder exists for these extensions.",
+    "scope": "Chapter 121.3--121.5, constructed EX19. The extra transfer in \\(s_1\\) is stipulated, not inferred from Sol's listening membership. Neither extension alone establishes understanding, consent, or an observed real-world event.",
+    "opening": "The activity record can classify who speaks and listens, but it does not alone establish a completed transfer. Two extensions retain every activity membership and disagree about receipt. \\[ \\begin{gathered} h(s_0)=h(s_1)=\\text{the EX19 activity record},\\\\ T(s_0)=\\varnothing,\\qquad T(s_1)=\\{(\\mathrm{Mira},\\mathrm{Sol},m,e)\\},\\\\ r(s_0)=0,\\quad r(s_1)=1. \\end{gathered} \\]",
+    "reading": "The shared activity report contains no completed-transfer relation. A decoder \\(d\\) with \\(d\\circ h=r\\) would need to give both \\(0\\) and \\(1\\) for the same report; no such decoder exists for these extensions.",
+    "source_file": "TOO_monochrome_figures_101-104.tex",
+    "source_verbatim": true,
+    "page": 917
+  },
+  {
+    "number": 93,
+    "stable_id": 102,
+    "title": "A recorded absence is not an unfilled entry",
+    "chapter": "122",
+    "family": "Distinguish",
+    "operations": [
+      "48",
+      "52",
+      "66"
+    ],
+    "key_point": "Both columns record Mira speaking at cue one. Only the complete column supplies Sol's nonmembership. The incomplete column must preserve both completions until additional evidence selects one.",
+    "scope": "Chapter 122.6. An omitted entry can mean unknown, absent, inapplicable, or unreported depending on its source convention. Here those conventions are explicitly stipulated for comparison, not inferred from typography alone.",
+    "opening": "The printed entry ``Mira speaks'' can belong to a complete record or an incomplete report. The former rules out Sol at cue one; the latter retains two possible completions. \\[ S_1^{\\mathrm{complete}}=\\{\\mathrm{Mira}\\},\\qquad S_1^{\\mathrm{incomplete}}\\in\\bigl\\{\\{\\mathrm{Mira}\\},\\{\\mathrm{Mira},\\mathrm{Sol}\\}\\bigr\\}. \\]",
+    "reading": "Both columns record Mira speaking at cue one. Only the complete column supplies Sol's nonmembership. The incomplete column must preserve both completions until additional evidence selects one.",
+    "source_file": "TOO_monochrome_figures_101-104.tex",
+    "source_verbatim": true,
+    "page": 927
+  },
+  {
+    "number": 94,
+    "stable_id": 103,
+    "title": "A typed map can derive a sole-speaker answer",
+    "chapter": "123",
+    "family": "Preserve",
+    "operations": [
+      "49",
+      "61",
+      "68",
+      "70"
+    ],
+    "key_point": "The speaking relation distinguishes one speaker from two speakers at cue two and from no speakers at cue four. The derived relation singles out Mira at cues one and three, but never Sol.",
+    "scope": "Chapter 123.1--123.4, complete stipulated EX19 record. Filled dots are memberships; hollow dots are declared nonmemberships. Counts do not measure duration, opportunity, willingness, or the fairness of the exchange.",
+    "opening": "A person-by-cue relation preserves identities and simultaneous membership. The *sole-speaker* relation is calculated from the stipulated speaking table, not added as an observation. \\[ \\begin{gathered} P=\\{\\text{Mira},\\text{Sol}\\},\\qquad C=\\{1,2,3,4\\},\\\\ \\mathrm{Sole}(p,c)\\iff \\mathrm{Sp}(p,c)\\ \\wedge\\ \\bigl(\\forall q\\in P:\\ \\mathrm{Sp}(q,c)\\Rightarrow q=p\\bigr). \\end{gathered} \\]",
+    "reading": "The speaking relation distinguishes one speaker from two speakers at cue two and from no speakers at cue four. The derived relation singles out Mira at cues one and three, but never Sol.",
+    "source_file": "TOO_monochrome_figures_101-104.tex",
+    "source_verbatim": true,
+    "page": 933
+  },
+  {
+    "number": 95,
+    "stable_id": 104,
+    "title": "Two reported steps need not form one real path",
+    "chapter": "124",
+    "family": "Bound",
+    "operations": [
+      "50"
+    ],
+    "key_point": "The edge \\(0\\to1\\) is realized by \\(a\\to b\\); the edge \\(1\\to2\\) by \\(c\\to d\\). But \\(b\\ne c\\) despite \\(h(b)=h(c)=1\\). Starting at \\(a\\), the actual report sequence is \\(0,1,1,\\ldots\\), never \\(0,1,2\\).",
+    "scope": "Chapter 124.3, separate constructed EX05 fine-state system. The dashed connector denotes equal reports, *not* an admissible transition. A valid coarse sequence requires compatible fine witnesses or stronger closure conditions.",
+    "opening": "If edges in a coarse graph are witnessed by different fine-state transitions, their concatenation need not describe any possible fine trajectory. Consecutive steps must agree on the intervening state. \\[ \\begin{gathered} f(a)=b,\\quad f(b)=b,\\quad f(c)=d,\\quad f(d)=d,\\\\ h(a)=0,\\quad h(b)=h(c)=1,\\quad h(d)=2. \\end{gathered} \\]",
+    "reading": "The edge \\(0\\to1\\) is realized by \\(a\\to b\\); the edge \\(1\\to2\\) by \\(c\\to d\\). But \\(b\\ne c\\) despite \\(h(b)=h(c)=1\\). Starting at \\(a\\), the actual report sequence is \\(0,1,1,\\ldots\\), never \\(0,1,2\\).",
+    "source_file": "TOO_monochrome_figures_101-104.tex",
+    "source_verbatim": true,
+    "page": 939
+  },
+  {
+    "number": 97,
+    "stable_id": 105,
+    "title": "One canceled charge total, four different field results",
+    "chapter": "125",
+    "family": "Transform",
+    "operations": [
+      "51"
+    ],
+    "key_point": "Opposite source values cancel as a scalar total. Their vector-field contributions depend on source positions, observation point, and charge assignment. The four transformations preserve zero total charge but not the same midpoint field vector.",
+    "scope": "Chapter 125.3--125.6, the ideal fixed point-charge model in vacuum; \\(k_e=1/(4\\pi\\varepsilon_0)\\), \\(q,a>0\\). The origin is the observation point, not another charge. The diagrams do not model support forces, source motion, or an apparatus.",
+    "opening": "Every configuration has total charge zero and midpoint potential zero. Changing the source geometry or charge assignment nevertheless changes the measured midpoint field. \\[ E_*:=\\frac{2k_eq}{a^2}>0,\\qquad Q_{\\rm total}=0,\\qquad\\varphi(O)=0. \\]",
+    "reading": "Opposite source values cancel as a scalar total. Their vector-field contributions depend on source positions, observation point, and charge assignment. The four transformations preserve zero total charge but not the same midpoint field vector.",
+    "source_file": "TOO_monochrome_figures_105-108.tex",
+    "source_verbatim": true,
+    "page": 950
+  },
+  {
+    "number": 98,
+    "stable_id": 106,
+    "title": "Four activity profiles from one pair of predicates",
+    "chapter": "126",
+    "family": "Distinguish",
+    "operations": [
+      "52",
+      "55",
+      "66"
+    ],
+    "key_point": "The same words “speaking” and “listening” occupy all four combinations of exclusion and coverage on the fixed carrier. Their overlap is not a contradiction because listening has not been defined as not-speaking.",
+    "scope": "Chapter 126.1--126.6, constructed EX19. Membership is stipulated and complete at each cue. The model does not establish a real conversation, message reception, attention, or universal lexical classification.",
+    "opening": "The two-person carrier stays fixed while speaking \\(S_t\\) and listening \\(L_t\\) vary across four cues. Every person belongs to exactly one of the four regions at each cue. \\[ R_{10}=S\\setminus L,\\quad R_{11}=S\\cap L,\\quad R_{01}=L\\setminus S,\\quad R_{00}=X\\setminus(S\\cup L). \\]",
+    "reading": "The same words ``speaking'' and ``listening'' occupy all four combinations of exclusion and coverage on the fixed carrier. Their overlap is not a contradiction because listening has not been defined as not-speaking.",
+    "source_file": "TOO_monochrome_figures_105-108.tex",
+    "source_verbatim": true,
+    "page": 955
+  },
+  {
+    "number": 99,
+    "stable_id": 107,
+    "title": "An exact transfer can fail under an added bound",
+    "chapter": "127",
+    "family": "Bound",
+    "operations": [
+      "53"
+    ],
+    "key_point": "Both functions meet the endpoints and have integral one. The source minimum, transferred into the unbounded receiving class, has peak \\(3/2\\) and violates the new ceiling. The alternative meets the ceiling but is not asserted to minimize the restricted cost.",
+    "scope": "Chapter 127.5--127.8. Receiving system \\(\\dot z=v\\), \\(z(0)=0\\), \\(z(1)=1\\); absolutely continuous inputs with square-integrable derivatives, \\(v(0)=v(1)=0\\), cost \\(\\int_0^1\\dot v^2dt\\). The map preserves rankings in the original class, not after an untransported constraint is added.",
+    "opening": "A fixed-flux quadratic minimum maps bijectively to a declared control problem. The transferred control is globally optimal *before* the receiving problem adds an amplitude ceiling. \\[ v_*(t)=6t(1-t),\\qquad \\int_0^1 v_*(t)\\,dt=1,\\qquad \\max v_*=\\frac32. \\]",
+    "reading": "Both functions meet the endpoints and have integral one. The source minimum, transferred into the unbounded receiving class, has peak \\(3/2\\) and violates the new ceiling. The alternative meets the ceiling but is not asserted to minimize the restricted cost.",
+    "source_file": "TOO_monochrome_figures_105-108.tex",
+    "source_verbatim": true,
+    "page": 963
+  },
+  {
+    "number": 100,
+    "stable_id": 108,
+    "title": "A three-cycle cannot become an exact two-state flip",
+    "chapter": "128",
+    "family": "Transform",
+    "operations": [
+      "54",
+      "56",
+      "58",
+      "62"
+    ],
+    "key_point": "No labeling \\(h:\\{A,B,C\\}\\to\\{0,1\\}\\) preserves every one-step update as an exact binary flip. The obstruction comes from the parity of the return periods, not from any inability to draw a binary-coded network.",
+    "scope": "Chapter 128.7, a stipulated finite dynamical system. The result excludes the precise semiconjugacy \\(h\\circ T=J\\circ h\\) with the same update clock. It does not prohibit other encodings, coarser summaries, or different time scales.",
+    "opening": "An exact same-clock encoding must commute with the updates. A three-state cycle and a binary flip have incompatible return structures. \\[ T:A\\mapsto B\\mapsto C\\mapsto A,\\qquad J(0)=1,\\quad J(1)=0. \\]",
+    "reading": "No labeling \\(h:\\{A,B,C\\}\\to\\{0,1\\}\\) preserves every one-step update as an exact binary flip. The obstruction comes from the parity of the return periods, not from any inability to draw a binary-coded network.",
+    "source_file": "TOO_monochrome_figures_105-108.tex",
+    "source_verbatim": true,
+    "page": 971
+  },
+  {
+    "number": 101,
+    "stable_id": 109,
+    "title": "The same markings, four different classifications",
+    "chapter": "129",
+    "family": "Observe",
+    "operations": [
+      "55",
+      "66"
+    ],
+    "key_point": "The witness \\(b\\) proves overlap on \\(X\\) but is unavailable on \\(\\{a,c\\}\\). The result on the restricted carrier must be derived anew. A correct answer on one task does not itself demonstrate this transfer of judgment.",
+    "scope": "Chapter 129.3 and 129.6. This is the constructed EX01 card example, not an empirical assessment of learning or instruction. All predicates are complete Boolean assignments on the declared carriers.",
+    "opening": "One change of carrier changes which witnesses count. The card markings remain fixed; exclusion and coverage must be recomputed on the selected admitted set. \\[ X=\\{a,b,c,d\\},\\quad A=\\{a,b\\},\\quad B=\\{b,c\\},\\qquad A_Y=A\\cap Y,\\quad B_Y=B\\cap Y. \\]",
+    "reading": "The witness \\(b\\) proves overlap on \\(X\\) but is unavailable on \\(\\{a,c\\}\\). The result on the restricted carrier must be derived anew. A correct answer on one task does not itself demonstrate this transfer of judgment.",
+    "source_file": "TOO_monochrome_figures_109-112.tex",
+    "source_verbatim": true,
+    "page": 977
+  },
+  {
+    "number": 102,
+    "stable_id": 110,
+    "title": "Two self-undoing operations need not compose to one",
+    "chapter": "130",
+    "family": "Transform",
+    "operations": [
+      "56",
+      "59",
+      "62"
+    ],
+    "key_point": "The left-hand three-cycle refutes unconditional self-inversion. The right-hand bit-flip control verifies a nontrivial commuting case. The general equivalence follows from the inverse formula, not from the two pictures alone.",
+    "scope": "Chapter 130.3--130.5. Finite, constructed operations on explicitly declared carriers. The example models collaboration's proposal, counterexample, and repair; it does not demonstrate empirical productivity of collaboration.",
+    "opening": "The collaboration example distinguishes *reversible* from *self-inverse*. Both component operations undo themselves; their composition need not. \\[ f^2=g^2=\\mathrm{id}_X,\\qquad h=g\\circ f,\\qquad h^{-1}=f\\circ g. \\]",
+    "reading": "The left-hand three-cycle refutes unconditional self-inversion. The right-hand bit-flip control verifies a nontrivial commuting case. The general equivalence follows from the inverse formula, not from the two pictures alone.",
+    "source_file": "TOO_monochrome_figures_109-112.tex",
+    "source_verbatim": true,
+    "page": 983
+  },
+  {
+    "number": 103,
+    "stable_id": 111,
+    "title": "A failed repair route is not a proof of necessity",
+    "chapter": "131",
+    "family": "Respond",
+    "operations": [
+      "57",
+      "69",
+      "70"
+    ],
+    "key_point": "A rejected \\(b\\)-only route does not imply that both coordinates must change. The retained witness \\((2,1)\\) defeats that stronger assertion. The corrected text must also state whether reducing \\(a\\) is an available action.",
+    "scope": "Chapter 131.2--131.7, EX06 with budget \\(R=4\\). Shading describes target endpoints, not guaranteed permitted trajectories. The starting point is outside \\(G_4\\); no transition is justified without a declared action model.",
+    "opening": "The original claim fails because it confuses one restricted repair route with every permitted alternative. The counterexample must survive into the corrected summary. \\[ G_4=\\{(a,b):a\\ge1,\\ b\\ge1,\\ a\\le2b,\\ a+b\\le4\\},\\qquad (a_0,b_0)=(3,1). \\]",
+    "reading": "A rejected \\(b\\)-only route does not imply that both coordinates must change. The retained witness \\((2,1)\\) defeats that stronger assertion. The corrected text must also state whether reducing \\(a\\) is an available action.",
+    "source_file": "TOO_monochrome_figures_109-112.tex",
+    "source_verbatim": true,
+    "page": 990
+  },
+  {
+    "number": 104,
+    "stable_id": 112,
+    "title": "An involution may exchange states or fix them",
+    "chapter": "132",
+    "family": "Distinguish",
+    "operations": [
+      "58",
+      "63"
+    ],
+    "key_point": "Both maps satisfy the definition of an involution. Only \\(J\\) moves every state. A compact atlas entry must preserve both its defining equation and the extra fixed-point test when that property matters.",
+    "scope": "Chapter 132.1--132.3. Exhaustive finite calculation on the stipulated four-element carrier. The figure settles a formal universal claim, not the interpretation of a particular real-world opposition.",
+    "opening": "A final worked atlas entry tests a precise question: does returning every state after two applications require every state to move on the first? \\[ X=\\{0,1,2,3\\},\\quad J(x)=3-x,\\qquad K(x)=(-x)\\bmod4. \\]",
+    "reading": "Both maps satisfy the definition of an involution. Only \\(J\\) moves every state. A compact atlas entry must preserve both its defining equation and the extra fixed-point test when that property matters.",
+    "source_file": "TOO_monochrome_figures_109-112.tex",
+    "source_verbatim": true,
+    "page": 996
+  },
+  {
+    "number": 105,
+    "stable_id": 113,
+    "title": "Opposed changes are not necessarily inverse actions",
+    "chapter": "A",
+    "family": "Distinguish",
+    "operations": [
+      "59"
+    ],
+    "key_point": "Opposite signs in a selected effect establish a comparison of effects, not a two-sided inverse. Equal-and-opposite increments would have been a different hypothesis.",
+    "scope": "Appendix A.6, the constructed \\(+2\\) and \\(-1\\) control. Domain \\(\\mathbb{R}\\), total translations, common observable \\(q(x)=x\\). No conclusion follows about practical or ethical counteraction outside this model.",
+    "opening": "Two updates change the same scalar observable in opposite directions. Yet their magnitudes differ, so performing both does not restore the original state. \\[ q(x)=x,\\quad p(x)=x+2,\\quad m(x)=x-1,\\qquad q(p(x))-q(x)=2,\\quad q(m(x))-q(x)=-1. \\]",
+    "reading": "Opposite signs in a selected effect establish a comparison of effects, not a two-sided inverse. Equal-and-opposite increments would have been a different hypothesis.",
+    "source_file": "TOO_monochrome_figures_113-116.tex",
+    "source_verbatim": true,
+    "page": 1008
+  },
+  {
+    "number": 106,
+    "stable_id": 114,
+    "title": "An inverse image is not an inverse function",
+    "chapter": "B",
+    "family": "Transform",
+    "operations": [
+      "60",
+      "67"
+    ],
+    "key_point": "The unrestricted map has two inputs for the output \\(4\\), so it has no inverse *function* on those carriers. Restricting the input carrier changes the invertibility question.",
+    "scope": "Appendix B.3 and C.1. Real quadratic map; exact domain and codomain are part of each claim. The inverse-image construction is meaningful even where the function is not bijective.",
+    "opening": "The notation \\(f^{-1}\\) can identify a *set of preimages* without supplying a single-valued inverse map. The source and target types decide the question. \\[ f:\\mathbb{R}\\to[0,\\infty),\\quad f(x)=x^2, \\qquad f^{-1}[\\{4\\}]=\\{-2,2\\}. \\]",
+    "reading": "The unrestricted map has two inputs for the output \\(4\\), so it has no inverse *function* on those carriers. Restricting the input carrier changes the invertibility question.",
+    "source_file": "TOO_monochrome_figures_113-116.tex",
+    "source_verbatim": true,
+    "page": 1015
+  },
+  {
+    "number": 107,
+    "stable_id": 115,
+    "title": "Witnesses change when quantifier order changes",
+    "chapter": "C",
+    "family": "Observe",
+    "operations": [
+      "61"
+    ],
+    "key_point": "For the first statement, choose \\(y=x\\) separately for each row. For the second, a *single* column would need to contain a true cell in every row; none does.",
+    "scope": "Appendix C.2 and B.2. Exhaustive two-element classical carrier. The counterexample concerns quantifier order and does not claim that every differently ordered quantified pair has different truth values.",
+    "opening": "Both statements use the same carrier and the same equality relation. Changing the order of quantifiers changes whether witnesses may depend on the selected input. \\[ X=\\{0,1\\},\\qquad R(x,y)\\iff y=x. \\]",
+    "reading": "For the first statement, choose \\(y=x\\) separately for each row. For the second, a *single* column would need to contain a true cell in every row; none does.",
+    "source_file": "TOO_monochrome_figures_113-116.tex",
+    "source_verbatim": true,
+    "page": 1021
+  },
+  {
+    "number": 108,
+    "stable_id": 116,
+    "title": "Inverting a map is not iterating its action",
+    "chapter": "D",
+    "family": "Transform",
+    "operations": [
+      "62",
+      "67"
+    ],
+    "key_point": "Inversion on \\(\\operatorname{Bij}(X)\\) is an involution. The map \\(f\\) on \\(X\\) is *not* an involution. The input carriers differ: bijections in one claim, states in the other.",
+    "scope": "Appendix D.3; finite, complete three-state example. On \\(\\operatorname{Bij}(X)\\), the fixed points of \\(\\mathrm{Inv}\\) are exactly the involutive maps, including nonidentity ones.",
+    "opening": "An inversion operator acts on *bijections*. It returns a transformation's inverse, not the effect of applying that same transformation twice to a state. \\[ X=\\{0,1,2\\},\\quad f(x)=x+1\\pmod3,\\quad f^{-1}(x)=x-1\\pmod3. \\]",
+    "reading": "Inversion on \\(\\operatorname{Bij}(X)\\) is an involution. The map \\(f\\) on \\(X\\) is *not* an involution. The input carriers differ: bijections in one claim, states in the other.",
+    "source_file": "TOO_monochrome_figures_113-116.tex",
+    "source_verbatim": true,
+    "page": 1030
+  },
+  {
+    "number": 109,
+    "stable_id": 117,
+    "title": "Equal orbit counts need not give equal partitions",
+    "chapter": "E",
+    "family": "Transform",
+    "operations": [
+      "63"
+    ],
+    "key_point": "The matching totals count *classes*, not identical classes. Rotation fixes both uniform words; bit complementation, present in \\(K\\), exchanges them. Orbit length is information that the count alone omits.",
+    "scope": "Appendix E.5--E.6; exact finite binary actions, with words printed bottom-to-top and composition rightmost-first. No traditional hexagram reading or empirical meaning follows from these orbit counts.",
+    "opening": "Two distinct transformation families act on the same 64 six-bit words. Each produces fourteen orbits, but they do not divide the carrier into the same classes. \\[ H=\\{0,1\\}^6,\\quad T(x_1,\\ldots,x_6)=(x_6,x_1,\\ldots,x_5),\\quad K=\\langle C,R,S\\rangle. \\]",
+    "reading": "The matching totals count *classes*, not identical classes. Rotation fixes both uniform words; bit complementation, present in \\(K\\), exchanges them. Orbit length is information that the count alone omits.",
+    "source_file": "TOO_monochrome_figures_117-120.tex",
+    "source_verbatim": true,
+    "page": 1041
+  },
+  {
+    "number": 110,
+    "stable_id": 118,
+    "title": "One delayed observation changes the stability range",
+    "chapter": "F",
+    "family": "Respond",
+    "operations": [
+      "64"
+    ],
+    "key_point": "At \\(k=1\\), immediate feedback reaches zero in one update. With delayed history \\(e_{-1}=0\\), \\(e_0=1\\), the error returns in a six-step cycle. Equal gain does not imply equal stability when the observation contract changes.",
+    "scope": "Appendix F.2--F.3. Exact scalar additive models, real increments with no saturation or disturbance. Immediate initial data are \\(e_0\\); the delayed system requires the pair \\((e_{-1},e_0)\\). For these models, asymptotic attraction holds for \\(0<k<2\\) and \\(0<k<1\\), respectively.",
+    "opening": "The same additive plant and gain lead to different continuation rules when the controller uses the current error or an error from the previous update. \\[ \\text{Immediate: }e_{n+1}=(1-k)e_n,\\qquad \\text{Delayed: }e_{n+1}=e_n-ke_{n-1}. \\]",
+    "reading": "At \\(k=1\\), immediate feedback reaches zero in one update. With delayed history \\(e_{-1}=0\\), \\(e_0=1\\), the error returns in a six-step cycle. Equal gain does not imply equal stability when the observation contract changes.",
+    "source_file": "TOO_monochrome_figures_117-120.tex",
+    "source_verbatim": true,
+    "page": 1047
+  },
+  {
+    "number": 111,
+    "stable_id": 119,
+    "title": "Every pairwise projection can miss a joint condition",
+    "chapter": "G",
+    "family": "Preserve",
+    "operations": [
+      "65"
+    ],
+    "key_point": "All pairwise questions receive the same answer for \\(J\\) and for \\(X\\). Yet the complete triple \\(001\\) is admitted only by \\(X\\). A theorem about all three inputs cannot be reconstructed from these three projections alone.",
+    "scope": "Appendix G.3, result G07; exhaustive finite counterexample on the full three-bit carrier. Coordinates, tuple identities, and the projection operation are fixed. A richer report retaining shared tuple identifiers could preserve the joint constraint.",
+    "opening": "The complete even-parity relation and the unconstrained binary cube agree on each two-coordinate report. The difference appears only when all three coordinates are tested together. \\[ J=\\{000,011,101,110\\}\\subsetneq X=\\{0,1\\}^3, \\qquad J=\\{(a,b,c):a\\oplus b\\oplus c=0\\}. \\]",
+    "reading": "All pairwise questions receive the same answer for \\(J\\) and for \\(X\\). Yet the complete triple \\(001\\) is admitted only by \\(X\\). A theorem about all three inputs cannot be reconstructed from these three projections alone.",
+    "source_file": "TOO_monochrome_figures_117-120.tex",
+    "source_verbatim": true,
+    "page": 1055
+  },
+  {
+    "number": 112,
+    "stable_id": 120,
+    "title": "A change of carrier is not a change of membership",
+    "chapter": "H",
+    "family": "Distinguish",
+    "operations": [
+      "66"
+    ],
+    "key_point": "The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were *unreported* rather than stipulated negative, the new coverage flag would instead remain undetermined.",
+    "scope": "Appendix H.5--H.6; constructed EX19 cue-two assignments and an explicitly enlarged carrier. Filled symbols indicate both activities; the open symbol indicates neither by stipulation. No empirical claim about actual people or communicative effectiveness is made.",
+    "opening": "In the worked speaking/listening record, the original two participants both perform both activities at cue two. Enlarge the carrier by one participant who performs neither: earlier assignments stay fixed, yet coverage changes. \\[ X=\\{\\mathrm{Mira},\\mathrm{Sol}\\},\\quad S=L=X,\\qquad X'=X\\cup\\{\\mathrm{Rao}\\},\\quad S'=S,\\ L'=L. \\]",
+    "reading": "The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were *unreported* rather than stipulated negative, the new coverage flag would instead remain undetermined.",
+    "source_file": "TOO_monochrome_figures_117-120.tex",
+    "source_verbatim": true,
+    "page": 1066
+  },
+  {
+    "number": 113,
+    "stable_id": 121,
+    "title": "One word can name four different operations",
+    "chapter": "I",
+    "family": "Transform",
+    "operations": [
+      "67",
+      "68"
+    ],
+    "key_point": "Notation alone does not determine the operation. In particular, \\(f^{-1}(\\{4\\})\\) exists as an inverse image even though \\(f(t)=t^2\\) has no inverse function on all of \\(\\mathbb R\\).",
+    "scope": "Appendix I.6, with working definitions in I.2--I.5 and Appendix B.3. The displayed mappings are explicit illustrative instances of the four distinctions; they do not identify the four operations.",
+    "opening": "Appendix I warns that *inverse*, *inverse image*, *converse*, and *reciprocal* answer different questions. The operation, carrier, and input type must be retained.",
+    "reading": "Notation alone does not determine the operation. In particular, \\(f^{-1}(\\{4\\})\\) exists as an inverse image even though \\(f(t)=t^2\\) has no inverse function on all of \\(\\mathbb R\\).",
+    "source_file": "TOO_monochrome_figures_121-124.tex",
+    "source_verbatim": true,
+    "page": 1082
+  },
+  {
+    "number": 114,
+    "stable_id": 122,
+    "title": "The question selects a path through the glossary",
+    "chapter": "I",
+    "family": "Distinguish",
+    "operations": [
+      "68"
+    ],
+    "key_point": "The same method can begin from a named term, a reader's question, or a formal result. The conceptual index directs a reader to chapter and appendix ranges; the individual glossary entries supply more specific locators.",
+    "scope": "Appendix I.8--I.9, with three abbreviated, faithful routes from its nine-row conceptual index. The middle column is selective, not a complete reproduction of the source table. The routes do not impose one meaning across disciplines.",
+    "opening": "An alphabetical glossary and a conceptual index locate the same terms differently. Appendix I.8 organizes entry routes by the question under investigation, not by a universal equivalence of terms.",
+    "reading": "The same method can begin from a named term, a reader's question, or a formal result. The conceptual index directs a reader to chapter and appendix ranges; the individual glossary entries supply more specific locators.",
+    "source_file": "TOO_monochrome_figures_121-124.tex",
+    "source_verbatim": true,
+    "page": 1083
+  },
+  {
+    "number": 115,
+    "stable_id": 123,
+    "title": "The source witness does not license every conclusion",
+    "chapter": "J",
+    "family": "Observe",
+    "operations": [
+      "69"
+    ],
+    "key_point": "A score may settle a notated interval without measuring a performance. An instructional text may identify a practice without experimentally establishing its effects. A translation documents a selected wording, not the truth of every proposition attributed to it.",
+    "scope": "Appendix J.3--J.5. These are epistemic scope markers, not claims that the further effects are false. An expanded inquiry requires the particular score, practice, translation, and evidence appropriate to its question.",
+    "opening": "The reading appendix distinguishes what an identified source directly supports from claims requiring new evidence or interpretation.",
+    "reading": "A score may settle a notated interval without measuring a performance. An instructional text may identify a practice without experimentally establishing its effects. A translation documents a selected wording, not the truth of every proposition attributed to it.",
+    "source_file": "TOO_monochrome_figures_121-124.tex",
+    "source_verbatim": true,
+    "page": 1090
+  },
+  {
+    "number": 116,
+    "stable_id": 124,
+    "title": "An established identity is not a checked artifact",
+    "chapter": "J",
+    "family": "Bound",
+    "operations": [
+      "70"
+    ],
+    "key_point": "Both shaded regions are the same. That mathematical fact does not by itself show that a proof assistant has verified the statement; the checked record is a separate artifact, lean/AMTO/Part1.lean, theorem result_3_6_1.",
+    "scope": "Appendix J.6, M6, and J.9. The Lean companion records a formal check of the restriction identity, including the empty-carrier case. Its README and proof register identify the checker, versions, and axiom audit; the interpretation requires separate argument.",
+    "opening": "The companion proof development distinguishes a displayed mathematical result from its checked artifact. A successful machine check has its own declared system, theorem statement, and retained proof. \\[ U\\subseteq X,\\quad A\\subseteq X:\\qquad (X\\setminus A)\\cap U\\;=\\; U\\setminus(A\\cap U). \\]",
+    "reading": "Both shaded regions are the same. That mathematical fact does not by itself show that a proof assistant has verified the statement; the checked record is a separate artifact, lean/AMTO/Part1.lean, theorem result\\_3\\_6\\_1.",
+    "source_file": "TOO_monochrome_figures_121-124.tex",
+    "source_verbatim": true,
+    "page": 1093
+  }
+]

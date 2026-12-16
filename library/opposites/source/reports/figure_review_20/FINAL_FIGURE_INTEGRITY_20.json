@@ -1,0 +1,2238 @@
+{
+  "pass": true,
+  "master": "BUILD_ROOT/rev20/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+  "master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "figures": 116,
+  "source_and_generated_titles_match_appendix": true,
+  "source_and_generated_reference_identity_matches": true,
+  "generated_reference_mentions": 257,
+  "rendered_cross_reference_title_checks": 256,
+  "asset_plate_titles_verified": 116,
+  "asset_cross_reference_texts_verified": true,
+  "assets": [
+    {
+      "number": 1,
+      "stable_id": 1,
+      "title": "Four regions of a predicate pair",
+      "chapter": "12",
+      "reference_count": 1,
+      "asset": "TOO_pilot_figures_public_08.pdf",
+      "asset_page": 1
+    },
+    {
+      "number": 2,
+      "stable_id": 17,
+      "title": "Two-step return does not require exchange",
+      "chapter": "23",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 5
+    },
+    {
+      "number": 3,
+      "stable_id": 2,
+      "title": "Six-line rotation: one orbit of length six",
+      "chapter": "25",
+      "reference_count": 1,
+      "asset": "TOO_pilot_figures_public_08.pdf",
+      "asset_page": 2
+    },
+    {
+      "number": 4,
+      "stable_id": 25,
+      "title": "The same matrix can lose its inverse",
+      "chapter": "28",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 13
+    },
+    {
+      "number": 5,
+      "stable_id": 29,
+      "title": "Opposition, orthogonality, independence",
+      "chapter": "28",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 17
+    },
+    {
+      "number": 6,
+      "stable_id": 26,
+      "title": "Preservation is not always equivalence",
+      "chapter": "29",
+      "reference_count": 1,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 14
+    },
+    {
+      "number": 7,
+      "stable_id": 19,
+      "title": "A conserved product does not bound the state",
+      "chapter": "30",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 7
+    },
+    {
+      "number": 8,
+      "stable_id": 21,
+      "title": "Every pair can work while the whole cannot",
+      "chapter": "35",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 9
+    },
+    {
+      "number": 9,
+      "stable_id": 27,
+      "title": "The available repair depends on the boundary",
+      "chapter": "37",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 15
+    },
+    {
+      "number": 10,
+      "stable_id": 38,
+      "title": "Regular samples can conceal different motion",
+      "chapter": "42, 53",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 26
+    },
+    {
+      "number": 11,
+      "stable_id": 22,
+      "title": "One report can hide a relevant difference",
+      "chapter": "44",
+      "reference_count": 1,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 10
+    },
+    {
+      "number": 12,
+      "stable_id": 23,
+      "title": "Lost detail can coexist with exact prediction",
+      "chapter": "45",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 11
+    },
+    {
+      "number": 13,
+      "stable_id": 41,
+      "title": "The same position, two recoverable velocities",
+      "chapter": "46",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 29
+    },
+    {
+      "number": 14,
+      "stable_id": 42,
+      "title": "A reference turns phase into a readable distinction",
+      "chapter": "47",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 30
+    },
+    {
+      "number": 15,
+      "stable_id": 43,
+      "title": "Resonance is a response, not a guaranteed reception",
+      "chapter": "47",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 31
+    },
+    {
+      "number": 16,
+      "stable_id": 44,
+      "title": "Interference reveals phase only to the extent measured",
+      "chapter": "47",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 32
+    },
+    {
+      "number": 17,
+      "stable_id": 45,
+      "title": "A code does not carry its context for free",
+      "chapter": "48",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 33
+    },
+    {
+      "number": 18,
+      "stable_id": 46,
+      "title": "A report is sufficient only relative to its task",
+      "chapter": "49",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 34
+    },
+    {
+      "number": 19,
+      "stable_id": 47,
+      "title": "A possible state is not yet a reachable state",
+      "chapter": "50",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 35
+    },
+    {
+      "number": 20,
+      "stable_id": 48,
+      "title": "Reaching zero does not determine what happens next",
+      "chapter": "51",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 36
+    },
+    {
+      "number": 21,
+      "stable_id": 18,
+      "title": "Stability includes states that do not attract",
+      "chapter": "52",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 6
+    },
+    {
+      "number": 22,
+      "stable_id": 3,
+      "title": "Amplitude recovery with phase retention",
+      "chapter": "53",
+      "reference_count": 1,
+      "asset": "TOO_pilot_figures_public_08.pdf",
+      "asset_page": 3
+    },
+    {
+      "number": 23,
+      "stable_id": 13,
+      "title": "Locking is not the same as stability",
+      "chapter": "54",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 1
+    },
+    {
+      "number": 24,
+      "stable_id": 37,
+      "title": "A missing first harmonic is not missing order",
+      "chapter": "55",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 25
+    },
+    {
+      "number": 25,
+      "stable_id": 28,
+      "title": "Separate bounds do not give joint reachability",
+      "chapter": "57",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 16
+    },
+    {
+      "number": 26,
+      "stable_id": 49,
+      "title": "Disturbance and uncertainty consume different margins",
+      "chapter": "58",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 37
+    },
+    {
+      "number": 27,
+      "stable_id": 50,
+      "title": "One uncertainty growth, two different deadlines",
+      "chapter": "59",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 38
+    },
+    {
+      "number": 28,
+      "stable_id": 51,
+      "title": "A soft penalty is not a hard boundary",
+      "chapter": "60",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 39
+    },
+    {
+      "number": 29,
+      "stable_id": 52,
+      "title": "Waiting can preserve the state while closing its options",
+      "chapter": "61",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 40
+    },
+    {
+      "number": 30,
+      "stable_id": 30,
+      "title": "Inclusive OR and exclusive OR",
+      "chapter": "63",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 18
+    },
+    {
+      "number": 31,
+      "stable_id": 53,
+      "title": "One graded predicate, several crisp questions",
+      "chapter": "64",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 41
+    },
+    {
+      "number": 32,
+      "stable_id": 54,
+      "title": "The middle can be fully present",
+      "chapter": "64",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 42
+    },
+    {
+      "number": 33,
+      "stable_id": 55,
+      "title": "The negation stays fixed while the conjunction changes",
+      "chapter": "65",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 43
+    },
+    {
+      "number": 34,
+      "stable_id": 56,
+      "title": "The same relations yield different compositions",
+      "chapter": "65",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 44
+    },
+    {
+      "number": 35,
+      "stable_id": 57,
+      "title": "The same coordinates can describe a different change",
+      "chapter": "66",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 45
+    },
+    {
+      "number": 36,
+      "stable_id": 58,
+      "title": "Identical outcome counts can conceal different states",
+      "chapter": "66",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 46
+    },
+    {
+      "number": 37,
+      "stable_id": 31,
+      "title": "The join is a span, not a set union",
+      "chapter": "67",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 19
+    },
+    {
+      "number": 38,
+      "stable_id": 59,
+      "title": "Changing measurement order changes the branches",
+      "chapter": "67",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 47
+    },
+    {
+      "number": 39,
+      "stable_id": 32,
+      "title": "Equal local states, unequal joint correlations",
+      "chapter": "68",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 20
+    },
+    {
+      "number": 40,
+      "stable_id": 60,
+      "title": "Four locally identical states have four joint sign profiles",
+      "chapter": "68",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 48
+    },
+    {
+      "number": 41,
+      "stable_id": 33,
+      "title": "One answer, two retained histories",
+      "chapter": "69",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 21
+    },
+    {
+      "number": 42,
+      "stable_id": 34,
+      "title": "A reversible computation retains the distinction",
+      "chapter": "70",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 22
+    },
+    {
+      "number": 43,
+      "stable_id": 35,
+      "title": "Phase becomes an observable amplitude difference",
+      "chapter": "71",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 23
+    },
+    {
+      "number": 44,
+      "stable_id": 39,
+      "title": "The Fourier transform tests retained coherence",
+      "chapter": "71",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 27
+    },
+    {
+      "number": 45,
+      "stable_id": 36,
+      "title": "A query advantage is not a total-cost theorem",
+      "chapter": "72",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 24
+    },
+    {
+      "number": 46,
+      "stable_id": 61,
+      "title": "An exact Boolean context is not the whole quantum lattice",
+      "chapter": "73",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 49
+    },
+    {
+      "number": 47,
+      "stable_id": 20,
+      "title": "Opposed forces can preserve a net moment",
+      "chapter": "76",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 8
+    },
+    {
+      "number": 48,
+      "stable_id": 24,
+      "title": "Stationary action need not be least action",
+      "chapter": "77",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 12
+    },
+    {
+      "number": 49,
+      "stable_id": 62,
+      "title": "Attraction and localization together select a finite scale",
+      "chapter": "78",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 50
+    },
+    {
+      "number": 50,
+      "stable_id": 14,
+      "title": "One reflection, three different responses",
+      "chapter": "80",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 2
+    },
+    {
+      "number": 51,
+      "stable_id": 15,
+      "title": "Reversal changes signs, not every observable",
+      "chapter": "81",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 3
+    },
+    {
+      "number": 52,
+      "stable_id": 40,
+      "title": "The same initial shape can have opposed futures",
+      "chapter": "82",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 28
+    },
+    {
+      "number": 53,
+      "stable_id": 16,
+      "title": "A vanishing displacement is not a node",
+      "chapter": "82",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 4
+    },
+    {
+      "number": 54,
+      "stable_id": 63,
+      "title": "A narrower resonance retains a longer decay",
+      "chapter": "83",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 51
+    },
+    {
+      "number": 55,
+      "stable_id": 64,
+      "title": "Opposite rates can cancel while amplitudes remain",
+      "chapter": "84",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 52
+    },
+    {
+      "number": 56,
+      "stable_id": 65,
+      "title": "The anchor, not just the units, controls a ratio",
+      "chapter": "85",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 53
+    },
+    {
+      "number": 57,
+      "stable_id": 66,
+      "title": "Changing one relation while keeping another",
+      "chapter": "86",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 54
+    },
+    {
+      "number": 58,
+      "stable_id": 67,
+      "title": "Balance depends on motion, not only position",
+      "chapter": "87",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 55
+    },
+    {
+      "number": 59,
+      "stable_id": 68,
+      "title": "Equal net torque can conceal different opposing efforts",
+      "chapter": "88",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 56
+    },
+    {
+      "number": 60,
+      "stable_id": 69,
+      "title": "One transfer, several simultaneous questions",
+      "chapter": "89",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 57
+    },
+    {
+      "number": 61,
+      "stable_id": 70,
+      "title": "Equal vertical pitches can hide different voices",
+      "chapter": "90",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 58
+    },
+    {
+      "number": 62,
+      "stable_id": 71,
+      "title": "The carrier decides whether a reflection is exact",
+      "chapter": "91",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 59
+    },
+    {
+      "number": 63,
+      "stable_id": 72,
+      "title": "A locally dissonant event can serve a continuing line",
+      "chapter": "92",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 60
+    },
+    {
+      "number": 64,
+      "stable_id": 73,
+      "title": "Operation order changes the same two frequencies",
+      "chapter": "93",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 61
+    },
+    {
+      "number": 65,
+      "stable_id": 74,
+      "title": "A valid word need not be a permitted configuration",
+      "chapter": "94",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 62
+    },
+    {
+      "number": 66,
+      "stable_id": 75,
+      "title": "Two summaries together can still conceal an assignment",
+      "chapter": "95",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 63
+    },
+    {
+      "number": 67,
+      "stable_id": 76,
+      "title": "Useful absence depends on a present arrangement",
+      "chapter": "96",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 64
+    },
+    {
+      "number": 68,
+      "stable_id": 77,
+      "title": "Reciprocal dependence is not yet contradiction",
+      "chapter": "97",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 65
+    },
+    {
+      "number": 69,
+      "stable_id": 78,
+      "title": "A signed contrast can hide two different states",
+      "chapter": "98",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 66
+    },
+    {
+      "number": 70,
+      "stable_id": 79,
+      "title": "Contrary motion can preserve one projection",
+      "chapter": "99",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 67
+    },
+    {
+      "number": 71,
+      "stable_id": 80,
+      "title": "A target can exist without a permitted repair",
+      "chapter": "100",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 68
+    },
+    {
+      "number": 72,
+      "stable_id": 81,
+      "title": "A represented option may not be available",
+      "chapter": "101",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 69
+    },
+    {
+      "number": 73,
+      "stable_id": 82,
+      "title": "Future consequences can reverse an incentive",
+      "chapter": "102",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 70
+    },
+    {
+      "number": 74,
+      "stable_id": 83,
+      "title": "Acknowledging a fact does not settle its meaning",
+      "chapter": "103",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 71
+    },
+    {
+      "number": 75,
+      "stable_id": 84,
+      "title": "Two reserves are not one measure of success",
+      "chapter": "104",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 72
+    },
+    {
+      "number": 76,
+      "stable_id": 85,
+      "title": "Access does not extend an agreement",
+      "chapter": "105",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 73
+    },
+    {
+      "number": 77,
+      "stable_id": 86,
+      "title": "A rule can remove actions without changing payoffs",
+      "chapter": "106",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 74
+    },
+    {
+      "number": 78,
+      "stable_id": 87,
+      "title": "An earlier arrival need not leave a larger reserve",
+      "chapter": "107",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 75
+    },
+    {
+      "number": 79,
+      "stable_id": 88,
+      "title": "Equal total shortfall does not allocate the same loss",
+      "chapter": "108",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 76
+    },
+    {
+      "number": 80,
+      "stable_id": 89,
+      "title": "A completed repair need not erase an incurred loss",
+      "chapter": "109",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 77
+    },
+    {
+      "number": 81,
+      "stable_id": 90,
+      "title": "Three movements across three domains",
+      "chapter": "110",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 78
+    },
+    {
+      "number": 82,
+      "stable_id": 91,
+      "title": "Combining inputs does not determine what survives",
+      "chapter": "111",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 79
+    },
+    {
+      "number": 83,
+      "stable_id": 92,
+      "title": "A boundary rule changes the law of composition",
+      "chapter": "112",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 80
+    },
+    {
+      "number": 84,
+      "stable_id": 93,
+      "title": "A common boundary admits different limiting values",
+      "chapter": "113",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 81
+    },
+    {
+      "number": 85,
+      "stable_id": 94,
+      "title": "A fixed point need not attract repeated exchanges",
+      "chapter": "114",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 82
+    },
+    {
+      "number": 86,
+      "stable_id": 95,
+      "title": "A typed output can retain inputs while changing their roles",
+      "chapter": "115",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 83
+    },
+    {
+      "number": 87,
+      "stable_id": 96,
+      "title": "Joint dependence is not individual recoverability",
+      "chapter": "116",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 84
+    },
+    {
+      "number": 88,
+      "stable_id": 97,
+      "title": "Formation is not the same as operation",
+      "chapter": "117",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 85
+    },
+    {
+      "number": 89,
+      "stable_id": 98,
+      "title": "The attracting shape need not have one amplitude",
+      "chapter": "118",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 86
+    },
+    {
+      "number": 90,
+      "stable_id": 99,
+      "title": "Finite agreement does not identify an unrestricted rule",
+      "chapter": "119",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 87
+    },
+    {
+      "number": 91,
+      "stable_id": 100,
+      "title": "The minimum report depends on the questions asked",
+      "chapter": "120",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 88
+    },
+    {
+      "number": 92,
+      "stable_id": 101,
+      "title": "One activity record, two different receipt answers",
+      "chapter": "121",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 89
+    },
+    {
+      "number": 93,
+      "stable_id": 102,
+      "title": "A recorded absence is not an unfilled entry",
+      "chapter": "122",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 90
+    },
+    {
+      "number": 94,
+      "stable_id": 103,
+      "title": "A typed map can derive a sole-speaker answer",
+      "chapter": "123",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 91
+    },
+    {
+      "number": 95,
+      "stable_id": 104,
+      "title": "Two reported steps need not form one real path",
+      "chapter": "124",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 92
+    },
+    {
+      "number": 96,
+      "stable_id": 4,
+      "title": "Opposite charges: canceling scalar, reinforcing field",
+      "chapter": "125",
+      "reference_count": 1,
+      "asset": "TOO_pilot_figures_public_08.pdf",
+      "asset_page": 4
+    },
+    {
+      "number": 97,
+      "stable_id": 105,
+      "title": "One canceled charge total, four different field results",
+      "chapter": "125",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 93
+    },
+    {
+      "number": 98,
+      "stable_id": 106,
+      "title": "Four activity profiles from one pair of predicates",
+      "chapter": "126",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 94
+    },
+    {
+      "number": 99,
+      "stable_id": 107,
+      "title": "An exact transfer can fail under an added bound",
+      "chapter": "127",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 95
+    },
+    {
+      "number": 100,
+      "stable_id": 108,
+      "title": "A three-cycle cannot become an exact two-state flip",
+      "chapter": "128",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 96
+    },
+    {
+      "number": 101,
+      "stable_id": 109,
+      "title": "The same markings, four different classifications",
+      "chapter": "129",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 97
+    },
+    {
+      "number": 102,
+      "stable_id": 110,
+      "title": "Two self-undoing operations need not compose to one",
+      "chapter": "130",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 98
+    },
+    {
+      "number": 103,
+      "stable_id": 111,
+      "title": "A failed repair route is not a proof of necessity",
+      "chapter": "131",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 99
+    },
+    {
+      "number": 104,
+      "stable_id": 112,
+      "title": "An involution may exchange states or fix them",
+      "chapter": "132",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 100
+    },
+    {
+      "number": 105,
+      "stable_id": 113,
+      "title": "Opposed changes are not necessarily inverse actions",
+      "chapter": "A",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 101
+    },
+    {
+      "number": 106,
+      "stable_id": 114,
+      "title": "An inverse image is not an inverse function",
+      "chapter": "B",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 102
+    },
+    {
+      "number": 107,
+      "stable_id": 115,
+      "title": "Witnesses change when quantifier order changes",
+      "chapter": "C",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 103
+    },
+    {
+      "number": 108,
+      "stable_id": 116,
+      "title": "Inverting a map is not iterating its action",
+      "chapter": "D",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 104
+    },
+    {
+      "number": 109,
+      "stable_id": 117,
+      "title": "Equal orbit counts need not give equal partitions",
+      "chapter": "E",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 105
+    },
+    {
+      "number": 110,
+      "stable_id": 118,
+      "title": "One delayed observation changes the stability range",
+      "chapter": "F",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 106
+    },
+    {
+      "number": 111,
+      "stable_id": 119,
+      "title": "Every pairwise projection can miss a joint condition",
+      "chapter": "G",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 107
+    },
+    {
+      "number": 112,
+      "stable_id": 120,
+      "title": "A change of carrier is not a change of membership",
+      "chapter": "H",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 108
+    },
+    {
+      "number": 113,
+      "stable_id": 121,
+      "title": "One word can name four different operations",
+      "chapter": "I",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 109
+    },
+    {
+      "number": 114,
+      "stable_id": 122,
+      "title": "The question selects a path through the glossary",
+      "chapter": "I",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 110
+    },
+    {
+      "number": 115,
+      "stable_id": 123,
+      "title": "The source witness does not license every conclusion",
+      "chapter": "J",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 111
+    },
+    {
+      "number": 116,
+      "stable_id": 124,
+      "title": "An established identity is not a checked artifact",
+      "chapter": "J",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 112
+    }
+  ],
+  "complete_pdf_pages": 1123,
+  "anchors": {
+    "count": 116,
+    "all_sections_match_explicit_table": true,
+    "all_plates_follow_their_own_anchors": true,
+    "tex_sha256": "0beeb2efd5887188cebe11eb14cf602b5c1085f7485157abd785d5f75822daeb",
+    "aux_sha256": "f8e4e291816e3c2c99116bfa3cae3e7cce7a3b201192a207555eca53ae42c8bb",
+    "figures": [
+      {
+        "number": 1,
+        "stable_id": 1,
+        "section": "12.1",
+        "destination": "section*.20",
+        "anchor_physical_page": 96,
+        "plate_physical_page": 97,
+        "gap_pages": 1
+      },
+      {
+        "number": 2,
+        "stable_id": 17,
+        "section": "23.5",
+        "destination": "section*.22",
+        "anchor_physical_page": 168,
+        "plate_physical_page": 169,
+        "gap_pages": 1
+      },
+      {
+        "number": 3,
+        "stable_id": 2,
+        "section": "25.4",
+        "destination": "section*.23",
+        "anchor_physical_page": 180,
+        "plate_physical_page": 181,
+        "gap_pages": 1
+      },
+      {
+        "number": 4,
+        "stable_id": 25,
+        "section": "28.4",
+        "destination": "section*.24",
+        "anchor_physical_page": 202,
+        "plate_physical_page": 203,
+        "gap_pages": 1
+      },
+      {
+        "number": 5,
+        "stable_id": 29,
+        "section": "28.6",
+        "destination": "section*.25",
+        "anchor_physical_page": 204,
+        "plate_physical_page": 205,
+        "gap_pages": 1
+      },
+      {
+        "number": 6,
+        "stable_id": 26,
+        "section": "29.2",
+        "destination": "section*.26",
+        "anchor_physical_page": 211,
+        "plate_physical_page": 212,
+        "gap_pages": 1
+      },
+      {
+        "number": 7,
+        "stable_id": 19,
+        "section": "30.4",
+        "destination": "section*.27",
+        "anchor_physical_page": 219,
+        "plate_physical_page": 220,
+        "gap_pages": 1
+      },
+      {
+        "number": 8,
+        "stable_id": 21,
+        "section": "35.3",
+        "destination": "section*.28",
+        "anchor_physical_page": 246,
+        "plate_physical_page": 247,
+        "gap_pages": 1
+      },
+      {
+        "number": 9,
+        "stable_id": 27,
+        "section": "37.7",
+        "destination": "section*.29",
+        "anchor_physical_page": 262,
+        "plate_physical_page": 263,
+        "gap_pages": 1
+      },
+      {
+        "number": 10,
+        "stable_id": 38,
+        "section": "42.8",
+        "destination": "section*.30",
+        "anchor_physical_page": 293,
+        "plate_physical_page": 294,
+        "gap_pages": 1
+      },
+      {
+        "number": 11,
+        "stable_id": 22,
+        "section": "44.3",
+        "destination": "section*.32",
+        "anchor_physical_page": 303,
+        "plate_physical_page": 304,
+        "gap_pages": 1
+      },
+      {
+        "number": 12,
+        "stable_id": 23,
+        "section": "45.6",
+        "destination": "section*.33",
+        "anchor_physical_page": 310,
+        "plate_physical_page": 311,
+        "gap_pages": 1
+      },
+      {
+        "number": 13,
+        "stable_id": 41,
+        "section": "46.5",
+        "destination": "section*.34",
+        "anchor_physical_page": 317,
+        "plate_physical_page": 318,
+        "gap_pages": 1
+      },
+      {
+        "number": 14,
+        "stable_id": 42,
+        "section": "47.5",
+        "destination": "section*.35",
+        "anchor_physical_page": 324,
+        "plate_physical_page": 325,
+        "gap_pages": 1
+      },
+      {
+        "number": 15,
+        "stable_id": 43,
+        "section": "47.8",
+        "destination": "section*.36",
+        "anchor_physical_page": 327,
+        "plate_physical_page": 328,
+        "gap_pages": 1
+      },
+      {
+        "number": 16,
+        "stable_id": 44,
+        "section": "47.11",
+        "destination": "section*.37",
+        "anchor_physical_page": 329,
+        "plate_physical_page": 330,
+        "gap_pages": 1
+      },
+      {
+        "number": 17,
+        "stable_id": 45,
+        "section": "48.5",
+        "destination": "section*.39",
+        "anchor_physical_page": 335,
+        "plate_physical_page": 336,
+        "gap_pages": 1
+      },
+      {
+        "number": 18,
+        "stable_id": 46,
+        "section": "49.3",
+        "destination": "section*.40",
+        "anchor_physical_page": 340,
+        "plate_physical_page": 341,
+        "gap_pages": 1
+      },
+      {
+        "number": 19,
+        "stable_id": 47,
+        "section": "50.4",
+        "destination": "section*.42",
+        "anchor_physical_page": 349,
+        "plate_physical_page": 350,
+        "gap_pages": 1
+      },
+      {
+        "number": 20,
+        "stable_id": 48,
+        "section": "51.7",
+        "destination": "section*.43",
+        "anchor_physical_page": 358,
+        "plate_physical_page": 359,
+        "gap_pages": 1
+      },
+      {
+        "number": 21,
+        "stable_id": 18,
+        "section": "52.4",
+        "destination": "section*.44",
+        "anchor_physical_page": 364,
+        "plate_physical_page": 365,
+        "gap_pages": 1
+      },
+      {
+        "number": 22,
+        "stable_id": 3,
+        "section": "53.7",
+        "destination": "section*.45",
+        "anchor_physical_page": 372,
+        "plate_physical_page": 373,
+        "gap_pages": 1
+      },
+      {
+        "number": 23,
+        "stable_id": 13,
+        "section": "54.5",
+        "destination": "section*.47",
+        "anchor_physical_page": 379,
+        "plate_physical_page": 380,
+        "gap_pages": 1
+      },
+      {
+        "number": 24,
+        "stable_id": 37,
+        "section": "55.3",
+        "destination": "section*.49",
+        "anchor_physical_page": 386,
+        "plate_physical_page": 387,
+        "gap_pages": 1
+      },
+      {
+        "number": 25,
+        "stable_id": 28,
+        "section": "57.3",
+        "destination": "section*.51",
+        "anchor_physical_page": 401,
+        "plate_physical_page": 402,
+        "gap_pages": 1
+      },
+      {
+        "number": 26,
+        "stable_id": 49,
+        "section": "58.11",
+        "destination": "section*.52",
+        "anchor_physical_page": 412,
+        "plate_physical_page": 413,
+        "gap_pages": 1
+      },
+      {
+        "number": 27,
+        "stable_id": 50,
+        "section": "59.7",
+        "destination": "section*.54",
+        "anchor_physical_page": 418,
+        "plate_physical_page": 419,
+        "gap_pages": 1
+      },
+      {
+        "number": 28,
+        "stable_id": 51,
+        "section": "60.3",
+        "destination": "section*.56",
+        "anchor_physical_page": 424,
+        "plate_physical_page": 425,
+        "gap_pages": 1
+      },
+      {
+        "number": 29,
+        "stable_id": 52,
+        "section": "61.3",
+        "destination": "section*.58",
+        "anchor_physical_page": 431,
+        "plate_physical_page": 432,
+        "gap_pages": 1
+      },
+      {
+        "number": 30,
+        "stable_id": 30,
+        "section": "63.2",
+        "destination": "section*.60",
+        "anchor_physical_page": 445,
+        "plate_physical_page": 446,
+        "gap_pages": 1
+      },
+      {
+        "number": 31,
+        "stable_id": 53,
+        "section": "64.2",
+        "destination": "section*.61",
+        "anchor_physical_page": 452,
+        "plate_physical_page": 453,
+        "gap_pages": 1
+      },
+      {
+        "number": 32,
+        "stable_id": 54,
+        "section": "64.6",
+        "destination": "section*.62",
+        "anchor_physical_page": 455,
+        "plate_physical_page": 456,
+        "gap_pages": 1
+      },
+      {
+        "number": 33,
+        "stable_id": 55,
+        "section": "65.3",
+        "destination": "section*.64",
+        "anchor_physical_page": 460,
+        "plate_physical_page": 461,
+        "gap_pages": 1
+      },
+      {
+        "number": 34,
+        "stable_id": 56,
+        "section": "65.7",
+        "destination": "section*.65",
+        "anchor_physical_page": 464,
+        "plate_physical_page": 465,
+        "gap_pages": 1
+      },
+      {
+        "number": 35,
+        "stable_id": 57,
+        "section": "66.8",
+        "destination": "section*.67",
+        "anchor_physical_page": 471,
+        "plate_physical_page": 472,
+        "gap_pages": 1
+      },
+      {
+        "number": 36,
+        "stable_id": 58,
+        "section": "66.9",
+        "destination": "section*.68",
+        "anchor_physical_page": 473,
+        "plate_physical_page": 474,
+        "gap_pages": 1
+      },
+      {
+        "number": 37,
+        "stable_id": 31,
+        "section": "67.2",
+        "destination": "section*.70",
+        "anchor_physical_page": 477,
+        "plate_physical_page": 478,
+        "gap_pages": 1
+      },
+      {
+        "number": 38,
+        "stable_id": 59,
+        "section": "67.9",
+        "destination": "section*.71",
+        "anchor_physical_page": 481,
+        "plate_physical_page": 482,
+        "gap_pages": 1
+      },
+      {
+        "number": 39,
+        "stable_id": 32,
+        "section": "68.4",
+        "destination": "section*.73",
+        "anchor_physical_page": 486,
+        "plate_physical_page": 487,
+        "gap_pages": 1
+      },
+      {
+        "number": 40,
+        "stable_id": 60,
+        "section": "68.7",
+        "destination": "section*.74",
+        "anchor_physical_page": 489,
+        "plate_physical_page": 490,
+        "gap_pages": 1
+      },
+      {
+        "number": 41,
+        "stable_id": 33,
+        "section": "69.7",
+        "destination": "section*.76",
+        "anchor_physical_page": 498,
+        "plate_physical_page": 499,
+        "gap_pages": 1
+      },
+      {
+        "number": 42,
+        "stable_id": 34,
+        "section": "70.2",
+        "destination": "section*.78",
+        "anchor_physical_page": 503,
+        "plate_physical_page": 504,
+        "gap_pages": 1
+      },
+      {
+        "number": 43,
+        "stable_id": 35,
+        "section": "71.4",
+        "destination": "section*.80",
+        "anchor_physical_page": 512,
+        "plate_physical_page": 513,
+        "gap_pages": 1
+      },
+      {
+        "number": 44,
+        "stable_id": 39,
+        "section": "71.8",
+        "destination": "section*.81",
+        "anchor_physical_page": 515,
+        "plate_physical_page": 516,
+        "gap_pages": 1
+      },
+      {
+        "number": 45,
+        "stable_id": 36,
+        "section": "72.11",
+        "destination": "section*.83",
+        "anchor_physical_page": 526,
+        "plate_physical_page": 527,
+        "gap_pages": 1
+      },
+      {
+        "number": 46,
+        "stable_id": 61,
+        "section": "73.5",
+        "destination": "section*.86",
+        "anchor_physical_page": 532,
+        "plate_physical_page": 533,
+        "gap_pages": 1
+      },
+      {
+        "number": 47,
+        "stable_id": 20,
+        "section": "76.6",
+        "destination": "section*.91",
+        "anchor_physical_page": 553,
+        "plate_physical_page": 554,
+        "gap_pages": 1
+      },
+      {
+        "number": 48,
+        "stable_id": 24,
+        "section": "77.5",
+        "destination": "section*.93",
+        "anchor_physical_page": 561,
+        "plate_physical_page": 562,
+        "gap_pages": 1
+      },
+      {
+        "number": 49,
+        "stable_id": 62,
+        "section": "78.4",
+        "destination": "section*.95",
+        "anchor_physical_page": 568,
+        "plate_physical_page": 569,
+        "gap_pages": 1
+      },
+      {
+        "number": 50,
+        "stable_id": 14,
+        "section": "80.5",
+        "destination": "section*.98",
+        "anchor_physical_page": 584,
+        "plate_physical_page": 585,
+        "gap_pages": 1
+      },
+      {
+        "number": 51,
+        "stable_id": 15,
+        "section": "81.5",
+        "destination": "section*.100",
+        "anchor_physical_page": 592,
+        "plate_physical_page": 593,
+        "gap_pages": 1
+      },
+      {
+        "number": 52,
+        "stable_id": 40,
+        "section": "82.4",
+        "destination": "section*.102",
+        "anchor_physical_page": 601,
+        "plate_physical_page": 602,
+        "gap_pages": 1
+      },
+      {
+        "number": 53,
+        "stable_id": 16,
+        "section": "82.5",
+        "destination": "section*.103",
+        "anchor_physical_page": 601,
+        "plate_physical_page": 603,
+        "gap_pages": 2
+      },
+      {
+        "number": 54,
+        "stable_id": 63,
+        "section": "83.6",
+        "destination": "section*.105",
+        "anchor_physical_page": 611,
+        "plate_physical_page": 612,
+        "gap_pages": 1
+      },
+      {
+        "number": 55,
+        "stable_id": 64,
+        "section": "84.7",
+        "destination": "section*.107",
+        "anchor_physical_page": 619,
+        "plate_physical_page": 620,
+        "gap_pages": 1
+      },
+      {
+        "number": 56,
+        "stable_id": 65,
+        "section": "85.2",
+        "destination": "section*.109",
+        "anchor_physical_page": 625,
+        "plate_physical_page": 626,
+        "gap_pages": 1
+      },
+      {
+        "number": 57,
+        "stable_id": 66,
+        "section": "86.4",
+        "destination": "section*.111",
+        "anchor_physical_page": 636,
+        "plate_physical_page": 637,
+        "gap_pages": 1
+      },
+      {
+        "number": 58,
+        "stable_id": 67,
+        "section": "87.8",
+        "destination": "section*.113",
+        "anchor_physical_page": 644,
+        "plate_physical_page": 645,
+        "gap_pages": 1
+      },
+      {
+        "number": 59,
+        "stable_id": 68,
+        "section": "88.4",
+        "destination": "section*.115",
+        "anchor_physical_page": 651,
+        "plate_physical_page": 652,
+        "gap_pages": 1
+      },
+      {
+        "number": 60,
+        "stable_id": 69,
+        "section": "89.2",
+        "destination": "section*.117",
+        "anchor_physical_page": 657,
+        "plate_physical_page": 658,
+        "gap_pages": 1
+      },
+      {
+        "number": 61,
+        "stable_id": 70,
+        "section": "90.8",
+        "destination": "section*.119",
+        "anchor_physical_page": 668,
+        "plate_physical_page": 669,
+        "gap_pages": 1
+      },
+      {
+        "number": 62,
+        "stable_id": 71,
+        "section": "91.5",
+        "destination": "section*.121",
+        "anchor_physical_page": 674,
+        "plate_physical_page": 675,
+        "gap_pages": 1
+      },
+      {
+        "number": 63,
+        "stable_id": 72,
+        "section": "92.3",
+        "destination": "section*.123",
+        "anchor_physical_page": 682,
+        "plate_physical_page": 683,
+        "gap_pages": 1
+      },
+      {
+        "number": 64,
+        "stable_id": 73,
+        "section": "93.6",
+        "destination": "section*.125",
+        "anchor_physical_page": 691,
+        "plate_physical_page": 692,
+        "gap_pages": 1
+      },
+      {
+        "number": 65,
+        "stable_id": 74,
+        "section": "94.5",
+        "destination": "section*.127",
+        "anchor_physical_page": 699,
+        "plate_physical_page": 700,
+        "gap_pages": 1
+      },
+      {
+        "number": 66,
+        "stable_id": 75,
+        "section": "95.5",
+        "destination": "section*.129",
+        "anchor_physical_page": 708,
+        "plate_physical_page": 709,
+        "gap_pages": 1
+      },
+      {
+        "number": 67,
+        "stable_id": 76,
+        "section": "96.5",
+        "destination": "section*.131",
+        "anchor_physical_page": 716,
+        "plate_physical_page": 717,
+        "gap_pages": 1
+      },
+      {
+        "number": 68,
+        "stable_id": 77,
+        "section": "97.5",
+        "destination": "section*.133",
+        "anchor_physical_page": 724,
+        "plate_physical_page": 725,
+        "gap_pages": 1
+      },
+      {
+        "number": 69,
+        "stable_id": 78,
+        "section": "98.5",
+        "destination": "section*.135",
+        "anchor_physical_page": 733,
+        "plate_physical_page": 734,
+        "gap_pages": 1
+      },
+      {
+        "number": 70,
+        "stable_id": 79,
+        "section": "99.4",
+        "destination": "section*.137",
+        "anchor_physical_page": 741,
+        "plate_physical_page": 742,
+        "gap_pages": 1
+      },
+      {
+        "number": 71,
+        "stable_id": 80,
+        "section": "100.8",
+        "destination": "section*.139",
+        "anchor_physical_page": 754,
+        "plate_physical_page": 755,
+        "gap_pages": 1
+      },
+      {
+        "number": 72,
+        "stable_id": 81,
+        "section": "101.4",
+        "destination": "section*.141",
+        "anchor_physical_page": 760,
+        "plate_physical_page": 761,
+        "gap_pages": 1
+      },
+      {
+        "number": 73,
+        "stable_id": 82,
+        "section": "102.7",
+        "destination": "section*.143",
+        "anchor_physical_page": 771,
+        "plate_physical_page": 772,
+        "gap_pages": 1
+      },
+      {
+        "number": 74,
+        "stable_id": 83,
+        "section": "103.7",
+        "destination": "section*.145",
+        "anchor_physical_page": 778,
+        "plate_physical_page": 779,
+        "gap_pages": 1
+      },
+      {
+        "number": 75,
+        "stable_id": 84,
+        "section": "104.10",
+        "destination": "section*.147",
+        "anchor_physical_page": 788,
+        "plate_physical_page": 789,
+        "gap_pages": 1
+      },
+      {
+        "number": 76,
+        "stable_id": 85,
+        "section": "105.6",
+        "destination": "section*.149",
+        "anchor_physical_page": 794,
+        "plate_physical_page": 795,
+        "gap_pages": 1
+      },
+      {
+        "number": 77,
+        "stable_id": 86,
+        "section": "106.7",
+        "destination": "section*.151",
+        "anchor_physical_page": 802,
+        "plate_physical_page": 803,
+        "gap_pages": 1
+      },
+      {
+        "number": 78,
+        "stable_id": 87,
+        "section": "107.3",
+        "destination": "section*.153",
+        "anchor_physical_page": 808,
+        "plate_physical_page": 809,
+        "gap_pages": 1
+      },
+      {
+        "number": 79,
+        "stable_id": 88,
+        "section": "108.4",
+        "destination": "section*.155",
+        "anchor_physical_page": 816,
+        "plate_physical_page": 817,
+        "gap_pages": 1
+      },
+      {
+        "number": 80,
+        "stable_id": 89,
+        "section": "109.8",
+        "destination": "section*.157",
+        "anchor_physical_page": 827,
+        "plate_physical_page": 828,
+        "gap_pages": 1
+      },
+      {
+        "number": 81,
+        "stable_id": 90,
+        "section": "110.2",
+        "destination": "section*.159",
+        "anchor_physical_page": 832,
+        "plate_physical_page": 833,
+        "gap_pages": 1
+      },
+      {
+        "number": 82,
+        "stable_id": 91,
+        "section": "111.2",
+        "destination": "section*.161",
+        "anchor_physical_page": 843,
+        "plate_physical_page": 844,
+        "gap_pages": 1
+      },
+      {
+        "number": 83,
+        "stable_id": 92,
+        "section": "112.2",
+        "destination": "section*.163",
+        "anchor_physical_page": 849,
+        "plate_physical_page": 850,
+        "gap_pages": 1
+      },
+      {
+        "number": 84,
+        "stable_id": 93,
+        "section": "113.9",
+        "destination": "section*.165",
+        "anchor_physical_page": 859,
+        "plate_physical_page": 860,
+        "gap_pages": 1
+      },
+      {
+        "number": 85,
+        "stable_id": 94,
+        "section": "114.10",
+        "destination": "section*.167",
+        "anchor_physical_page": 868,
+        "plate_physical_page": 869,
+        "gap_pages": 1
+      },
+      {
+        "number": 86,
+        "stable_id": 95,
+        "section": "115.6",
+        "destination": "section*.169",
+        "anchor_physical_page": 873,
+        "plate_physical_page": 874,
+        "gap_pages": 1
+      },
+      {
+        "number": 87,
+        "stable_id": 96,
+        "section": "116.4",
+        "destination": "section*.171",
+        "anchor_physical_page": 880,
+        "plate_physical_page": 881,
+        "gap_pages": 1
+      },
+      {
+        "number": 88,
+        "stable_id": 97,
+        "section": "117.7",
+        "destination": "section*.173",
+        "anchor_physical_page": 888,
+        "plate_physical_page": 889,
+        "gap_pages": 1
+      },
+      {
+        "number": 89,
+        "stable_id": 98,
+        "section": "118.7",
+        "destination": "section*.175",
+        "anchor_physical_page": 895,
+        "plate_physical_page": 896,
+        "gap_pages": 1
+      },
+      {
+        "number": 90,
+        "stable_id": 99,
+        "section": "119.7",
+        "destination": "section*.177",
+        "anchor_physical_page": 902,
+        "plate_physical_page": 903,
+        "gap_pages": 1
+      },
+      {
+        "number": 91,
+        "stable_id": 100,
+        "section": "120.3",
+        "destination": "section*.179",
+        "anchor_physical_page": 908,
+        "plate_physical_page": 909,
+        "gap_pages": 1
+      },
+      {
+        "number": 92,
+        "stable_id": 101,
+        "section": "121.4",
+        "destination": "section*.181",
+        "anchor_physical_page": 916,
+        "plate_physical_page": 917,
+        "gap_pages": 1
+      },
+      {
+        "number": 93,
+        "stable_id": 102,
+        "section": "122.6",
+        "destination": "section*.183",
+        "anchor_physical_page": 926,
+        "plate_physical_page": 927,
+        "gap_pages": 1
+      },
+      {
+        "number": 94,
+        "stable_id": 103,
+        "section": "123.3",
+        "destination": "section*.185",
+        "anchor_physical_page": 932,
+        "plate_physical_page": 933,
+        "gap_pages": 1
+      },
+      {
+        "number": 95,
+        "stable_id": 104,
+        "section": "124.3",
+        "destination": "section*.187",
+        "anchor_physical_page": 938,
+        "plate_physical_page": 939,
+        "gap_pages": 1
+      },
+      {
+        "number": 96,
+        "stable_id": 4,
+        "section": "125.3",
+        "destination": "section*.189",
+        "anchor_physical_page": 946,
+        "plate_physical_page": 947,
+        "gap_pages": 1
+      },
+      {
+        "number": 97,
+        "stable_id": 105,
+        "section": "125.6",
+        "destination": "section*.190",
+        "anchor_physical_page": 949,
+        "plate_physical_page": 950,
+        "gap_pages": 1
+      },
+      {
+        "number": 98,
+        "stable_id": 106,
+        "section": "126.3",
+        "destination": "section*.192",
+        "anchor_physical_page": 954,
+        "plate_physical_page": 955,
+        "gap_pages": 1
+      },
+      {
+        "number": 99,
+        "stable_id": 107,
+        "section": "127.5",
+        "destination": "section*.194",
+        "anchor_physical_page": 962,
+        "plate_physical_page": 963,
+        "gap_pages": 1
+      },
+      {
+        "number": 100,
+        "stable_id": 108,
+        "section": "128.7",
+        "destination": "section*.196",
+        "anchor_physical_page": 970,
+        "plate_physical_page": 971,
+        "gap_pages": 1
+      },
+      {
+        "number": 101,
+        "stable_id": 109,
+        "section": "129.3",
+        "destination": "section*.198",
+        "anchor_physical_page": 976,
+        "plate_physical_page": 977,
+        "gap_pages": 1
+      },
+      {
+        "number": 102,
+        "stable_id": 110,
+        "section": "130.3",
+        "destination": "section*.200",
+        "anchor_physical_page": 982,
+        "plate_physical_page": 983,
+        "gap_pages": 1
+      },
+      {
+        "number": 103,
+        "stable_id": 111,
+        "section": "131.2",
+        "destination": "section*.202",
+        "anchor_physical_page": 989,
+        "plate_physical_page": 990,
+        "gap_pages": 1
+      },
+      {
+        "number": 104,
+        "stable_id": 112,
+        "section": "132.2",
+        "destination": "section*.204",
+        "anchor_physical_page": 995,
+        "plate_physical_page": 996,
+        "gap_pages": 1
+      },
+      {
+        "number": 105,
+        "stable_id": 113,
+        "section": "A.6",
+        "destination": "section*.208",
+        "anchor_physical_page": 1007,
+        "plate_physical_page": 1008,
+        "gap_pages": 1
+      },
+      {
+        "number": 106,
+        "stable_id": 114,
+        "section": "B.3",
+        "destination": "section*.210",
+        "anchor_physical_page": 1012,
+        "plate_physical_page": 1015,
+        "gap_pages": 3
+      },
+      {
+        "number": 107,
+        "stable_id": 115,
+        "section": "C.2",
+        "destination": "section*.212",
+        "anchor_physical_page": 1020,
+        "plate_physical_page": 1021,
+        "gap_pages": 1
+      },
+      {
+        "number": 108,
+        "stable_id": 116,
+        "section": "D.3",
+        "destination": "section*.214",
+        "anchor_physical_page": 1029,
+        "plate_physical_page": 1030,
+        "gap_pages": 1
+      },
+      {
+        "number": 109,
+        "stable_id": 117,
+        "section": "E.6",
+        "destination": "section*.216",
+        "anchor_physical_page": 1039,
+        "plate_physical_page": 1041,
+        "gap_pages": 2
+      },
+      {
+        "number": 110,
+        "stable_id": 118,
+        "section": "F.3",
+        "destination": "section*.218",
+        "anchor_physical_page": 1046,
+        "plate_physical_page": 1047,
+        "gap_pages": 1
+      },
+      {
+        "number": 111,
+        "stable_id": 119,
+        "section": "G.3",
+        "destination": "section*.220",
+        "anchor_physical_page": 1054,
+        "plate_physical_page": 1055,
+        "gap_pages": 1
+      },
+      {
+        "number": 112,
+        "stable_id": 120,
+        "section": "H.6",
+        "destination": "section*.222",
+        "anchor_physical_page": 1065,
+        "plate_physical_page": 1066,
+        "gap_pages": 1
+      },
+      {
+        "number": 113,
+        "stable_id": 121,
+        "section": "I.6",
+        "destination": "section*.224",
+        "anchor_physical_page": 1079,
+        "plate_physical_page": 1082,
+        "gap_pages": 3
+      },
+      {
+        "number": 114,
+        "stable_id": 122,
+        "section": "I.8",
+        "destination": "section*.225",
+        "anchor_physical_page": 1081,
+        "plate_physical_page": 1083,
+        "gap_pages": 2
+      },
+      {
+        "number": 115,
+        "stable_id": 123,
+        "section": "J.3",
+        "destination": "section*.227",
+        "anchor_physical_page": 1088,
+        "plate_physical_page": 1090,
+        "gap_pages": 2
+      },
+      {
+        "number": 116,
+        "stable_id": 124,
+        "section": "J.6",
+        "destination": "section*.228",
+        "anchor_physical_page": 1092,
+        "plate_physical_page": 1093,
+        "gap_pages": 1
+      }
+    ]
+  },
+  "complete_pdf": "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+  "complete_pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+  "complete_plate_pages": {
+    "1": 97,
+    "2": 169,
+    "3": 181,
+    "4": 203,
+    "5": 205,
+    "6": 212,
+    "7": 220,
+    "8": 247,
+    "9": 263,
+    "10": 294,
+    "11": 304,
+    "12": 311,
+    "13": 318,
+    "14": 325,
+    "15": 328,
+    "16": 330,
+    "17": 336,
+    "18": 341,
+    "19": 350,
+    "20": 359,
+    "21": 365,
+    "22": 373,
+    "23": 380,
+    "24": 387,
+    "25": 402,
+    "26": 413,
+    "27": 419,
+    "28": 425,
+    "29": 432,
+    "30": 446,
+    "31": 453,
+    "32": 456,
+    "33": 461,
+    "34": 465,
+    "35": 472,
+    "36": 474,
+    "37": 478,
+    "38": 482,
+    "39": 487,
+    "40": 490,
+    "41": 499,
+    "42": 504,
+    "43": 513,
+    "44": 516,
+    "45": 527,
+    "46": 533,
+    "47": 554,
+    "48": 562,
+    "49": 569,
+    "50": 585,
+    "51": 593,
+    "52": 602,
+    "53": 603,
+    "54": 612,
+    "55": 620,
+    "56": 626,
+    "57": 637,
+    "58": 645,
+    "59": 652,
+    "60": 658,
+    "61": 669,
+    "62": 675,
+    "63": 683,
+    "64": 692,
+    "65": 700,
+    "66": 709,
+    "67": 717,
+    "68": 725,
+    "69": 734,
+    "70": 742,
+    "71": 755,
+    "72": 761,
+    "73": 772,
+    "74": 779,
+    "75": 789,
+    "76": 795,
+    "77": 803,
+    "78": 809,
+    "79": 817,
+    "80": 828,
+    "81": 833,
+    "82": 844,
+    "83": 850,
+    "84": 860,
+    "85": 869,
+    "86": 874,
+    "87": 881,
+    "88": 889,
+    "89": 896,
+    "90": 903,
+    "91": 909,
+    "92": 917,
+    "93": 927,
+    "94": 933,
+    "95": 939,
+    "96": 947,
+    "97": 950,
+    "98": 955,
+    "99": 963,
+    "100": 971,
+    "101": 977,
+    "102": 983,
+    "103": 990,
+    "104": 996,
+    "105": 1008,
+    "106": 1015,
+    "107": 1021,
+    "108": 1030,
+    "109": 1041,
+    "110": 1047,
+    "111": 1055,
+    "112": 1066,
+    "113": 1082,
+    "114": 1083,
+    "115": 1090,
+    "116": 1093
+  },
+  "complete_plate_count": 116,
+  "all_plate_numbers_in_strict_reading_order": true,
+  "all_complete_plate_titles_match_appendix": true,
+  "master_page_locator_check_required": true,
+  "master_page_locator_differences": {},
+  "all_five_locator_maps_match_measured_pages": true
+}

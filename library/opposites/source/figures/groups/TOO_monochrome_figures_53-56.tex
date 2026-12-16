@@ -1,0 +1,228 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.pathreplacing}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.43}
+\definecolor{palegray}{gray}{0.85}
+\definecolor{softgray}{gray}{0.925}
+\definecolor{halfgray}{gray}{0.42}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.27em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% FIGURE 53
+\figurehead{53}{64}{One graded predicate, several crisp questions}
+The same graded membership function generates different ordinary subsets as the acceptance threshold changes. A single cut loses the original grade; the entire positive-cut family recovers it.
+\[
+\mu_F(g)=\min\!\bigl(1,\max(0,2g-\tfrac12)\bigr),\qquad
+F_\alpha=\{g:\mu_F(g)\ge\alpha\}=[\tfrac14+\tfrac\alpha2,1],\quad 0<\alpha\le 1.
+\]
+\vspace{0.11cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+\node[font=\scriptsize\sffamily\bfseries,anchor=west] at (2.30,6.12) {ONE MEMBERSHIP RULE AND THREE NESTED CUTS};
+% chart origin x=1.65 y=2.83, xscale=9.8, yscale=2.76
+\begin{scope}[shift={(1.65,2.83)},xscale=9.8,yscale=2.76]
+ \draw[->,line width=0.8pt] (0,0)--(1.09,0);
+ \draw[->,line width=0.8pt] (0,0)--(0,1.12);
+ \draw[line width=1.55pt,black] (0,0)--(0.25,0)--(0.75,1)--(1,1);
+ \foreach \a in {0.3,0.5,0.7} {\draw[palegray,dashed,line width=0.45pt] (0,\a)--(1,\a);}
+ \foreach \g in {0.4,0.5,0.6} {\draw[halfgray,dotted,line width=0.55pt] (\g,0)--(\g,{2*\g-0.5});}
+ \foreach \g in {0.4,0.5,0.6} {\node[circle,draw=black,fill=white,minimum size=4.4pt,inner sep=0pt,line width=0.75pt] at (\g,{2*\g-0.5}) {};}
+ \draw[halfgray,dashed] (0.25,0)--(0.25,-0.02);
+ \draw[halfgray,dashed] (0.75,1)--(0.75,-0.02);
+\end{scope}
+\foreach \g/\s in {0/0,0.25/{0.25},0.4/{0.4},0.5/{0.5},0.6/{0.6},0.75/{0.75},1/1} {
+ \pgfmathsetmacro{\xx}{1.65+9.8*\g}
+ \node[anchor=north] at (\xx,2.60) {$\s$};
+}
+\foreach \a in {0.3,0.5,0.7,1} {
+ \pgfmathsetmacro{\yy}{2.83+2.76*\a}
+ \node[anchor=east] at (1.49,\yy) {$\a$};
+}
+\node[anchor=south east] at (1.47,5.78) {$\mu_F(g)$};
+\node[anchor=west] at (12.45,2.78) {$g$};
+\node[font=\scriptsize,color=midgray,anchor=west] at (1.65,2.08) {ACCEPTED TONES AT EACH INCLUSIVE THRESHOLD};
+\foreach \yy/\th/\g in {1.72/{0.3}/0.4,1.24/{0.5}/0.5,0.76/{0.7}/0.6} {
+ \node[anchor=east] at (1.35,\yy) {$\alpha=\th$};
+ \draw[palegray,line width=0.65pt] (1.65,\yy)--(11.45,\yy);
+ \pgfmathsetmacro{\start}{1.65+9.8*\g}
+ \fill[softgray] (\start,\yy-0.13) rectangle (11.45,\yy+0.13);
+ \draw[black,line width=2.4pt] (\start,\yy)--(11.45,\yy);
+ \fill[black] (\start,\yy) circle (2.1pt);
+ \fill[black] (11.45,\yy) circle (2.1pt);
+ \node[font=\scriptsize,color=midgray,anchor=west] at (11.58,\yy) {$[\g,1]$};
+}
+\end{tikzpicture}
+\end{center}
+\vspace{0.12cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{A cut is a new yes/no question.} Higher thresholds give nested, smaller accepted sets; no single cut reconstructs the original membership grades.
+}}\end{center}
+\capline{Reading the figure}\par
+The upper ramp assigns a grade to each selected tone. The lower three intervals are crisp subsets of the same carrier. All left endpoints are included because the cut uses $\ge$, not $>$.
+\scope{Chapter 64.2 and 64.7--64.8: $g\in[0,1]$ is a stipulated tonal coordinate, not a calibrated physical or perceptual brightness measure. The entire family of positive cuts reconstructs the membership function; an isolated threshold does not.}
+\xref{FIGURE 22: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 30: INCLUSIVE OR AND EXCLUSIVE OR}
+\newpage
+% FIGURE 54
+\figurehead{54}{64}{The middle can be fully present}
+A position between endpoints need not have weak membership in every category. Three different predicates can assign different grades to the same coordinate without contradiction.
+\[
+\mu_D(g)=\max(0,1-2g),\qquad
+\mu_M(g)=1-|2g-1|,\qquad
+\mu_L(g)=\max(0,2g-1).
+\]
+\vspace{0.28cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+\node[font=\scriptsize\sffamily\bfseries,anchor=west] at (0.28,5.45) {SAME TONAL COORDINATE, THREE DIFFERENT PREDICATES};
+\foreach \xx/\label/\mode in {0.55/DARK/0,4.64/MIDDLE/1,8.73/LIGHT/2} {
+ \begin{scope}[shift={(\xx,1.75)},xscale=3.30,yscale=2.92]
+  \draw[->,line width=0.8pt] (0,0)--(1.09,0);
+  \draw[->,line width=0.8pt] (0,0)--(0,1.13);
+  \draw[palegray,dashed] (0.5,0)--(0.5,1.0);
+  \ifnum\mode=0
+    \draw[black,line width=1.55pt] (0,1)--(0.5,0)--(1,0);
+    \node[circle,fill=white,draw=black,line width=0.95pt,inner sep=0pt,minimum size=4.2pt] at (0.5,0) {};
+  \else\ifnum\mode=1
+    \draw[black,line width=1.55pt] (0,0)--(0.5,1)--(1,0);
+    \node[circle,fill=black,inner sep=0pt,minimum size=4.2pt] at (0.5,1) {};
+  \else
+    \draw[black,line width=1.55pt] (0,0)--(0.5,0)--(1,1);
+    \node[circle,fill=white,draw=black,line width=0.95pt,inner sep=0pt,minimum size=4.2pt] at (0.5,0) {};
+  \fi\fi
+ \end{scope}
+ \node[font=\scriptsize\sffamily\bfseries] at (\xx+1.65,5.03) {\label};
+ \node[font=\scriptsize] at (\xx,1.40) {$0$};
+ \node[font=\scriptsize] at (\xx+1.65,1.40) {$\frac12$};
+ \node[font=\scriptsize] at (\xx+3.30,1.40) {$1$};
+ \node[font=\scriptsize,color=midgray] at (\xx+1.65,0.84) {$g$};
+}
+\node[font=\scriptsize,anchor=east] at (0.38,4.66) {$1$};
+\node[font=\scriptsize,anchor=east] at (0.38,1.76) {$0$};
+\draw[halfgray,line width=0.7pt] (1.2,0.10)--(11.5,0.10);
+\node[anchor=west,font=\scriptsize] at (1.23,0.48) {$g=\tfrac12$:\quad $\mu_D=0,\ \mu_M=1,\ \mu_L=0$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.32cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\setlength{\baselineskip}{15.5pt}\centering
+\textbf{Intermediate position $\neq$ intermediate membership.} At $g=\tfrac12$ the middle predicate has grade $1$, while the separately defined ramp in Figure 53 has grade $\tfrac12$.
+}}\end{center}
+\vspace{0.15cm}
+\capline{Reading the figure}\par
+The three plots share the same horizontal and vertical scales. Their values at the marked middle coordinate are $0,1,0$. Changing the predicate changes what ``full membership'' means, not where the tone lies.
+\scope{Chapter 64.6: a constructed three-predicate vocabulary on $[0,1]$, with $\mu_D+\mu_M+\mu_L=1$ at each coordinate. The unit sum is designed; these grades are not automatically probabilities or mutually exclusive crisp memberships.}
+\xref{FIGURE 53: ONE GRADED PREDICATE, SEVERAL CRISP QUESTIONS}
+\xref{FIGURE 29: OPPOSITION, ORTHOGONALITY, INDEPENDENCE}
+\newpage
+% FIGURE 55
+\figurehead{55}{65}{The negation stays fixed while the conjunction changes}
+All three operation pairs agree on Boolean endpoints and use the same negation $n(u)=1-u$. Their treatment of the pair $(u,n(u))$ differs at interior grades.
+\[
+T_{\min}(u,v)=\min(u,v),\quad
+T_{\Pi}(u,v)=uv,\quad
+T_L(u,v)=\max(0,u+v-1).
+\]
+\vspace{0.18cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+\node[font=\scriptsize\sffamily\bfseries,anchor=west] at (0.85,6.05) {COMPLEMENT CONJUNCTION $T(u,1-u)$ ON A SHARED SCALE};
+\begin{scope}[shift={(1.55,1.45)},xscale=9.8,yscale=6.55]
+ \draw[->,line width=0.8pt] (0,0)--(1.10,0);
+ \draw[->,line width=0.8pt] (0,0)--(0,0.66);
+ \draw[halfgray,dashed,line width=0.6pt] (0.5,0)--(0.5,0.52);
+ \draw[palegray,dotted,line width=0.6pt] (0,0.25)--(1,0.25);
+ \draw[palegray,dotted,line width=0.6pt] (0,0.5)--(1,0.5);
+ \draw[black,line width=1.5pt] (0,0)--(0.5,0.5)--(1,0);
+ \draw[halfgray,line width=1.4pt,dashed,dash pattern=on 4pt off 2pt,smooth,samples=120,domain=0:1] plot (\x,{\x*(1-\x)});
+ \draw[white,line width=2.5pt] (0,0)--(1,0);
+ \draw[black,line width=1.05pt,dotted] (0,0)--(1,0);
+ \node[circle,fill=black,inner sep=0pt,minimum size=4.6pt] at (0.5,0.5) {};
+ \node[circle,fill=white,draw=black,line width=0.95pt,inner sep=0pt,minimum size=4.6pt] at (0.5,0.25) {};
+ \node[circle,fill=black,inner sep=0pt,minimum size=3.9pt] at (0.5,0) {};
+\end{scope}
+\foreach \xx/\s in {1.55/0,4.0/{0.25},6.45/{0.5},8.90/{0.75},11.35/1} \node at (\xx,1.10) {$\s$};
+\foreach \yy/\s in {1.45/0,3.09/{0.25},4.72/{0.5}} \node[anchor=east] at (1.30,\yy) {$\s$};
+\node[anchor=west] at (12.55,1.45) {$u$};
+\node[anchor=west] at (7.15,5.23) {$T_{\min}\ (\tfrac12,\tfrac12)=\tfrac12$};
+\node[anchor=west,color=midgray,fill=white,inner sep=1.5pt] at (7.5,4.04) {$T_{\Pi}\ (\tfrac12,\tfrac12)=\tfrac14$};
+\node[anchor=west,fill=white,inner sep=1.5pt] at (7.5,2.04) {$T_L\ (u,1-u)=0$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.14cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{The same negation does not determine the conjunction.}
+At $u=\tfrac12$, the dual disjunctions $S(u,1-u)$ are respectively $\tfrac12,\tfrac34,1$.
+}}\end{center}
+\vspace{0.12cm}
+\capline{Reading the figure}\par
+The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses \L{}ukasiewicz strong conjunction. Each is evaluated at $v=1-u$; the coordinate and negation stay fixed.
+\scope{Chapter 65.2--65.3: explicitly selected t-norms with standard negation, with dual disjunction defined by $S(u,v)=1-T(1-u,1-v)$. The plotted quantities are mathematical grades, not empirical probabilities of independent events.}
+\xref{FIGURE 30: INCLUSIVE OR AND EXCLUSIVE OR}
+\xref{FIGURE 53: ONE GRADED PREDICATE, SEVERAL CRISP QUESTIONS}
+\newpage
+% FIGURE 56
+\figurehead{56}{65}{The same relations yield different compositions}
+Keep both input relations fixed. Only the conjunction used along a two-step path changes; each output compares every intermediate candidate and retains their maximum.
+\[
+R=\begin{pmatrix}0.8&0.3\\0.4&0.9\end{pmatrix},\quad
+Q=\begin{pmatrix}0.7&0.2\\0.6&0.5\end{pmatrix},\qquad
+(Q\circ_T R)(x,z)=\max_{y\in\{y_1,y_2\}}T\!\bigl(R(x,y),Q(y,z)\bigr).
+\]
+\vspace{0.12cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+\node[font=\scriptsize\sffamily\bfseries,anchor=west] at (0.55,5.78) {ONE PAIR OF INPUT MATRICES, THREE OUTPUT RULES};
+% top worked two paths for x1->z1
+\node[draw,circle,minimum size=7.8mm,inner sep=0] (x) at (1.25,4.55) {$x_1$};
+\node[draw,circle,minimum size=7.8mm,inner sep=0] (y1) at (4.8,5.06) {$y_1$};
+\node[draw,circle,minimum size=7.8mm,inner sep=0] (y2) at (4.8,3.96) {$y_2$};
+\node[draw,circle,minimum size=7.8mm,inner sep=0] (z) at (8.6,4.55) {$z_1$};
+\draw[->,line width=0.82pt] (x) -- node[above=3pt,sloped,inner sep=1pt] {$0.8$} (y1);
+\draw[->,line width=0.82pt] (x) -- node[below=3pt,sloped,inner sep=1pt] {$0.3$} (y2);
+\draw[->,line width=0.82pt] (y1) -- node[above=3pt,sloped,inner sep=1pt] {$0.7$} (z);
+\draw[->,line width=0.82pt] (y2) -- node[below=3pt,sloped,inner sep=1pt] {$0.6$} (z);
+\node[align=left,anchor=west] at (9.23,4.58) {$R$ then $Q$\\through $y_1,y_2$};
+\draw[halfgray,line width=0.6pt] (0.55,3.27)--(12.0,3.27);
+\node[anchor=west,color=midgray] at (0.6,3.05) {THREE OUTCOMES: ROWS $x_1,x_2$; COLUMNS $z_1,z_2$};
+% matrices as visual tables
+\foreach \xx/\title in {0.75/{MAX--MIN},4.82/{MAX--PRODUCT},8.88/{MAX--\L{}UKASIEWICZ}} {
+ \node[font=\scriptsize\sffamily\bfseries] at (\xx+1.52,2.66) {\title};
+ \fill[softgray] (\xx,0.71) rectangle (\xx+3.04,2.36);
+ \draw[halfgray,line width=0.65pt] (\xx,0.71) rectangle (\xx+3.04,2.36);
+ \draw[palegray,line width=0.65pt] (\xx+1.52,0.71)--(\xx+1.52,2.36);
+ \draw[palegray,line width=0.65pt] (\xx,1.535)--(\xx+3.04,1.535);
+}
+\node at (1.51,1.93) {$0.7$};\node at (3.03,1.93) {$0.3$};
+\node at (1.51,1.12) {$0.6$};\node at (3.03,1.12) {$0.5$};
+\node at (5.58,1.93) {$0.56$};\node at (7.10,1.93) {$0.16$};
+\node at (5.58,1.12) {$0.54$};\node at (7.10,1.12) {$0.45$};
+\node at (9.64,1.93) {$0.5$};\node at (11.16,1.93) {$0$};
+\node at (9.64,1.12) {$0.5$};\node at (11.16,1.12) {$0.4$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.08cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{An unchanged network can have different composed strengths.}
+For $(x_1,z_1)$, the maxima are $0.7$, $0.56$, and $0.5$ under the three specified conjunctions.
+}}\end{center}
+\vspace{0.08cm}
+\capline{Reading the figure}\par
+The two highlighted paths above show how one output entry is computed. The three matrices below evaluate all four input/output pairs. No input edge weight changes between columns.
+\scope{Chapter 65.7: two finite ordered intermediate cases, maximum aggregation, and respectively minimum, product, or \L{}ukasiewicz strong conjunction. These are declared fuzzy relation-composition rules; their grades do not automatically measure observed causal effects or independent-event probabilities.}
+\xref{FIGURE 55: THE NEGATION STAYS FIXED WHILE THE CONJUNCTION CHANGES}
+\xref{FIGURE 21: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\end{document}

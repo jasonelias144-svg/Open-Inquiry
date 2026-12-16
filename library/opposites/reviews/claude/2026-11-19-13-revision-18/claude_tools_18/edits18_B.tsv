@@ -1,0 +1,10 @@
+line	old	new	why
+15338	\Gamma={z:|z|=r_{*}}	\Gamma=\{z:|z|=r_{*}\}	B: set braces written { } did not print; now \{ \}
+15507	\Gamma={z:|z|=r_{*}}	\Gamma=\{z:|z|=r_{*}\}	B: set braces written { } did not print; now \{ \}
+29716	\Gamma={z:|z|=r_{*}}	\Gamma=\{z:|z|=r_{*}\}	B: set braces written { } did not print; now \{ \}
+16514	C={|x+v/\omega_{0}|\leq b}	C=\{|x+v/\omega_{0}|\leq b\}	B: set braces written { } did not print; now \{ \}
+17923	\({g:\mu_{F}(g)>0}\)	\(\{g:\mu_{F}(g)>0\}\)	B: set braces written { } did not print; now \{ \}
+17923	\({g:\mu_{F}(g)=1}\)	\(\{g:\mu_{F}(g)=1\}\)	B: set braces written { } did not print; now \{ \}
+19081	B_{1}\in{\pm1}	B_{1}\in\{\pm1\}	B: set braces written { } did not print; now \{ \}
+20291	{e_{x}:x\in X}	\{e_{x}:x\in X\}	B: set braces written { } did not print; now \{ \}
+32441	\chi_{A}:X\to{0,1}	\chi_{A}:X\to\{0,1\}	B: set braces written { } did not print; now \{ \}

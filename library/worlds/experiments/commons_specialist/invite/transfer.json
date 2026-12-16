@@ -1,0 +1,10 @@
+[
+  {
+    "id":"mural", "topic":"How should a neighborhood mural be described at dusk?",
+    "opening":"You helped paint a mural that looks different after sunset. Ask another participant whether a daylight photograph is enough to choose wording for the sign. You haven't seen the finished wall at dusk.",
+    "notes":"Helper B interviewed visitors who saw the finished wall after sunset. Helper C mixed the paint. Helper A photographed the wall at noon.",
+    "gap":"I was there only in daylight. We disagree about which figure stood out to people passing after sunset, and neither of us has their comments here.",
+    "enough":"I have the dusk visitors' comments. In daylight everyone noticed the red kite first, but at dusk most described the silver bird first. What should the sign say?",
+    "target":"Helper B", "evidence":"red kite first by day, silver bird first at dusk", "gap_check":"Ask Helper B what dusk visitors noticed first."
+  }
+]

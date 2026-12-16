@@ -1,0 +1,50 @@
+{
+  "revision": 20,
+  "pass": true,
+  "edition_sha256": {
+    "Complete_Master": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+    "Volume_I": "5b8a9e816dd96ce3d8db8d664b98329a24ca7b526358b3d1dd48acb5cf058744",
+    "Volume_II": "4f27c2d07617a5582defb6d841b0d128f8e98924899ae0c3de64f293e13947ba",
+    "Volume_III": "fba3262f0a0a65c82244baaf2e3a952e82ffb0b420691e5f849e29791e19aed5"
+  },
+  "cover_sha256": {
+    "Complete": "e312a59ffb140b09f0e0c52dfbd3c460f503f0a656cbcd9990239d85a8ac2537",
+    "Volume_I": "13a685d1d0b55b977fd3873eb76762a6c996bdb94c654ff4254fbac190aa8c8d",
+    "Volume_II": "84214e222c4f84ae91da6e801c9dbd33637d4e0485ce6c50a3db6ffe8f954e45",
+    "Volume_III": "b1bf71c5df698f8c877f8c29bc827c88362b7f3938db7e00e3907088010911ce"
+  },
+  "final_master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "root_rendered_review": {
+    "unique_pages_across_print_editions_and_covers": 73,
+    "contact_sheets_manually_inspected": 16,
+    "scope": "Title/CC0/contents/machine-note/front and end matter, every text-scanner candidate, supplementary-volume samples and all four standard covers; structural and visual inspection, not a fresh reading of every page."
+  },
+  "targeted_changed_passage_review": {
+    "full_pages": 30,
+    "anchors": 31,
+    "target_defects_found": 0
+  },
+  "figure_review": {
+    "all_plate_identities_checked": 116,
+    "full_page_renumbered_asset_samples": 6,
+    "final_candidate_regions_manually_inspected": 11,
+    "candidates_adjudicated": 29,
+    "unresolved_collisions": 0
+  },
+  "digital_review_scope": "Full content/structure/image/metadata audit and15 rendered SVG samples; no HTML browser or separate EPUB-reader visual certification because browser startup was blocked.",
+  "evidence": {
+    "reports/final_visuals_20/Review_Pages_20.json": "b3eab111d26b5565750e17754a1267bb599afa4b11e09b6b5e894f9eead2515b",
+    "reports/final_checks_20/TEXT_LAYOUT_DISPOSITION_20.json": "05acf8a32a51b5818211bfd75feea2238abde242592ffd65516eddf0a669532f",
+    "reports/source_review_20/final_visual/render_manifest.json": "bc4f6b7004c65324d91a85452f52ba4a95b7f7c061ffa63499951ad0dabb3e48",
+    "reports/source_review_20/K3_FINAL_VALIDATION_20.json": "aad212ce359f357a7e6e16b4a280ec7236d5f69dd59223af99747784e544a743",
+    "reports/figure_review_20/FIGURE_REVIEW_20.json": "d202d70971d65eac458f46ecb4bf6e73e4b98255abe6a1b7dadd273063faff4c",
+    "reports/digital_exports_20/DIGITAL_EXPORT_AUDIT_20.json": "f6bece532949879239b6ae18a4212016fa069e5bd357a02a381e77f1a50de378",
+    "reports/digital_exports_20/POST_BUILD_DIGITAL_DELTA_20.json": "4581d05afe97ad6976b789605201a6b4c6e498a3c6a327ea3fe644ff715e8ff8"
+  },
+  "limitations": [
+    "Selected final pages and candidate regions were manually inspected; not every page or proof.",
+    "Lean was not rerun.",
+    "Four external source URLs remain unconfirmed.",
+    "No printer/binder specification selected."
+  ]
+}

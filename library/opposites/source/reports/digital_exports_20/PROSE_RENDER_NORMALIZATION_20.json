@@ -1,0 +1,16 @@
+{
+  "count": 2,
+  "changes": [
+    {
+      "original": "\\textrm{Outcome}",
+      "text": "Outcome",
+      "reason": "Prose roman font wrapper unwrapped without dropping its text."
+    },
+    {
+      "original": "\\textrm{Stock}",
+      "text": "Stock",
+      "reason": "Prose roman font wrapper unwrapped without dropping its text."
+    }
+  ],
+  "scope": "Digital rendering AST only; prose words retained. Source records and reversible Markdown unchanged."
+}

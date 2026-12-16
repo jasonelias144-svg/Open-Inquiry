@@ -1,0 +1,71 @@
+diff -ru a/TOO_retypeset_pipeline_15.py b/TOO_retypeset_pipeline_15.py
+--- a/TOO_retypeset_pipeline_15.py	2026-11-19 20:59:08.334704650 +0000
++++ b/TOO_retypeset_pipeline_15.py	2026-11-19 20:59:08.362746896 +0000
+@@ -6,7 +6,7 @@
+ from pathlib import Path
+ import re, collections, subprocess, json, fitz, sys
+ ROOT=Path(__file__).resolve().parent
+-SRC=ROOT/'source/A_Mathematical_Theory_of_Opposites_Master_17.txt'
++SRC=ROOT/'source/A_Mathematical_Theory_of_Opposites_Master_18.txt'
+ OUT=ROOT/'build'
+ OUT.mkdir(exist_ok=True)
+ PLATES=ROOT/'assets/TOO_numbered_figures_public_08.pdf'
+diff -ru a/generate_machine_exports_15.py b/generate_machine_exports_15.py
+--- a/generate_machine_exports_15.py	2026-11-19 20:59:08.338298323 +0000
++++ b/generate_machine_exports_15.py	2026-11-19 20:59:08.362987497 +0000
+@@ -1,7 +1,7 @@
+ from pathlib import Path
+ import re,json,csv,collections,hashlib,difflib,statistics
+ R=Path(__file__).resolve().parent
+-master=(R/'source/A_Mathematical_Theory_of_Opposites_Master_17.txt').read_text()
++master=(R/'source/A_Mathematical_Theory_of_Opposites_Master_18.txt').read_text()
+ figs=json.loads((R/'atlas/source_figures_15.json').read_text())
+ figs.sort(key=lambda x:x['number'])
+ ops=json.loads((R/'atlas/figure_mapping_15.json').read_text())['operations']
+@@ -49,7 +49,7 @@
+ stripped=re.sub(r'<!-- FIGURE_INSERT_BEGIN \d+ -->\n.*?<!-- FIGURE_INSERT_END \d+ -->\n','',stripped,flags=re.S)
+ assert stripped==origin,(len(stripped),len(origin))
+ assert len(re.findall(r'<!-- FIGURE_INSERT_BEGIN \d+ -->',md))==116
+-(R/'reports/MACHINE_TEXT_CHECK_15.json').write_text(json.dumps({'version':17,'contains_full_master_in_exact_character_order':stripped==origin,'master_sha256':sha,'recovered_master_sha256':hashlib.sha256(stripped.encode()).hexdigest(),'embedded_figures':116,'figure_blocks_from_source':all(z['source_verbatim'] for z in figs),'has_appendix_L':('APPENDIX L' in md),'has_appendix_M':('APPENDIX M' in md)},indent=2))
++(R/'reports/MACHINE_TEXT_CHECK_15.json').write_text(json.dumps({'version':18,'contains_full_master_in_exact_character_order':stripped==origin,'master_sha256':sha,'recovered_master_sha256':hashlib.sha256(stripped.encode()).hexdigest(),'embedded_figures':116,'figure_blocks_from_source':all(z['source_verbatim'] for z in figs),'has_appendix_L':('APPENDIX L' in md),'has_appendix_M':('APPENDIX M' in md)},indent=2))
+ # Claim labels audit: occurrences and three source lines, with explicit heuristic distinctions.
+ ls=master.splitlines()
+ patterns={
+diff -ru a/machine_note_template_15.md b/machine_note_template_15.md
+--- a/machine_note_template_15.md	2026-11-19 20:59:08.348482356 +0000
++++ b/machine_note_template_15.md	2026-11-19 20:59:08.363298377 +0000
+@@ -8,7 +8,7 @@
+ 
+ As Chapters 20 and 99 explain, a conceptual or musical analogy does not itself establish an empirical mechanism, ethical result or universal law. Proposed extensions remain proposals until their assumptions and checks have been supplied.
+ 
+-Version 17, 2026-11-19. Dedicated to the public domain under CC0 1.0 Universal (CC0-1.0).
++Version 18, 2026-11-19. Dedicated to the public domain under CC0 1.0 Universal (CC0-1.0).
+ 
+ SHA-256 of the master text:
+ 
+diff -ru a/qc_revision_15.py b/qc_revision_15.py
+--- a/qc_revision_15.py	2026-11-19 20:59:08.341509989 +0000
++++ b/qc_revision_15.py	2026-11-19 20:59:08.363116430 +0000
+@@ -3,8 +3,8 @@
+ import fitz,json,re,hashlib,subprocess
+ R=Path(__file__).resolve().parent
+ DOCS={'Complete':R/'build/Complete_Master.pdf','Volume_I':R/'build/Volume_I.pdf','Volume_II':R/'build/Volume_II.pdf','Volume_III':R/'build/Volume_III.pdf'}
+-report={'revision':17,'master_sha256':hashlib.sha256((R/'source/A_Mathematical_Theory_of_Opposites_Master_17.txt').read_bytes()).hexdigest(),'editions':{}}
+-assert report['master_sha256']=='be929bd50e9d857b28a192388916007fcf8e748eed73c1b33555ba4abe165df3'
++report={'revision':18,'master_sha256':hashlib.sha256((R/'source/A_Mathematical_Theory_of_Opposites_Master_18.txt').read_bytes()).hexdigest(),'editions':{}}
++assert report['master_sha256']=='5b98112deb48458d89375e034e98ee1caedf0e0d674cad7666e34bb592123c43'
+ figloc={};figurepages=[]
+ for name,p in DOCS.items():
+  d=fitz.open(p);meta=d.metadata
+diff -ru a/synchronize_atlas_pages_15.py b/synchronize_atlas_pages_15.py
+--- a/synchronize_atlas_pages_15.py	2026-11-19 20:59:08.345149382 +0000
++++ b/synchronize_atlas_pages_15.py	2026-11-19 20:59:08.363210303 +0000
+@@ -20,7 +20,7 @@
+ for fn in ['source_figures_15.json','Atlas_of_Figures_15.json']:
+  p=ROOT/'atlas'/fn;data=json.loads(p.read_text());figs=data if isinstance(data,list) else data['figures']
+  for v in figs:v['page']=page_by_figure[v['number']]
+- if isinstance(data,dict):data['version']='17'
++ if isinstance(data,dict):data['version']='18'
+  p.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
+ p=ROOT/'atlas/Atlas_of_Figures_15.tsv'
+ raw=p.read_text().splitlines()

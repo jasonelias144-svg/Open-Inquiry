@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "esbuild": "^0.25.12",
+    "three": "^0.182.0"
+  },
+  "name": "wayfarer-commons",
+  "type": "module"
+}

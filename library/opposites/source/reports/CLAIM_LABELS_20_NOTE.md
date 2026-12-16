@@ -1,0 +1,3 @@
+SPDX-License-Identifier: CC0-1.0
+
+This is a lexical audit, not an evaluation of truth. Definition and DEF denote definitional status when used as labels; Result and RES generally denote a deduced claim; Example and the EX identifiers name worked constructions or cases. Interpretation/INT, empirical/EMP, and application/APP name different kinds of support. Remark, Location and Source note are locators or discourse roles rather than synonyms for a proved result. Appendix G defines the status distinctions used in the book. The twenty unlabelled candidates were chosen by conclusion-verb heuristics and require editorial adjudication before any relabelling.

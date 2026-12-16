@@ -1,0 +1,195 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.83}
+\definecolor{softgray}{gray}{0.94}
+\definecolor{halfgray}{gray}{0.55}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.52em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{19pt}{\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.47em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.24em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% 65 -----------------------------------------------------------
+\figurehead{56}{85}{The anchor, not just the units, controls a ratio}
+A common change of coordinate origin alters a ratio of position coordinates. The ratio of displacements from the same specified reference stays unchanged under any common nonzero affine scaling.
+\[
+  x'=s x+b,\quad s\ne0,\qquad
+  \frac{x'_1}{x'_2}\ne \frac{x_1}{x_2}\ \text{in general},\qquad
+  \frac{x'_1-x'_0}{x'_2-x'_0}=\frac{x_1-x_0}{x_2-x_0}.
+\]
+\vspace{0.06cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+ \node[font=\sffamily\bfseries\small] at (5.6,5.65) {ONE PHYSICAL ARRANGEMENT / TWO COORDINATE ASSIGNMENTS};
+ \draw[->,line width=0.9pt] (0.45,4.05)--(10.95,4.05) node[right] {$x$};
+ \draw[->,line width=0.9pt] (0.45,2.13)--(10.95,2.13) node[right] {$x'=x+1$};
+ \foreach \xx/\p/\top/\bottom in {2.3/P_0/0/1,5.4/P_1/1/2,8.5/P_2/2/3}{
+  \draw[palegray,dashed] (\xx,4.53)--(\xx,1.69);
+  \fill (\xx,4.05) circle (2.6pt);
+  \draw[fill=white,line width=0.9pt] (\xx,2.13) circle (2.6pt);
+  \node[above=8pt,fill=white] at (\xx,4.05) {$\p$};
+  \node[below=5pt,fill=white] at (\xx,4.05) {$\top$};
+  \node[below=7pt,fill=white] at (\xx,2.13) {$\bottom$};
+ }
+ \node[anchor=west,font=\scriptsize\color{midgray}] at (1.15,0.35) {Dots label the same positions in both descriptions.};
+ \draw[<->,line width=0.8pt] (2.3,3.32)--node[fill=white,above,font=\scriptsize] {$x_1-x_0=1$} (5.4,3.32);
+ \draw[<->,line width=0.8pt] (5.4,3.32)--node[fill=white,above,font=\scriptsize] {$x_2-x_1=1$} (8.5,3.32);
+ \draw[<->,line width=0.8pt] (2.3,1.12)--node[fill=white,below,font=\scriptsize] {$x'_2-x'_0=2$} (8.5,1.12);
+\end{tikzpicture}
+\end{center}
+\vspace{0.03cm}
+\[
+ \underbrace{\frac{x_1}{x_2}=\frac12\ \longrightarrow\ \frac{x'_1}{x'_2}=\frac23}_{\text{raw coordinate ratio changes}},
+ \qquad
+ \underbrace{\frac{x_1-x_0}{x_2-x_0}=\frac12=\frac{x'_1-x'_0}{x'_2-x'_0}}_{\text{anchored ratio unchanged}}.
+\]
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{Dimensionless does not mean independent of reference choice.} Identify the origin and the transformation under which a ratio is claimed to be invariant.}}\end{center}
+\capline{Reading the figure}\par
+Changing the coordinate origin reassigns numbers to unchanged positions. The ratio of coordinates changes; the fraction of the distance from $P_0$ to $P_2$ occupied by $P_0P_1$ does not.
+\scope{Chapter 85.2. The selected example uses $x_0=0,x_1=1,x_2=2$ and $x'=x+1$. For general affine changes, the denominator $x_2-x_0$ must be nonzero. This diagram does not establish that every dimensionless ratio is physically meaningful or universal.}
+\xref{FIGURE 55: OPPOSITE RATES CAN CANCEL WHILE AMPLITUDES REMAIN}
+\xref{FIGURE 35: THE SAME COORDINATES CAN DESCRIBE A DIFFERENT CHANGE}
+\newpage
+% 66 -----------------------------------------------------------
+\figurehead{57}{86}{Changing one relation while keeping another}
+The Wang-attributed Tai Chi passage links yielding and sticking. This book's analytical reading asks two separate questions: does the adjustment change the former path, and does it maintain the connection required by the task?
+\[
+ A=\text{``path changes''},\qquad C=\text{``required contact continues''}.
+\]
+\vspace{0.10cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+ \draw[thick] (1.3,1.0) rectangle (11.1,6.25);
+ \draw (6.2,1.0)--(6.2,6.25);
+ \draw (1.3,3.63)--(11.1,3.63);
+ \node[font=\scriptsize\sffamily\bfseries,align=center] at (3.75,6.65) {NO PATH ADJUSTMENT};
+ \node[font=\scriptsize\sffamily\bfseries,align=center] at (8.65,6.65) {PATH ADJUSTMENT};
+ \node[font=\tiny\sffamily\bfseries,rotate=90,align=center] at (0.70,4.94) {CONTACT\\RETAINED};
+ \node[font=\tiny\sffamily\bfseries,rotate=90,align=center] at (0.70,2.34) {CONTACT\\LOST};
+ \fill[softgray] (6.23,3.66) rectangle (11.07,6.22);
+ \node[align=center,font=\small] at (3.75,5.37) {Insistence on prior path\\while retaining connection};
+ \node[align=center,font=\small] at (8.65,5.37) {Adjust the path\\and retain useful contact};
+ \node[font=\Large] at (8.65,4.40) {$A\land C$};
+ \node[align=center,font=\small] at (3.75,2.74) {Neither adjusts the path\\nor retains connection};
+ \node[align=center,font=\small] at (8.65,2.74) {Path changes, but the\\required contact is lost};
+ \node[font=\scriptsize\color{midgray},align=center] at (6.2,0.38) {Four logical combinations of two observations -- not four traditional Tai Chi techniques.};
+\end{tikzpicture}
+\end{center}
+\vspace{0.04cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{Yielding in one respect need not be relinquishing every relation.} A change of path can coexist with preservation of the task-relevant connection.}}\end{center}
+\capline{Reading the figure}\par
+The shaded upper-right cell illustrates the combined description. Merely changing position does not prove that connection was maintained; merely preserving contact does not prove that the response was suitably flexible.
+\scope{Chapter 86.3--86.4. The two binary questions are an \emph{analytical aid}, not a translation, exhaustive taxonomy, empirical assessment, or claim of competence in a named Tai Chi form. Which contact matters depends on the exercise.}
+\xref{FIGURE 30: INCLUSIVE OR AND EXCLUSIVE OR}
+\xref{FIGURE 18: A REPORT IS SUFFICIENT ONLY RELATIVE TO ITS TASK}
+\newpage
+% 67 -----------------------------------------------------------
+\figurehead{58}{87}{Balance depends on motion, not only position}
+In an ideal fixed-height inverted-pendulum model, the same center-of-mass position can correspond to different recoverability. The velocity-adjusted coordinate $\xi$ supplies the model's capture condition.
+\[
+ \omega_0=\sqrt{g/h}\approx3.132\,\mathrm{s}^{-1},\qquad
+ \xi=x+\frac{v}{\omega_0},\qquad |\xi|\le b,\quad b=0.10\,\mathrm m.
+\]
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ width=12.7cm,height=8.0cm,
+ xmin=-0.055,xmax=0.175,ymin=-0.35,ymax=0.35,
+ xlabel={$x_0$ (m)}, ylabel={$v_0$ (m/s)},
+ xlabel style={at={(axis description cs:0.5,-0.12)},anchor=north},
+ ylabel style={at={(axis description cs:-0.13,0.5)},anchor=south},
+ axis lines=left,axis line style={black},
+ xtick={-0.05,0,0.04,0.1,0.12,0.15},ytick={-0.3,-0.1,0,0.1,0.25},
+ xticklabels={$-0.05$,$0$,$0.04$,$0.1$,$0.12$,$0.15$},
+ yticklabels={$-0.3$,$-0.1$,$0$,$0.1$,$0.25$},scaled ticks=false,
+ tick label style={font=\scriptsize},grid=major,grid style={palegray,thin},
+ clip=true]
+ \addplot[name path=upperBand,draw=none,domain=-0.055:0.175,samples=2] {3.132*(0.10-x)};
+ \addplot[name path=lowerBand,draw=none,domain=-0.055:0.175,samples=2] {3.132*(-0.10-x)};
+ \addplot[draw=none,fill=softgray] fill between[of=upperBand and lowerBand];
+ \addplot[black,thick,domain=-0.055:0.175,samples=2] {3.132*(0.10-x)};
+ \addplot[black,thick,domain=-0.055:0.175,samples=2] {3.132*(-0.10-x)};
+ \draw[gray,dashed] (axis cs:0.1,-0.35)--(axis cs:0.1,0.35);
+ \draw[gray,dashed] (axis cs:-0.1,-0.35)--(axis cs:-0.1,0.35);
+ \addplot[only marks,mark=*,mark size=2.6pt,black] coordinates {(0.04,0) (0.04,0.25) (0.12,-0.10)};
+ \node[anchor=west,font=\scriptsize] at (axis cs:0.045,-0.040) {$A: \xi=0.0400$};
+ \node[anchor=west,font=\scriptsize] at (axis cs:0.046,0.295) {$B: \xi=0.1198$};
+ \node[anchor=west,font=\scriptsize] at (axis cs:0.125,-0.165) {$C$};
+ \node[font=\scriptsize] at (axis cs:0.02,-0.20) {model capture region};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.03cm}
+\begin{center}
+\begin{tabular}{lccc}
+\hline
+Initial state & $x_0$ (m) & $v_0$ (m/s) & Fixed-support capture\\
+\hline
+$A$ & $0.040$ & $0$ & admitted\\
+$B$ & $0.040$ & $+0.250$ & outside\\
+$C$ & $0.120$ & $-0.100$ & admitted\\
+\hline
+\end{tabular}
+\end{center}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{A visible position is not a complete balance state.} States $A$ and $B$ have the same position; only one satisfies the model capture condition.}}\end{center}
+\capline{Reading the figure}\par
+The shaded strip is the set $|x_0+v_0/\omega_0|\le b$. State $C$ starts outside the static support interval but has enough inward velocity for nominal capture under the stated idealization.
+\scope{Chapter 87.7--87.9; $h=1$ m, $g=9.81$ m/s$^2$, $b=0.10$ m, level ground and a constant-height point-mass model with instant pressure control $p\in[-b,b]$. No stepping, body articulation, friction limit, or human fall prediction is included.}
+\xref{FIGURE 25: SEPARATE BOUNDS DO NOT GIVE JOINT REACHABILITY}
+\xref{FIGURE 26: DISTURBANCE AND UNCERTAINTY CONSUME DIFFERENT MARGINS}
+\newpage
+%68 ------------------------------------------------------------
+\figurehead{59}{88}{Equal net torque can conceal different opposing efforts}
+In a stipulated single-joint actuator model, two positive opposing torques can produce the same net torque. Reducing both while preserving their difference changes the underlying effort record without changing this net observable.
+\[
+ \tau=T_1-T_2,\qquad P_{\rm net}=\tau\dot\theta,\qquad
+ (T_1,T_2)=(12,7)\ \text{or}\ (7,2)\ \mathrm{N{\cdot}m}.
+\]
+\vspace{0.11cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+ \node[font=\sffamily\bfseries] at (3.2,6.4) {CASE A / $(12,7)$};
+ \node[font=\sffamily\bfseries] at (9.35,6.4) {CASE B / $(7,2)$};
+ \draw[palegray] (6.3,2.20)--(6.3,6.05);
+ \foreach \xx/\p/\q in {1.2/12/7,7.45/7/2}{
+   \draw[->,thin] (\xx,5.62)--(\xx+3.78,5.62);
+   \foreach \tick/\lab in {0/0,5/5,10/10}{
+      \draw (\xx+\tick*0.28,5.55)--(\xx+\tick*0.28,5.69);
+      \node[above,font=\scriptsize] at (\xx+\tick*0.28,5.72) {$\lab$};
+   }
+   \fill[black] (\xx,4.70) rectangle (\xx+\p*0.28,5.10);
+   \fill[midgray] (\xx,3.75) rectangle (\xx+\q*0.28,4.15);
+   \draw[black,fill=white,line width=0.95pt] (\xx,2.47) rectangle (\xx+5*0.28,2.90);
+   \node[anchor=west,font=\scriptsize] at (\xx+0.02,3.20) {net difference $=5$};
+ }
+ \node[anchor=west,font=\scriptsize] at (1.2,5.32) {$T_1=12$};
+ \node[anchor=west,font=\scriptsize] at (1.2,4.40) {$T_2=7$};
+ \node[anchor=west,font=\scriptsize] at (7.45,5.32) {$T_1=7$};
+ \node[anchor=west,font=\scriptsize] at (7.45,4.40) {$T_2=2$};
+ \node[font=\scriptsize\color{midgray}] at (6.25,1.62) {Solid: positive actuator, gray: opposing actuator, outlined: net torque};
+\end{tikzpicture}
+\end{center}
+\vspace{0.04cm}
+\[
+ \tau_A=12-7=5=7-2=\tau_B\ \mathrm{N{\cdot}m},\qquad
+ \dot\theta=0.30\ \mathrm{rad/s}\ \Longrightarrow\ P_A=P_B=1.5\ \mathrm W.
+\]
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{The required result can be preserved while its opposing contributions change.} Equal net torque is not evidence of equal internal organization or equal physiological cost.}}\end{center}
+\capline{Reading the figure}\par
+Both open bars have the same width, representing $5\,\mathrm{N{\cdot}m}$. Case A has $5\,\mathrm{N{\cdot}m}$ greater positive and opposing components than case B; both give the same net mechanical power at the stipulated angular velocity.
+\scope{Chapter 88.4. Nonnegative torques oppose within one prescribed joint coordinate. At $\dot\theta=0$, joint-coordinate power is zero even if torques persist. This calculation does not determine stiffness, metabolism, injury risk, or how a Tai Chi practitioner should move.}
+\xref{FIGURE 47: OPPOSED FORCES CAN PRESERVE A NET MOMENT}
+\xref{FIGURE 18: A REPORT IS SUFFICIENT ONLY RELATIVE TO ITS TASK}
+\end{document}

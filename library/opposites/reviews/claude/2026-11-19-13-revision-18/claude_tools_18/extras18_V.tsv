@@ -1,0 +1,11 @@
+line	old	new	reason
+20952	origin by \(b\)	origin by \(\mathbf b\)	b is the shift vector
+21030	\(u=(U(y),0,0)\)	\(\mathbf u=(U(y),0,0)\)	the velocity field is a vector
+21614	| \(f_{b}\) | Body-force density |	| \(\mathbf f_{b}\) | Body-force density |	body-force density is a vector
+21716	moving wall with velocity \(U_{w}\)	moving wall with velocity \(\mathbf U_{w}\)	wall velocity is a vector
+21846	With \(t\) any unit tangent	With \(\mathbf t\) any unit tangent	the unit tangent is a vector
+21852	for every tangent \(t\)	for every tangent \(\mathbf t\)	the unit tangent is a vector
+30970	| Translate both sources and the observation point by the same vector \(d\) | \(d\) |	| Translate both sources and the observation point by the same vector \(\mathbf d\) | \(\mathbf d\) |	the translation is a vector
+32823	\(\operatorname{div} w=0\)	\(\operatorname{div} \mathbf w=0\)	vector field, like u
+32823	\(\operatorname{curl} w=(0,0,2)\)	\(\operatorname{curl} \mathbf w=(0,0,2)\)	vector field, like u
+21464	current \(j=(\hbar/\mu)\operatorname{Im}(\psi^{*}\nabla\psi)\)	current \(\mathbf j=(\hbar/\mu)\operatorname{Im}(\psi^{*}\nabla\psi)\)	the probability current is a vector field

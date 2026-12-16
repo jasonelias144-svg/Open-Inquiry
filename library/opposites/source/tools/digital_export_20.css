@@ -1,0 +1,18 @@
+/* SPDX-License-Identifier: CC0-1.0 */
+body { max-width: 76ch; margin: 2em auto; padding: 0 1.2em; line-height: 1.55;
+       color: #111; background: #fff; font-family: Georgia, serif; }
+h1, h2, h3 { line-height: 1.25; break-after: avoid; }
+h1 { margin-top: 2em; }
+a { color: #333; text-decoration: underline; overflow-wrap: anywhere; }
+nav { font-family: sans-serif; font-size: 0.95em; }
+table { border-collapse: collapse; display: block; overflow-x: auto; margin: 1em 0; }
+th, td { padding: 0.35em 0.6em; border-bottom: 1px solid #aaa; vertical-align: top; }
+pre { overflow-x: auto; font-size: 0.85em; white-space: pre-wrap; }
+code { overflow-wrap: anywhere; }
+math[display="block"] { overflow-x: auto; margin: 1em 0; }
+blockquote { margin-left: 1.5em; border-left: 2px solid #aaa; padding-left: 1em; }
+img.vector-illustration { display: block; max-width: 100%; width: 100%; height: auto; margin: 1.2em auto; }
+img[data-kind="inline_diagram"] { max-width: 58em; }
+details.diagram-source { margin: 1em 0; font-size: 0.85em; }
+details.diagram-source summary { cursor: pointer; color: #555; }
+@media print { body { max-width: none; padding: 0; } a { color: inherit; } }

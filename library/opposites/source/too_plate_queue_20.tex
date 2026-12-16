@@ -1,0 +1,56 @@
+% AMTO Revision 20: FIFO full-page plates at completed source-page boundaries.
+% Each source anchor adds a dedicated e-TeX mark. A globally queued plate is
+% eligible only after its own mark has actually reached a shipped text page.
+% This prevents paragraph/page-break look-ahead from releasing a plate early.
+% The Revision 18 output-boundary mechanism and longtable deferral are retained.
+\makeatletter
+\newif\ifTOOlongtable
+\newif\ifTOOplacingplate
+\newtoks\TOOplatequeue
+\newmarks\TOOanchormarks
+\newcount\TOOplateordinal
+\newcount\TOOlastshippedanchor
+\AddToHook{env/longtable/begin}{\global\TOOlongtabletrue}
+\AddToHook{env/longtable/after}{\global\TOOlongtablefalse}
+\newcommand{\TOOappendqueue}[3]{%
+  \global\TOOplatequeue\expandafter{\the\TOOplatequeue\TOOqueuedplate{#1}{#2}{#3}}}
+\newcommand{\TOOqueueplate}[2]{%
+  \global\advance\TOOplateordinal\@ne
+  \expandafter\TOOappendqueue\expandafter{\the\TOOplateordinal}{#1}{#2}%
+  \marks\TOOanchormarks{\the\TOOplateordinal}}
+\newcommand{\TOOqueuedplate}[3]{%
+  \ifnum#1>\TOOlastshippedanchor
+    \TOOappendqueue{#1}{#2}{#3}%
+  \else
+    \TOOemitplate{#2}{#3}%
+  \fi}
+\newcommand{\TOOemitplate}[2]{%
+  \begingroup
+    \AddToShipoutPictureBG*{\AtPageCenter{\makebox(0,0){%
+      \includegraphics[page=#1,width=.90\paperwidth,height=.90\paperheight,keepaspectratio]{#2}}}}%
+    \setbox\@outputbox\vbox to\textheight{\vfil}%
+    \thispagestyle{plain}%
+    \TOOoriginaloutputpage
+  \endgroup}
+\def\TOOdrainplates{%
+  \ifTOOlongtable\else
+    \ifTOOplacingplate\else
+      \global\TOOplacingplatetrue
+      \begingroup
+        \edef\TOOpending{\unexpanded\expandafter{\the\TOOplatequeue}}%
+        \global\TOOplatequeue{}%
+        \TOOpending
+      \endgroup
+      \global\TOOplacingplatefalse
+    \fi
+  \fi}
+\let\TOOoriginaloutputpage\@outputpage
+\def\@outputpage{%
+  \edef\TOOthisshippedanchor{\botmarks\TOOanchormarks}%
+  \ifx\TOOthisshippedanchor\@empty
+    \global\TOOlastshippedanchor\z@
+  \else
+    \global\TOOlastshippedanchor\TOOthisshippedanchor\relax
+  \fi
+  \TOOoriginaloutputpage\TOOdrainplates}
+\makeatother

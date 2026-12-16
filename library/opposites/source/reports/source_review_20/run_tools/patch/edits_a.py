@@ -1,0 +1,33 @@
+# Revision 20 hand edits, part A: READ_LOG_20 rows 2 to 15.
+# Each entry: (Master 19 final line, old text, new text, times old occurs on that line, row).
+# Edits on one line apply in the order listed; each count is asserted at the time of its edit.
+EDITS = [
+    (8010, r"sections 7.1,7.10, and 7.14", r"sections 7.1, 7.10, and 7.14", 1, 2),
+    (30576, r"records {sends-to,trusts} at that pair", r"records \(\{\text{sends-to},\text{trusts}\}\) at that pair", 1, 3),
+    (34026, r"counterexamples. (speak,listen) is admitted", r"counterexamples. The profile \((\text{speak},\text{listen})\) is admitted", 1, 4),
+    (34026, r"descriptions; (speak,speak) is excluded", r"descriptions; \((\text{speak},\text{speak})\) is excluded", 1, 4),
+    (34026, r"slot. (idle,idle) is admitted", r"slot. The profile \((\text{idle},\text{idle})\) is admitted", 1, 4),
+    (32060, r"and (2,1) witness,", r"and \((2,1)\) witness,", 1, 5),
+    (32060, r"developed in Chapter 100.8.", r"developed in §100.8.", 1, 7),
+    (33996, r"*Location:* Chapter 111.2–111.4 and 116.1–116.2;", r"*Location:* Chapters 111.2–111.4 and 116.1–116.2;", 1, 6),
+    (32192, r"return to Chapter 28.12;", r"return to §28.12;", 1, 7),
+    (34633, r"lexicon or mechanical measurement scheme. Chapter 86.1 distinguishes", r"lexicon or mechanical measurement scheme. Section 86.1 distinguishes", 1, 7),
+    (1430, r"not-P for its classical denial", r"not-\(P\) for its classical denial", 1, 8),
+    (1435, r"| \(P\) | not-P |", r"| \(P\) | not-\(P\) |", 1, 8),
+    (1447, r"and not-P to hold", r"and not-\(P\) to hold", 1, 8),
+    (8597, r"transfer at e3 involves", r"transfer at \(e_3\) involves", 1, 9),
+    (8597, r"no reason to alter e1.", r"no reason to alter \(e_1\).", 1, 9),
+    (8905, r"At \(0, q\circ p\) is admitted and \(p\circ q\) is not; at 1, the situation reverses.",
+           r"At \(0\), \(q\circ p\) is admitted and \(p\circ q\) is not; at \(1\), the situation reverses.", 1, 10),
+    (9252, r"Therefore \(I\) is an involution", r"Therefore \(\mathcal I\) is an involution", 1, 11),
+    (9259, r"| Map inversion \(I\) |", r"| Map inversion \(\mathcal I\) |", 1, 11),
+    (9265, r"a fixed point of \(I\) satisfies", r"a fixed point of \(\mathcal I\) satisfies", 1, 11),
+    (9278, r"is a fixed point of \(I\) because", r"is a fixed point of \(\mathcal I\) because", 1, 11),
+    (10594, r"that step fails in F2.", r"that step fails in \(\mathbb F_2\).", 1, 12),
+    (10951, r"\(F(x)=Qx\) on \(R^d\), \(d\geq1\)", r"\(F(x)=Qx\) on \(\mathbb R^d\), \(d\geq1\)", 1, 13),
+    (11189, r"may both belong to \(R\).", r"may both belong to \(\mathcal R\).", 1, 14),
+    (11202, r"\(R_{k}=\{(u,v):(u,k,v)\in R\}\)", r"\(R_{k}=\{(u,v):(u,k,v)\in\mathcal R\}\)", 1, 14),
+    (11179, r"\(\kappa:N\times N\to P(K)\)", r"\(\kappa:N\times N\to\mathcal P(K)\)", 1, 15),
+    (17682, r"Thus the powerset \(P(X)\)", r"Thus the power set \(\mathcal P(X)\)", 1, 15),
+    (17703, r"\(N_{X}:P(X)\to P(X)\)", r"\(N_{X}:\mathcal P(X)\to\mathcal P(X)\)", 1, 15),
+]

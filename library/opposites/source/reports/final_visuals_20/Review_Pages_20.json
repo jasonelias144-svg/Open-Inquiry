@@ -1,0 +1,574 @@
+{
+  "revision": 20,
+  "purpose": "Rendered evidence; requires direct visual inspection",
+  "unique_pages": 73,
+  "records": [
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1,
+      "printed_label": ""
+    },
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 2,
+      "printed_label": ""
+    },
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 3,
+      "printed_label": ""
+    },
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 11,
+      "printed_label": ""
+    },
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 12,
+      "printed_label": ""
+    },
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 13,
+      "printed_label": ""
+    },
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 44,
+      "printed_label": ""
+    },
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 45,
+      "printed_label": ""
+    },
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1122,
+      "printed_label": ""
+    },
+    {
+      "group": "front_and_boundaries",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1123,
+      "printed_label": ""
+    },
+    {
+      "group": "widow_orphan",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 187,
+      "printed_label": ""
+    },
+    {
+      "group": "widow_orphan",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 188,
+      "printed_label": ""
+    },
+    {
+      "group": "widow_orphan",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 444,
+      "printed_label": ""
+    },
+    {
+      "group": "widow_orphan",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 445,
+      "printed_label": ""
+    },
+    {
+      "group": "leadins",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 495,
+      "printed_label": ""
+    },
+    {
+      "group": "leadins",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 496,
+      "printed_label": ""
+    },
+    {
+      "group": "leadins",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1036,
+      "printed_label": ""
+    },
+    {
+      "group": "leadins",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1037,
+      "printed_label": ""
+    },
+    {
+      "group": "leadins",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1068,
+      "printed_label": ""
+    },
+    {
+      "group": "leadins",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1069,
+      "printed_label": ""
+    },
+    {
+      "group": "leadins",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1079,
+      "printed_label": ""
+    },
+    {
+      "group": "leadins",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1080,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 147,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 148,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 151,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 152,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 495,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 496,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 602,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 603,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 628,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 629,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 665,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 666,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 906,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 907,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 974,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 975,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1011,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1012,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1013,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1014,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1028,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1029,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1036,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1037,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1059,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1060,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1067,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1068,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1069,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1078,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1079,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1080,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1081,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1082,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1083,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1085,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1086,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1088,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1089,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1116,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1117,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1118,
+      "printed_label": ""
+    },
+    {
+      "group": "table_continuations",
+      "file": "pdf/AMTO_Revision_20_Complete.pdf",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "physical_page": 1119,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_I.pdf",
+      "pdf_sha256": "5b8a9e816dd96ce3d8db8d664b98329a24ca7b526358b3d1dd48acb5cf058744",
+      "physical_page": 1,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_I.pdf",
+      "pdf_sha256": "5b8a9e816dd96ce3d8db8d664b98329a24ca7b526358b3d1dd48acb5cf058744",
+      "physical_page": 2,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_I.pdf",
+      "pdf_sha256": "5b8a9e816dd96ce3d8db8d664b98329a24ca7b526358b3d1dd48acb5cf058744",
+      "physical_page": 11,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_I.pdf",
+      "pdf_sha256": "5b8a9e816dd96ce3d8db8d664b98329a24ca7b526358b3d1dd48acb5cf058744",
+      "physical_page": 12,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_II.pdf",
+      "pdf_sha256": "4f27c2d07617a5582defb6d841b0d128f8e98924899ae0c3de64f293e13947ba",
+      "physical_page": 1,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_II.pdf",
+      "pdf_sha256": "4f27c2d07617a5582defb6d841b0d128f8e98924899ae0c3de64f293e13947ba",
+      "physical_page": 2,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_II.pdf",
+      "pdf_sha256": "4f27c2d07617a5582defb6d841b0d128f8e98924899ae0c3de64f293e13947ba",
+      "physical_page": 11,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_II.pdf",
+      "pdf_sha256": "4f27c2d07617a5582defb6d841b0d128f8e98924899ae0c3de64f293e13947ba",
+      "physical_page": 12,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_III.pdf",
+      "pdf_sha256": "fba3262f0a0a65c82244baaf2e3a952e82ffb0b420691e5f849e29791e19aed5",
+      "physical_page": 1,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_III.pdf",
+      "pdf_sha256": "fba3262f0a0a65c82244baaf2e3a952e82ffb0b420691e5f849e29791e19aed5",
+      "physical_page": 2,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_III.pdf",
+      "pdf_sha256": "fba3262f0a0a65c82244baaf2e3a952e82ffb0b420691e5f849e29791e19aed5",
+      "physical_page": 11,
+      "printed_label": ""
+    },
+    {
+      "group": "volume_samples",
+      "file": "pdf/AMTO_Revision_20_Volume_III.pdf",
+      "pdf_sha256": "fba3262f0a0a65c82244baaf2e3a952e82ffb0b420691e5f849e29791e19aed5",
+      "physical_page": 12,
+      "printed_label": ""
+    },
+    {
+      "group": "covers",
+      "file": "pdf/AMTO_Revision_20_Complete_Front_Cover.pdf",
+      "pdf_sha256": "e312a59ffb140b09f0e0c52dfbd3c460f503f0a656cbcd9990239d85a8ac2537",
+      "physical_page": 1,
+      "printed_label": ""
+    },
+    {
+      "group": "covers",
+      "file": "pdf/AMTO_Revision_20_Volume_I_Front_Cover.pdf",
+      "pdf_sha256": "13a685d1d0b55b977fd3873eb76762a6c996bdb94c654ff4254fbac190aa8c8d",
+      "physical_page": 1,
+      "printed_label": ""
+    },
+    {
+      "group": "covers",
+      "file": "pdf/AMTO_Revision_20_Volume_II_Front_Cover.pdf",
+      "pdf_sha256": "84214e222c4f84ae91da6e801c9dbd33637d4e0485ce6c50a3db6ffe8f954e45",
+      "physical_page": 1,
+      "printed_label": ""
+    },
+    {
+      "group": "covers",
+      "file": "pdf/AMTO_Revision_20_Volume_III_Front_Cover.pdf",
+      "pdf_sha256": "b1bf71c5df698f8c877f8c29bc827c88362b7f3938db7e00e3907088010911ce",
+      "physical_page": 1,
+      "printed_label": ""
+    }
+  ]
+}

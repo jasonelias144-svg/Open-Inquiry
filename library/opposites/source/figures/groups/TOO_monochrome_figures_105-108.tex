@@ -1,0 +1,210 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array,booktabs}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns,decorations.pathreplacing}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.80}
+\definecolor{softgray}{gray}{0.95}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.43em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{18pt}{\sffamily\bfseries\Large #3}\par\vspace{7pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% FIGURE 105
+\figurehead{105}{125}{One canceled charge total, four different field results}
+Every configuration has total charge zero and midpoint potential zero. Changing the source geometry or charge assignment nevertheless changes the measured midpoint field.
+\[
+E_*:=\frac{2k_eq}{a^2}>0,\qquad Q_{\rm total}=0,\qquad\varphi(O)=0.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+\tikzset{frame/.style={draw=gray!65,fill=gray!3,minimum width=5.22cm,minimum height=3.1cm}}
+\foreach \X/\Y/\TITLE in {0/3.4/{A: Original},5.48/3.4/{B: Double separation},0/0/{C: Exchange charges},5.48/0/{D: Rotate pair}}{
+  \draw[gray!65,fill=gray!3] (\X,\Y) rectangle +(5.15,3.12);
+  \node[anchor=west,font=\small\sffamily\bfseries] at (\X+0.22,\Y+2.80) {\TITLE};
+}
+% A
+\draw[gray!65] (0.5,4.74)--(4.65,4.74);
+\node[draw,circle,minimum size=7mm,fill=white] at (1.78,4.74) {$-$};
+\node[draw,circle,minimum size=7mm,fill=white] at (3.48,4.74) {$+$};
+\fill (2.63,4.74) circle (1.5pt);\node[below] at (2.63,4.70) {$O$};
+\draw[->,very thick] (2.55,5.17)--(1.72,5.17);
+\node[font=\footnotesize] at (2.6,3.88) {$\mathbf E(O)=-E_*\mathbf e_x$};
+% B
+\draw[gray!65] (6.02,4.74)--(10.20,4.74);
+\node[draw,circle,minimum size=7mm,fill=white] at (6.41,4.74) {$-$};
+\node[draw,circle,minimum size=7mm,fill=white] at (9.81,4.74) {$+$};
+\fill (8.11,4.74) circle (1.5pt);\node[below] at (8.11,4.70) {$O$};
+\draw[->,thick] (8.02,5.17)--(7.71,5.17);
+\node[font=\footnotesize] at (8.1,3.88) {$\mathbf E(O)=-\tfrac14 E_*\mathbf e_x$};
+% C
+\draw[gray!65] (0.5,1.32)--(4.65,1.32);
+\node[draw,circle,minimum size=7mm,fill=white] at (1.78,1.32) {$+$};
+\node[draw,circle,minimum size=7mm,fill=white] at (3.48,1.32) {$-$};
+\fill (2.63,1.32) circle (1.5pt);\node[below] at (2.63,1.28) {$O$};
+\draw[->,very thick] (2.55,1.73)--(3.39,1.73);
+\node[font=\footnotesize] at (2.6,0.43) {$\mathbf E(O)=+E_*\mathbf e_x$};
+% D
+\draw[gray!65] (6.55,0.29)--(6.55,2.38);
+\node[draw,circle,minimum size=7mm,fill=white] at (6.55,0.50) {$-$};
+\node[draw,circle,minimum size=7mm,fill=white] at (6.55,2.20) {$+$};
+\fill (6.55,1.35) circle (1.5pt);\node[right] at (6.61,1.35) {$O$};
+\draw[->,very thick] (6.09,1.57)--(6.09,0.97);
+\node[font=\footnotesize,anchor=west] at (7.40,1.00) {$\mathbf E(O)=-E_*\mathbf e_y$};
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+Opposite source values cancel as a scalar total. Their vector-field contributions depend on source positions, observation point, and charge assignment. The four transformations preserve zero total charge but not the same midpoint field vector.
+\scope{Chapter 125.3--125.6, the ideal fixed point-charge model in vacuum; $k_e=1/(4\pi\varepsilon_0)$, $q,a>0$. The origin is the observation point, not another charge. The diagrams do not model support forces, source motion, or an apparatus.}
+\xref{FIGURE 4: OPPOSITE CHARGES: CANCELING SCALAR, REINFORCING FIELD}
+\xref{FIGURE 15: REVERSAL CHANGES SIGNS, NOT EVERY OBSERVABLE}
+\xref{FIGURE 20: OPPOSED FORCES CAN PRESERVE A NET MOMENT}
+\newpage
+% FIGURE 106
+\figurehead{106}{126}{Four activity profiles from one pair of predicates}
+The two-person carrier stays fixed while speaking $S_t$ and listening $L_t$ vary across four cues. Every person belongs to exactly one of the four regions at each cue.
+\[
+R_{10}=S\setminus L,\quad R_{11}=S\cap L,\quad R_{01}=L\setminus S,\quad R_{00}=X\setminus(S\cup L).
+\]
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\node[align=center] at (1.80,5.15) {$R_{10}$\\S only};
+\node[align=center] at (3.93,5.15) {$R_{11}$\\both};
+\node[align=center] at (6.06,5.15) {$R_{01}$\\L only};
+\node[align=center] at (8.19,5.15) {$R_{00}$\\neither};
+\node[anchor=east,font=\sffamily\small\bfseries] at (0.65,4.23) {Cue 1};
+\draw[gray!65,fill=gray!4] (0.75,3.78) rectangle (2.81,4.67);
+\draw[gray!65,fill=gray!4] (2.88,3.78) rectangle (4.94,4.67);
+\draw[gray!65,fill=gray!4] (5.01,3.78) rectangle (7.07,4.67);
+\draw[gray!65,fill=gray!4] (7.14,3.78) rectangle (9.20,4.67);
+\node[anchor=east,font=\sffamily\small\bfseries] at (0.65,3.24) {Cue 2};
+\draw[gray!65,fill=gray!4] (0.75,2.79) rectangle (2.81,3.68);
+\draw[gray!65,fill=gray!4] (2.88,2.79) rectangle (4.94,3.68);
+\draw[gray!65,fill=gray!4] (5.01,2.79) rectangle (7.07,3.68);
+\draw[gray!65,fill=gray!4] (7.14,2.79) rectangle (9.20,3.68);
+\node[anchor=east,font=\sffamily\small\bfseries] at (0.65,2.25) {Cue 3};
+\draw[gray!65,fill=gray!4] (0.75,1.80) rectangle (2.81,2.69);
+\draw[gray!65,fill=gray!4] (2.88,1.80) rectangle (4.94,2.69);
+\draw[gray!65,fill=gray!4] (5.01,1.80) rectangle (7.07,2.69);
+\draw[gray!65,fill=gray!4] (7.14,1.80) rectangle (9.20,2.69);
+\node[anchor=east,font=\sffamily\small\bfseries] at (0.65,1.26) {Cue 4};
+\draw[gray!65,fill=gray!4] (0.75,0.81) rectangle (2.81,1.70);
+\draw[gray!65,fill=gray!4] (2.88,0.81) rectangle (4.94,1.70);
+\draw[gray!65,fill=gray!4] (5.01,0.81) rectangle (7.07,1.70);
+\draw[gray!65,fill=gray!4] (7.14,0.81) rectangle (9.20,1.70);
+\node[align=center] at (1.78,4.22) {Mira};
+\node[align=center] at (6.04,4.22) {Sol};
+\node[align=center] at (3.91,3.23) {Mira\\Sol};
+\node[align=center] at (3.91,2.24) {Mira};
+\node[align=center] at (8.17,2.24) {Sol};
+\node[align=center] at (8.17,1.25) {Mira\\Sol};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.3em}
+\begin{center}
+\begin{tabular}{@{}lccc@{}}\toprule
+Cue & $S_t\cap L_t=\varnothing$? & $S_t\cup L_t=X$? & Pattern \\
+\midrule
+1 & Yes & Yes & Complementary \\
+2 & No & Yes & Overlap, full cover \\
+3 & No & No & Overlap and gap \\
+4 & Yes & No & Disjoint with gap \\
+\bottomrule
+\end{tabular}
+\end{center}
+\capline{Reading the figure}\par
+The same words ``speaking'' and ``listening'' occupy all four combinations of exclusion and coverage on the fixed carrier. Their overlap is not a contradiction because listening has not been defined as not-speaking.
+\scope{Chapter 126.1--126.6, constructed EX19. Membership is stipulated and complete at each cue. The model does not establish a real conversation, message reception, attention, or universal lexical classification.}
+\xref{FIGURE 1: FOUR REGIONS OF A PREDICATE PAIR}
+\xref{FIGURE 102: A RECORDED ABSENCE IS NOT AN UNFILLED ENTRY}
+\xref{FIGURE 103: A TYPED MAP CAN DERIVE A SOLE-SPEAKER ANSWER}
+\newpage
+% FIGURE 107
+\figurehead{107}{127}{An exact transfer can fail under an added bound}
+A fixed-flux quadratic minimum maps bijectively to a declared control problem. The transferred control is globally optimal \emph{before} the receiving problem adds an amplitude ceiling.
+\[
+v_*(t)=6t(1-t),\qquad \int_0^1 v_*(t)\,dt=1,\qquad \max v_*=\frac32.
+\]
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ width=11.0cm,height=7.0cm,
+ xmin=0,xmax=1,ymin=0,ymax=2.00,
+ xlabel={$t$},ylabel={$v(t)$},
+ axis lines=left, ticklabel style={font=\small},label style={font=\small},
+ xtick={0,0.25,0.5,0.75,1},ytick={0,1,1.333333,1.5},
+ yticklabels={$0$,$1$,$4/3$,$3/2$},grid=major,grid style={gray!23},
+ legend style={draw=none,fill=none,font=\footnotesize,at={(0.5,1.10)},anchor=south},
+ clip=true
+]
+\addplot[black,very thick,domain=0:1,samples=120] {6*x*(1-x)};
+\addlegendentry{Copied unconstrained minimum $v_*$}
+\addplot[black,dashed,thick,domain=0:1,samples=121] {x<=0.25 ? (16*x/3) : (x<=0.75 ? 4/3 : 16*(1-x)/3)};
+\addlegendentry{Feasible bounded witness $\widetilde v$}
+\addplot[gray,thin,densely dotted,domain=0:1] {4/3};
+\node[anchor=north east,font=\footnotesize,fill=white,inner sep=2pt] at (axis cs:0.96,1.90) {new bound $v\le 4/3$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\[
+\widetilde v(t)=\begin{cases}
+16t/3,&0\le t\le 1/4,\\
+4/3,&1/4\le t\le 3/4,\\
+16(1-t)/3,&3/4\le t\le 1.
+\end{cases}
+\]
+\capline{Reading the figure}\par
+Both functions meet the endpoints and have integral one. The source minimum, transferred into the unbounded receiving class, has peak $3/2$ and violates the new ceiling. The alternative meets the ceiling but is not asserted to minimize the restricted cost.
+\scope{Chapter 127.5--127.8. Receiving system $\dot z=v$, $z(0)=0$, $z(1)=1$; absolutely continuous inputs with square-integrable derivatives, $v(0)=v(1)=0$, cost $\int_0^1\dot v^2dt$. The map preserves rankings in the original class, not after an untransported constraint is added.}
+\xref{FIGURE 27: THE AVAILABLE REPAIR DEPENDS ON THE BOUNDARY}
+\xref{FIGURE 51: A SOFT PENALTY IS NOT A HARD BOUNDARY}
+\xref{FIGURE 80: A TARGET CAN EXIST WITHOUT A PERMITTED REPAIR}
+\newpage
+% FIGURE 108
+\figurehead{108}{128}{A three-cycle cannot become an exact two-state flip}
+An exact same-clock encoding must commute with the updates. A three-state cycle and a binary flip have incompatible return structures.
+\[
+T:A\mapsto B\mapsto C\mapsto A,\qquad J(0)=1,\quad J(1)=0.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries] at (2.8,5.08) {Source: three-state cycle};
+\node[font=\sffamily\bfseries] at (8.50,5.08) {Target: two-state flip};
+\coordinate (A) at (2.8,4.27);\coordinate (B) at (1.65,2.26);\coordinate (C) at (3.96,2.26);
+\foreach \p/\lab in {A/A,B/B,C/C}{\node[circle,draw,minimum size=9mm,fill=white] (n\p) at (\p) {$\lab$};}
+\draw[-{Stealth[length=3mm]},thick] (nA) to[bend right=13] (nB);
+\draw[-{Stealth[length=3mm]},thick] (nB) to[bend right=13] (nC);
+\draw[-{Stealth[length=3mm]},thick] (nC) to[bend right=13] (nA);
+\node[circle,draw,minimum size=9mm,fill=white] (zero) at (7.3,3.24) {$0$};
+\node[circle,draw,minimum size=9mm,fill=white] (one) at (9.62,3.24) {$1$};
+\draw[-{Stealth[length=3mm]},thick] (zero) to[bend left=23] (one);
+\draw[-{Stealth[length=3mm]},thick] (one) to[bend left=23] (zero);
+\draw[gray!60,dashed] (5.48,1.73)--(5.48,4.73);
+\node[align=center,font=\footnotesize] at (2.85,1.20) {$T^3=\mathrm{id}$\\after three steps};
+\node[align=center,font=\footnotesize] at (8.52,1.20) {$J^2=\mathrm{id}$\\after two steps};
+\end{tikzpicture}
+\end{center}
+\[
+\begin{aligned}
+ h\circ T=J\circ h &\ \Longrightarrow\ h(A)=h(T^3(A))\\
+ &=J^3(h(A))=J(h(A)),
+\end{aligned}
+\]
+which is impossible because $J$ has no fixed points.
+\par\medskip
+\capline{Reading the figure}\par
+No labeling $h:\{A,B,C\}\to\{0,1\}$ preserves every one-step update as an exact binary flip. The obstruction comes from the parity of the return periods, not from any inability to draw a binary-coded network.
+\scope{Chapter 128.7, a stipulated finite dynamical system. The result excludes the precise semiconjugacy $h\circ T=J\circ h$ with the same update clock. It does not prohibit other encodings, coarser summaries, or different time scales.}
+\xref{FIGURE 17: TWO-STEP RETURN DOES NOT REQUIRE EXCHANGE}
+\xref{FIGURE 25: THE SAME MATRIX CAN LOSE ITS INVERSE}
+\xref{FIGURE 94: A FIXED POINT NEED NOT ATTRACT REPEATED EXCHANGES}
+\end{document}

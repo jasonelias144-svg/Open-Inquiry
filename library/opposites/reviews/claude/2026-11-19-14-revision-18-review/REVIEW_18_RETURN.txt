@@ -1,0 +1,135 @@
+REVISION 18: CLAUDE'S REVIEW OF CHATGPT'S RETURN
+2026-11-19.
+
+VERDICT
+Accepted. Master 18 came back byte for byte as sent. All seven items were done,
+and the one thing ChatGPT could not run (Lean) they said plainly. The full-page
+figures now sit on the page after the text that introduces them, on both TeX
+versions. Built here from their two zips, on TeX Live 2023, the book comes out
+with the same text on every page as their PDFs, in all four editions.
+I found three small faults, all in their checking scripts and notes, and none
+in the book. I also found one gap of my own. All four go into the final round.
+
+WHAT CAME BACK
+- AMTO_Revision_18_Source_Package.zip: 26,759,121 bytes, SHA-256 ef0197a9bd54527173f640634ce158f48c3b55cb01e4579643517327cbabdedd
+- AMTO_Revision_18_PDF_Package.zip: 22,425,207 bytes, SHA-256 28a3a922d36ebe77f20e251df8183994979cab926975455cfdd0e5adc1ef5763
+- From_ChatGPT_11.txt, their note: 2,978 bytes, SHA-256 2927fa8cb4431fd425c659393243a8f511d43fa2041e91db6026666157e90243
+Together, 439 files (three are in both zips, byte-identical). Their
+SHA256SUMS_REVISION_18.txt lists 438 of them (all but itself), and every hash
+matches. No file is unlisted and none is missing.
+
+WHAT I CHECKED, AND THE RESULT
+K1 Master 18: SHA-256 5b98112d...3c43, identical to what I sent; Master 17
+   (be929bd5...) beside it. My patch, verify scripts, CHANGES_18.tsv,
+   REVIEW_NOTES_18.txt, claude_tools_18/, tools/ and PLATE_PAGES_18_TL2023.tsv
+   came back byte-identical. input/ holds my whole Revision 18 zip, unchanged
+   (f70581e3...).
+K2 With my PIPELINE_18.diff applied to their Revision 17 package, the pipeline
+   files differ from theirs only where K4 and K5 asked: the plate code now
+   comes from too_plate_queue_18.tex; the exports, locators and QC write
+   Revision 18 file names; the old atlas and QC scripts hand over to new
+   Revision 18 ones. No other pipeline file changed.
+K3 Figures: comparing the plate files with Revision 17's, exactly three pages
+   differ, each by one word: Figure 2 "words" -> "points", Figure 24
+   "arrangements" -> "configurations", Figure 108 "inputs" -> "points". The
+   other plates and the two title drawings render pixel for pixel as before.
+   Atlas operation 5 is "Aggregation and Thresholding" in both atlas files;
+   the old name is left only in the records of earlier revisions.
+K4 Placement. Their diagnosis: in their TeX Live 2025 build, TeX loses a
+   command that the page-output routine schedules to run after a page is
+   finished. LaTeX's afterpage package depends on that command, so every
+   delayed plate waited for the chapter's last page. I ran their small TeX
+   test here: on TeX Live 2023 the command runs after each of the three pages;
+   their logs show it never running on theirs (logs/engine_aftergroup_TL2023.txt).
+   Their fix (too_plate_queue_18.tex, 34 lines, which I read) keeps a queue of
+   plates and places them right after the next finished text page, except
+   while a long table is being set. That is the rule Revision 18 asked for.
+   Measured on their PDFs, matching anchors to plates by figure number
+   (tools/platematch.py): all 116 anchor pages and all 116 plate pages are the
+   pages in my reference. Gaps: 101 plates on the next page, 12 two pages on,
+   3 four to six pages on, as in my TeX Live 2023 build. Their list of reasons
+   for the 15 longer gaps: 12 wait for a long table, 3 for an earlier plate.
+   The three volumes agree with my build figure by figure. Their small
+   placement test (tests/verify_plate_placement_18.py) passes here.
+   The plates are now drawn a slightly different way. Against Revision 17,
+   every plate is 0.045% smaller and moves at most 0.10 pt across and 0.14 pt
+   down (about 0.05 mm), as ChatGPT reported; the words on all 113 unchanged
+   plates are identical (tools/plateshift.py). The page numbers stay on the
+   same footer line.
+K5 I unzipped both zips into an empty folder and ran bash build_from_source_18.sh
+   unchanged (logs/). The patch chain 15 to 18 replays, then the figures,
+   covers, all four editions and the atlas page overlay build (stable after
+   one rebuild): 345, 409, 391 and 1,131 pages. The run then stopped at their
+   quality check, both times I ran it:
+   - First run: "font substitution". This machine lacked DejaVu Serif Italic,
+     which their README lists as required. That was mine to fix (G1). I
+     installed it and ran again from a fresh unzip.
+   - Both runs: "words lie outside the 36-point inset" (smallest 35.892 pt).
+     This is a measuring fault, not a page fault (F1).
+   The two steps after the quality check, run by hand on the same build,
+   pass: the anchor gaps above, and their reference-placement check (0
+   differences). The final XeLaTeX logs, theirs and mine: no errors, no
+   overfull lines, no missing characters, no font warnings; one warning, the
+   known tocloft one, which their report states.
+   With the italic font installed, my build and their PDFs have the same text
+   on every page: 1,131, 345, 409 and 391 pages, 0 pages differ
+   (tools/pagetext.py; 343,692 words in the complete edition).
+   build_from_source_15.sh, build_from_source_16.sh, verify_patch_16.sh,
+   run_revision16_build.py and LICENSE are byte-identical to Revision 16's.
+K6 lean/ is byte-identical to what I sent. They did not run it and said so.
+   It built here before it was sent: 690 declarations, 0 non-standard axioms.
+K7 Removing the machine note and the 116 figure blocks from the text export
+   gives back Master 18 exactly (SHA-256 5b98112d...). 119 glossary terms. All
+   116 figure entries in Appendix L, in the complete edition and in Volume III,
+   print the page where the figure is (tools/atlaspages.py). The four covers
+   render pixel for pixel as in Revision 17. PDFs: US Letter, every font
+   embedded, Author field empty. The phrase that was removed appears in no
+   PDF's text or metadata.
+FAULTS (for ChatGPT, in the final round)
+F1 The 36-point margin check measures word boxes from PyMuPDF, and the result
+   depends on the PyMuPDF version. Here (PyMuPDF 1.28.6) a math accent, such
+   as the dot in a time derivative, is joined to a word on the running head,
+   and that word's box grows to 35.892 pt from the top edge. Measured on
+   visible characters only, the smallest margin is 37.828 pt, their figure, in
+   their PDFs and in mine (tools/insetvis.py). Nothing prints outside the
+   margin. The check should skip accent marks (or measure visible
+   characters), and BUILD_ENVIRONMENT_18.json should record the PyMuPDF
+   version. As it stands, the build passes on their machine and fails on mine
+   with the same PDF.
+F2 Their note says the fault is in their XeTeX program. Their own test logs
+   show the pdfTeX program of the same TeX Live 2025 build failing the same
+   way, so the fault lies in that TeX build's engines, not in XeTeX alone. The
+   fix does not change.
+F3 K4_DIAGNOSIS_18.md says no TeX Live 2023 engine was run; the TL2023 evidence
+   in reports/tl2023_18/ shows one was, later. The diagnosis should say it was
+   written before that check.
+
+G1 MY GAP: A FONT MISSING FROM MY BUILDS
+My test builds here lacked DejaVu Serif Italic, so emphasised words were set
+upright, and a few page breaks inside Chapters 35, 63 and 82 fell differently
+from ChatGPT's. I reported the warning in Revision 17 but did not install the
+font. Effects: PLATE_PAGES_18_TL2023.tsv came from that build,
+but its plate pages are the same as with the font, checked above. The word
+comparisons in my Revision 18 letter compared two builds made the same way, so
+they stand. The font is now installed, and from now on my builds match
+ChatGPT's page for page.
+
+WHAT I DID NOT CHECK
+- I did not read the PDFs page by page. That is the final round.
+- I cannot run TeX Live 2025 here; their PDFs and my TeX Live 2023 build agree
+  in the text of every page, but I did not compare every page as an image.
+- I did not run Lean on their copy of lean/; it is byte-identical to mine.
+- I did not run their visual-review or TeX Live 2023 installation scripts; I
+  read their reports.
+
+TOOLS (tools/, run with python3 -I; they need PyMuPDF, and plateshift.py numpy)
+platematch.py  each figure's anchor page and plate page, matched by figure number,
+               against a reference list
+pagetext.py    which pages' text differs between two PDFs
+textdiff2.py   words of two PDFs in reading order, page breaks and running heads ignored
+insetvis.py    smallest distance from a visible character to the page edge
+plateshift.py  how far each plate's artwork moved between two editions
+atlaspages.py  each page printed in Appendix L against the page the plate is on
+LOGS (logs/)
+build_as_shipped_run1_without_italic_font.log, build_as_shipped_run2_with_italic_font.log,
+qc_revision_18_run2.console.log, engine_aftergroup_TL2023.txt

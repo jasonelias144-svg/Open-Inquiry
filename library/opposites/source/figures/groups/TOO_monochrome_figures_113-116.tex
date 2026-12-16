@@ -1,0 +1,170 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array,booktabs}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.77}
+\definecolor{softgray}{gray}{0.95}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.43em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad APPENDIX #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{18pt}{\sffamily\bfseries\Large #3}\par\vspace{7pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% FIGURE 113
+\figurehead{113}{A}{Opposed changes are not necessarily inverse actions}
+Two updates change the same scalar observable in opposite directions. Yet their magnitudes differ, so performing both does not restore the original state.
+\[
+q(x)=x,\quad p(x)=x+2,\quad m(x)=x-1,\qquad
+q(p(x))-q(x)=2,\quad q(m(x))-q(x)=-1.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries] at (4.45,4.07) {Same starting state $x=0$};
+\foreach \yy in {3.18,2.16,1.14}{
+  \draw[->,gray!70] (1.1,\yy)--(6.75,\yy);
+  \foreach \n in {-1,0,1,2}{
+    \pgfmathsetmacro{\xx}{2.95+1.38*\n}
+    \draw (\xx,\yy-0.06)--(\xx,\yy+0.06);
+    \node[font=\footnotesize,below] at (\xx,\yy-0.10) {$\n$};
+  }
+}
+\draw[->,very thick] (2.95,3.45)--(5.71,3.45);
+\draw[->,very thick,dashed] (2.95,2.43)--(1.57,2.43);
+\draw[->,very thick] (2.95,1.41)--(4.33,1.41);
+\node[anchor=west,font=\footnotesize] at (6.98,3.40) {$p$: $+2$};
+\node[anchor=west,font=\footnotesize] at (6.98,2.38) {$m$: $-1$};
+\node[anchor=west,font=\footnotesize] at (6.98,1.36) {$p\circ m$: $+1$};
+\end{tikzpicture}
+\end{center}
+\[
+p\circ m(x)=m\circ p(x)=x+1\neq x; \qquad p^{-1}(x)=x-2\neq m(x).
+\]
+\capline{Reading the figure}\par
+Opposite signs in a selected effect establish a comparison of effects, not a two-sided inverse. Equal-and-opposite increments would have been a different hypothesis.
+\scope{Appendix A.6, the constructed $+2$ and $-1$ control. Domain $\mathbb{R}$, total translations, common observable $q(x)=x$. No conclusion follows about practical or ethical counteraction outside this model.}
+\xref{FIGURE 20: OPPOSED FORCES CAN PRESERVE A NET MOMENT}
+\xref{FIGURE 89: A COMPLETED REPAIR NEED NOT ERASE AN INCURRED LOSS}
+\xref{FIGURE 110: TWO SELF-UNDOING OPERATIONS NEED NOT COMPOSE TO ONE}
+\newpage
+% FIGURE 114
+\figurehead{114}{B}{An inverse image is not an inverse function}
+The notation $f^{-1}$ can identify a \emph{set of preimages} without supplying a single-valued inverse map. The source and target types decide the question.
+\[
+f:\mathbb{R}\to[0,\infty),\quad f(x)=x^2,
+\qquad f^{-1}[\{4\}]=\{-2,2\}.
+\]
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[at={(0cm,0cm)},anchor=south west,width=7.2cm,height=6.0cm,xmin=-2.75,xmax=2.75,ymin=-0.35,ymax=6.3,axis lines=left,
+ xtick={-2,0,2},ytick={0,4},grid=major,grid style={gray!18},xlabel={$x$},ylabel={$f(x)$},ticklabel style={font=\small},label style={font=\small},clip=false]
+ \addplot[thick,black,domain=-2.5:2.5,samples=80]{x^2};
+ \addplot[dashed,gray] coordinates {(-2.7,4)(2.7,4)};
+ \addplot[only marks,mark=*,mark size=2.2pt] coordinates {(-2,4)(2,4)};
+ \node[anchor=south east,font=\footnotesize] at (axis cs:-0.15,5.2) {$(-2,4)$};
+ \node[anchor=south west,font=\footnotesize] at (axis cs:0.15,5.2) {$(2,4)$};
+\end{axis}
+\begin{axis}[at={(7.65cm,0cm)},anchor=south west,width=4.9cm,height=6.0cm,xmin=-0.1,xmax=2.7,ymin=-0.35,ymax=6.3,axis lines=left,
+ xtick={0,2},ytick={0,4},grid=major,grid style={gray!18},xlabel={$x\ge0$},ylabel={},ticklabel style={font=\small},label style={font=\small},clip=false]
+ \addplot[thick,black,domain=0:2.5,samples=80]{x^2};
+ \addplot[only marks,mark=*,mark size=2.2pt] coordinates {(2,4)};
+ \node[anchor=south west,font=\footnotesize] at (axis cs:0.25,5.2) {$2\mapsto4$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\[
+\underbrace{f^{-1}[\{4\}]}_{\text{set of inputs}}=\{-2,2\},\qquad
+f_{+}:[0,\infty)\overset{\sim}{\longrightarrow}[0,\infty),\quad f_{+}^{-1}(y)=\sqrt y.
+\]
+\capline{Reading the figure}\par
+The unrestricted map has two inputs for the output $4$, so it has no inverse \emph{function} on those carriers. Restricting the input carrier changes the invertibility question.
+\scope{Appendix B.3 and C.1. Real quadratic map; exact domain and codomain are part of each claim. The inverse-image construction is meaningful even where the function is not bijective.}
+\xref{FIGURE 26: PRESERVATION IS NOT ALWAYS EQUIVALENCE}
+\xref{FIGURE 34: A REVERSIBLE COMPUTATION RETAINS THE DISTINCTION}
+\xref{FIGURE 100: THE MINIMUM REPORT DEPENDS ON THE QUESTIONS ASKED}
+\newpage
+% FIGURE 115
+\figurehead{115}{C}{Witnesses change when quantifier order changes}
+Both statements use the same carrier and the same equality relation. Changing the order of quantifiers changes whether witnesses may depend on the selected input.
+\[
+X=\{0,1\},\qquad R(x,y)\iff y=x.
+\]
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\node[font=\sffamily\bfseries] at (3,4.65) {One truth table};
+\node[font=\footnotesize] at (3,4.10) {row = selected $x$, column = candidate $y$};
+\foreach \i in {0,1}{
+ \foreach \j in {0,1}{
+  \draw[fill=gray!6] (1.45+2.1*\j,1.1+1.03*\i) rectangle ++(2.1,1.03);
+ }
+}
+\node[font=\footnotesize] at (2.5,3.50) {$y=0$};\node[font=\footnotesize] at (4.6,3.50) {$y=1$};
+\node[font=\footnotesize,anchor=east] at (1.23,2.65) {$x=0$};
+\node[font=\footnotesize,anchor=east] at (1.23,1.65) {$x=1$};
+\node[fill=black,circle,inner sep=3.0pt] at (2.5,2.63) {};
+\node[fill=black,circle,inner sep=3.0pt] at (4.6,1.61) {};
+\node[font=\footnotesize,anchor=west] at (6.0,2.63) {True cells: $(0,0)$ and $(1,1)$};
+\node[font=\footnotesize,anchor=west] at (6.0,1.67) {Every row has one witness.};
+\node[font=\footnotesize,anchor=west] at (6.0,1.12) {Neither column covers both rows.};
+\draw[thin,gray!65] (1.20,0.70)--(10.6,0.70);
+\end{tikzpicture}
+\end{center}
+\[
+\begin{aligned}
+\forall x\in X\;\exists y\in X : R(x,y)&\quad\text{true},\\[3pt]
+\exists y\in X\;\forall x\in X : R(x,y)&\quad\text{false}.
+\end{aligned}
+\]
+\capline{Reading the figure}\par
+For the first statement, choose $y=x$ separately for each row. For the second, a \emph{single} column would need to contain a true cell in every row; none does.
+\scope{Appendix C.2 and B.2. Exhaustive two-element classical carrier. The counterexample concerns quantifier order and does not claim that every differently ordered quantified pair has different truth values.}
+\xref{FIGURE 21: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\xref{FIGURE 99: FINITE AGREEMENT DOES NOT IDENTIFY AN UNRESTRICTED RULE}
+\xref{FIGURE 103: A TYPED MAP CAN DERIVE A SOLE-SPEAKER ANSWER}
+\newpage
+% FIGURE 116
+\figurehead{116}{D}{Inverting a map is not iterating its action}
+An inversion operator acts on \emph{bijections}. It returns a transformation's inverse, not the effect of applying that same transformation twice to a state.
+\[
+X=\{0,1,2\},\quad f(x)=x+1\pmod3,\quad f^{-1}(x)=x-1\pmod3.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries] at (2.8,4.5) {$f$: forward cycle};
+\node[font=\sffamily\bfseries] at (8.1,4.5) {$f^{-1}$: reverse cycle};
+\foreach \prefix/\shift in {a/0,b/5.3}{
+ \node[circle,draw,minimum size=9mm] (\prefix0) at (2.8+\shift,3.67) {$0$};
+ \node[circle,draw,minimum size=9mm] (\prefix1) at (1.5+\shift,1.65) {$1$};
+ \node[circle,draw,minimum size=9mm] (\prefix2) at (4.1+\shift,1.65) {$2$};
+}
+\draw[->,very thick] (a0) to[bend right=14] (a1);
+\draw[->,very thick] (a1) to[bend right=14] (a2);
+\draw[->,very thick] (a2) to[bend right=14] (a0);
+\draw[->,very thick,dashed] (b0) to[bend left=14] (b2);
+\draw[->,very thick,dashed] (b2) to[bend left=14] (b1);
+\draw[->,very thick,dashed] (b1) to[bend left=14] (b0);
+\node[font=\footnotesize] at (2.8,0.90) {$f^3=\mathrm{id}_X$};
+\node[font=\footnotesize] at (8.1,0.90) {$(f^{-1})^3=\mathrm{id}_X$};
+\draw[<->,thick] (4.8,3.72)--(6.05,3.72);
+\node[font=\footnotesize,above] at (5.42,3.79) {$\mathrm{Inv}$};
+\end{tikzpicture}
+\end{center}
+\[
+\underbrace{\mathrm{Inv}(\mathrm{Inv}(f))}_{\text{operation on maps}}=f,
+\qquad \underbrace{f^2}_{\text{operation on states}}=f^{-1}\ne\mathrm{id}_X.
+\]
+\capline{Reading the figure}\par
+Inversion on $\operatorname{Bij}(X)$ is an involution. The map $f$ on $X$ is \emph{not} an involution. The input carriers differ: bijections in one claim, states in the other.
+\scope{Appendix D.3; finite, complete three-state example. On $\operatorname{Bij}(X)$, the fixed points of $\mathrm{Inv}$ are exactly the involutive maps, including nonidentity ones.}
+\xref{FIGURE 17: TWO-STEP RETURN DOES NOT REQUIRE EXCHANGE}
+\xref{FIGURE 108: A THREE-CYCLE CANNOT BECOME AN EXACT TWO-STATE FLIP}
+\xref{FIGURE 110: TWO SELF-UNDOING OPERATIONS NEED NOT COMPOSE TO ONE}
+\end{document}

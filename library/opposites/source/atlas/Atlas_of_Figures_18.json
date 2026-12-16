@@ -1,0 +1,2286 @@
+{
+  "SPDX-License-Identifier": "CC0-1.0",
+  "version": "18",
+  "figures": [
+    {
+      "number": 1,
+      "stable_id": 1,
+      "title": "Four regions of a predicate pair",
+      "chapter": "12",
+      "page": 97,
+      "family": "Distinguish",
+      "operations": [
+        "52",
+        "55"
+      ],
+      "key_point": "The four regions partition \\(X\\); particular regions need not be occupied in other models."
+    },
+    {
+      "number": 2,
+      "stable_id": 17,
+      "title": "Two-step return does not require exchange",
+      "chapter": "23",
+      "page": 169,
+      "family": "Transform",
+      "operations": [
+        "2",
+        "17",
+        "40",
+        "54",
+        "56",
+        "58",
+        "62",
+        "63"
+      ],
+      "key_point": "The same two-step law permits both two-element orbits and singletons. Here \\(R\\) fixes exactly the eight palindromic words; \\(C\\) fixes none. A word may be fixed under one operation and exchanged under another."
+    },
+    {
+      "number": 3,
+      "stable_id": 2,
+      "title": "Six-line rotation: one orbit of length six",
+      "chapter": "25.4",
+      "page": 185,
+      "family": "Transform",
+      "operations": [
+        "2"
+      ],
+      "key_point": "Six distinct states occur before this word returns. A different word can have a shorter orbit."
+    },
+    {
+      "number": 4,
+      "stable_id": 29,
+      "title": "Opposition, orthogonality, independence",
+      "chapter": "28",
+      "page": 203,
+      "family": "Distinguish",
+      "operations": [
+        "8"
+      ],
+      "key_point": "In the first panel, two arrows occupy the same line with opposite orientations, so they are dependent. The second panel shows independent perpendicular directions. The third retains independence without perpendicularity: a diagonal can be independent of a horizontal vector even when their inner product is nonzero."
+    },
+    {
+      "number": 5,
+      "stable_id": 25,
+      "title": "The same matrix can lose its inverse",
+      "chapter": "28",
+      "page": 206,
+      "family": "Transform",
+      "operations": [
+        "9",
+        "38",
+        "54",
+        "63"
+      ],
+      "key_point": "Over the reals, the image of each basis vector is distinct and the map is invertible. Over the binary field, the two inputs have the same image. Restoring an input from the output is no longer possible for all inputs."
+    },
+    {
+      "number": 6,
+      "stable_id": 26,
+      "title": "Preservation is not always equivalence",
+      "chapter": "29",
+      "page": 214,
+      "family": "Preserve",
+      "operations": [
+        "23",
+        "60",
+        "67"
+      ],
+      "key_point": "The grey horizontal arrows give a one-to-one correspondence between elements. The black vertical arrow is a relation available only in the target. Every source comparison survives, but the target admits a comparison that has no source counterpart."
+    },
+    {
+      "number": 7,
+      "stable_id": 19,
+      "title": "A conserved product does not bound the state",
+      "chapter": "30",
+      "page": 221,
+      "family": "Bound",
+      "operations": [
+        "25"
+      ],
+      "key_point": "Every point on the curve shares the value \\(I=1\\). That equality neither bounds \\(x\\) nor supplies access between arbitrary points. The particular update visits a discrete subset: \\((3,1/3)\\) lies on the level curve but is not reached from \\((1,1)\\) by any nonnegative integer iterate."
+    },
+    {
+      "number": 8,
+      "stable_id": 21,
+      "title": "Every pair can work while the whole cannot",
+      "chapter": "35",
+      "page": 249,
+      "family": "Bound",
+      "operations": [
+        "20",
+        "23",
+        "61",
+        "65"
+      ],
+      "key_point": "Each pair of conditions admits a configuration, but the witnesses differ. Compatibility of all pairs does not supply one witness satisfying the conjunction. A soft optimum repairs the optimization problem, not the impossible hard conjunction."
+    },
+    {
+      "number": 9,
+      "stable_id": 27,
+      "title": "The available repair depends on the boundary",
+      "chapter": "37",
+      "page": 265,
+      "family": "Bound",
+      "operations": [
+        "10",
+        "26",
+        "30",
+        "33",
+        "53"
+      ],
+      "key_point": "The dashed triangles are budget-feasible configurations; the shaded portions also satisfy the target ratio. Both arrows remain within their respective budgets. Neither starts inside the target, so the repair condition is achieved at the endpoint, not at every intermediate state."
+    },
+    {
+      "number": 10,
+      "stable_id": 38,
+      "title": "Regular samples can conceal different motion",
+      "chapter": "42, 53",
+      "page": 292,
+      "family": "Observe",
+      "operations": [
+        "14",
+        "45"
+      ],
+      "key_point": "The continuous traces complete different numbers of cycles between the same observation times. Here every observed state equals \\(1\\); a constant sampled record therefore cannot establish continuous rest or distinguish the two positive frequencies."
+    },
+    {
+      "number": 11,
+      "stable_id": 22,
+      "title": "One report can hide a relevant difference",
+      "chapter": "44",
+      "page": 305,
+      "family": "Preserve",
+      "operations": [
+        "5",
+        "16",
+        "21",
+        "24",
+        "37",
+        "42",
+        "46",
+        "47"
+      ],
+      "key_point": "The shaded band identifies the target at the fine level. The arrows show what the coarse report retains. Different fine values may reach the same label even when one belongs to the target and the other does not."
+    },
+    {
+      "number": 12,
+      "stable_id": 23,
+      "title": "Lost detail can coexist with exact prediction",
+      "chapter": "45",
+      "page": 313,
+      "family": "Preserve",
+      "operations": [
+        "50"
+      ],
+      "key_point": "The commuting square makes report-level prediction exact; the plot reveals different fine magnitudes under different positive gains. Identical sign sequences do not imply identical fine trajectories, boundedness, or convergence."
+    },
+    {
+      "number": 13,
+      "stable_id": 41,
+      "title": "The same position, two recoverable velocities",
+      "chapter": "46",
+      "page": 320,
+      "family": "Observe",
+      "operations": [
+        "14",
+        "29"
+      ],
+      "key_point": "Line style identifies the candidate trajectory. The open marker is their shared present report. Knowing just that marker does not determine the next position; retaining the earlier report does so under the stipulated model."
+    },
+    {
+      "number": 14,
+      "stable_id": 43,
+      "title": "Resonance is a response, not a guaranteed reception",
+      "chapter": "47",
+      "page": 325,
+      "family": "Observe",
+      "operations": [
+        "29"
+      ],
+      "key_point": "The solid and dashed curves use the same axes and forcing scale, changing only damping. Their peak locations lie below \\(\\omega_0\\); greater damping broadens the response and can eliminate a nonzero displacement peak entirely."
+    },
+    {
+      "number": 15,
+      "stable_id": 42,
+      "title": "A reference turns phase into a readable distinction",
+      "chapter": "47",
+      "page": 328,
+      "family": "Observe",
+      "operations": [
+        "14"
+      ],
+      "key_point": "Opposite phases produce the same mean squared field, but opposite in-phase quadratures. A shared time origin and calibrated reference determine which sign is assigned to each message."
+    },
+    {
+      "number": 16,
+      "stable_id": 44,
+      "title": "Interference reveals phase only to the extent measured",
+      "chapter": "47",
+      "page": 329,
+      "family": "Observe",
+      "operations": [
+        "8"
+      ],
+      "key_point": "The reference changes the cross term, not the underlying candidate phasors. In the left complex plane both have equal modulus; on the right the two receiver configurations retain different distinctions."
+    },
+    {
+      "number": 17,
+      "stable_id": 45,
+      "title": "A code does not carry its context for free",
+      "chapter": "48",
+      "page": 338,
+      "family": "Preserve",
+      "operations": [
+        "9"
+      ],
+      "key_point": "Each square represents one codeword, not one binary digit. The two source grids contain 128 distinct pairs; the destination grid contains the 64 six-bit messages. The outlined cells illustrate two cases whose codeword is identical."
+    },
+    {
+      "number": 18,
+      "stable_id": 46,
+      "title": "A report is sufficient only relative to its task",
+      "chapter": "49",
+      "page": 342,
+      "family": "Distinguish",
+      "operations": [
+        "22",
+        "46",
+        "47"
+      ],
+      "key_point": "The two panels preserve the states \\(u,v\\) and their shared report. Only the acceptability sets change. The left task permits the common policy action \\emph{wait}; the right task does not permit any report-only policy guaranteed to succeed for both states."
+    },
+    {
+      "number": 19,
+      "stable_id": 47,
+      "title": "A possible state is not yet a reachable state",
+      "chapter": "50",
+      "page": 351,
+      "family": "Bound",
+      "operations": [
+        "10",
+        "20",
+        "26",
+        "27",
+        "31",
+        "38",
+        "41",
+        "43",
+        "50"
+      ],
+      "key_point": "The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available \\emph{wait} action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching \\(O\\) from \\(L\\) at any horizon in this model."
+    },
+    {
+      "number": 20,
+      "stable_id": 48,
+      "title": "Reaching zero does not determine what happens next",
+      "chapter": "51",
+      "page": 360,
+      "family": "Respond",
+      "operations": [
+        "12",
+        "28",
+        "64"
+      ],
+      "key_point": "Both systems start at \\(e_0=1\\). The delayed system also starts with \\(e_{-1}=1\\). For \\(k=1\\), the immediate rule stays at zero; the delayed sequence is \\(1,0,-1,-1,0,1,1\\), returning as an ordered pair after six steps."
+    },
+    {
+      "number": 21,
+      "stable_id": 18,
+      "title": "Stability includes states that do not attract",
+      "chapter": "52",
+      "page": 366,
+      "family": "Respond",
+      "operations": [
+        "40",
+        "44",
+        "64"
+      ],
+      "key_point": "The boundary gains \\(k=0\\) and \\(k=2\\) preserve small initial errors in magnitude, but do not draw nonzero errors toward zero. The strict interior attracts; outside the closed interval, arbitrarily small errors grow beyond any fixed tolerance."
+    },
+    {
+      "number": 22,
+      "stable_id": 3,
+      "title": "Amplitude recovery with phase retention",
+      "chapter": "53.7",
+      "page": 375,
+      "family": "Preserve",
+      "operations": [
+        "44"
+      ],
+      "key_point": "Attraction to an orbit as a set does not imply convergence to a prescribed phase."
+    },
+    {
+      "number": 23,
+      "stable_id": 13,
+      "title": "Locking is not the same as stability",
+      "chapter": "54",
+      "page": 380,
+      "family": "Respond",
+      "operations": [
+        "12",
+        "44"
+      ],
+      "key_point": "The filled point attracts nearby relative phases. The open point is a fixed phase too, but nearby phases move away. At either exact fixed point both oscillators advance at the same instantaneous rate, even though their uncoupled natural frequencies differ. The common phase continues to advance."
+    },
+    {
+      "number": 24,
+      "stable_id": 37,
+      "title": "A missing first harmonic is not missing order",
+      "chapter": "55",
+      "page": 388,
+      "family": "Observe",
+      "operations": [
+        "7"
+      ],
+      "key_point": "All circles and all bars use the same scale. Overlapping phase markers display their multiplicities explicitly. The first harmonic measures a vector sum; it is not a complete report of how the four labeled phases are arranged."
+    },
+    {
+      "number": 25,
+      "stable_id": 28,
+      "title": "Separate bounds do not give joint reachability",
+      "chapter": "57",
+      "page": 404,
+      "family": "Bound",
+      "operations": [
+        "10"
+      ],
+      "key_point": "Each terminal coordinate separately lies inside its marginal bound. But that does not mean every combination of admissible coordinate values can be attained by one control history. At zero terminal velocity, the maximum position is \\(1/4\\), not \\(1/2\\)."
+    },
+    {
+      "number": 26,
+      "stable_id": 49,
+      "title": "Disturbance and uncertainty consume different margins",
+      "chapter": "58",
+      "page": 410,
+      "family": "Bound",
+      "operations": [
+        "30"
+      ],
+      "key_point": "The dark interval marks \\(K\\), the upper grey segment is the unchanged candidate set \\(I\\), and the arrow marks the nearest remaining margin. Increasing \\(D\\) reduces \\(R\\) while leaving this reported \\(I\\) unchanged."
+    },
+    {
+      "number": 27,
+      "stable_id": 50,
+      "title": "One uncertainty growth, two different deadlines",
+      "chapter": "59",
+      "page": 421,
+      "family": "Observe",
+      "operations": [
+        "29",
+        "33"
+      ],
+      "key_point": "The solid curve is the exact worst-case half-width for the stipulated hold. The lower dotted threshold is \\(R-|\\hat\\xi|\\) and the upper dashed threshold is \\(b-|\\hat\\xi|\\). Their intersections determine two different time budgets."
+    },
+    {
+      "number": 28,
+      "stable_id": 51,
+      "title": "A soft penalty is not a hard boundary",
+      "chapter": "60",
+      "page": 427,
+      "family": "Bound",
+      "operations": [
+        "6",
+        "18",
+        "26",
+        "53"
+      ],
+      "key_point": "The grey half of the graph is the range admissible under a hypothetical hard cap. Both plotted penalties still optimize to its right. Greater penalty weight reduces, but does not eliminate, the violation in this example."
+    },
+    {
+      "number": 29,
+      "stable_id": 52,
+      "title": "Waiting can preserve the state while closing its options",
+      "chapter": "61",
+      "page": 434,
+      "family": "Respond",
+      "operations": [
+        "12",
+        "35",
+        "64"
+      ],
+      "key_point": "From \\(s\\) with one update left, completing reaches \\(g\\) and exiting reaches \\(e\\). Waiting returns to the same visible \\(s\\), but at \\(N\\) no update remains for either goal. The endpoint boxes show goal sets, not new states."
+    },
+    {
+      "number": 30,
+      "stable_id": 30,
+      "title": "Inclusive OR and exclusive OR",
+      "chapter": "63",
+      "page": 448,
+      "family": "Distinguish",
+      "operations": [
+        "4",
+        "49",
+        "52"
+      ],
+      "key_point": "The diagrams hold the regions fixed while changing only which regions are admitted. Their different treatment of the overlap corresponds exactly to the last row of the truth table. A common two-input alphabet does not determine a common operation."
+    },
+    {
+      "number": 31,
+      "stable_id": 53,
+      "title": "One graded predicate, several crisp questions",
+      "chapter": "64",
+      "page": 455,
+      "family": "Preserve",
+      "operations": [
+        "5",
+        "24",
+        "48"
+      ],
+      "key_point": "The upper ramp assigns a grade to each selected tone. The lower three intervals are crisp subsets of the same carrier. All left endpoints are included because the cut uses \\(\\ge\\), not \\(>\\)."
+    },
+    {
+      "number": 32,
+      "stable_id": 54,
+      "title": "The middle can be fully present",
+      "chapter": "64",
+      "page": 458,
+      "family": "Distinguish",
+      "operations": [
+        "22"
+      ],
+      "key_point": "The three plots share the same horizontal and vertical scales. Their values at the marked middle coordinate are \\(0,1,0\\). Changing the predicate changes what ``full membership'' means, not where the tone lies."
+    },
+    {
+      "number": 33,
+      "stable_id": 56,
+      "title": "The same relations yield different compositions",
+      "chapter": "65",
+      "page": 462,
+      "family": "Transform",
+      "operations": [
+        "4",
+        "19"
+      ],
+      "key_point": "The two highlighted paths above show how one output entry is computed. The three matrices below evaluate all four input/output pairs. No input edge weight changes between columns."
+    },
+    {
+      "number": 34,
+      "stable_id": 55,
+      "title": "The negation stays fixed while the conjunction changes",
+      "chapter": "65",
+      "page": 464,
+      "family": "Transform",
+      "operations": [
+        "4",
+        "19"
+      ],
+      "key_point": "The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses \\L{}ukasiewicz strong conjunction. Each is evaluated at \\(v=1-u\\); the coordinate and negation stay fixed."
+    },
+    {
+      "number": 35,
+      "stable_id": 57,
+      "title": "The same coordinates can describe a different change",
+      "chapter": "66",
+      "page": 472,
+      "family": "Transform",
+      "operations": [
+        "1"
+      ],
+      "key_point": "The left route changes labels used to describe \\(|0\\rangle\\), leaving its computational-zero test certain. The right route keeps the computational test fixed but actively applies \\(H_d\\), reducing that test probability to \\(1/2\\)."
+    },
+    {
+      "number": 36,
+      "stable_id": 58,
+      "title": "Identical outcome counts can conceal different states",
+      "chapter": "66",
+      "page": 475,
+      "family": "Preserve",
+      "operations": [
+        "5",
+        "42"
+      ],
+      "key_point": "All three rows have \\(p_Z(0)=1/2\\). In the \\(X\\) basis, the plus-outcome probabilities are \\(1\\), \\(0\\), and \\(1/2\\); the purities are \\(1\\), \\(1\\), and \\(1/2\\). The same visible balance therefore supports different underlying descriptions."
+    },
+    {
+      "number": 37,
+      "stable_id": 31,
+      "title": "The join is a span, not a set union",
+      "chapter": "67",
+      "page": 479,
+      "family": "Distinguish",
+      "operations": [
+        "3"
+      ],
+      "key_point": "Every distinct middle ray meets another middle ray in the zero subspace; every two distinct rays span \\(\\mathcal H\\). Hence \\(B\\vee C=\\mathcal H\\) even though neither \\(B\\) nor \\(C\\) contains \\(A\\). The upper and lower nodes are not Boolean truth values, and the zero subspace is not the empty set."
+    },
+    {
+      "number": 38,
+      "stable_id": 59,
+      "title": "Changing measurement order changes the branches",
+      "chapter": "67",
+      "page": 485,
+      "family": "Observe",
+      "operations": [
+        "8"
+      ],
+      "key_point": "The four labels in each panel refer to that panel's \\emph{first} and \\emph{second} tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: \\(|+\\rangle\\) after \\(P,Q\\) versus \\(|0\\rangle\\) after \\(Q,P\\)."
+    },
+    {
+      "number": 39,
+      "stable_id": 32,
+      "title": "Equal local states, unequal joint correlations",
+      "chapter": "68",
+      "page": 489,
+      "family": "Preserve",
+      "operations": [
+        "8"
+      ],
+      "key_point": "Each \\(2\\times2\\) grid gives the joint probabilities for ordered outcomes \\((A,B)\\in\\{+1,-1\\}^2\\). The upper row matches between preparations. The lower row separates them. Neither subsystem alone reveals the distinction because each local measurement is individually unbiased in both preparations."
+    },
+    {
+      "number": 40,
+      "stable_id": 60,
+      "title": "Four locally identical states have four joint sign profiles",
+      "chapter": "68",
+      "page": 492,
+      "family": "Distinguish",
+      "operations": [
+        "8"
+      ],
+      "key_point": "Each quadrant represents one Bell state with definite \\(XX\\) and \\(ZZ\\) eigenvalues. The four states differ only in joint sign profiles here; every local single-qubit state is \\(I_2/2\\). The \\(YY\\) sign follows from the operator identity."
+    },
+    {
+      "number": 41,
+      "stable_id": 33,
+      "title": "One answer, two retained histories",
+      "chapter": "69",
+      "page": 499,
+      "family": "Observe",
+      "operations": [
+        "12"
+      ],
+      "key_point": "The upper track records three points in a nine-transition machine run; it does not suppress the intervening steps from the count. The lower track implements the numerical successor directly, stage by stage, without simulating the machine's head motion."
+    },
+    {
+      "number": 42,
+      "stable_id": 34,
+      "title": "A reversible computation retains the distinction",
+      "chapter": "70",
+      "page": 506,
+      "family": "Transform",
+      "operations": [
+        "9",
+        "37",
+        "42",
+        "60"
+      ],
+      "key_point": "The left map cannot be inverted from its single output bit. The right map is the restriction of a reversible three-bit permutation to the prepared inputs \\(c=0\\). Its outputs are distinct. On the full eight-element carrier, Toffoli exchanges \\(110\\) and \\(111\\) and fixes the other six strings."
+    },
+    {
+      "number": 43,
+      "stable_id": 35,
+      "title": "Phase becomes an observable amplitude difference",
+      "chapter": "71",
+      "page": 516,
+      "family": "Observe",
+      "operations": [
+        "7"
+      ],
+      "key_point": "The three panels share a common amplitude scale and keep all four basis labels fixed. Only the marked branch \\(11\\) changes sign under the oracle. The diffuser reflects amplitudes about their mean, cancelling the other three and concentrating the normalized state at \\(11\\)."
+    },
+    {
+      "number": 44,
+      "stable_id": 39,
+      "title": "The Fourier transform tests retained coherence",
+      "chapter": "71",
+      "page": 519,
+      "family": "Observe",
+      "operations": [
+        "7"
+      ],
+      "key_point": "Each plotted height is a probability on a shared vertical scale. A four-periodic residue class in a 16-address register produces support at frequencies \\(0,4,8,12\\). An equally weighted classical mixture of those addresses instead produces a flat distribution after the same unitary transform."
+    },
+    {
+      "number": 45,
+      "stable_id": 36,
+      "title": "A query advantage is not a total-cost theorem",
+      "chapter": "72",
+      "page": 530,
+      "family": "Bound",
+      "operations": [
+        "6"
+      ],
+      "key_point": "All bars use one common horizontal scale. With one search, setup overwhelms the stipulated quantum core. When 100 equivalent searches share setup, each receives a \\(10{,}000\\)-unit setup charge instead of \\(1{,}000{,}000\\), while the three complete runs still cost \\(30{,}000\\) per search."
+    },
+    {
+      "number": 46,
+      "stable_id": 61,
+      "title": "An exact Boolean context is not the whole quantum lattice",
+      "chapter": "73",
+      "page": 536,
+      "family": "Transform",
+      "operations": [
+        "3"
+      ],
+      "key_point": "The arrows map \\(\\varnothing,\\{a\\},\\{b\\},X\\) to \\(\\{0_H\\},\\langle e_a\\rangle,\\langle e_b\\rangle,H\\). The slanted line is a valid quantum proposition but has no preimage under \\(J\\)."
+    },
+    {
+      "number": 47,
+      "stable_id": 20,
+      "title": "Opposed forces can preserve a net moment",
+      "chapter": "76",
+      "page": 558,
+      "family": "Preserve",
+      "operations": [
+        "11",
+        "25",
+        "51",
+        "59"
+      ],
+      "key_point": "The two force vectors cancel as a resultant, but their moments add. Zero net force preserves center-of-mass momentum; it does not force angular momentum about \\(C\\) to remain unchanged. The separation of the two lines of action is essential."
+    },
+    {
+      "number": 48,
+      "stable_id": 24,
+      "title": "Stationary action need not be least action",
+      "chapter": "77",
+      "page": 566,
+      "family": "Bound",
+      "operations": [
+        "6",
+        "18"
+      ],
+      "key_point": "Both directions have zero first variation at the central path. Yet arbitrarily small allowed departures can either decrease or increase the action. The zero path is stationary but is a saddle of this functional, not a minimum."
+    },
+    {
+      "number": 49,
+      "stable_id": 62,
+      "title": "Attraction and localization together select a finite scale",
+      "chapter": "78",
+      "page": 573,
+      "family": "Bound",
+      "operations": [
+        "6",
+        "13"
+      ],
+      "key_point": "The negative potential contribution keeps decreasing toward smaller \\(a\\), but the positive kinetic contribution diverges more quickly. The total reaches \\(E_1\\) at \\(a_H\\), then approaches the binding threshold \\(0\\) from below at large width."
+    },
+    {
+      "number": 50,
+      "stable_id": 14,
+      "title": "One reflection, three different responses",
+      "chapter": "80",
+      "page": 585,
+      "family": "Respond",
+      "operations": [
+        "2"
+      ],
+      "key_point": "At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear \\emph{component} changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow."
+    },
+    {
+      "number": 51,
+      "stable_id": 15,
+      "title": "Reversal changes signs, not every observable",
+      "chapter": "81",
+      "page": 596,
+      "family": "Transform",
+      "operations": [
+        "2",
+        "51"
+      ],
+      "key_point": "The vertical dotted lines mark the core boundary \\(s=1\\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the \\emph{same} pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone."
+    },
+    {
+      "number": 52,
+      "stable_id": 40,
+      "title": "The same initial shape can have opposed futures",
+      "chapter": "82",
+      "page": 603,
+      "family": "Transform",
+      "operations": [
+        "14"
+      ],
+      "key_point": "All three panels retain the same spatial and vertical scales. Solid and dashed curves denote two exact solutions of the same ideal wave equation. At one-quarter period the two displacements are opposites, despite their identical initial shape."
+    },
+    {
+      "number": 53,
+      "stable_id": 16,
+      "title": "A vanishing displacement is not a node",
+      "chapter": "82",
+      "page": 606,
+      "family": "Observe",
+      "operations": [
+        "29"
+      ],
+      "key_point": "The same standing mode reverses its displacement profile after half a period. At a quarter period the entire string crosses the equilibrium line, but only the three marked positions remain at zero displacement for the complete motion. The zero-displacement instant instead has maximal total kinetic energy in the ideal mode. \\[ A\\sin(k_2x)\\cos(\\omega_2t) =\\frac A2\\bigl[\\sin(k_2x-\\omega_2t)+\\sin(k_2x+\\omega_2t)\\bigr]. \\]"
+    },
+    {
+      "number": 54,
+      "stable_id": 63,
+      "title": "A narrower resonance retains a longer decay",
+      "chapter": "83",
+      "page": 614,
+      "family": "Respond",
+      "operations": [
+        "40"
+      ],
+      "key_point": "At \\(\\omega_0=1\\,\\mathrm{rad/s}\\) and \\(\\gamma=0.1\\,\\mathrm{s}^{-1}\\), the full width at half maximum of absorbed power is \\(0.1\\,\\mathrm{rad/s}\\); after the drive stops, the free amplitude envelope drops by \\(e^{-1}\\) in \\(20\\,\\mathrm{s}\\)."
+    },
+    {
+      "number": 55,
+      "stable_id": 64,
+      "title": "Opposite rates can cancel while amplitudes remain",
+      "chapter": "84",
+      "page": 620,
+      "family": "Preserve",
+      "operations": [
+        "11",
+        "13",
+        "39",
+        "44"
+      ],
+      "key_point": "The plotted example takes dimensionless \\(\\varphi\\) and \\(a=a_0/f_*=1\\), \\(u=u_0/f_*=1\\), \\(c=c_0/(f_*\\ell_*^2)=2\\). Then \\(m=\\sqrt\\varepsilon\\), \\(\\xi_-/\\ell_*=1/\\sqrt\\varepsilon\\), and their product is \\(1\\). Changing \\(u\\) to \\(4\\) halves the product; changing \\(c\\) to \\(8\\) doubles it."
+    },
+    {
+      "number": 56,
+      "stable_id": 65,
+      "title": "The anchor, not just the units, controls a ratio",
+      "chapter": "85",
+      "page": 628,
+      "family": "Transform",
+      "operations": [
+        "1",
+        "13",
+        "17"
+      ],
+      "key_point": "Changing the coordinate origin reassigns numbers to unchanged positions. The ratio of coordinates changes; the fraction of the distance from \\(P_0\\) to \\(P_2\\) occupied by \\(P_0P_1\\) does not."
+    },
+    {
+      "number": 57,
+      "stable_id": 66,
+      "title": "Changing one relation while keeping another",
+      "chapter": "86",
+      "page": 642,
+      "family": "Distinguish",
+      "operations": [
+        "15"
+      ],
+      "key_point": "The shaded upper-right cell illustrates the combined description. Merely changing position does not prove that connection was maintained; merely preserving contact does not prove that the response was suitably flexible."
+    },
+    {
+      "number": 58,
+      "stable_id": 67,
+      "title": "Balance depends on motion, not only position",
+      "chapter": "87",
+      "page": 646,
+      "family": "Bound",
+      "operations": [
+        "10",
+        "15"
+      ],
+      "key_point": "The shaded strip is the set \\(|x_0+v_0/\\omega_0|\\le b\\). State \\(C\\) starts outside the static support interval but has enough inward velocity for nominal capture under the stated idealization."
+    },
+    {
+      "number": 59,
+      "stable_id": 68,
+      "title": "Equal net torque can conceal different opposing efforts",
+      "chapter": "88",
+      "page": 651,
+      "family": "Respond",
+      "operations": [
+        "11"
+      ],
+      "key_point": "Both open bars have the same width, representing \\(5\\) N\\,m. Case A has \\(5\\) N\\,m greater positive and opposing components than case B; both give the same net mechanical power at the stipulated angular velocity."
+    },
+    {
+      "number": 60,
+      "stable_id": 69,
+      "title": "One transfer, several simultaneous questions",
+      "chapter": "89",
+      "page": 660,
+      "family": "Respond",
+      "operations": [
+        "15",
+        "36"
+      ],
+      "key_point": "At the midpoint of this illustrative loading path, both feet supply half the vertical normal reaction. The five lower labels pose simultaneous questions about how to attempt and assess the step; they do not calculate whether the next foot lift is dynamically recoverable."
+    },
+    {
+      "number": 61,
+      "stable_id": 70,
+      "title": "Equal vertical pitches can hide different voices",
+      "chapter": "90",
+      "page": 669,
+      "family": "Preserve",
+      "operations": [
+        "16",
+        "21",
+        "25"
+      ],
+      "key_point": "In \\(P\\) both labeled voices repeat their pitches. In \\(Q\\) the voice that begins at 60 rises to 64, while the other descends to 60. The vertical collection at both positions is identical in both cases."
+    },
+    {
+      "number": 62,
+      "stable_id": 71,
+      "title": "The carrier decides whether a reflection is exact",
+      "chapter": "91",
+      "page": 675,
+      "family": "Transform",
+      "operations": [
+        "17"
+      ],
+      "key_point": "On letter positions, \\(J\\) maps the I head precisely to IV and fixes the letter position of F. On semitone numbers, the reflection that exchanges D4 with A4 maps F4 to F-sharp4, whereas IV uses F-natural4."
+    },
+    {
+      "number": 63,
+      "stable_id": 72,
+      "title": "A locally dissonant event can serve a continuing line",
+      "chapter": "92",
+      "page": 682,
+      "family": "Bound",
+      "operations": [
+        "18"
+      ],
+      "key_point": "The source passage passes A3--B3--C4 while the Soprano moves from held C5 to A4. The edited version has no B3/C5 ninth, but it also no longer contains the original stepwise passing figure."
+    },
+    {
+      "number": 64,
+      "stable_id": 73,
+      "title": "Operation order changes the same two frequencies",
+      "chapter": "93",
+      "page": 692,
+      "family": "Transform",
+      "operations": [
+        "19",
+        "38"
+      ],
+      "key_point": "Route A's sideband peaks are \\(0.400\\) and approximately \\(0.312\\,\\mathrm V\\); route B produces approximately \\(0.354\\,\\mathrm V\\) at both frequencies. The spectrum locations agree, but their amplitudes and phases need not."
+    },
+    {
+      "number": 65,
+      "stable_id": 74,
+      "title": "A valid word need not be a permitted configuration",
+      "chapter": "94",
+      "page": 701,
+      "family": "Bound",
+      "operations": [
+        "20",
+        "26",
+        "32"
+      ],
+      "key_point": "Shaded cells satisfy all five declared dependencies; the unshaded ones remain syntactically possible. The marked black cell A has passed its evidence and draft conditions but not review or authorization; complementing all positions leads to C outside the stipulated fitting set."
+    },
+    {
+      "number": 66,
+      "stable_id": 75,
+      "title": "Two summaries together can still conceal an assignment",
+      "chapter": "95",
+      "page": 706,
+      "family": "Preserve",
+      "operations": [
+        "21",
+        "24",
+        "34",
+        "37",
+        "45",
+        "48",
+        "49",
+        "65"
+      ],
+      "key_point": "Mira speaks at cue 1 in A but cue 2 in B; Sol occupies the other cue. Each participant speaks exactly once and exactly one participant speaks at each of the first two cues. The summaries therefore match even though \\(100010\\ne010100\\)."
+    },
+    {
+      "number": 67,
+      "stable_id": 76,
+      "title": "Useful absence depends on a present arrangement",
+      "chapter": "96",
+      "page": 717,
+      "family": "Distinguish",
+      "operations": [
+        "22"
+      ],
+      "key_point": "The cross-sections share an outer width and height. The left has walls and an unoccupied region. Filling that region removes the specified internal availability without changing the outer silhouette. A functional claim about holding liquid would additionally require conditions on openings, enclosure, load, and orientation."
+    },
+    {
+      "number": 68,
+      "stable_id": 77,
+      "title": "Reciprocal dependence is not yet contradiction",
+      "chapter": "97",
+      "page": 725,
+      "family": "Distinguish",
+      "operations": [
+        "23"
+      ],
+      "key_point": "The first panel supplies a two-element model with reciprocal edges. The second adds \\(I(p)\\), defined as independence from each distinct member of \\(U\\) with respect to \\(D\\); the original edge and its required denial cannot both hold."
+    },
+    {
+      "number": 69,
+      "stable_id": 78,
+      "title": "A signed contrast can hide two different states",
+      "chapter": "98",
+      "page": 734,
+      "family": "Preserve",
+      "operations": [
+        "24",
+        "34"
+      ],
+      "key_point": "The exchange \\((c,h)\\mapsto(h,c)\\) reverses \\(d\\) but leaves \\(s\\) unchanged. Its fixed set is the line \\(c=h\\), not one privileged midpoint. The diamond records the exact allowed region of \\((d,s)\\)."
+    },
+    {
+      "number": 70,
+      "stable_id": 79,
+      "title": "Contrary motion can preserve one projection",
+      "chapter": "99",
+      "page": 742,
+      "family": "Transform",
+      "operations": [
+        "25"
+      ],
+      "key_point": "The simultaneous pitch sum is one selected numerical projection. Tracking the labeled voices and their directions reveals the continuing counterpoint that the invariant sum alone does not express."
+    },
+    {
+      "number": 71,
+      "stable_id": 80,
+      "title": "A target can exist without a permitted repair",
+      "chapter": "100",
+      "page": 755,
+      "family": "Bound",
+      "operations": [
+        "26",
+        "27",
+        "53",
+        "57"
+      ],
+      "key_point": "The endpoint \\((2,1)\\) is in \\(G_4\\). Increasing \\(b\\) with \\(a=3\\) would require \\(b\\ge3/2\\) and total at least \\(9/2>4\\). The shaded region therefore contains valid targets but none reachable by that restricted repair."
+    },
+    {
+      "number": 72,
+      "stable_id": 81,
+      "title": "A represented option may not be available",
+      "chapter": "101",
+      "page": 760,
+      "family": "Distinguish",
+      "operations": [
+        "27",
+        "31"
+      ],
+      "key_point": "\\(r_1\\) is described but not feasible under the model; \\(r_4\\) is modeled as feasible but absent from the observer's list. The overlap \\(\\{r_2,r_3\\}\\) is correctly represented; \\(r_5,r_6\\) belong to neither set. Availability is not identical to permission or executability."
+    },
+    {
+      "number": 73,
+      "stable_id": 82,
+      "title": "Future consequences can reverse an incentive",
+      "chapter": "102",
+      "page": 770,
+      "family": "Respond",
+      "operations": [
+        "28",
+        "32"
+      ],
+      "key_point": "The same one-round payoff matrix supports a different incentive comparison when future responses receive enough weight. Equality at \\(\\delta=1/2\\) is indifference in this specific comparison, not a unique prediction of behavior."
+    },
+    {
+      "number": 74,
+      "stable_id": 83,
+      "title": "Acknowledging a fact does not settle its meaning",
+      "chapter": "103",
+      "page": 777,
+      "family": "Observe",
+      "operations": [
+        "29",
+        "45",
+        "69"
+      ],
+      "key_point": "A reported 11:40 handover implies 12:10 completion \\emph{under the specified thirty-minute integration rule}. The file's absence at 11:00 did not establish its author's motive. The future handover remains an estimate until observed."
+    },
+    {
+      "number": 75,
+      "stable_id": 84,
+      "title": "Two reserves are not one measure of success",
+      "chapter": "104",
+      "page": 786,
+      "family": "Bound",
+      "operations": [
+        "30",
+        "33",
+        "34",
+        "36"
+      ],
+      "key_point": "The permitted \\(G_4\\) maps to the shaded quadrilateral in slack coordinates. \\((2,2)\\) retains more ratio slack than \\((1,1)\\) but less unused resource. \\((1,1)\\) exceeds \\((2,1)\\) in these \\emph{two} slacks, yet this does not establish that it serves every goal better."
+    },
+    {
+      "number": 76,
+      "stable_id": 85,
+      "title": "Access does not extend an agreement",
+      "chapter": "105",
+      "page": 794,
+      "family": "Distinguish",
+      "operations": [
+        "31"
+      ],
+      "key_point": "The difference \\(T\\setminus S=\\{N\\}\\) captures a narrow fact: reachable material need not be material one is authorized to use. Rewriting wider notes, forwarding the excerpt, or extending the review would require separately justified terms rather than an automatic enlargement of \\(S\\)."
+    },
+    {
+      "number": 77,
+      "stable_id": 86,
+      "title": "A rule can remove actions without changing payoffs",
+      "chapter": "106",
+      "page": 803,
+      "family": "Bound",
+      "operations": [
+        "32",
+        "41"
+      ],
+      "key_point": "Dashed outlines indicate excluded cells. Under the middle rule, participant 2 still prefers \\(D\\) to \\(C\\) when participant 1 is fixed at \\(C\\) (\\(5>3\\)). Under the last rule neither modeled participant can select \\(D\\). Even if an outcome benefits both relative to \\(DD\\), that fact alone cannot authorize the coordinator's restriction."
+    },
+    {
+      "number": 78,
+      "stable_id": 87,
+      "title": "An earlier arrival need not leave a larger reserve",
+      "chapter": "107",
+      "page": 809,
+      "family": "Respond",
+      "operations": [
+        "33",
+        "35"
+      ],
+      "key_point": "At \\(t=3/4\\), plan \\(A\\) is already holding in the target while \\(B\\) still violates the ratio. At \\(t=1\\), both qualify, but \\(B\\) uses fewer resources; \\(A\\) retains \\(a=3\\). The diagram compares these two routes, not every possible repair."
+    },
+    {
+      "number": 79,
+      "stable_id": 88,
+      "title": "Equal total shortfall does not allocate the same loss",
+      "chapter": "108",
+      "page": 816,
+      "family": "Preserve",
+      "operations": [
+        "34",
+        "35"
+      ],
+      "key_point": "All three marked partial allocations satisfy \\(a,b\\ge0\\), \\(a\\le2b\\), and \\(a+b\\le3/2\\), but none satisfies the original unit lower bounds. A shared numerical shortfall does not establish equal harm, permission to impose it, or agreement among affected participants."
+    },
+    {
+      "number": 80,
+      "stable_id": 89,
+      "title": "A completed repair need not erase an incurred loss",
+      "chapter": "109",
+      "page": 826,
+      "family": "Respond",
+      "operations": [
+        "35",
+        "43",
+        "57",
+        "59"
+      ],
+      "key_point": "The repair changes \\(B\\) without changing the recorded past \\(E\\). Acknowledgment, correction, restitution, changed conduct, and renewed cooperation are distinct possible contributions. The amount still owed, if any, is not determined by these numbers."
+    },
+    {
+      "number": 81,
+      "stable_id": 90,
+      "title": "Three movements across three domains",
+      "chapter": "110",
+      "page": 833,
+      "family": "Distinguish",
+      "operations": [
+        "36"
+      ],
+      "key_point": "Each cell identifies a distinct line of attention, not a verdict that its work is complete. A difficult correction may express care; accepting a limit may clarify rather than terminate action. The three movements can recur within one case."
+    },
+    {
+      "number": 82,
+      "stable_id": 91,
+      "title": "Combining inputs does not determine what survives",
+      "chapter": "111",
+      "page": 844,
+      "family": "Preserve",
+      "operations": [
+        "37",
+        "41",
+        "42",
+        "46",
+        "49"
+      ],
+      "key_point": "The sum depends on each argument on the full input carrier but cannot recover which input supplied a one. Pairing retains both positions. On the complementary-pair subdomain \\(K\\), even the sum becomes constant, while ordered pairs remain distinct."
+    },
+    {
+      "number": 83,
+      "stable_id": 92,
+      "title": "A boundary rule changes the law of composition",
+      "chapter": "112",
+      "page": 850,
+      "family": "Bound",
+      "operations": [
+        "38",
+        "39"
+      ],
+      "key_point": "A failed intermediate admission is different from a defined output. Totality obtained by clipping does not restore associativity: both clipped bracketings exist but disagree. Similar notation therefore need not mean the same operation or license the same algebraic rearrangements."
+    },
+    {
+      "number": 84,
+      "stable_id": 93,
+      "title": "A common boundary admits different limiting values",
+      "chapter": "113",
+      "page": 860,
+      "family": "Bound",
+      "operations": [
+        "39"
+      ],
+      "key_point": "Each approach uses admitted positive \\(t\\) and nonnegative \\(\\eta\\). Along \\(\\eta=kt\\), the exact value is \\(1/(1+k)\\): a common boundary description does not determine a unique limit. The two iterated limits also disagree."
+    },
+    {
+      "number": 85,
+      "stable_id": 94,
+      "title": "A fixed point need not attract repeated exchanges",
+      "chapter": "114",
+      "page": 868,
+      "family": "Transform",
+      "operations": [
+        "40",
+        "54",
+        "56",
+        "58"
+      ],
+      "key_point": "Both panels begin at \\(x_0=8\\) (so \\(d_0=\\log2\\)). Exchange alone produces \\(8,2,8,2,\\ldots\\); the weighted rule approaches \\(x=4\\). An unchanged point is not automatically an attracting point."
+    },
+    {
+      "number": 86,
+      "stable_id": 95,
+      "title": "A typed output can retain inputs while changing their roles",
+      "chapter": "115",
+      "page": 872,
+      "family": "Respond",
+      "operations": [
+        "41",
+        "43"
+      ],
+      "key_point": "The full outcome reconstructs both input amounts, but the allocation field \\(u\\) alone generally cannot. The readout \\(L\\) deliberately retains only remaining stock for the next typed operation; no rule allows an entire \\texttt{Outcome} record to serve automatically as \\texttt{Stock}."
+    },
+    {
+      "number": 87,
+      "stable_id": 96,
+      "title": "Joint dependence is not individual recoverability",
+      "chapter": "116",
+      "page": 879,
+      "family": "Preserve",
+      "operations": [
+        "42",
+        "46"
+      ],
+      "key_point": "One held-fixed witness proves sensitivity to \\(A\\); the symmetric witness proves sensitivity to \\(B\\). Yet the output has two-element fibers. A decoder of the full input pair cannot exist from \\(Z\\) alone. Statistical independence of either input separately is an additional result requiring the declared probability law."
+    },
+    {
+      "number": 88,
+      "stable_id": 97,
+      "title": "Formation is not the same as operation",
+      "chapter": "117",
+      "page": 890,
+      "family": "Bound",
+      "operations": [
+        "43"
+      ],
+      "key_point": "The intermediate joint is a formed arrangement, not an achieved operation. The complete action inventory proves the reachable and unreachable cases under the stated initial states, costs, and resource flags."
+    },
+    {
+      "number": 89,
+      "stable_id": 98,
+      "title": "The attracting shape need not have one amplitude",
+      "chapter": "118",
+      "page": 896,
+      "family": "Respond",
+      "operations": [
+        "44"
+      ],
+      "key_point": "The two circles attract radial trajectories starting with \\(r>0\\), but their radii are \\(1\\) and \\(2\\). Both have the same physical period here because \\(\\omega=1\\). The normalized radial equation is shared, while the normalized angular speed remains parameter dependent."
+    },
+    {
+      "number": 90,
+      "stable_id": 99,
+      "title": "Finite agreement does not identify an unrestricted rule",
+      "chapter": "119",
+      "page": 906,
+      "family": "Observe",
+      "operations": [
+        "45",
+        "50",
+        "61",
+        "69",
+        "70"
+      ],
+      "key_point": "For arbitrary distinct sampled real inputs \\(x_j\\), the added product vanishes at all samples but not at other real inputs. Thus finitely many exact checks do not identify an unrestricted real-valued rule."
+    },
+    {
+      "number": 91,
+      "stable_id": 100,
+      "title": "The minimum report depends on the questions asked",
+      "chapter": "120",
+      "page": 910,
+      "family": "Preserve",
+      "operations": [
+        "46",
+        "47",
+        "60",
+        "65",
+        "68"
+      ],
+      "key_point": "With only the total as task, \\(\\{00\\}\\), \\(\\{01,10\\}\\), \\(\\{11\\}\\) are three equivalence classes. The added first-bit question separates \\(01\\) from \\(10\\), requiring four distinct report values. Reporting the equivalence class attains the lower bound."
+    },
+    {
+      "number": 92,
+      "stable_id": 101,
+      "title": "One activity record, two different receipt answers",
+      "chapter": "121",
+      "page": 922,
+      "family": "Observe",
+      "operations": [
+        "47",
+        "48"
+      ],
+      "key_point": "The shared activity report contains no completed-transfer relation. A decoder \\(d\\) with \\(d\\circ h=r\\) would need to give both \\(0\\) and \\(1\\) for the same report; no such decoder exists for these extensions."
+    },
+    {
+      "number": 93,
+      "stable_id": 102,
+      "title": "A recorded absence is not an unfilled entry",
+      "chapter": "122",
+      "page": 928,
+      "family": "Distinguish",
+      "operations": [
+        "48",
+        "52",
+        "66"
+      ],
+      "key_point": "Both columns record Mira speaking at cue one. Only the complete column supplies Sol's nonmembership. The incomplete column must preserve both completions until additional evidence selects one."
+    },
+    {
+      "number": 94,
+      "stable_id": 103,
+      "title": "A typed map can derive a sole-speaker answer",
+      "chapter": "123",
+      "page": 935,
+      "family": "Preserve",
+      "operations": [
+        "49",
+        "61",
+        "68",
+        "70"
+      ],
+      "key_point": "The speaking relation distinguishes one speaker from two speakers at cue two and from no speakers at cue four. The derived relation singles out Mira at cues one and three, but never Sol."
+    },
+    {
+      "number": 95,
+      "stable_id": 104,
+      "title": "Two reported steps need not form one real path",
+      "chapter": "124",
+      "page": 941,
+      "family": "Bound",
+      "operations": [
+        "50"
+      ],
+      "key_point": "The edge \\(0\\to1\\) is realized by \\(a\\to b\\); the edge \\(1\\to2\\) by \\(c\\to d\\). But \\(b\\ne c\\) despite \\(h(b)=h(c)=1\\). Starting at \\(a\\), the actual report sequence is \\(0,1,1,\\ldots\\), never \\(0,1,2\\)."
+    },
+    {
+      "number": 96,
+      "stable_id": 4,
+      "title": "Opposite charges: cancelling scalar, reinforcing field",
+      "chapter": "125",
+      "page": 948,
+      "family": "Distinguish",
+      "operations": [
+        "51"
+      ],
+      "key_point": "Zero source-charge total and zero midpoint potential do not imply a zero midpoint field."
+    },
+    {
+      "number": 97,
+      "stable_id": 105,
+      "title": "One cancelled charge total, four different field results",
+      "chapter": "125",
+      "page": 949,
+      "family": "Transform",
+      "operations": [
+        "51"
+      ],
+      "key_point": "Opposite source values cancel as a scalar total. Their vector-field contributions depend on source positions, observation point, and charge assignment. The four transformations preserve zero total charge but not the same midpoint field vector."
+    },
+    {
+      "number": 98,
+      "stable_id": 106,
+      "title": "Four activity profiles from one pair of predicates",
+      "chapter": "126",
+      "page": 957,
+      "family": "Distinguish",
+      "operations": [
+        "52",
+        "55",
+        "66"
+      ],
+      "key_point": "The same words ``speaking'' and ``listening'' occupy all four combinations of exclusion and coverage on the fixed carrier. Their overlap is not a contradiction because listening has not been defined as not-speaking."
+    },
+    {
+      "number": 99,
+      "stable_id": 107,
+      "title": "An exact transfer can fail under an added bound",
+      "chapter": "127",
+      "page": 964,
+      "family": "Bound",
+      "operations": [
+        "53"
+      ],
+      "key_point": "Both functions meet the endpoints and have integral one. The source minimum, transferred into the unbounded receiving class, has peak \\(3/2\\) and violates the new ceiling. The alternative meets the ceiling but is not asserted to minimize the restricted cost."
+    },
+    {
+      "number": 100,
+      "stable_id": 108,
+      "title": "A three-cycle cannot become an exact two-state flip",
+      "chapter": "128",
+      "page": 971,
+      "family": "Transform",
+      "operations": [
+        "54",
+        "56",
+        "58",
+        "62"
+      ],
+      "key_point": "No labeling \\(h:\\{A,B,C\\}\\to\\{0,1\\}\\) preserves every one-step update as an exact binary flip. The obstruction comes from the parity of the return periods, not from any inability to draw a binary-coded network."
+    },
+    {
+      "number": 101,
+      "stable_id": 109,
+      "title": "The same markings, four different classifications",
+      "chapter": "129",
+      "page": 979,
+      "family": "Observe",
+      "operations": [
+        "55",
+        "66"
+      ],
+      "key_point": "The witness \\(b\\) proves overlap on \\(X\\) but is unavailable on \\(\\{a,c\\}\\). The result on the restricted carrier must be derived anew. A correct answer on one task does not itself demonstrate this transfer of judgment."
+    },
+    {
+      "number": 102,
+      "stable_id": 110,
+      "title": "Two self-undoing operations need not compose to one",
+      "chapter": "130",
+      "page": 985,
+      "family": "Transform",
+      "operations": [
+        "56",
+        "59",
+        "62"
+      ],
+      "key_point": "The left-hand three-cycle refutes unconditional self-inversion. The right-hand bit-flip control verifies a nontrivial commuting case. The general equivalence follows from the inverse formula, not from the two pictures alone."
+    },
+    {
+      "number": 103,
+      "stable_id": 111,
+      "title": "A failed repair route is not a proof of necessity",
+      "chapter": "131",
+      "page": 992,
+      "family": "Respond",
+      "operations": [
+        "57",
+        "69",
+        "70"
+      ],
+      "key_point": "A rejected \\(b\\)-only route does not imply that both coordinates must change. The retained witness \\((2,1)\\) defeats that stronger assertion. The corrected text must also state whether reducing \\(a\\) is an available action."
+    },
+    {
+      "number": 104,
+      "stable_id": 112,
+      "title": "An involution may exchange states or fix them",
+      "chapter": "132",
+      "page": 997,
+      "family": "Distinguish",
+      "operations": [
+        "58",
+        "63"
+      ],
+      "key_point": "Both maps satisfy the definition of an involution. Only \\(J\\) moves every state. A compact atlas entry must preserve both its defining equation and the extra fixed-point test when that property matters."
+    },
+    {
+      "number": 105,
+      "stable_id": 113,
+      "title": "Opposed changes are not necessarily inverse actions",
+      "chapter": "A",
+      "page": 1009,
+      "family": "Distinguish",
+      "operations": [
+        "59"
+      ],
+      "key_point": "Opposite signs in a selected effect establish a comparison of effects, not a two-sided inverse. Equal-and-opposite increments would have been a different hypothesis."
+    },
+    {
+      "number": 106,
+      "stable_id": 114,
+      "title": "An inverse image is not an inverse function",
+      "chapter": "B",
+      "page": 1016,
+      "family": "Transform",
+      "operations": [
+        "60",
+        "67"
+      ],
+      "key_point": "The unrestricted map has two inputs for the output \\(4\\), so it has no inverse \\emph{function} on those carriers. Restricting the input carrier changes the invertibility question."
+    },
+    {
+      "number": 107,
+      "stable_id": 115,
+      "title": "Witnesses change when quantifier order changes",
+      "chapter": "C",
+      "page": 1021,
+      "family": "Observe",
+      "operations": [
+        "61"
+      ],
+      "key_point": "For the first statement, choose \\(y=x\\) separately for each row. For the second, a \\emph{single} column would need to contain a true cell in every row; none does."
+    },
+    {
+      "number": 108,
+      "stable_id": 116,
+      "title": "Inverting a map is not iterating its action",
+      "chapter": "D",
+      "page": 1032,
+      "family": "Transform",
+      "operations": [
+        "62",
+        "67"
+      ],
+      "key_point": "Inversion on \\(\\operatorname{Bij}(X)\\) is an involution. The map \\(f\\) on \\(X\\) is \\emph{not} an involution. The input carriers differ: bijections in one claim, states in the other."
+    },
+    {
+      "number": 109,
+      "stable_id": 117,
+      "title": "Equal orbit counts need not give equal partitions",
+      "chapter": "E",
+      "page": 1044,
+      "family": "Transform",
+      "operations": [
+        "63"
+      ],
+      "key_point": "The matching totals count \\emph{classes}, not identical classes. Rotation fixes both uniform words; bit complementation, present in \\(K\\), exchanges them. Orbit length is information that the count alone omits."
+    },
+    {
+      "number": 110,
+      "stable_id": 118,
+      "title": "One delayed observation changes the stability range",
+      "chapter": "F",
+      "page": 1049,
+      "family": "Respond",
+      "operations": [
+        "64"
+      ],
+      "key_point": "At \\(k=1\\), immediate feedback reaches zero in one update. With delayed history \\(e_{-1}=0\\), \\(e_0=1\\), the error returns in a six-step cycle. Equal gain does not imply equal stability when the observation contract changes."
+    },
+    {
+      "number": 111,
+      "stable_id": 119,
+      "title": "Every pairwise projection can miss a joint condition",
+      "chapter": "G",
+      "page": 1057,
+      "family": "Preserve",
+      "operations": [
+        "65"
+      ],
+      "key_point": "All pairwise questions receive the same answer for \\(J\\) and for \\(X\\). Yet the complete triple \\(001\\) is admitted only by \\(X\\). A theorem about all three inputs cannot be reconstructed from these three projections alone."
+    },
+    {
+      "number": 112,
+      "stable_id": 120,
+      "title": "A change of carrier is not a change of membership",
+      "chapter": "H",
+      "page": 1066,
+      "family": "Distinguish",
+      "operations": [
+        "66"
+      ],
+      "key_point": "The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were \\emph{unreported} rather than stipulated negative, the new coverage flag would instead remain undetermined."
+    },
+    {
+      "number": 113,
+      "stable_id": 121,
+      "title": "One word can name four different operations",
+      "chapter": "I",
+      "page": 1075,
+      "family": "Transform",
+      "operations": [
+        "67",
+        "68"
+      ],
+      "key_point": "Notation alone does not determine the operation. In particular, \\(f^{-1}(\\{4\\})\\) exists as an inverse image even though \\(f(t)=t^2\\) has no inverse function on all of \\(\\mathbb R\\)."
+    },
+    {
+      "number": 114,
+      "stable_id": 122,
+      "title": "The question selects a path through the glossary",
+      "chapter": "I",
+      "page": 1076,
+      "family": "Distinguish",
+      "operations": [
+        "68"
+      ],
+      "key_point": "The same method can begin from a named term, a reader's question, or a formal result. The conceptual index directs a reader to chapter and appendix ranges; the individual glossary entries supply more specific locators."
+    },
+    {
+      "number": 115,
+      "stable_id": 123,
+      "title": "The source witness does not license every conclusion",
+      "chapter": "J",
+      "page": 1095,
+      "family": "Observe",
+      "operations": [
+        "69"
+      ],
+      "key_point": "A score may settle a notated interval without measuring a performance. An instructional text may identify a practice without experimentally establishing its effects. A translation documents a selected wording, not the truth of every proposition attributed to it."
+    },
+    {
+      "number": 116,
+      "stable_id": 124,
+      "title": "An established identity is not a checked artifact",
+      "chapter": "J",
+      "page": 1096,
+      "family": "Bound",
+      "operations": [
+        "70"
+      ],
+      "key_point": "Both shaded regions are the same. That mathematical fact does not imply that a proof assistant has verified the statement. The missing machine-checking record is a precise next task, not a defect in the displayed identity."
+    }
+  ],
+  "operations": [
+    {
+      "id": 1,
+      "name": "Affine Change of Coordinates",
+      "description": "Distinguish a relabeling from a change in the represented state.",
+      "figure_numbers": [
+        35,
+        56
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Involution and Sign Reversal",
+      "description": "Identify what exchanges, what fixes, and which observables reverse.",
+      "figure_numbers": [
+        2,
+        3,
+        50,
+        51
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Meet, Join, and Embedding",
+      "description": "Test whether set and subspace operations preserve the same laws.",
+      "figure_numbers": [
+        37,
+        46
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Conjunction and Composition",
+      "description": "Hold arguments fixed while changing a rule for combining them.",
+      "figure_numbers": [
+        30,
+        33,
+        34
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Aggregation and Thresholding",
+      "description": "Specify the distinctions removed by a selected report.",
+      "figure_numbers": [
+        11,
+        31,
+        36
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Constrained Optimization",
+      "description": "Separate stationarity, admissibility, and minimum value.",
+      "figure_numbers": [
+        28,
+        45,
+        48,
+        49
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Phase and Fourier Transformation",
+      "description": "Compare phases, harmonics, and the retained interference pattern.",
+      "figure_numbers": [
+        24,
+        43,
+        44
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Measurement and Projection",
+      "description": "Name the observable and test what it can distinguish.",
+      "figure_numbers": [
+        4,
+        16,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Inversion and Information Retention",
+      "description": "Decide when inputs can be reconstructed from outputs.",
+      "figure_numbers": [
+        5,
+        17,
+        42
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Reachability and Capture",
+      "description": "Include allowed actions, present motion, and future support.",
+      "figure_numbers": [
+        9,
+        19,
+        25,
+        58
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Cancellation and Balance",
+      "description": "Distinguish vanishing net results from contributing quantities.",
+      "figure_numbers": [
+        47,
+        55,
+        59
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Feedback and Memory",
+      "description": "Test how past states influence the next available continuation.",
+      "figure_numbers": [
+        20,
+        23,
+        29,
+        41
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Ratio and Normalization",
+      "description": "Check dimensions, reference choices, and residual parameters.",
+      "figure_numbers": [
+        49,
+        55,
+        56
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Sampling and Reconstruction",
+      "description": "Determine which missing data the observation can recover.",
+      "figure_numbers": [
+        10,
+        13,
+        15,
+        52
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Load Transfer and Parallel Modes",
+      "description": "Separate support-force bookkeeping from concurrent lines of inquiry.",
+      "figure_numbers": [
+        57,
+        58,
+        60
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Voice Identity across Time",
+      "description": "Recover the lines that are lost in instantaneous pitch multisets.",
+      "figure_numbers": [
+        11,
+        61
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Letter and Chromatic Reflection",
+      "description": "Choose the pitch carrier before claiming an exact inversion.",
+      "figure_numbers": [
+        2,
+        56,
+        62
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Temporal Constraints and Penalties",
+      "description": "Check whether optimizing one score retains an admissible process.",
+      "figure_numbers": [
+        28,
+        48,
+        63
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Signal Routing and Noncommutation",
+      "description": "Test which stage creates, changes, or filters each output component.",
+      "figure_numbers": [
+        33,
+        34,
+        64
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Syntax and Prerequisite Filters",
+      "description": "Separate all describable words from the subset admitted by rules.",
+      "figure_numbers": [
+        8,
+        19,
+        65
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Row and Column Summaries",
+      "description": "Test whether marginals determine the original labeled cells.",
+      "figure_numbers": [
+        11,
+        61,
+        66
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Material, Interior, and Use",
+      "description": "Test whether form and open space jointly enable a specified task.",
+      "figure_numbers": [
+        18,
+        32,
+        67
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Reciprocal Dependence and Consistency",
+      "description": "Test whether paired relations require contradictory assignments.",
+      "figure_numbers": [
+        6,
+        8,
+        68
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Contrast, Total, and Projection",
+      "description": "Compare what the difference retains with what the sum adds.",
+      "figure_numbers": [
+        11,
+        31,
+        66,
+        69
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Contrary Motion and Sum Invariants",
+      "description": "Track individual changes behind a preserved aggregate.",
+      "figure_numbers": [
+        7,
+        47,
+        61,
+        70
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Fitting Sets and Permitted Repair",
+      "description": "Distinguish available targets from actions actually permitted.",
+      "figure_numbers": [
+        9,
+        19,
+        28,
+        65,
+        71
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Represented and Feasible Options",
+      "description": "Compare an observer's plan list with modeled opportunities.",
+      "figure_numbers": [
+        19,
+        71,
+        72
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Repeated Incentives and Discounting",
+      "description": "Include continuation rules when comparing present incentives.",
+      "figure_numbers": [
+        20,
+        73
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Observation, Inference, and Deadlines",
+      "description": "Track when a statement becomes evidence for a timing claim.",
+      "figure_numbers": [
+        13,
+        14,
+        27,
+        53,
+        74
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Slack Coordinates and Reserve",
+      "description": "Compare margins of different declared constraints.",
+      "figure_numbers": [
+        9,
+        26,
+        75
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Access, Agreement and Scope",
+      "description": "Distinguish technical access from what a participant has agreed to.",
+      "figure_numbers": [
+        19,
+        72,
+        76
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Rule-setting and Action Filters",
+      "description": "Examine how imposed restrictions alter the modeled joint profiles.",
+      "figure_numbers": [
+        65,
+        73,
+        77
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Arrival Time and Resource Tradeoffs",
+      "description": "Compare permitted transitions under declared rates and deadlines.",
+      "figure_numbers": [
+        9,
+        27,
+        75,
+        78
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Aggregate Loss and Distribution",
+      "description": "Compare whose shortfalls are concealed by one total.",
+      "figure_numbers": [
+        66,
+        69,
+        75,
+        79
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Repair and Unrecovered Cost",
+      "description": "Distinguish a restored condition from expenditures and closed opportunities that remain.",
+      "figure_numbers": [
+        29,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Domain-by-movement Question Grids",
+      "description": "Use a Cartesian list of questions without mistaking it for a measured sequential procedure.",
+      "figure_numbers": [
+        60,
+        75,
+        81
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Constant, Sum, and Pair Readouts",
+      "description": "Compare which distinctions survive three different input-output maps.",
+      "figure_numbers": [
+        11,
+        42,
+        66,
+        82
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Partial Operations and Boundary Completion",
+      "description": "Test the admitted domain and whether changed operations inherit familiar algebraic laws.",
+      "figure_numbers": [
+        5,
+        19,
+        64,
+        83
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Noncommuting Limits and Approach Paths",
+      "description": "Keep path and parameter-order information when investigating a boundary.",
+      "figure_numbers": [
+        55,
+        83,
+        84
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Reciprocal Involution and Contractive Update",
+      "description": "Separate fixed points and two-cycles from convergence under an added rule.",
+      "figure_numbers": [
+        2,
+        21,
+        54,
+        85
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Typed Composition and Readout Adapters",
+      "description": "Record which output fields provide the input sort needed by a subsequent operation.",
+      "figure_numbers": [
+        19,
+        77,
+        82,
+        86
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Functional Dependence versus Recovery",
+      "description": "Test held-fixed sensitivity separately from reconstruction and statistical association.",
+      "figure_numbers": [
+        11,
+        36,
+        42,
+        82,
+        87
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Resource-bearing Formation Paths",
+      "description": "Separate the existence of a formed arrangement from its successful later operation.",
+      "figure_numbers": [
+        19,
+        80,
+        86,
+        88
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Attracting Orbits and Normalization",
+      "description": "Identify which dimensions and phases are not fixed by attraction to a common orbit form.",
+      "figure_numbers": [
+        21,
+        22,
+        23,
+        55,
+        89
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Finite Samples and Model Identification",
+      "description": "Use competing rules to test what a limited report can establish.",
+      "figure_numbers": [
+        10,
+        66,
+        74,
+        90
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Task-sufficient Minimal Reports",
+      "description": "Compute the equivalence classes defined by the queries that must be answered.",
+      "figure_numbers": [
+        11,
+        18,
+        82,
+        87,
+        91
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Question-dependent Report Sufficiency",
+      "description": "Specify the new answer before deciding whether a prior report contains enough information.",
+      "figure_numbers": [
+        11,
+        18,
+        91,
+        92
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Closed versus Open Records",
+      "description": "Distinguish stipulated absence from unknown or unreported membership.",
+      "figure_numbers": [
+        31,
+        66,
+        92,
+        93
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Typed Relations and Derived Claims",
+      "description": "Use a declared carrier and typed membership to compute the answer being sought.",
+      "figure_numbers": [
+        30,
+        66,
+        82,
+        94
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Coarse-path Lifting and Common Witnesses",
+      "description": "Check whether locally valid edges share compatible intermediate realizations.",
+      "figure_numbers": [
+        12,
+        19,
+        90,
+        95
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Charge Transformations and Field Reports",
+      "description": "Keep source values, spatial geometry, and vector-field readout distinct.",
+      "figure_numbers": [
+        47,
+        51,
+        96,
+        97
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Four-region Cue Classification",
+      "description": "Evaluate overlap and coverage on the same carrier as membership changes over time.",
+      "figure_numbers": [
+        1,
+        30,
+        93,
+        98
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Constrained Transfer and Feasibility",
+      "description": "Check the receiving admissible class after transporting a mathematical minimum.",
+      "figure_numbers": [
+        9,
+        28,
+        71,
+        99
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Period-obstructed Commuting Maps",
+      "description": "Test exact preservation of temporal updates, not only a similarity of labels.",
+      "figure_numbers": [
+        2,
+        5,
+        85,
+        100
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Carrier Restriction and Reclassification",
+      "description": "Keep predicate extensions and admitted carrier separate when recomputing a profile.",
+      "figure_numbers": [
+        1,
+        98,
+        101
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Composition of Involutions",
+      "description": "Use the inverse formula and a commutation test before claiming the composition self-undoes.",
+      "figure_numbers": [
+        2,
+        85,
+        100,
+        102
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Correction Witnesses and Propagation",
+      "description": "Retain the counterexample, changed claim, and qualifications through dependent summaries.",
+      "figure_numbers": [
+        71,
+        80,
+        103
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Fixed Points of Involutions",
+      "description": "Test two-step return separately from the existence or absence of fixed points.",
+      "figure_numbers": [
+        2,
+        85,
+        100,
+        104
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Opposite Effects and Noninverse Updates",
+      "description": "Opposite signs of change require a separate test of inverse action.",
+      "figure_numbers": [
+        47,
+        80,
+        102,
+        105
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Inverse Image versus Inverse Function",
+      "description": "Distinguish a set-valued preimage from an inverse map requiring bijectivity.",
+      "figure_numbers": [
+        6,
+        42,
+        91,
+        106
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Quantifier Order and Witness Scope",
+      "description": "Determine whether one witness must serve the entire carrier.",
+      "figure_numbers": [
+        8,
+        90,
+        94,
+        107
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Map Inversion versus State Iteration",
+      "description": "Keep operations on functions separate from the dynamics of their state inputs.",
+      "figure_numbers": [
+        2,
+        100,
+        102,
+        108
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Orbit Partitions and Acting Families",
+      "description": "Distinguish equal class counts from equal orbits and memberships.",
+      "figure_numbers": [
+        2,
+        5,
+        104,
+        109
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Observation Delay and Feedback Stability",
+      "description": "Keep available history and update law beside each gain interval.",
+      "figure_numbers": [
+        20,
+        21,
+        29,
+        110
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Pairwise Projections and Joint Constraints",
+      "description": "Test whether complete lower-order reports retain the global relation.",
+      "figure_numbers": [
+        8,
+        66,
+        91,
+        111
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Carrier Expansion and Record Status",
+      "description": "Separate new admitted cases from new information about old cases.",
+      "figure_numbers": [
+        93,
+        98,
+        101,
+        112
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Inverse Notation across Carriers",
+      "description": "Distinguish function inversion, inverse image, converse, and numerical reciprocal.",
+      "figure_numbers": [
+        6,
+        106,
+        108,
+        113
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Question-directed Index Routes",
+      "description": "Select terms and source locators by the question rather than a shared label alone.",
+      "figure_numbers": [
+        91,
+        94,
+        113,
+        114
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Witness and Evidential Scope",
+      "description": "Keep what was read apart from further empirical or interpretive claims.",
+      "figure_numbers": [
+        74,
+        90,
+        103,
+        115
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Displayed Theorems and Formal Checking",
+      "description": "Separate an established set identity from the proposed machine-checking record.",
+      "figure_numbers": [
+        90,
+        94,
+        103,
+        116
+      ]
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "revision": 19,
+  "scope": "Generated source structure only; compiled AUX checks and visual PDF scans are separate",
+  "master_file": "A_Mathematical_Theory_of_Opposites_Master_19_final.txt",
+  "master_sha256": "04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8",
+  "tex_sha256": "c54c0d0b70ab859add5bf3b007a26121fa8edee4c738fc90d5eb656bd0bc128d",
+  "checks": [
+    {
+      "check": "document_class_is_book",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "master_hash_in_machine_note",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "selected_master_filename_in_machine_note",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "selected_master_digest_matches_environment",
+      "actual": "04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8",
+      "expected": "04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8",
+      "pass": true
+    },
+    {
+      "check": "twelve_part_openers",
+      "actual": 12,
+      "expected": 12,
+      "pass": true
+    },
+    {
+      "check": "one_reference_appendix_opener",
+      "actual": 1,
+      "expected": 1,
+      "pass": true
+    },
+    {
+      "check": "no_stray_uppercase_part_lines",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "four_drawn_inline_diagrams",
+      "actual": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "check": "four_diagram_introductions_kept_with_drawings",
+      "actual": 4,
+      "expected": 4,
+      "pass": true
+    },
+    {
+      "check": "no_visible_diagram_source_provenance",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "four_diagram_boundary_pairs",
+      "actual": [
+        [
+          "32.5",
+          "end"
+        ],
+        [
+          "32.5",
+          "start"
+        ],
+        [
+          "36.2",
+          "end"
+        ],
+        [
+          "36.2",
+          "start"
+        ],
+        [
+          "67.4",
+          "end"
+        ],
+        [
+          "67.4",
+          "start"
+        ],
+        [
+          "93.8",
+          "end"
+        ],
+        [
+          "93.8",
+          "start"
+        ]
+      ],
+      "expected": [
+        [
+          "32.5",
+          "end"
+        ],
+        [
+          "32.5",
+          "start"
+        ],
+        [
+          "36.2",
+          "end"
+        ],
+        [
+          "36.2",
+          "start"
+        ],
+        [
+          "67.4",
+          "end"
+        ],
+        [
+          "67.4",
+          "start"
+        ],
+        [
+          "93.8",
+          "end"
+        ],
+        [
+          "93.8",
+          "start"
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "check": "no_rendered_mermaid_source",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "source_note_headings_unnumbered",
+      "actual": 93,
+      "expected": 93,
+      "pass": true
+    },
+    {
+      "check": "source_note_continuation_headings",
+      "actual": 3,
+      "expected": 3,
+      "pass": true
+    },
+    {
+      "check": "seven_three_level_headings",
+      "actual": [
+        "Further reading: the logical geometry of opposition",
+        "Distinguish",
+        "Transform",
+        "Bound",
+        "Preserve",
+        "Observe",
+        "Respond"
+      ],
+      "expected": [
+        "Further reading: the logical geometry of opposition",
+        "Distinguish",
+        "Transform",
+        "Bound",
+        "Preserve",
+        "Observe",
+        "Respond"
+      ],
+      "pass": true
+    },
+    {
+      "check": "no_local_page_expansions",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "ragged_bottom_deliberately_enabled",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "no_flushbottom_override",
+      "actual": false,
+      "expected": false,
+      "pass": true
+    },
+    {
+      "check": "widowpenalty_10000_in_book_preamble",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "clubpenalty_10000_in_book_preamble",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "brokenpenalty_10000_in_book_preamble",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "displaywidowpenalty_10000_in_book_preamble",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "predisplaypenalty_10000_in_book_preamble",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "even_running_head_only_at_outer_edge",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "odd_running_head_only_at_outer_edge",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "short_tables_boxed",
+      "actual": 301,
+      "expected": 301,
+      "pass": true
+    },
+    {
+      "check": "long_tables_retained",
+      "actual": 50,
+      "expected": 50,
+      "pass": true
+    },
+    {
+      "check": "short_table_boundary_labels",
+      "actual": 602,
+      "expected": 602,
+      "pass": true
+    },
+    {
+      "check": "long_table_leadins_in_first_head",
+      "actual": 17,
+      "expected": 17,
+      "pass": true
+    },
+    {
+      "check": "consecutive_display_groups",
+      "actual": 6,
+      "expected": 6,
+      "pass": true
+    },
+    {
+      "check": "standalone_url_lines_preserved",
+      "actual": 27,
+      "expected": 27,
+      "pass": true
+    },
+    {
+      "check": "unprocessed_layout_markers",
+      "actual": 0,
+      "expected": 0,
+      "pass": true
+    },
+    {
+      "check": "chapter_64_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_65_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_66_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_67_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_68_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_69_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_70_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_71_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_72_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_74_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    },
+    {
+      "check": "chapter_75_references_have_source_heading",
+      "actual": true,
+      "expected": true,
+      "pass": true
+    }
+  ],
+  "pass": true
+}

@@ -1,0 +1,27 @@
+PROOF AUDIT: FINDINGS (Master 16, 159 labelled results; updated for Master 17)
+
+Errors found: none. Every proof was read in full; 157 results are proved in
+Lean (150 fully, 7 in part), and 2 are checked by reading only.
+
+Notes (the book is correct; nothing needs to change):
+
+1. Result 72.6.1. The step "the event 'output w' implies
+   |psi_T^w - psi_T^0| >= 2/3 - q_w" uses a fact the text leaves implicit:
+   for two unit vectors and any outcome projector, the outcome probabilities
+   differ by at most the distance between the vectors. Lean proves it
+   (prob_diff_le). Revision 17 adds the half-sentence (the founder,
+   2026-11-19): "since outcome probabilities of two unit vectors differ by at
+   most their distance".
+
+2. Result 69.8.1. The guard cell n+T cannot be reached because the input is
+   nonempty (n >= 1); with n = 0 the head could reach cell T at time T. The
+   book's input convention (Section 69.3, nonempty words) already covers this.
+
+3. Results 56.7.2, 58.5.1, 58.7.1. Pressure and disturbance histories are
+   piecewise continuous. The Lean versions take them right-continuous, which
+   changes nothing (the solution is the same), and use the equation for the
+   right derivative.
+
+4. Section 64.10 table. N(F)_alpha = [0, 0.75 - 0.5 alpha] holds for
+   0 < alpha <= 1 (at alpha = 0 that cut is every tone). The book uses
+   alpha = 0.3, 0.5 and 0.7, so the table is right.

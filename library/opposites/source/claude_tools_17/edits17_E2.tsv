@@ -1,0 +1,10 @@
+line	old	new	why
+9516	In that reduced state space,	In that reduced state carrier,	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+10942	In a metric state space, let	On a state carrier with a declared metric, let	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+15404	in the two-dimensional state space.	in the two-dimensional state carrier.	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+15473	53.3 EX07 in the Full State Space	53.3 EX07 in the Full State Carrier	E2 state carrier: the set of a model's states (Chapter 52 used both names) (heading)
+15844	within this phase-only state space.	within this phase-only state carrier.	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+29418	through an unchanged state space.	through an unchanged state carrier.	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+29672	on a metric state space, let	on a state carrier with a declared metric, let	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+7300	state set without being attainable	state carrier without being attainable	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+25707	a family of state spaces.	a family of state carriers.	E2 state carrier (plural)

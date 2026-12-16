@@ -1,0 +1,14 @@
+line	old	new	why
+8676	define \(R(x)=1/x\). Then \(R(R(x))=x\), so \(R^{-1}=R\).	define \(R_{1}(x)=1/x\). Then \(R_{1}(R_{1}(x))=x\), so \(R_{1}^{-1}=R_{1}\).	N: the reciprocal map of Definition 18.5.1 with K=1; R names relations in this chapter
+8678	More generally, for positive dimensionless \(a\) and \(b\),	More generally, for positive dimensionless \(a\) and \(b\), with \(K=ab\) as in Definition 18.5.1,	N: one notation for the reciprocal map (R_K)
+8681	R_{ab}(x)=\frac{ab}{x},	R_K(x)=\frac{K}{x},	N: one notation for the reciprocal map (R_K)
+8683	R_{ab}(R_{ab}(x))=x	R_K(R_K(x))=x	N: one notation for the reciprocal map (R_K)
+8692	\log(R_{ab}(x))	\log(R_K(x))	N: one notation for the reciprocal map (R_K)
+8703	\(R_{ab}\) also fixes	\(R_K\) also fixes	N: one notation for the reciprocal map (R_K)
+9200	For positive dimensionless \(a,b\) and \(x>0\),	For positive dimensionless \(a,b\), \(K=ab\) and \(x>0\),	N: one notation for the reciprocal map (R_K)
+9203	R_{ab}(x)=\frac{ab}{x},	R_K(x)=\frac{K}{x},	N: one notation for the reciprocal map (R_K)
+9205	R_{ab}^2=\operatorname{id}_{(0,\infty)}.	R_K^2=\operatorname{id}_{(0,\infty)}.	N: one notation for the reciprocal map (R_K)
+9382	the map \(R_{ab}(x)=ab/x\) fixes	the map \(R_K(x)=K/x\) with \(K=ab\) fixes	N: one notation for the reciprocal map (R_K)
+9385	\log R_{ab}(x)-c	\log R_K(x)-c	N: one notation for the reciprocal map (R_K)
+10128	Let \(R(x)=1/x\) on the positive domain.	Let \(R_{1}(x)=1/x\) on the positive domain.	N: the reciprocal map of Definition 18.5.1 with K=1, as recalled in 27.3
+10139	(L\circ R\circ L^{-1})(y)	(L\circ R_{1}\circ L^{-1})(y)	N: the reciprocal map with K=1

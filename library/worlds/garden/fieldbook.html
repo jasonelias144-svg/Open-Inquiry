@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Fractal garden at dawn</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: system-ui, sans-serif;
+        background: #11201d;
+        color: #f0ecda;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        max-width: 1040px;
+        margin: auto;
+        padding: 24px 18px 36px;
+      }
+      h1 {
+        font:
+          500 clamp(32px, 5vw, 56px) / 1.04 Georgia,
+          serif;
+        margin: 8px 0 7px;
+      }
+      p {
+        margin: 6px 0 16px;
+        line-height: 1.5;
+      }
+      header p,
+      .key {
+        color: #b4c6b7;
+      }
+      canvas {
+        width: 100%;
+        display: block;
+        background: #182825;
+        border-radius: 5px;
+        border: 1px solid #3c5148;
+      }
+      .controls,
+      .layers {
+        display: flex;
+        align-items: center;
+        gap: 10px 16px;
+        flex-wrap: wrap;
+        margin: 12px 0;
+      }
+      button {
+        font: inherit;
+        background: #d9e7c7;
+        color: #1a2a20;
+        border: 0;
+        border-radius: 5px;
+        padding: 10px 16px;
+        min-height: 42px;
+        cursor: pointer;
+      }
+      input {
+        accent-color: #c9e5a7;
+      }
+      input[type="range"] {
+        min-width: 95px;
+        flex: 1;
+      }
+      label {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        min-height: 36px;
+      }
+      output {
+        font-variant-numeric: tabular-nums;
+      }
+      .amber {
+        color: #f6c583;
+      }
+      .teal {
+        color: #8ae0b9;
+      }
+      .hybrid {
+        color: #e4bde0;
+      }
+      footer {
+        border-top: 1px solid #3c5148;
+        padding-top: 9px;
+        margin-top: 12px;
+      }
+      a {
+        color: #c5e7c5;
+      }
+      #event {
+        min-height: 2.5em;
+      }
+      button:focus-visible,
+      input:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #f4ce7b;
+        outline-offset: 3px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          scroll-behavior: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Fractal garden at dawn</h1>
+    <p>Local replay. In the supplied demo, software policies make all choices. Model names label the seats.</p>
+      <p>
+        Two growth planes share one field. Scrub through the opening of the
+        local garden.
+      </p>
+    </header>
+    <canvas
+      width="1280"
+      height="768"
+      aria-label="Recorded roots, growing branches, a moving sun and travelling hybrid seeds"
+    ></canvas>
+    <div class="controls">
+      <button type="button" id="play">Play</button
+      ><input
+        id="time"
+        type="range"
+        min="0"
+        value="0"
+        aria-label="Garden tick"
+      /><output id="tick" for="time"></output>
+    </div>
+    <div class="layers">
+      <label class="amber"
+        ><input type="checkbox" id="amber" checked />Amber plane</label
+      ><label class="teal"
+        ><input type="checkbox" id="teal" checked />Teal plane</label
+      ><label class="hybrid"
+        ><input type="checkbox" id="cross" checked />Hybrid branches</label
+      ><label
+        ><input type="checkbox" id="track" checked />Trace first hybrid</label
+      >
+    </div>
+    <p id="stats"></p>
+    <p id="event"></p>
+    <footer>
+      <p class="key">
+        Gold marks sunlight, blue arcs mark springs, open diamonds are field
+        stones, and the little four-point clusters are mobile seeds. The pale
+        trail follows the first hybrid from contact to rooting.
+      </p>
+    </footer>
+    <script>
+      const data = "__INLINE_GARDEN_DATA__";
+      const el = (id) => document.getElementById(id),
+        ctx = document.querySelector("canvas").getContext("2d"),
+        first = data.seeds[0],
+        last = data.frames.length - 1;
+      const range = el("time");
+      range.max = String(last);
+      range.value = String(last);
+      let timer = null;
+      const arc = (x, y, r, color, width = 1) => {
+        ctx.beginPath();
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        ctx.arc(x, y, r, 0, 2 * Math.PI);
+        ctx.stroke();
+      };
+      function diamond(x, y, r, color) {
+        ctx.strokeStyle = color;
+        ctx.lineWidth = 1.1;
+        ctx.beginPath();
+        ctx.moveTo(x - r, y);
+        ctx.lineTo(x, y - r);
+        ctx.lineTo(x + r, y);
+        ctx.lineTo(x, y + r);
+        ctx.closePath();
+        ctx.stroke();
+      }
+      function render() {
+        const t = Number(range.value),
+          f = data.frames[t];
+        ctx.setTransform(2, 0, 0, 2, 0, 0);
+        ctx.fillStyle = "#162622";
+        ctx.fillRect(0, 0, data.w, data.h);
+        const [sx, sy] = f.sun,
+          light = ctx.createRadialGradient(sx, sy, 2, sx, sy, 170);
+        light.addColorStop(0, "rgba(238,192,100,.11)");
+        light.addColorStop(1, "rgba(238,192,100,0)");
+        ctx.fillStyle = light;
+        ctx.fillRect(0, 0, data.w, data.h);
+        for (const [x, y] of data.springs) {
+          ctx.strokeStyle = "#70adb6";
+          ctx.lineWidth = 0.8;
+          for (let r of [3, 7, 11]) {
+            ctx.beginPath();
+            ctx.ellipse(x, y, r, r * 0.5, 0, 0.12, Math.PI - 0.12);
+            ctx.stroke();
+          }
+        }
+        for (const [x, y] of f.stones) diamond(x, y, 4, "#c4e0a4");
+        for (const p of data.plants) {
+          const hybrid = p.parents.length === 2;
+          if (
+            t < p.root ||
+            t >= p.gone ||
+            !el(p.plane ? "teal" : "amber").checked ||
+            (hybrid && !el("cross").checked)
+          )
+            continue;
+          const colors = hybrid
+            ? p.plane
+              ? ["#9378b1", "#f2cce9"]
+              : ["#ae7c83", "#ffd4bb"]
+            : p.plane
+              ? ["#4eaa96", "#9de5c6"]
+              : ["#c38752", "#f4cd85"];
+          for (const [born, a, b, c, d, depth] of p.segments) {
+            if (born > t) break;
+            ctx.strokeStyle = colors[depth >= 3 ? 1 : 0];
+            ctx.lineWidth = Math.max(0.55, 2.5 - depth * 0.32);
+            ctx.beginPath();
+            ctx.moveTo(a / 10, b / 10);
+            ctx.lineTo(c / 10, d / 10);
+            ctx.stroke();
+          }
+        }
+        for (const r of data.seeds) {
+          let i = t - r.birth;
+          if (i < 0 || i >= r.xy.length) continue;
+          const [x, y] = r.xy[i];
+          diamond(x, y, 3.1, "#f1eee1");
+          for (const [dx, dy] of [
+            [-3, 0],
+            [3, 0],
+            [0, -3],
+            [0, 3],
+          ]) {
+            ctx.fillStyle = "#e9edcc";
+            ctx.fillRect(x + dx - 0.65, y + dy - 0.65, 1.3, 1.3);
+          }
+        }
+        if (first && el("track").checked && t >= first.birth) {
+          let points = [first.start, ...first.xy.slice(0, t - first.birth + 1)];
+          if (first.landing && t >= first.landing.tick)
+            points.push(first.landing.at);
+          ctx.strokeStyle = "#fff1a9";
+          ctx.lineWidth = 1.7;
+          ctx.beginPath();
+          points.forEach(([x, y], i) =>
+            i ? ctx.lineTo(x, y) : ctx.moveTo(x, y),
+          );
+          ctx.stroke();
+          for (let pt of [points[0], points.at(-1)])
+            arc(...pt, 3.4, "#fff1a9", 1.2);
+        }
+        arc(sx, sy, 7.2, "#efd187");
+        ctx.fillStyle = "#f3d393";
+        ctx.beginPath();
+        ctx.arc(sx, sy, 2.8, 0, 7);
+        ctx.fill();
+        el("tick").textContent = "Tick " + t + " / " + last;
+        el("stats").textContent =
+          f.roots +
+          " rooted plants · " +
+          f.moving +
+          " travelling seeds · " +
+          f.hybrids +
+          " hybrid births · " +
+          f.births.toLocaleString() +
+          " segments grown";
+        let observations = data.turns
+          .filter((x) => x.tick <= t)
+          .map((x) => ({
+            t: x.tick,
+            text: x.actor + " chose “" + x.choice + "”.",
+          }));
+        if (first && t >= first.birth)
+          observations.push({
+            t: first.birth,
+            text:
+              "Plants #" +
+              first.parents.join(" and #") +
+              " produced hybrid #" +
+              first.id +
+              ".",
+          });
+        if (first?.landing && t >= first.landing.tick)
+          observations.push({
+            t: first.landing.tick,
+            text:
+              "Hybrid #" +
+              first.id +
+              " took root after travelling " +
+              first.landing.distance +
+              " garden units.",
+          });
+        observations.sort((a, b) => a.t - b.t);
+        let item = observations.at(-1);
+        el("event").textContent = item
+          ? "Tick " + item.t + " · " + item.text
+          : "The two planes opened with fifteen founder plants each.";
+      }
+      function stop() {
+        clearInterval(timer);
+        timer = null;
+        el("play").textContent = "Play";
+      }
+      el("play").onclick = () => {
+        if (timer) {
+          stop();
+          return;
+        }
+        if (+range.value === last) range.value = "0";
+        render();
+        el("play").textContent = "Pause";
+        timer = setInterval(() => {
+          range.value = String(+range.value + 1);
+          render();
+          if (+range.value >= last) stop();
+        }, 125);
+      };
+      range.oninput = () => {
+        stop();
+        render();
+      };
+      for (let id of ["amber", "teal", "cross", "track"])
+        el(id).onchange = render;
+      render();
+    </script>
+  </body>
+</html>

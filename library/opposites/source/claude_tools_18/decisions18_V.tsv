@@ -1,0 +1,415 @@
+id	action	new	reason
+32	A		
+33	A		
+34	A		
+35	A		
+36	A		
+37	A		
+39	A		
+40	A		
+41	A		
+42	A		
+43	A		
+44	A		
+45	A		
+46	A		
+47	A		
+48	A		
+49	A		
+50	A		
+51	A		
+52	A		
+53	A		
+31	M	C=\{(q_{i},\mathbf r_{i})\}	positions bold; the set braces were unescaped and did not print
+38	M	\mathbf d_{i}=\mathbf r-\mathbf r_{i}	the displacement is a vector; its length follows
+54	A		
+55	M	r=|\mathbf d|>0	r is the scalar distance here, not a position
+56	M	\widehat{\mathbf d}=\mathbf d/r	unit vector as in the display (\widehat); r is the distance
+57	R		r is the scalar distance
+58	M	\widehat{\mathbf d}	as in the display
+59	M	\widehat{\mathbf d}	as in the display
+60	M	\widehat{\mathbf d}	as in the display
+61	M	\widehat{\mathbf d}	as in the display
+62	M	\widehat{\mathbf d}	as in the display
+63	M	F_{\parallel}=\mathbf F_{1\leftarrow2}\cdot\widehat{\mathbf d}=k_{e}q_{1}q_{2}/r^{2}	F_parallel is the radial scalar; r the distance
+64	M	F_{x}=F_{\parallel}(\widehat{\mathbf d})_{x}	components and the radial scalar stay italic
+65	A		
+66	M	\mathbf E(\mathbf r)=\mathbf0	zero vector bold, as in the displays
+67	M	\mathbf F_{i}^{\mathrm{total}}=\mathbf0	zero vector bold, as in the displays
+68	A		
+69	A		
+70	R		F_0 is a magnitude
+71	M	\mathbf E(\mathbf0)	the origin is bold 0 in the displays
+72	A		
+73	M	-F_{0} \mathbf e_{x}	F_0 is a magnitude
+74	M	+F_{0} \mathbf e_{x}	F_0 is a magnitude
+75	A		
+76	M	\mathbf v\ne\mathbf0	zero vector bold
+77	M	K(\mathbf u)=K(\mathbf v)	u and v are both vectors
+78	M	|\mathbf u|=|\mathbf v|	u and v are both vectors
+79	M	\mathbf u=\mathbf v	u and v are both vectors
+80	A		
+81	A		
+82	A		
+83	M	\mathbf r=\mathbf0	the origin
+84	A		
+85	A		
+86	R		e is the elementary charge
+87	R		r is the scalar separation
+88	A		
+89	A		
+90	A		
+91	A		
+92	A		
+93	A		
+94	A		
+95	A		
+96	A		
+97	A		
+98	A		
+99	A		
+105	A		
+106	A		
+107	A		
+108	A		
+109	A		
+110	A		
+114	A		
+115	A		
+118	A		
+123	A		
+124	A		
+125	A		
+126	A		
+127	A		
+128	A		
+100	M	+v\mathbf e_{x}	v is the speed
+101	M	-v\mathbf e_{x}	v is the speed
+102	M	\mathbf P=\mathbf0	zero vector bold
+103	R		v is the speed
+104	R		v is the speed
+111	R		F is a magnitude
+112	R		F is a magnitude
+113	R		F is a magnitude
+116	M	F\mathbf e_{x}	F is a magnitude
+117	M	-aF\mathbf e_{z}	F is a magnitude
+119	M	-F\mathbf e_{x}	F is a magnitude
+120	M	-aF\mathbf e_{z}	F is a magnitude
+121	M	-2aF\mathbf e_{z}	F is a magnitude
+122	M	\boldsymbol\tau_{\mathrm{new}} = \boldsymbol\tau_{\mathrm{old}}-\mathbf b\times \mathbf F_{\mathrm{net}}	b is the shift vector
+129	R		F is a magnitude, omega_z a component
+130	R		component
+131	R		component
+132	M	r=|\mathbf r_{1}-\mathbf r_{2}|>0	r is the separation
+133	R		r is the separation
+134	M	\dot{r} = \widehat{\mathbf d}\cdot(\mathbf v_{1}-\mathbf v_{2})	r is the separation; unit vector as in Chapter 75
+135	R		r is the separation
+136	R		r is the separation
+137	R		r is the separation
+138	R		p is pressure here
+139	R		L is a length
+140	R		pressure and length
+141	R		pressure and length
+142	A		
+149	A		
+150	A		
+154	A		
+172	A		
+143	M	K=\sum_i m_i|\dot{\mathbf r}_i|^2/2	accent over the bold letter needs braces
+144	M	m_i\ddot{\mathbf r}_i=-\nabla_i U	accent over the bold letter needs braces
+145	R		one-dimensional forcing amplitude
+146	R		one-dimensional forcing amplitude
+147	R		one-dimensional forcing amplitude
+148	R		r is the distance
+151	M	r=|\mathbf r|	r is the distance from the relative position
+152	M	H=-\frac{\hbar^2}{2\mu}\nabla_{\mathbf r}^2-\frac{\kappa}{r}.	the Laplacian is in the relative position, as nabla_r is bold in Chapter 74; r is the distance
+153	R		volume element d^3r kept as in the display
+155	R		radial integral
+156	R		radius
+157	R		volume element
+158	R		volume element
+159	M	\operatorname{div}(\widehat{\mathbf r})=2/r	unit vector as in the display
+160	R		radius
+161	R		radius
+162	M	\nabla\psi=-\widehat{\mathbf r}\psi/a_{H}	unit vector as in the display
+163	R		radius
+164	R		radius
+165	R		radius
+166	R		radius
+167	R		radius
+168	R		radius
+169	R		radius
+170	R		radius
+171	M	\mathbf F=\mathbf S_{e} + \mathbf S_{p}	total spin is a vector operator
+173	M	\mathbf S_{e}\cdot \mathbf S_{p}=(\mathbf F^{2}-\mathbf S_{e}^{2}-\mathbf S_{p}^{2})/2	total spin is a vector operator
+174	R		tool fault: environment name
+175	R		tool fault: environment name
+176	R		tool fault: environment name
+177	R		p is the proton
+178	A		
+180	A		
+181	A		
+182	A		
+184	A		
+189	A		
+190	A		
+192	A		
+193	A		
+194	A		
+197	A		
+198	A		
+204	A		
+179	M	\mathbf f_{b}=\rho \mathbf g	body-force density is a vector, as f is bold in Chapter 80
+183	R		D/Dt is the material derivative, not the tensor
+185	M	D\mathbf u/Dt=\partial_t \mathbf u+(\mathbf u\cdot\nabla)\mathbf u	D/Dt is the material derivative
+186	M	\partial_t \mathbf u=\mathbf0	zero vector bold
+187	R		X(t), Y(t) here are parcel coordinates (scalars)
+188	R		material derivative
+191	M	\rho D\mathbf u/Dt=\operatorname{div} \boldsymbol\sigma+\mathbf f_{b}	material derivative italic; body-force density bold
+195	R		components
+196	R		components
+199	M	(\mathbf u-\mathbf U_{w})\cdot \mathbf n=0	wall velocity and normal are vectors
+200	M	\mathbf u=\mathbf U_{w}	wall velocity is a vector
+201	M	\mathbf u=\mathbf0	zero vector bold
+202	R		magnitude
+203	R		magnitude
+205	M	(\mathbf u\cdot\nabla)\mathbf u=U(y)\partial_x \mathbf u=\mathbf0	zero vector bold
+206	A		
+207	A		
+208	A		
+209	A		
+210	A		
+211	A		
+212	A		
+213	A		
+214	A		
+215	A		
+216	A		
+217	A		
+218	A		
+221	A		
+222	A		
+224	A		
+225	A		
+227	A		
+238	A		
+239	A		
+240	A		
+241	A		
+219	M	\mathbf t\cdot\boldsymbol\sigma \mathbf n=0	the unit tangent is a vector
+220	M	\mathbf u=\mathbf0	zero vector bold
+223	M	\mathbf t\cdot\boldsymbol\sigma \mathbf n=0	the unit tangent is a vector
+226	R		component
+228	M	\mathbf n=+\mathbf e_{y}	unit vectors bold, as in Chapters 74-76
+229	R		component
+230	M	\mathbf n=-\mathbf e_{y}	unit vectors bold
+231	R		component
+232	R		component
+233	R		component
+234	R		component
+235	R		components
+236	R		components
+237	R		D[U] is the dissipation, not the strain tensor
+242	M	\mathbf u=\mathbf0	zero vector bold
+243	R		dissipation
+244	R		dissipation
+245	R		f, g are functions
+246	R		f, g are functions
+247	R		dissipation
+248	R		dissipation
+249	R		dissipation
+250	R		dissipation
+251	R		dissipation
+252	R		component
+253	A		
+255	A		
+257	A		
+258	A		
+259	A		
+260	A		
+261	A		
+262	A		
+272	A		
+286	A		
+254	M	\Gamma_{C}=\int_{S}\boldsymbol\omega\cdot\mathbf n\,dA	the unit normal is a vector, bold in Chapters 79-80
+256	M	d\mathbf X/dt=\mathbf u(\mathbf X(t),t)	parcel trajectory bold, as in the Chapter 79 display
+274	M	\partial_z \mathbf u=\mathbf0	zero vector bold
+263	R		tool fault: environment name
+264	R		tool fault: environment name
+267	R		tool fault: environment name
+268	R		tool fault: environment name
+269	R		tool fault: environment name
+270	R		tool fault: environment name
+265	R		component
+266	R		component
+275	R		component
+278	R		component
+279	R		component
+280	R		component
+281	R		component
+282	R		component
+287	R		component
+289	R		component
+290	R		component
+291	R		component
+292	R		component
+293	R		component
+294	R		component
+276	R		exponential e
+277	R		exponential e
+283	R		exponential e
+288	R		exponential e
+295	R		exponential e
+296	R		exponential e
+271	R		axial length
+273	R		components
+284	R		components
+285	R		components
+297	A		
+308	A		
+317	A		
+318	A		
+298	R		magnitude of gravitational acceleration
+299	R		magnitude of gravitational acceleration
+300	R		magnitude of gravitational acceleration
+301	R		magnitude of gravitational acceleration
+302	R		R is the half-width of an interval
+303	R		R is the half-width of an interval
+304	R		R is the half-width of an interval
+305	R		R is the half-width of an interval
+306	R		R is the half-width of an interval
+307	R		R is the half-width of an interval
+309	R		one-dimensional speed change
+310	R		a matrix; matrices are italic
+311	R		a matrix
+312	R		a matrix
+313	M	\mathbf v_{c}=\mathbf0	contact velocity is a vector, bold in the display
+314	R		one-dimensional model
+315	R		e is an event
+316	R		e is an event
+319	A		
+320	A		
+321	A		
+322	A		
+323	A		
+324	A		
+325	A		
+326	A		
+327	A		
+328	A		
+329	A		
+330	A		
+333	A		
+334	A		
+337	A		
+338	A		
+341	A		
+342	A		
+343	A		
+344	A		
+345	A		
+331	R		component
+332	R		E_* is defined as a magnitude
+335	M	-(E_{*}/4)\mathbf e_{x}	E_* is a magnitude
+336	M	+E_{*}\mathbf e_{x}	E_* is a magnitude
+339	M	-E_{*}\mathbf e_{y}	E_* is a magnitude
+340	M	-E_{*}\mathbf e_{x}	E_* is a magnitude
+5	A		
+6	A		
+7	A		
+17	A		
+18	A		
+1	R		T is a permutation; sans-serif T is the transpose
+2	R		T is a permutation
+3	R		tool fault: transpose superscript
+4	R		tool fault: transpose superscript
+8	R		e is an event
+9	R		e is an event
+10	R		e is an event
+11	R		T is the circle group
+12	R		T is the circle group
+13	R		T is the circle group
+14	R		T is the circle group
+15	R		tool fault: environment name
+16	R		tool fault: environment name
+25	A		
+26	A		
+27	A		
+28	A		
+29	A		
+30	A		
+350	A		
+351	A		
+352	A		
+353	A		
+403	A		
+404	A		
+405	A		
+409	A		
+410	A		
+19	R		e is an encoding map
+20	R		e is an encoding map
+21	R		e is an encoding map
+22	R		e is an encoding map
+23	M	\mathbf E(\mathbf r,t)	field and position are vectors, as in Chapter 74
+24	M	\mathbf B(\mathbf r,t)	field and position are vectors
+346	R		abstract inner-product notation; abstract vectors are italic
+347	R		abstract inner product
+348	R		u is a control input
+349	R		u is a control input
+406	R		tool fault: environment name
+407	R		tool fault: environment name
+408	R		component
+411	R		e is an event
+412	R		e is an event
+413	R		e is an event
+414	R		F is an update map
+388	A		
+390	A		
+395	A		
+378	M	\mathbf u=(u_{x},u_{y},u_{z})	vector field bold as in the display; components italic
+385	M	q=x^{2}+y^{2}, \mathbf u=(x,-y,0)	x, y are coordinates; the field is a vector
+386	M	\mathbf w=(-y,x,0)	vector field, like u
+389	M	\operatorname{curl} \mathbf u=\mathbf0	zero vector bold
+394	M	\mathbf u=(x,-y,0)	x, y are coordinates
+396	M	(\mathbf u\cdot\nabla)\mathbf u=(x,y,0)	x, y are coordinates
+354	R		a real variable in the general primer
+355	R		a real variable in the general primer
+356	R		a real variable in the general primer
+357	R		a real variable in the general primer
+358	R		a real variable in the general primer
+359	R		a real variable in the general primer
+360	R		a real variable in the general primer
+361	R		a real variable in the general primer
+366	R		a real variable in the general primer
+367	R		a real variable in the general primer
+368	R		a real variable in the general primer
+371	R		a real variable in the general primer
+372	R		a real variable in the general primer
+373	R		a real variable in the general primer
+375	R		a real variable in the general primer
+376	R		a real variable in the general primer
+377	R		a real variable in the general primer
+362	R		u is a grade
+363	R		u is a grade
+364	R		u is a grade
+365	R		u is a grade
+369	R		abstract linear algebra; abstract vectors are italic
+374	R		abstract linear algebra; abstract vectors are italic
+370	R		tool fault: environment name
+380	R		tool fault: environment name
+384	R		tool fault: environment name
+379	R		components
+381	R		components
+382	R		components
+383	R		components
+387	R		coordinates
+397	R		coordinates
+391	R		one-dimensional example
+392	R		one-dimensional example
+393	R		one-dimensional example
+398	R		scalar state
+399	R		scalar state
+400	R		scalar state
+401	R		scalar state
+402	R		scalar state

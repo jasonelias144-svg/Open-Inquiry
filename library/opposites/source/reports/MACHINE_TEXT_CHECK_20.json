@@ -1,0 +1,11 @@
+{
+  "version": 20,
+  "master_file": "A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+  "contains_full_master_in_exact_character_order": true,
+  "master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "recovered_master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "embedded_figures": 116,
+  "figure_blocks_from_source": true,
+  "has_appendix_L": true,
+  "has_appendix_M": true
+}

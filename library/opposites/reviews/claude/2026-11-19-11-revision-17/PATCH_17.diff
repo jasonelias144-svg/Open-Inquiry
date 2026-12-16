@@ -1,0 +1,1642 @@
+--- source/A_Mathematical_Theory_of_Opposites_Master_16.txt	2026-11-19 18:31:51.762662730 +0000
++++ source/A_Mathematical_Theory_of_Opposites_Master_17.txt	2026-11-19 18:31:51.768372008 +0000
+@@ -211,7 +211,7 @@
+ Part IV — Configurations, Networks, and Wholes
+ Chapters 31–39
+ 
+-Part IV concerns arrangements containing several participants, relations, or constraints. It includes charge configurations, typed networks, repeated events, directed links, influence, dependence, enablement, and feedback. Joint constraints and higher-arity relations are considered alongside their pairwise projections.
++Part IV concerns configurations containing several participants, relations, or constraints. It includes charge configurations, typed networks, repeated events, directed links, influence, dependence, enablement, and feedback. Joint constraints and higher-arity relations are considered alongside their pairwise projections.
+ 
+ Constructed cases include even parity, three competing antiphase requirements, resource-limited counterweights, and comparisons of individual and joint outcomes. Parts, wholes, participation, component roles, organizational capacity, budgets, bottlenecks, boundaries, and coupling are further subjects. The discussions of scale and emergence include coarse descriptions, hidden motion, and incompatible combinations of locally permitted steps. Changes to states, rules, connections, participants, and available actions complete the part's account of structural possibility.
+ 
+@@ -409,7 +409,7 @@
+ 
+ Configuration asks how the relationship participates in the situation.
+ The charge example requires signed magnitudes and positions. In a
+-cooperative undertaking, the relevant arrangement may instead involve
++cooperative undertaking, the relevant configuration may instead involve
+ who has information, who can act, and whose work depends on whose.
+ 
+ Change asks what happens through an operation or a process. Adding one
+@@ -2797,7 +2797,7 @@
+ The separation is \(y(t)-x(t)=4-4t\), so the markers
+ remain in the admitted order and meet at the end.
+ Here the complete path, as well as its endpoint,
+-satisfies the declared positional restrictions.
++satisfies the declared positional constraints.
+ 
+ This construction establishes the possibility of
+ cooperation containing contrary movement. It does
+@@ -2975,7 +2975,7 @@
+ 
+ A practical account therefore needs the present
+ state, target conditions, permitted actions,
+-path restrictions, and relevant timing.
++path constraints, and relevant timing.
+ If order changes the effects of contributions,
+ their sequence must also be represented.
+ A set listing what is present can then be
+@@ -4755,7 +4755,7 @@
+ one unique message to every person.
+ A binary relation can allow
+ several messages, one, or none.
+-Those additional restrictions
++Those additional constraints
+ need their own rules.
+ 
+ 
+@@ -5316,7 +5316,7 @@
+ 
+ **Result 12.6.3 (G05).**
+ Allowing the carrier and predicates
+-to vary without further restrictions,
++to vary without further constraints,
+ there are fifteen possible nonempty
+ profiles: the \(2^4\) subsets
+ of four labels, excluding
+@@ -6325,7 +6325,7 @@
+ that carrier still receives a row; the fourth class has no realization
+ there.
+ 
+-Additional restrictions can exclude further rows. If the admitted pairs are
++Additional constraints can exclude further rows. If the admitted pairs are
+ required in advance to satisfy \(B=X\setminus A\), only the complementary
+ row remains. The four definitions continue to classify every admitted pair.
+ Empty classes are omitted when a partition is required to have nonempty blocks.
+@@ -7297,7 +7297,7 @@
+ 16.9 Possibility and Practical Access
+ 
+ Reachability adds allowed actions or paths. A target can belong to an admitted
+-state set without being attainable from the designated start under the chosen
++state carrier without being attainable from the designated start under the chosen
+ repertoire.
+ 
+ At \(R=4\), start from \((3,1)\) and permit only increases of \(b\), holding
+@@ -7794,26 +7794,26 @@
+ R(x)=\frac1x.
+ \]
+ 
+-Applying it twice returns \(x\). Its unique positive fixed value is \(1\),
++Applying it twice returns \(x\). Its unique positive fixed point is \(1\),
+ and in the coordinate \(y=\ln x\) the map becomes \(y\mapsto-y\).
+-Retaining the negative real inputs would add the fixed value \(-1\); the real
++Retaining the negative real inputs would add the fixed point \(-1\); the real
+ logarithmic chart used here does not cover that part of the domain.
+ 
+ **Definition 18.5.1.**
+-More generally, for positive dimensionless \(a,b\), define
++More generally, for positive dimensionless \(a,b\), put \(K=ab\) and define
+ 
+ \[
+-R_{a,b}(x)=\frac{ab}{x}.
++R_K(x)=\frac{K}{x}.
+ \]
+ 
+ **Result 18.5.2.**
+ It exchanges \(a\) and \(b\), and
+ 
+ \[
+-R_{a,b}(R_{a,b}(x))=\frac{ab}{ab/x}=x.
++R_K(R_K(x))=\frac{K}{K/x}=x.
+ \]
+ 
+-The admitted positive fixed value solves \(x^2=ab\), giving
++The admitted positive fixed point solves \(x^2=ab\), giving
+ \(x=\sqrt{ab}\). Its logarithmic form is
+ 
+ \[
+@@ -7821,7 +7821,7 @@
+ \qquad y_c=\frac{\ln a+\ln b}{2}.
+ \]
+ 
+-For \(a=2,b=8\), the fixed value is \(4\), while the arithmetic midpoint is
++For \(a=2,b=8\), the fixed point is \(4\), while the arithmetic midpoint is
+ \(5\). The logarithmic midpoint is \(\ln4\). These centers answer different
+ geometric questions; a claim about a middle must retain the chosen geometry.
+ 
+@@ -7858,7 +7858,7 @@
+ centimeters. Substituting \(z\mapsto1/z\) would instead select a different
+ physical map, centered at one centimeter.
+ 
+-Thus a numerical fixed value belongs to the map together with its expression.
++Thus a numerical fixed point belongs to the map together with its expression.
+ The dimensionless identity \(xx'=1\) here corresponds to the physical product
+ \(\ell\ell'=\ell_c^2\), retaining the chosen scale and its dimensions.
+ 
+@@ -8556,11 +8556,10 @@
+ 
+ 21.2 Relational Converse
+ 
+-**Definition 21.2.1.**
+-Let \(R\subseteq X\times Y\) be a binary relation. Define its converse by
++Let \(R\subseteq X\times Y\) be a binary relation. Its converse, as in Definition 15.4.1, is
+ 
+ \[
+-R^{\mathrm{op}}
++R^{\smile}
+ =
+ \{(y,x)\in Y\times X:(x,y)\in R\}.
+ \]
+@@ -8570,16 +8569,16 @@
+ For every admitted pair,
+ 
+ \[
+-(x,y)\in(R^{\mathrm{op}})^{\mathrm{op}}
++(x,y)\in(R^{\smile})^{\smile}
+ \ \Longleftrightarrow\
+-(y,x)\in R^{\mathrm{op}}
++(y,x)\in R^{\smile}
+ \ \Longleftrightarrow\
+ (x,y)\in R.
+ \]
+ 
+-Thus \((R^{\mathrm{op}})^{\mathrm{op}}=R\). This law requires no assumption that \(R\) is nonempty, functional, or asymmetric.
++Thus \((R^{\smile})^{\smile}=R\). This law requires no assumption that \(R\) is nonempty, functional, or asymmetric.
+ 
+-In particular, converse exists for symmetric relations. When \(X=Y\) and \(R\) is symmetric, \(R^{\mathrm{op}}=R\). For example, {(Mira,Sol),(Sol,Mira)} equals its own converse. Symmetry makes the result unchanged; it does not make the operation unavailable.
++In particular, converse exists for symmetric relations. When \(X=Y\) and \(R\) is symmetric, \(R^{\smile}=R\). For example, {(Mira,Sol),(Sol,Mira)} equals its own converse. Symmetry makes the result unchanged; it does not make the operation unavailable.
+ 
+ Converse also differs from complement. Complement on \(X\times Y\) selects the admitted pairs absent from \(R\). Converse selects reversed pairs supported by \(R\), with output carrier \(Y\times X\). The two operations need their own relation symbols and carrier declarations.
+ 
+@@ -8685,7 +8684,7 @@
+ \qquad(x>0).
+ \]
+ 
+-It exchanges \(a\) and \(b\) and fixes \(\sqrt{ab}\). Its fixed input is not an identity map: most admitted inputs move, although applying the map twice restores every input.
++It exchanges \(a\) and \(b\) and fixes \(\sqrt{ab}\). Its fixed point is not an identity map: most admitted inputs move, although applying the map twice restores every input.
+ 
+ Writing \(y=\log x\) gives
+ 
+@@ -8699,7 +8698,7 @@
+ c=\frac{\log a+\log b}{2}.
+ \]
+ 
+-The reciprocal map becomes reflection about \(c\) in logarithmic coordinates. For \(a=2\) and \(b=8\), the positive fixed value is 4 and the logarithmic center is \(\log 4\). The arithmetic midpoint 5 belongs to a different construction.
++The reciprocal map becomes reflection about \(c\) in logarithmic coordinates. For \(a=2\) and \(b=8\), the positive fixed point is 4 and the logarithmic center is \(\log 4\). The arithmetic midpoint 5 belongs to a different construction.
+ 
+ The positive domain matters. On nonzero real numbers, \(R_{ab}\) also fixes \(-\sqrt{ab}\), while the real logarithmic description above applies only to positive inputs. A domain change changes which claims remain available.
+ 
+@@ -8764,7 +8763,7 @@
+ | Task | Declared object | Rule or requirement | Restoration claim |
+ | --- | --- | --- | --- |
+ | Reverse a vector | \(v\in V\), with \(V\) a real vector space | \(r(v)=-v\) | \(r(r(v))=v\) |
+-| Take relational converse | \(R\subseteq X\times Y\) | Exchange argument positions and sorts | \((R^{\mathrm{op}})^{\mathrm{op}}=R\) |
++| Take relational converse | \(R\subseteq X\times Y\) | Exchange argument positions and sorts | \((R^{\smile})^{\smile}=R\) |
+ | Invert a map | Total \(f:X\to Y\) | Construct \(g:Y\to X\) satisfying both identities | \(g\circ f=\mathrm{id}_{X}\) and \(f\circ g=\mathrm{id}_{Y}\) |
+ 
+ The definition of converse receives DEF, and its double-application law receives RES by the membership argument in §21.2. Result 21.4.2 receives RES under its stated total-map and carrier conditions. The projection supplies a finite counterexample to unrestricted recovery, with its complete cases available for CHK. An interpretation as an action still needs the action rules described in §21.8.
+@@ -8963,7 +8962,7 @@
+ 
+ For \(x=(1,0,0,0,0,0)\), one rotation gives (0,1,0,0,0,0), and the inverse returns \(x\). Another forward rotation instead gives (0,0,1,0,0,0). Undoing the operation differs from repeating it once.
+ 
+-Six rotations restore every word, since each original coordinate has returned to its original position. Some words return sooner. Their shorter periods, fixed states, and orbit counts will receive separate treatment. The present calculation establishes the map, its inverse, and the convention determining the direction of rotation.
++Six rotations restore every word, since each original coordinate has returned to its original position. Some words return sooner. Their shorter periods, fixed points, and orbit counts will receive separate treatment. The present calculation establishes the map, its inverse, and the convention determining the direction of rotation.
+ 
+ 22.8 Many-To-one Maps and Lost Distinctions
+ 
+@@ -9154,12 +9153,12 @@
+ 
+ Consequently, the 64 words form 32 two-element orbits. For example, (0,0,0,0,0,0) pairs with (1,1,1,1,1,1), while (1,0,1,0,1,0) pairs with (0,1,0,1,0,1). Each word has exactly one partner under this specified rule.
+ 
+-Admitting graded coordinates would change the carrier. On \([0,1]^{6}\), the same coordinate formula fixes the all-half vector. That comparison supplies no fixed word in the binary carrier and introduces no unknown membership into the calculation.
++Admitting graded coordinates would change the carrier. On \([0,1]^{6}\), the same coordinate formula fixes the all-half vector. That comparison supplies no fixed point in the binary carrier and introduces no unknown membership into the calculation.
+ 
+ **Result 23.4.1 (G04).**
+ The set version has the same classical obstruction. For a nonempty underlying carrier \(U\), define \(N_{U}(A)=U\setminus A\) on its subsets. Double complement restores \(A\). If \(A=U\setminus A\), any \(u\in U\) would satisfy \(u\in A\) exactly when \(u\notin A\), which classical membership does not admit.
+ 
+-Hence \((A,A)\) cannot be a classical complementary pair on nonempty \(U\). A fixed input of some other involution concerns another rule and does not overturn this result.
++Hence \((A,A)\) cannot be a classical complementary pair on nonempty \(U\). A fixed point of some other involution concerns another rule and does not overturn this result.
+ 
+ 23.5 Line Reversal: Eight Fixed Words
+ 
+@@ -9171,15 +9170,15 @@
+ (x_6,x_5,x_4,x_3,x_2,x_1).
+ \]
+ 
+-Reversing twice restores every coordinate, so \(R\) is also an involution. Its fixed words satisfy
++Reversing twice restores every coordinate, so \(R\) is also an involution. Its fixed points satisfy
+ 
+ \[
+ x_1=x_6,\qquad x_2=x_5,\qquad x_3=x_4.
+ \]
+ 
+-The first three bits can be chosen freely, and they determine the rest. There are \(2^{3}=8\) fixed words. The remaining 56 words form 28 pairs.
++The first three bits can be chosen freely, and they determine the rest. There are \(2^{3}=8\) fixed points. The remaining 56 words form 28 pairs.
+ 
+-| Operation on \(H\) | Fixed words | Exchanged pairs | Total orbits |
++| Operation on \(H\) | Fixed points | Exchanged pairs | Total orbits |
+ | --- | --- | --- | --- |
+ | Identity | 64 | 0 | 64 |
+ | Bit complement \(C\) | 0 | 32 | 32 |
+@@ -9206,11 +9205,11 @@
+ R_{ab}^2=\operatorname{id}_{(0,\infty)}.
+ \]
+ 
+-Its unique positive fixed input is \(\sqrt{ab}\), obtained from \(x^{2}=ab\). At \(a=2,b=8\), it exchanges 2 and 8 and fixes 4.
++Its unique positive fixed point is \(\sqrt{ab}\), obtained from \(x^{2}=ab\). At \(a=2,b=8\), it exchanges 2 and 8 and fixes 4.
+ 
+ Remove 4 from the positive carrier. The remainder is closed, since \(16/x=4\) would require \(x=4\). The restricted involution is now fixed-point-free. The original positive-domain map continues to fix 4.
+ 
+-The formula and the admitted carrier jointly determine the fixed-point claim. A restriction can remove fixed inputs while preserving every remaining pair.
++The formula and the admitted carrier jointly determine the fixed-point claim. A restriction can remove fixed points while preserving every remaining pair.
+ 
+ 23.7 Changing Every Input Is Weaker Than Pairing
+ 
+@@ -9259,11 +9258,11 @@
+ | State involution \(f\) | \(x\in X\) | \(f(f(x))=x\), by the involution hypothesis |
+ | Map inversion \(I\) | \(f\in\operatorname{Bij}(X)\) | \((f^{-1})^{-1}=f\), for every admitted bijection |
+ 
+-For a bijection \(f:X\to Y\) between different carriers, inversion has output type \(\operatorname{Bij}(Y,X)\). Applying inversion again returns type \(\operatorname{Bij}(X,Y)\). The double-inversion identity remains valid with those exchanged types; a fixed-input comparison additionally requires matching types or a declared identification.
++For a bijection \(f:X\to Y\) between different carriers, inversion has output type \(\operatorname{Bij}(Y,X)\). Applying inversion again returns type \(\operatorname{Bij}(X,Y)\). The double-inversion identity remains valid with those exchanged types; a fixed-point comparison additionally requires matching types or a declared identification.
+ 
+ 23.9 Which Maps Are Fixed by Inversion?
+ 
+-On \(\operatorname{Bij}(X)\), a fixed input of \(I\) satisfies
++On \(\operatorname{Bij}(X)\), a fixed point of \(I\) satisfies
+ 
+ \[
+ \mathcal I(f)=f
+@@ -9274,11 +9273,11 @@
+ \]
+ 
+ **Result 23.9.1.**
+-The fixed inputs of map inversion are therefore all involutions on \(X\), including nonidentity ones. Identity maps are only one part of this family.
++The fixed points of map inversion are therefore all involutions on \(X\), including nonidentity ones. Identity maps are only one part of this family.
+ 
+-The complement map \(C\) makes the levels especially clear. On \(H\), \(C\) has no fixed word. On \(\operatorname{Bij}(H)\), \(C\) is a fixed input of \(I\) because \(C^{-1}=C\). Both statements hold: they concern different carriers and different operations.
++The complement map \(C\) makes the levels especially clear. On \(H\), \(C\) has no fixed point. On \(\operatorname{Bij}(H)\), \(C\) is a fixed point of \(I\) because \(C^{-1}=C\). Both statements hold: they concern different carriers and different operations.
+ 
+-Likewise, line reversal \(R\) is fixed by inversion as a map, while having eight fixed binary words under its own action. A count of fixed states does not count the fixed maps of an operation on maps.
++Likewise, line reversal \(R\) is fixed by inversion as a map, while having eight fixed binary words under its own action. A count of fixed points does not count the fixed maps of an operation on maps.
+ 
+ 23.10 What Self-Pairing Establishes
+ 
+@@ -9338,7 +9337,7 @@
+ 
+ The distinction concerns the object being treated as an input. Under the induced action on subsets, \(A\) is a fixed object when its image equals \(A\). Under the action on individual points, some or all members of \(A\) may move.
+ 
+-Likewise, an identity map fixes every state, while a nonidentity transformation may fix selected states. One fixed state does not make the acting map an identity. A preserved observable also need not identify a fixed state when several states share its value.
++Likewise, an identity map fixes every state, while a nonidentity transformation may fix selected states. One fixed point does not make the acting map an identity. A preserved observable also need not identify a fixed point when several states share its value.
+ 
+ 24.3 Geometric Symmetry and a Center Outside the Object
+ 
+@@ -9390,13 +9389,13 @@
+ c=\frac{\log a+\log b}{2}.
+ \]
+ 
+-Thus \(c\) is the center of reflection in the logarithmic coordinate. For \(a=2,b=8\), the fixed value is 4, while the arithmetic midpoint of 2 and 8 is 5.
++Thus \(c\) is the center of reflection in the logarithmic coordinate. For \(a=2,b=8\), the fixed point is 4, while the arithmetic midpoint of 2 and 8 is 5.
+ 
+ The map preserves the logarithmic distance \(d_{\log}(x,y)=|\log x-\log y|\), because reflection negates the difference. It generally fails to preserve ordinary distance on the positive real line.
+ 
+-For example, \(16/x\) sends 2 and 4 to 8 and 4. Their ordinary distance changes from 2 to 4. The fixed value remains 4, but the geometric symmetry claim requires its chosen metric.
++For example, \(16/x\) sends 2 and 4 to 8 and 4. Their ordinary distance changes from 2 to 4. The fixed point remains 4, but the geometric symmetry claim requires its chosen metric.
+ 
+-A fixed value is not by itself a claim about physical balance or a preferred normalization. Its role follows from the transformation and the geometry being used.
++A fixed point is not by itself a claim about physical balance or a preferred normalization. Its role follows from the transformation and the geometry being used.
+ 
+ 24.6 Equilibrium Requires an Evolution
+ 
+@@ -9493,11 +9492,11 @@
+ {1+\left(\frac{\mu}{g r_0^2}-1\right)e^{-2\mu t}}.
+ \]
+ 
+-Substitution verifies the initial value and the differential equation. The denominator stays positive for \(t\geq0\), and the expression tends to \(\mu/g\). Radii approach \(r^{*}\) monotonically from either side.
++Substitution verifies the initial value and the differential equation. The denominator stays positive for \(t\geq0\), and the expression tends to \(\mu/g\). Radii approach \(r_{*}\) monotonically from either side.
+ 
+-Consequently, the origin is unstable: however small a positive starting radius is chosen, it eventually exceeds \(r^{*}/2\). Its trajectory can remain bounded while still failing the stability condition at the origin.
++Consequently, the origin is unstable: however small a positive starting radius is chosen, it eventually exceeds \(r_{*}/2\). Its trajectory can remain bounded while still failing the stability condition at the origin.
+ 
+-Now consider the circle \(\Gamma=\{z:|z|=r^{*}\}\). On it,
++Now consider the circle \(\Gamma=\{z:|z|=r_{*}\}\). On it,
+ 
+ \[
+ z(t)=r_*e^{i(\theta_0+\omega t)},
+@@ -9507,13 +9506,13 @@
+ 
+ Every point moves, and the trajectory has period \(P\). None of its points is a continuous-time equilibrium, since \(\dot z=i\omega z\ne0\) there.
+ 
+-The distance from \(z\) to \(\Gamma\) is \(||z|-r^{*}|\). This distance never increases along a positive-radius trajectory and tends to zero. For any \(\varepsilon>0\), choose \(\delta=\min(\varepsilon,r^{*}/2)\); this keeps nearby initial radii positive and every later distance below \(\varepsilon\). Thus \(\Gamma\) is stable and attracting as a set. This is an orbital statement about nearness to the whole periodic orbit.
++The distance from \(z\) to \(\Gamma\) is \(||z|-r_{*}|\). This distance never increases along a positive-radius trajectory and tends to zero. For any \(\varepsilon>0\), choose \(\delta=\min(\varepsilon,r_{*}/2)\); this keeps nearby initial radii positive and every later distance below \(\varepsilon\). Thus \(\Gamma\) is stable and attracting as a set. This is an orbital statement about nearness to the whole periodic orbit.
+ 
+-The geometric center 0, the equilibrium 0, the positive stationary radius \(r^{*}\), and the invariant circle \(\Gamma\) have different roles. Their relationships are consequences of this particular model.
++The geometric center 0, the equilibrium 0, the positive stationary radius \(r_{*}\), and the invariant circle \(\Gamma\) have different roles. Their relationships are consequences of this particular model.
+ 
+ 24.10 The Phase That a Radius Description Loses
+ 
+-The radius-only description is exactly closed: its derivative depends on \(r\) alone. In that reduced state space, \(r^{*}\) is an equilibrium. In the full complex plane, the corresponding states continue moving around \(\Gamma\).
++The radius-only description is exactly closed: its derivative depends on \(r\) alone. In that reduced state carrier, \(r_{*}\) is an equilibrium. In the full complex plane, the corresponding states continue moving around \(\Gamma\).
+ 
+ A phase perturbation \(\Delta\) persists because both phases advance at rate \(\omega\). For two states on \(\Gamma\) with that phase difference, their equal-time distance is
+ 
+@@ -9529,13 +9528,13 @@
+ 
+ | Claim | Required specification | Example |
+ | --- | --- | --- |
+-| Fixed state | A transformation and its input carrier | A palindromic word fixed by \(R\) |
++| Fixed point | A transformation and its input carrier | A palindromic word fixed by \(R\) |
+ | Identity operation | A map fixing every admitted input | \(\mathrm{id}_{H}\) |
+ | Invariant set | The set and the action on its members | A circle preserved by a half-turn |
+ | Geometric center | The geometry defining the center | The origin of the Euclidean circle |
+ | Equilibrium | The actual update or flow | \(z=0\) in EX07 |
+ | Stability | Evolution, distance, allowed perturbations, and time range | Stability of \(\Gamma\) by distance to the circle |
+-| Attraction | The target and initial conditions converging toward it | Every positive radius approaches \(r^{*}\) |
++| Attraction | The target and initial conditions converging toward it | Every positive radius approaches \(r_{*}\) |
+ 
+ The preservation and stability results here are conditional mathematical claims supported by their stated equations. An application must additionally establish which represented states, transformations, measurements, and dynamics fit its subject.
+ 
+@@ -9746,7 +9745,7 @@
+ 
+ | Rotation | \(T^{0}\) | \(T^{1}\) | \(T^{2}\) | \(T^{3}\) | \(T^{4}\) | \(T^{5}\) |
+ | --- | --- | --- | --- | --- | --- | --- |
+-| Fixed words | 64 | 2 | 4 | 8 | 4 | 2 |
++| Fixed points | 64 | 2 | 4 | 8 | 4 | 2 |
+ 
+ The entries for \(T^{4}\) and \(T^{5}\) follow because these rotations generate the same fixing conditions as \(T^{2}\) and \(T\) respectively.
+ 
+@@ -9778,7 +9777,7 @@
+ 
+ The all-zero and all-one words each have a singleton rotation orbit. Every rotation fixes either word, so each has the whole C6 as its stabilizer.
+ 
+-Neither word is the identity rotation. The identity group element is [0], represented in this action by \(\mathrm{id}_{H}\). The words are inputs in \(H\). A fixed input and an operation fixing every input occupy different carriers.
++Neither word is the identity rotation. The identity group element is [0], represented in this action by \(\mathrm{id}_{H}\). The words are inputs in \(H\). A fixed point and an operation fixing every input occupy different carriers.
+ 
+ If \(H\) is separately equipped with coordinatewise addition modulo two, the all-zero word is the identity for that addition. The all-one word is not an identity for that addition. That identity role follows from the added operation on words; it does not follow from either word's singleton rotation orbit.
+ 
+@@ -9894,7 +9893,7 @@
+ 
+ 26.4 Fixed Configurations
+ 
+-A fixed word must satisfy the equation for the selected map.
++A fixed point must satisfy the equation for the selected map.
+ 
+ For \(C\), each coordinate would have to satisfy \(x_i=1-x_i\). There is no binary solution.
+ 
+@@ -9904,9 +9903,9 @@
+ x_1=x_6,\qquad x_2=x_5,\qquad x_3=x_4.
+ \]
+ 
+-Three bits are free, giving 8 fixed words.
++Three bits are free, giving 8 fixed points.
+ 
+-For \(S\), the two blocks must agree: \(x_{i}=x_{i+3}\) for \(i=1,2,3\). Again there are three free bits and 8 fixed words.
++For \(S\), the two blocks must agree: \(x_{i}=x_{i+3}\) for \(i=1,2,3\). Again there are three free bits and 8 fixed points.
+ 
+ For \(CR\), each bit must complement its reflected partner. The conditions are
+ 
+@@ -9914,7 +9913,7 @@
+ x_1=1-x_6,\qquad x_2=1-x_5,\qquad x_3=1-x_4.
+ \]
+ 
+-Choosing the first three bits determines the rest, giving 8 fixed words. For \(CS\), the upper block must complement the lower block, also giving 8.
++Choosing the first three bits determines the rest, giving 8 fixed points. For \(CS\), the upper block must complement the lower block, also giving 8.
+ 
+ These fixed conditions describe different configurations. For example, 100001 is fixed by \(R\); 100100 is fixed by \(S\); and 101010 is fixed by \(CR\). A word can therefore be unchanged under a selected combined operation while changing under either component separately.
+ 
+@@ -9926,11 +9925,11 @@
+ RS(x)=(x_3,x_2,x_1,x_6,x_5,x_4).
+ \]
+ 
+-Its fixed words require \(x_{1}=x_{3}\) and \(x_{4}=x_{6}\), leaving four free bits and 16 possibilities. \(CRS\) has no fixed word, because the middle coordinate of either three-line block would have to equal its own complement.
++Its fixed points require \(x_{1}=x_{3}\) and \(x_{4}=x_{6}\), leaving four free bits and 16 possibilities. \(CRS\) has no fixed point, because the middle coordinate of either three-line block would have to equal its own complement.
+ 
+-For an involution with \(k\) fixed words on \(H\), there are \((64-k)/2\) exchanged pairs and \((64+k)/2\) orbits under that map's own iteration.
++For an involution with \(k\) fixed points on \(H\), there are \((64-k)/2\) exchanged pairs and \((64+k)/2\) orbits under that map's own iteration.
+ 
+-| Map | Fixed words | Exchanged pairs | Orbits of that map |
++| Map | Fixed points | Exchanged pairs | Orbits of that map |
+ | --- | --- | --- | --- |
+ | Identity | 64 | 0 | 64 |
+ | \(C\) | 0 | 32 | 32 |
+@@ -10003,7 +10002,7 @@
+ These 24 maps are distinct. The twelve position maps \(T^kR^b\) are distinguished by their effects on the two separate words whose single ones occupy positions 1 and 2: rotations preserve the cyclic direction, while the maps containing \(R\) reverse it. Complementation separates the remaining twelve by changing the all-zero word.
+ 
+ **Result 26.8.1.**
+-The fixed counts have a uniform derivation. Let \(p\) permute the six positions, let \(P\) be its induced word map, and let \(c(p)\) count its position cycles. A fixed word of \(P\) is constant on each cycle. A fixed word of \(CP\) must instead alternate along each cycle. Therefore
++The fixed counts have a uniform derivation. Let \(p\) permute the six positions, let \(P\) be its induced word map, and let \(c(p)\) count its position cycles. A fixed point of \(P\) is constant on each cycle. A fixed point of \(CP\) must instead alternate along each cycle. Therefore
+ 
+ \[
+ |\operatorname{Fix}(P)|=2^{c(p)},
+@@ -10097,7 +10096,7 @@
+ 
+ A compact record for these calculations retains the binary convention, line direction, acting maps, composition order, fixed conditions, and chosen acting family. It then records either individual pair/singleton orbits or the joint orbits of that family.
+ 
+-The counts above are exact consequences of those declarations. The fixed-state equations and cycle argument supply proofs; the finite representative tables make the resulting classification reproducible. An application to situations still needs its encoding and interpretation to be established separately.
++The counts above are exact consequences of those declarations. The fixed-point equations and cycle argument supply proofs; the finite representative tables make the resulting classification reproducible. An application to situations still needs its encoding and interpretation to be established separately.
+ 
+ 
+ 
+@@ -10106,7 +10105,7 @@
+ 
+ A small positive value and a large positive value can be paired by a reciprocal rule. Their numerical separation may look uneven on an ordinary linear scale. On a logarithmic scale, the same pair can sit at equal distances on opposite sides of a center.
+ 
+-This change of description connects inversion with reflection. It also lets us examine what a reciprocal relation determines: a partner for each value, a fixed value, and a conserved product. Choosing coordinates can simplify these features, while a limiting process introduces further questions about rates, amplitudes, and endpoints.
++This change of description connects inversion with reflection. It also lets us examine what a reciprocal relation determines: a partner for each value, a fixed point, and a conserved product. Choosing coordinates can simplify these features, while a limiting process introduces further questions about rates, amplitudes, and endpoints.
+ 
+ 27.1 The Positive Domain and the Logarithm
+ 
+@@ -10141,7 +10140,7 @@
+ =\log(1/e^y)=-y.
+ \]
+ 
+-Reciprocal inversion is conjugate to reflection about zero. Applying either representation twice gives the identity. The coordinate change preserves the correspondence between fixed values: \(x=1\) becomes \(y=0\).
++Reciprocal inversion is conjugate to reflection about zero. Applying either representation twice gives the identity. The coordinate change preserves the correspondence between fixed points: \(x=1\) becomes \(y=0\).
+ 
+ For example, 4 and 1/4 have logarithms \(\log 4\) and \(-\log 4\). Their equal logarithmic distances from zero correspond to equal multiplicative factors from one. Ordinary distances from one differ: \(4-1=3\), while \(1-1/4=3/4\).
+ 
+@@ -10149,8 +10148,7 @@
+ 
+ 27.3 A General Reciprocal Center
+ 
+-**Definition 27.3.1.**
+-For positive dimensionless \(a\) and \(b\), put \(K=ab\) and define
++For positive dimensionless \(a\) and \(b\), put \(K=ab\). The reciprocal map of Definition 18.5.1 is
+ 
+ \[
+ R_K(x)=\frac Kx,
+@@ -10158,7 +10156,7 @@
+ R_K(R_K(x))=x.
+ \]
+ 
+-**Result 27.3.2.**
++**Result 27.3.1.**
+ This map exchanges \(a\) and \(b\). Its positive fixed point satisfies \(x^{2}=K\) and is therefore \(m=\sqrt{K}=\sqrt{ab}\). If the domain is enlarged to all nonzero reals, \(-\sqrt{K}\) is a second fixed point.
+ 
+ In logarithmic coordinates,
+@@ -10249,7 +10247,7 @@
+ 
+ Re-expressing the same fixed \(Q\) and \(Q_{0}\) in another unit leaves their ratio unchanged. Choosing a different reference quantity changes the ratio. Neither operation establishes that the physical center is an arbitrary quantity once the original map is fixed.
+ 
+-Here one has a precise distinction between a structural fixed value and an adopted normalization. The map supplies the fixed point; choosing its value as the reference represents it by one. The symbol one can therefore record both an algebraic role and a coordinate choice, whose connection has been specified.
++Here one has a precise distinction between a structural fixed point and an adopted normalization. The map supplies the fixed point; choosing its value as the reference represents it by one. The symbol one can therefore record both an algebraic role and a coordinate choice, whose connection has been specified.
+ 
+ 27.7 Composing Reciprocal Reflections
+ 
+@@ -10939,7 +10937,7 @@
+ 
+ Equivalently, the invariant \(I(e)=h(e)^{2}\) has value one along every such nonzero trajectory and value zero at the limiting state. There is no contradiction: this observable is discontinuous at zero.
+ 
+-Continuity supplies a useful converse constraint. In a metric state space, let \(I\) be a real-valued conserved observable continuous at a proposed limit \(p\). If \(F^n(x)\to p\), then
++Continuity supplies a useful converse constraint. On a state carrier with a declared metric, let \(I\) be a real-valued conserved observable continuous at a proposed limit \(p\). If \(F^n(x)\to p\), then
+ 
+ \[
+ I(x)=\lim_{n\to\infty}I(F^n(x))=I(p).
+@@ -10975,7 +10973,7 @@
+ 
+ The radius \(|z|\) is invariant under the rotation family \(z\mapsto e^{i\varphi}z\). Along the actual dynamics, however, a positive radius satisfies \(\dot r=\mu r-gr^3\). It is generally changing, not conserved.
+ 
+-As proved in Chapter 24, the circle of radius \(r^{*}=\sqrt{\mu/g}\) is stable as a set and attracts every positive initial radius. On that circle, the radius is constant while phase advances at rate \(\omega\). Its points are not continuous-time equilibria.
++As proved in Chapter 24, the circle of radius \(r_{*}=\sqrt{\mu/g}\) is stable as a set and attracts every positive initial radius. On that circle, the radius is constant while phase advances at rate \(\omega\). Its points are not continuous-time equilibria.
+ 
+ Two solutions on the circle can be written
+ 
+@@ -11026,9 +11024,9 @@
+ 
+ A relation singles out a connection among its terms. A configuration places that connection among other connections: participants occupy positions, share conditions, depend on resources, and take part in several relations at once. The significance of an opposition can change when this surrounding arrangement changes.
+ 
+-This part develops ways to describe those arrangements. Typed networks retain different kinds of connection. Joint constraints test whether locally admissible relations can coexist. Dependencies, feedback, boundaries, and scale show how a change in one place can matter elsewhere. Parts and wholes enter through specified relations of participation and organization.
++This part develops ways to describe those configurations. Typed networks retain different kinds of connection. Joint constraints test whether locally admissible relations can coexist. Dependencies, feedback, boundaries, and scale show how a change in one place can matter elsewhere. Parts and wholes enter through specified relations of participation and organization.
+ 
+-The description must retain enough information for the question being asked. A diagram, aggregate, or list can be useful while omitting a decisive condition. Claims about emergence or generation require identifiable contributions and processes. We will examine what an arrangement permits, what it prevents, and what additional structure is needed to explain its effects.
++The description must retain enough information for the question being asked. A diagram, aggregate, or list can be useful while omitting a decisive condition. Claims about emergence or generation require identifiable contributions and processes. We will examine what a configuration permits, what it prevents, and what additional structure is needed to explain its effects.
+ 
+ CHAPTER 31
+ From Pairs to Configurations
+@@ -11037,13 +11035,13 @@
+ 
+ A configuration makes these additional relationships part of the account. The move can add relations and conditions while retaining the same two participants.
+ 
+-31.1 A Selected Relation Within an Arrangement
++31.1 A Selected Relation Within a Configuration
+ 
+ An analysis of a pair selects two terms and a relation between them. A configuration description records how relevant participants, properties, relations, and conditions occur together. It retains the identities that let one participant occupy several roles.
+ 
+ The distinction concerns retained information, not the physical format of the description. A list containing shared identities, all relevant relations, and their attributes can encode a configuration. A bare list of pair names can lose who participates in several relations, which relations coexist, and which conditions they share.
+ 
+-Nor must every relation be pairwise. Several participants can jointly satisfy a condition that none of their isolated comparisons establishes. Chapter 34 develops that case explicitly. The present step is to make the simultaneous arrangement the unit of analysis.
++Nor must every relation be pairwise. Several participants can jointly satisfy a condition that none of their isolated comparisons establishes. Chapter 34 develops that case explicitly. The present step is to make the simultaneous configuration the unit of analysis.
+ 
+ 31.2 What Needs to Be Recorded?
+ 
+@@ -11077,9 +11075,9 @@
+ 
+ The result depends on the spatial arrangement and on the operation combining contributions. Signed scalar potentials add differently from vectors whose directions must also be retained. The presence of opposite source values alone does not determine cancellation of every effect.
+ 
+-31.4 The Same Charge Pair in Different Arrangements
++31.4 The Same Charge Pair in Different Configurations
+ 
+-Compare a second fixed arrangement with the same charges at \(\pm2a e_{x}\). The midpoint field has one quarter of its former magnitude. Exchanging which sign occupies each original position reverses the midpoint field direction. In both comparisons, the source charges remain \(+q\) and \(-q\) and their sum remains zero.
++Compare a second fixed configuration with the same charges at \(\pm2a e_{x}\). The midpoint field has one quarter of its former magnitude. Exchanging which sign occupies each original position reverses the midpoint field direction. In both comparisons, the source charges remain \(+q\) and \(-q\) and their sum remains zero.
+ 
+ The support conditions matter as well. The electrostatic attraction between the original two sources has magnitude
+ 
+@@ -11145,7 +11143,7 @@
+ 
+ The configuration approach retains a pair while placing its contrast among the relations that make it consequential. The charge calculation uses a specified physical law and geometry. The episode classification uses stipulated extensions, and its transfer description adds an event with defined roles. Each result follows through its own rules.
+ 
+-The surrounding arrangement can alter an outcome, an available action, or the information needed for a conclusion. It can also leave the selected pair relation unchanged. Recording both facts makes it possible to ask which change mattered and why.
++The surrounding configuration can alter an outcome, an available action, or the information needed for a conclusion. It can also leave the selected pair relation unchanged. Recording both facts makes it possible to ask which change mattered and why.
+ 
+ 
+ 
+@@ -11437,7 +11435,7 @@
+ \qquad \lambda>0.
+ \]
+ 
+-The \(y\)-to-next-x coefficient is \(+1\) and the \(x\)-to-next-y coefficient is \(-\lambda\). Their product is negative throughout the family. Zero is the unique equilibrium, since a fixed state would satisfy \(x=y\) and \(y=-\lambda x\).
++The \(y\)-to-next-x coefficient is \(+1\) and the \(x\)-to-next-y coefficient is \(-\lambda\). Their product is negative throughout the family. Zero is the unique equilibrium, since a fixed point would satisfy \(x=y\) and \(y=-\lambda x\).
+ 
+ Applying the rule twice gives
+ 
+@@ -11497,7 +11495,7 @@
+ \qquad r_*=\sqrt{\mu/g}.
+ \]
+ 
+-For \(0<r<r*\) the rate is positive, and for \(r>r*\) it is negative. At the positive fixed radius, \(f'(r^{*})=-2\mu\). The complete radial equation, with its declared signs and coefficients, supplies the restoring behavior proved in Chapter 24.
++For \(0<r<r_{*}\) the rate is positive, and for \(r>r_{*}\) it is negative. At the positive fixed radius, \(f'(r_{*})=-2\mu\). The complete radial equation, with its declared signs and coefficients, supplies the restoring behavior proved in Chapter 24.
+ 
+ In the full complex-plane model, phase advances at the positive rate \(\omega\). The attracting circle supports continuing motion, and a phase offset persists. The radial feedback result concerns recovery of radius; the selected state, observable, and perturbations determine which stability or restoration claim follows.
+ 
+@@ -11514,7 +11512,7 @@
+ CHAPTER 34
+ Joint Constraints and Higher-Arity Relations
+ 
+-Accurate pairwise records can still omit a joint restriction. Every pair of values may occur in some allowed arrangement while a particular complete arrangement remains forbidden. The missing information concerns which values can occur together in one configuration.
++Accurate pairwise records can still omit a joint constraint. Every pair of values may occur in some allowed arrangement while a particular complete arrangement remains forbidden. The missing information concerns which values can occur together in one configuration.
+ 
+ This chapter makes that loss explicit, gives a test for when pairwise reconstruction is exact, and develops richer representations that retain the joint condition. The limitation belongs to the specified reduction; it is not a prohibition on every use of binary notation or network edges.
+ 
+@@ -12865,7 +12863,7 @@
+ 
+ 40.5 The Constructed Communication Record
+ 
+-Write \(a,b,c,d\) for the activity indicators in this order: Mira speaks, Mira listens, Sol speaks, Sol listens. Define exclusion \(E\) and coverage Cov by
++Write \(a,b,c,d\) for the activity indicators in this order: Mira speaks, Mira listens, Sol speaks, Sol listens. Define exclusion \(E\) and coverage \(\mathrm{Cov}\) by (Definitions 13.1.1 and 13.1.2, applied to these indicators; in this chapter \(C\) names the complement)
+ 
+ \[
+ \begin{aligned}
+@@ -12950,7 +12948,7 @@
+ 
+ 40.9 Completeness Is Relative to the Question
+ 
+-The full activity encoding retains its four stipulated indicators. Suppose instead that a report retains only (E,Cov).
++The full activity encoding retains its four stipulated indicators. Suppose instead that a report retains only \((E,\mathrm{Cov})\).
+ 
+ Across all 16 activity assignments, that pair cannot identify who speaks. Cue one's assignment and the assignment in which Mira only listens and Sol only speaks both report (1,1), while their named activity indicators differ.
+ 
+@@ -13267,7 +13265,7 @@
+ r_*=\sqrt{\mu/g}.
+ \]
+ 
+-Below \(r_{*}\) the positive radius increases; above it the radius decreases. The smooth radial equation keeps a trajectory between its initial radius and \(r_{*}\). Its monotone limit must be a positive zero of \(\mu r-gr^{3}\), hence \(r_{*}\). On the circle \(r=r_{*}\), radius is constant while phase continues rotating. The circle supports motion; its points are not fixed states.
++Below \(r_{*}\) the positive radius increases; above it the radius decreases. The smooth radial equation keeps a trajectory between its initial radius and \(r_{*}\). Its monotone limit must be a positive zero of \(\mu r-gr^{3}\), hence \(r_{*}\). On the circle \(r=r_{*}\), radius is constant while phase continues rotating. The circle supports motion; its points are not fixed points.
+ 
+ Phase retains the position around the circle. It is undefined at \(z=0\), where there is no direction from the origin. Assigning phase zero there would add a convention, not recover an existing angular direction.
+ 
+@@ -13388,8 +13386,7 @@
+ 
+ 43.2 Entropy and the Information of an Outcome
+ 
+-**Definition 43.2.1.**
+-For a finite variable, define Shannon entropy in bits by
++For a finite variable, entropy in bits (Definition 34.7.1; also called Shannon entropy) is
+ 
+ \[
+ H(X)=-\sum_{a:p_X(a)>0}p_X(a)\log_2 p_X(a).
+@@ -13411,7 +13408,7 @@
+ | --- | --- | --- |
+ | Uniform on all 64 words | 1 bit | 6 bits |
+ | Probability one half each on 000000 and 111111 | 1 bit | 1 bit |
+-| Probability one on one fixed word | 0 bits | 0 bits |
++| Probability one on a single word | 0 bits | 0 bits |
+ 
+ In the second law, knowing one position determines all six. Adding the six marginal entropies would overcount their joint uncertainty.
+ 
+@@ -13610,8 +13607,7 @@
+ 
+ 44.2 Fibers and the Induced Equivalence
+ 
+-**Definition 44.2.1.**
+-The fiber over \(y\) is
++The fiber over \(y\) (Definition 20.5.1) is
+ 
+ \[
+ h^{-1}(\{y\})=\{x\in X:h(x)=y\}.
+@@ -13619,10 +13615,10 @@
+ 
+ This is an inverse image, not an assertion that \(h\) has an inverse function. Fibers are nonempty, cover \(X\), and are pairwise disjoint: a state belongs to its own label's fiber, and a function cannot assign it two different labels.
+ 
+-**Definition 44.2.2.**
++**Definition 44.2.1.**
+ Define \(x\sim x'\) when \(h(x)=h(x')\). Equality of labels makes this relation reflexive, symmetric, and transitive. Its equivalence classes are exactly the fibers.
+ 
+-**Result 44.2.3.**
++**Result 44.2.2.**
+ The quotient \(X/\sim\) is the set of those classes. The assignment
+ 
+ \[
+@@ -14390,7 +14386,7 @@
+ 
+ The cross term depends on relative phase. Recording the interference pattern and using a suitable reconstruction arrangement connects that phase dependence to an optical readout.[14] The reference, recording medium, geometry, and reconstruction procedure perform identifiable work.
+ 
+-This equation alone does not prove unique recovery of an arbitrary complex \(U\) from one intensity number. With \(V=1, U=i\) and \(U=-i\) both give intensity 2. Additional spatial structure, measurements, or restrictions can be decisive; they must be specified.
++This equation alone does not prove unique recovery of an arbitrary complex \(U\) from one intensity number. With \(V=1, U=i\) and \(U=-i\) both give intensity 2. Additional spatial structure, measurements, or constraints can be decisive; they must be specified.
+ 
+ A proposal that biological memory is holographic remains a conjecture about a different system. It needs corresponding physical variables, a writing process, persistence, a retrieval mechanism, and evidence. The optical example supplies a mechanism to compare with; it does not establish that the biological system implements it.
+ 
+@@ -14566,7 +14562,7 @@
+ 
+ Constraints between successive words can reduce the sequence count. Probabilities can reduce its entropy below the logarithm of that count. Symbol boundaries and ordering also belong to the protocol.
+ 
+-A finite alphabet can support arbitrarily long finite messages. There is then no single finite bound on the lengths allowed across the entire language. For each fixed length \(n\), however, the stated finite bound applies. Indefinitely extensible expression and unlimited information in one fixed word remain different claims.
++A finite alphabet can support arbitrarily long finite messages. There is then no single finite bound on the lengths allowed across the entire language. For each fixed length \(n\), however, the stated finite bound applies. Indefinitely extensible expression and unlimited information in one word of fixed length remain different claims.
+ 
+ 48.9 Finite Expressions Can Denote Infinite Objects
+ 
+@@ -15052,7 +15048,7 @@
+ 
+ With \(\lambda=1-k\), induction gives \(e_{n} = \lambda^{n} e_{0}\) for \(n\geq1\). The initial \(e_{0}\) is separately specified. At \(k=1\), every initial error becomes zero after the first update and remains there.
+ 
+-The reference is a fixed state for every gain. That fact alone says nothing about whether other initial states approach it.
++The reference is a fixed point for every gain. That fact alone says nothing about whether other initial states approach it.
+ 
+ 51.3 The Gain Regimes
+ 
+@@ -15238,7 +15234,7 @@
+ 
+ An equilibrium \(p\) satisfies \(\Phi_{t}(p)=p\) at every such time. For a discrete map this is \(F(p)=p\). For a differential equation \(\dot{x}=f(x)\), it is \(f(p)=0\), with the stated solution assumptions.
+ 
+-An unavailable next action is not an equilibrium merely because nothing further was recorded. A fixed-state claim requires an admitted continuation that retains the state.
++An unavailable next action is not an equilibrium merely because nothing further was recorded. A fixed-point claim requires an admitted continuation that retains the state.
+ 
+ A forward-invariant set \(A\) instead satisfies \(\Phi_{t}(A)\subseteq A\). Its members can move within it. An invariant circle carrying periodic motion is therefore different from a set all of whose points are equilibria.
+ 
+@@ -15247,8 +15243,7 @@
+ **Definition 52.2.1.**
+ Declare a metric \(d\) on \(X\): it is nonnegative, \(d(x,y)=0\) exactly when \(x=y\), it is symmetric, and it satisfies the triangle inequality. The open \(\varepsilon\)-neighborhood of \(p\) is the set of \(x\) with \(d(x,p)<\varepsilon\).
+ 
+-**Definition 52.2.2.**
+-An equilibrium \(p\) is Lyapunov stable when
++Recall from Definition 24.7.1 that an equilibrium \(p\) is Lyapunov stable when
+ 
+ \[
+ \begin{gathered}
+@@ -15276,7 +15271,7 @@
+ \]
+ 
+ **Definition 52.3.2.**
+-Call \(p\) locally attracting when its basin contains a neighborhood of \(p\). Call it asymptotically stable when it is both Lyapunov stable and locally attracting. With the stated forward-existence assumptions, global asymptotic stability additionally requires its basin to be all of \(X\).
++As in Definition 24.7.2, \(p\) is locally attracting when its basin contains a neighborhood of \(p\), and asymptotically stable when it is both Lyapunov stable and locally attracting. With the stated forward-existence assumptions, call \(p\) globally asymptotically stable when, in addition, its basin is all of \(X\).
+ 
+ Every equilibrium belongs to its own basin. That fact does not establish a neighborhood of converging states. The size and geometry of the basin supply the scope of attraction; uncertainty about that scope is a limit of knowledge, rather than another dynamical mechanism.
+ 
+@@ -15401,7 +15396,7 @@
+ =\{(x,v):x+v/\omega_0=p_0\}.
+ \]
+ 
+-On this line, \(\xi\) remains \(p_{0}\) and \(\eta\) tends to \(p_{0}\), so \(x\) tends to \(p_{0}\) and \(v\) to zero. The line contains no neighborhood in the two-dimensional state space. Convergence from these selected starts does not make the equilibrium locally attracting under arbitrary small state perturbations.
++On this line, \(\xi\) remains \(p_{0}\) and \(\eta\) tends to \(p_{0}\), so \(x\) tends to \(p_{0}\) and \(v\) to zero. The line contains no neighborhood in the two-dimensional state carrier. Convergence from these selected starts does not make the equilibrium locally attracting under arbitrary small state perturbations.
+ 
+ 52.11 Invariance under a Specified Disturbance
+ 
+@@ -15470,7 +15465,7 @@
+ 
+ By contrast, \(\dot{z}=i\omega z\) has a periodic circle at every positive radius. None is isolated. A changed radius persists, so no individual circle attracts a neighborhood. Periodic motion alone supplies neither isolation nor amplitude selection.
+ 
+-53.3 EX07 in the Full State Space
++53.3 EX07 in the Full State Carrier
+ 
+ Take \(z=x+iy\in\mathbb{C}\) with Euclidean distance and fixed \(\mu,g,\omega>0\):
+ 
+@@ -15709,7 +15704,7 @@
+ 54.3 Locking and the Meaning of Frequency
+ 
+ **Definition 54.3.1.**
+-Call a trajectory exactly phase locked when \(\Delta\) is constant modulo \(2\pi\). A continuous lift then remains at one fixed representative. Call it asymptotically locked when the relative phase approaches such a fixed value.
++Call a trajectory exactly phase locked when \(\Delta\) is constant modulo \(2\pi\). A continuous lift then remains at one fixed representative. Call it asymptotically locked when the relative phase approaches such a fixed point.
+ 
+ On any time interval,
+ 
+@@ -15841,7 +15836,7 @@
+ 
+ On the stable branch, nearby differences recover. A simultaneous shift of both phases changes \(\varphi_{0}\) and persists, because \(\dot{\varphi}=\Omega\) has no restoring term. Relative phase stability therefore coexists with a neutral common phase.
+ 
+-The orbit is asymptotically stable in the transverse phase direction within this phase-only state space. It does not establish stability against changes in omitted amplitudes or other physical variables. This extends Chapter 53's distinction: coupling can restore relative timing while leaving the common clock unselected.
++The orbit is asymptotically stable in the transverse phase direction within this phase-only state carrier. It does not establish stability against changes in omitted amplitudes or other physical variables. This extends Chapter 53's distinction: coupling can restore relative timing while leaving the common clock unselected.
+ 
+ 54.10 Asymmetric and One-Way Coupling
+ 
+@@ -16337,7 +16332,7 @@
+ 
+ Define \(p_{\mathrm{eff}}=p+\dot H_y/(MG)\). Then \(\ddot{x} = \omega_0^2(x-p_{\mathrm{eff}})\) and \(\dot{\xi} = \omega_{0}(\xi-p_{\mathrm{eff}})\). Zero angular-momentum rate makes \(p_{\mathrm{eff}}=p\); allowing a nonzero rate changes the effective control location.
+ 
+-This is the distinction between center of pressure and centroidal moment pivot used in the robotics framework.[20] A bound on \(p\) supplies no identical bound on \(p_{\mathrm{eff}}\) without a corresponding restriction on angular-momentum rate.
++This is the distinction between center of pressure and centroidal moment pivot used in the robotics framework.[20] A bound on \(p\) supplies no identical bound on \(p_{\mathrm{eff}}\) without a corresponding constraint on angular-momentum rate.
+ 
+ A small angular-momentum value is not a proof of small rate. Nor does the extended equation permit unlimited sustained momentum generation. It identifies an omitted quantity whose evolution and limits must be supplied before the capture conclusion is transferred.
+ 
+@@ -16600,7 +16595,7 @@
+ 
+ The state is initially known exactly and observed continuously. The pressure coordinate \(p\) is selected by a causal controller; the current disturbance \(d\) is not separately observed before that selection. Pressure may change without a rate limit. These are assumptions of the present theorem.
+ 
+-Take the admitted disturbances to be piecewise continuous histories on the nonnegative time axis, with finitely many discontinuities on each finite interval and the same amplitude bound \(D\) throughout. In particular, constant histories \(d=D\) and \(d=-D\) are admitted. No total-energy, duration, or rate-of-change restriction is imposed.
++Take the admitted disturbances to be piecewise continuous histories on the nonnegative time axis, with finitely many discontinuities on each finite interval and the same amplitude bound \(D\) throughout. In particular, constant histories \(d=D\) and \(d=-D\) are admitted. No total-energy, duration, or rate-of-change constraint is imposed.
+ 
+ One controller must work for every admitted history. Choosing a different control after being told the entire disturbance history would answer another question.
+ 
+@@ -16622,7 +16617,7 @@
+ \omega_0(r-b)+D\le0.
+ \]
+ 
+-The negative boundary gives the same restriction. Define
++The negative boundary gives the same constraint. Define
+ 
+ \[
+ R=b-\frac{D}{\omega_0},\qquad
+@@ -16703,7 +16698,7 @@
+ **Result 58.7.1.**
+ Combined with the preserving policy, this proves that \(K\) is exactly the set of initial scalar states from which an admitted controller can guarantee bounded \(\xi\) against the entire declared disturbance class, within \(0\leq D<\omega_{0}b\). This is stronger than an inner sufficient certificate for that task.
+ 
+-Its exactness remains task-specific. It does not identify an exact robust resting-capture region for a richer mechanical system. Its necessity proof also uses the persistent extreme disturbances: if the allowed histories exclude them through duration or energy restrictions, this argument cannot simply be transferred.
++Its exactness remains task-specific. It does not identify an exact robust resting-capture region for a richer mechanical system. Its necessity proof also uses the persistent extreme disturbances: if the allowed histories exclude them through duration or energy constraints, this argument cannot simply be transferred.
+ 
+ 58.8 The Width and the Remaining Reserve
+ 
+@@ -17078,7 +17073,7 @@
+ 
+ If stepping is introduced, the state, available actions, contact geometry, transition times, and costs must describe it. A new support location can enlarge the response repertoire, but this is a larger model. It does not turn the original fixed-support impossibility into an allowed violation merely by renaming it a soft limit.
+ 
+-An emergency action must be available through a specified mechanism. A preference against using it and a condition making it unavailable are different restrictions.
++An emergency action must be available through a specified mechanism. A preference against using it and a condition making it unavailable are different kinds of limit.
+ 
+ 60.5 Rate Limits Add State and History
+ 
+@@ -17116,7 +17111,7 @@
+ 
+ Write the resource ceiling as \(B\) to distinguish it from EX09's length \(R\). The initial allocation is \((a,b)=(3,1)\), so require \(B\geq4\). Throughout the path retain \(a\geq1, b\geq1\), and \(a+b\leq B\); the terminal target additionally requires \(a\leq2b\).
+ 
+-Allow withdrawal \(r\) from \(a\) and addition \(s\) to \(b\), with \(0\leq r\leq2\) and \(s\geq0\). The endpoint is \((3-r,1+s)\). Withdrawals can occur first, followed by additions. This order retains the path constraints whenever the endpoint meets the budget. No rate or duration restriction is imposed in this allocation example.
++Allow withdrawal \(r\) from \(a\) and addition \(s\) to \(b\), with \(0\leq r\leq2\) and \(s\geq0\). The endpoint is \((3-r,1+s)\). Withdrawals can occur first, followed by additions. This order retains the path constraints whenever the endpoint meets the budget. No rate or duration constraint is imposed in this allocation example.
+ 
+ The endpoint requirements reduce to
+ 
+@@ -17203,7 +17198,7 @@
+ 
+ Multiple criteria need not have an agreed exchange rate. Minimum duration, minimum expenditure, maximum reserve, and minimum disruption can select different responses. Recording their tradeoffs does not require pretending that a single preferred weighting has already been supplied.
+ 
+-The resource-repair and time–effort examples make the distinction concrete: weights select among possibilities, while ceilings and action restrictions determine which possibilities enter the comparison.
++The resource-repair and time–effort examples make the distinction concrete: weights select among possibilities, while ceilings and action constraints determine which possibilities enter the comparison.
+ 
+ 60.13 The Means of Maintaining a Condition
+ 
+@@ -17343,7 +17338,7 @@
+ 
+ 61.9 Reversibility and Control Across Participants
+ 
+-Reversibility concerns an admitted return, not merely a visually restored configuration. A spent stock, elapsed deadline, altered record, or binding restriction on later actions can remain relevant after visible coordinates return to earlier values.
++Reversibility concerns an admitted return, not merely a visually restored configuration. A spent stock, elapsed deadline, altered record, or binding constraint on later actions can remain relevant after visible coordinates return to earlier values.
+ 
+ The required restoration depends on the purpose. Returning position alone, restoring an actuator state, replenishing a resource, and recovering an earlier information condition are different tasks.
+ 
+@@ -20059,7 +20054,7 @@
+ 
+ Averaging over seeds preserves the bound. Success at least \(2/3\) on every mark requires \(T\geq2N/3-1\). A scan uses \(O(N)\) calls, giving classical bounded-error query complexity \(\Theta(N)\).
+ 
+-For the quantum restriction, compare the final state \(\psi_{T}^w\) with the same circuit using the no-mark oracle, \(\psi_{T}^0\). Let \(\Pi_{w}\) project onto query address \(w\) and \(\psi_{t}^0\) denote its state immediately before query \(t\). A hybrid argument telescopes the query differences; unitarity and Cauchy–Schwarz give[44]
++For the quantum lower bound, compare the final state \(\psi_{T}^w\) with the same circuit using the no-mark oracle, \(\psi_{T}^0\). Let \(\Pi_{w}\) project onto query address \(w\) and \(\psi_{t}^0\) denote its state immediately before query \(t\). A hybrid argument telescopes the query differences; unitarity and Cauchy–Schwarz give[44]
+ 
+ \[
+ \frac1N\sum_w\|\psi_T^w-\psi_T^0\|
+@@ -20067,7 +20062,7 @@
+ \leq\frac{2T}{\sqrt N}.
+ \]
+ 
+-If \(q_{w}\) is the no-mark probability of output \(w\), the event “output \(w\)” implies
++If \(q_{w}\) is the no-mark probability of output \(w\), the event “output \(w\)” implies, since outcome probabilities of two unit vectors differ by at most their distance,
+ 
+ \[
+ \|\psi_T^w-\psi_T^0\|\geq\frac23-q_w.
+@@ -21676,9 +21671,9 @@
+ For an isotropic incompressible Newtonian fluid, use the stress tensor
+ 
+ \[
+-\boldsymbol\sigma=-pI+2\mu D,
++\boldsymbol\sigma=-p\mathbf I+2\mu\mathsf D,
+ \qquad
+-D=\frac12\left(\nabla\mathbf u+(\nabla\mathbf u)^T\right).
++\mathsf D=\frac12\left(\nabla\mathbf u+(\nabla\mathbf u)^T\right).
+ \]
+ 
+ The symmetric rate-of-strain tensor \(D\) has units s⁻¹. Multiplication by \(\mu\) produces a stress. Pressure supplies the isotropic part, while the viscous part depends on velocity gradients.[48,61]
+@@ -21971,7 +21966,7 @@
+ 
+ 80.8 Prove a Minimum While Preserving the Task
+ 
+-Now hold \(h\), \(\mu\), and a prescribed nonzero \(J\) fixed. Allow real profiles \(w(y)\) that are absolutely continuous, have square-integrable derivatives, vanish at \(\pm h\), and satisfy \(\int w\,dy=J\). Smooth profiles are included. Local backflow is permitted in this comparison class; excluding it would impose an additional restriction.
++Now hold \(h\), \(\mu\), and a prescribed nonzero \(J\) fixed. Allow real profiles \(w(y)\) that are absolutely continuous, have square-integrable derivatives, vanish at \(\pm h\), and satisfy \(\int w\,dy=J\). Smooth profiles are included. Local backflow is permitted in this comparison class; excluding it would impose an additional constraint.
+ 
+ These profiles are kinematically admissible comparisons. They need not each satisfy the same pressure-driven momentum equation. Select \(G_{p}=3\mu J/(2h^{3})\), so the parabola \(U\) carries the prescribed flux. Write \(w=U+\eta\). Then
+ 
+@@ -25026,7 +25021,7 @@
+ 
+ Reversal and trigram exchange each fix 8 words and exchange the other 56 in 28 pairs. Rotation has 14 orbits with lengths 1, 2, 3, or 6. These are the results established in Chapters 25–26; their distinct orbit structures remain attached to their distinct operations.
+ 
+-A fixed word expresses an equality such as \(R(x)=x\). It does not automatically express a balanced situation or a stable equilibrium. The word 111111 is fixed by reversal and trigram exchange while containing only one line type. Its satisfaction of the constructed report procedure likewise comes from that procedure's predicates and rules.
++A fixed point expresses an equality such as \(R(x)=x\). It does not automatically express a balanced situation or a stable equilibrium. The word 111111 is fixed by reversal and trigram exchange while containing only one line type. Its satisfaction of the constructed report procedure likewise comes from that procedure's predicates and rules.
+ 
+ Even an invariant numerical report can omit decisive positional information. The report \(w(x)=\sum_i x_i\) counts yang lines, and \(R,S,T\) preserve it. Yet 111100 and its reversed word 001111 both have count 4 while only the former satisfies this example's rules. Count preservation does not preserve the roles that the count discarded.
+ 
+@@ -25260,7 +25255,7 @@
+ 
+ The first-window word alone cannot determine that update across all possible continuations. Construct a different history with the same first three cues but with both participants speaking at cue 4. Its first-window word is still 111010, while its next-window word is 111101. The original and alternative histories therefore require different outputs from the same initial six-bit report.
+ 
+-A law updating that report needs either additional information about the incoming cue or restrictions excluding one continuation. The actual EX19 continuation is known because it was stipulated separately.
++A law updating that report needs either additional information about the incoming cue or constraints excluding one continuation. The actual EX19 continuation is known because it was stipulated separately.
+ 
+ This distinction also matters when a resulting consultation figure is interpreted temporally. The selected change rule determines another pattern. Calling that pattern a future situation adds an interpretive assertion; predicting an actual event adds a further claim requiring its own grounds. An algebraic arrow by itself supplies neither a duration nor a causal mechanism.
+ 
+@@ -25678,7 +25673,7 @@
+ | II | Mentalism and the seven principles |
+ | III | The proposed scope of mental transmutation |
+ | V | The mental universe and the distinction between THE ALL and manifestation |
+-| X | Polarity, degrees, and the restriction to the same kind |
++| X | Polarity, degrees, and the same-kind constraint |
+ | XI | Rhythm, neutralization, and compensation |
+ | XV | Attention, polarization, counterbalance, and action |
+ 
+@@ -25700,11 +25695,11 @@
+ 
+ These are philosophical questions within the proposed framework. They can be investigated without either treating Mentalism as an established physical result or reducing its intended meaning to a harmless figure of speech.
+ 
+-98.3 The Same-Kind Restriction
++98.3 The Same-Kind Constraint
+ 
+-Chapter X makes a significant restriction: polarization transforms degrees within a kind. Its examples distinguish love/hate from fear/courage, and exclude transformations such as love becoming an eastward direction.[98]
++Chapter X imposes a significant constraint: polarization transforms degrees within a kind. Its examples distinguish love/hate from fear/courage, and exclude transformations such as love becoming an eastward direction.[98]
+ 
+-An explicit comparison uses a family of state spaces. Let \(X_k\) contain states of a declared kind \(k\). A transformation restricted to that kind has the form:
++An explicit comparison uses a family of state carriers. Let \(X_k\) contain states of a declared kind \(k\). A transformation restricted to that kind has the form:
+ 
+ \[
+ T_k:X_k\longrightarrow X_k.
+@@ -25716,7 +25711,7 @@
+ 
+ A scale answers the first question only when its interpretation is adequate. A transition model addresses the second. A practical method must address the third.
+ 
+-The same-kind restriction also differs from the claim that polarity is universal. A rule governing transformations within specified classes does not prove that every phenomenon belongs to an appropriate class of this form. Conversely, a claim of universal polarity does not tell us which states share a kind or how to change them.
++The same-kind constraint also differs from the claim that polarity is universal. A rule governing transformations within specified classes does not prove that every phenomenon belongs to an appropriate class of this form. Conversely, a claim of universal polarity does not tell us which states share a kind or how to change them.
+ 
+ Different variables may influence one another without becoming interchangeable quantities. A change in confidence might affect a chosen action; that would not make confidence and action the same coordinate.
+ 
+@@ -25759,7 +25754,7 @@
+ 
+ The transformed coordinates remain restricted by \(|d|\leq s\leq2-|d|\). They are not arbitrary independent real variables.
+ 
+-The coordinate exchange \((c,h)\mapsto(h,c)\) reverses \(d\) while preserving \(s\). Its fixed states lie on \(c=h\), a whole set of configurations rather than one state.
++The coordinate exchange \((c,h)\mapsto(h,c)\) reverses \(d\) while preserving \(s\). Its fixed points lie on \(c=h\), a whole set of configurations rather than one state.
+ 
+ This construction does not establish that the source's psychological example is false. It shows what must be investigated before one dimension is treated as sufficient. The adequacy of the coordinates, their relationships, and the proposed measurements require evidence.
+ 
+@@ -25880,7 +25875,7 @@
+ 
+ 98.12 What This Comparison Adds
+ 
+-The Kybalion gives the inquiry a sustained concern with transformability. Its same-kind restriction asks what remains constant through change. Its account of rhythm asks what recurs. Its account of neutralization asks whether participation in a change can itself change.
++The Kybalion gives the inquiry a sustained concern with transformability. Its same-kind constraint asks what remains constant through change. Its account of rhythm asks what recurs. Its account of neutralization asks whether participation in a change can itself change.
+ 
+ These questions connect with the atlas while keeping their different structures visible. A reversal can preserve a domain; an aggregate can discard information; an oscillation can decay; a counteraction can maintain a variable while an influence continues.
+ 
+@@ -26434,7 +26429,7 @@
+ | \(R=4\) | Increase \(b\), keep \(a=3\) | No target is reachable through this repertoire. |
+ | \(R=4\) | Also allow reduction of \(a\) | \((2,1)\) is reachable through the specified withdrawal. |
+ 
+-At \(R=4\), the failure of addition alone does not make the target set empty. It identifies a restriction on the route. For \(R<2\), by contrast, the target itself is empty because its two lower bounds require \(a+b\ge2\).
++At \(R=4\), the failure of addition alone does not make the target set empty. It identifies a constraint on the route. For \(R<2\), by contrast, the target itself is empty because its two lower bounds require \(a+b\ge2\).
+ 
+ If the resource ceiling applies throughout the repair, the withdrawal path \((3-t,1)\), \(0\le t\le1\), respects the ceiling \(4\) and both lower bounds. The ratio becomes satisfied at the endpoint; it was not imposed as an invariant of a repair beginning outside it.
+ 
+@@ -27000,7 +26995,7 @@
+ 
+ Along this route the total is \(4-t\le4\), and the two coordinates remain at or above their lower bounds. The ratio excess is \(a-2b=1-t\), reaching zero at the endpoint. The parameter describes a path; no execution rate or measured duration has been supplied.
+ 
+-This route is available only if the relevant amount can actually be reduced. A fixed commitment, physical restriction, lack of authority, or irreversible expenditure could exclude it. The mathematical witness identifies what works under the stated repertoire, not what a participant can impose in every interpretation.
++This route is available only if the relevant amount can actually be reduced. A fixed commitment, physical constraint, lack of authority, or irreversible expenditure could exclude it. The mathematical witness identifies what works under the stated repertoire, not what a participant can impose in every interpretation.
+ 
+ The important correction is to the existing disproportion. Increasing the smaller quantity is one possible method; reducing the larger is another. The resource ceiling distinguishes their availability here.
+ 
+@@ -28317,7 +28312,7 @@
+ 
+ The three finite maps offer different controls. A constant output tests whether a changed output type has been mistaken for joint dependence. Equal sums from different pairs test whether dependence has been mistaken for recoverability. Ordered pairing tests which tasks become possible when positions are retained.
+ 
+-The complementary-pair restriction adds another control: a result that varies over a broad carrier can be invariant on an admitted subdomain. The constraint, rather than a property of the unrestricted function alone, explains that finding.
++The complementary-pair restriction adds another control: a result that varies over a broad carrier can be invariant on an admitted subdomain. The restriction, rather than a property of the unrestricted function alone, explains that finding.
+ 
+ A useful test targets the claim actually made. A calculation of one output does not establish universality across a family. A stable result does not establish that its contributors can be recovered. A clear representation does not establish an available formation process.
+ 
+@@ -28527,7 +28522,7 @@
+ 
+ These are different operational contracts. A report that the request was received does not establish that its full intended effect occurred. A boundary state also need not reveal whether clipping took place unless the observation retains that event.
+ 
+-In other subjects, the corresponding distinctions must be read on their own terms. A numerical restriction, an unavailable resource, and missing permission are different conditions. A rule for completing a numerical map does not automatically settle how a participant's refusal or a practical limit should be handled.
++In other subjects, the corresponding distinctions must be read on their own terms. A numerical constraint, an unavailable resource, and missing permission are different conditions. A rule for completing a numerical map does not automatically settle how a participant's refusal or a practical limit should be handled.
+ 
+ 112.12 Keep an Operation Record
+ 
+@@ -28747,7 +28742,7 @@
+ 
+ Thus making \(\eta\) smaller cannot force the error below one-half for every \(t\) in that interval. The chosen \(t\) can move toward the boundary with \(\eta\).
+ 
+-This is a precise difference between pointwise and uniform control. An approximation adequate at each fixed input can fail to provide one error guarantee across a changing range of inputs.
++This is a precise difference between pointwise and uniform control. An approximation adequate at each input held fixed can fail to provide one error guarantee across a changing range of inputs.
+ 
+ The earlier relative-scale test explains the failure. What matters is \(\eta/t\), not \(\eta\) alone. A practical use near the boundary would need a lower bound on \(t\), a suitable relation between the parameters, or another justified error estimate.
+ 
+@@ -28782,7 +28777,7 @@
+ CHAPTER 114
+ Reciprocal Families and Normalized Values
+ 
+-A reciprocal relation can preserve a product while its contributors vary. It can also distinguish a fixed value: the positive input exchanged with itself. Choosing that value as a reference makes its numerical representative one.
++A reciprocal relation can preserve a product while its contributors vary. It can also distinguish a fixed point: the positive input exchanged with itself. Choosing that value as a reference makes its numerical representative one.
+ 
+ These statements concern different parts of the construction. The relation determines a fixed point. A reference determines how it is reported. A family of admissible pairs determines what can vary while the product remains unchanged.
+ 
+@@ -29227,7 +29222,7 @@
+ 
+ Dependence on the second argument has the corresponding witness with the first argument held fixed. The minimal claim of dependence on both arguments means that each kind of witness exists. The witnesses may occur in different contexts.
+ 
+-This is an existence claim. It does not say that every input change alters the output, or that sensitivity persists at every fixed value of the other input.
++This is an existence claim. It does not say that every input change alters the output, or that sensitivity persists whatever value the other input is held at.
+ 
+ For \(F(a,b)=ab\) on bits, changing a matters when \(b=1\) and makes no difference when \(b=0\). The function depends on both arguments over the full Boolean square, while either argument can be masked in a particular context.
+ 
+@@ -29323,7 +29318,7 @@
+ 
+ For a fixed \(A\), the two equally likely \(B\)-values produce opposite \(Z\)-values; the same reasoning applies with the roles reversed. Thus \(Z\) is statistically independent of either input alone under this law, while the joint input record determines it.
+ 
+-There is no conflict between the results. One concerns changes of a deterministic function under fixed-input comparisons. The other concerns distributions under a specified sampling law and selected conditioning information.
++There is no conflict between the results. One concerns changes of a deterministic function under comparisons at specified inputs. The other concerns distributions under a specified sampling law and selected conditioning information.
+ 
+ The probability law is part of this example. The truth table alone does not assign probabilities, and a different law need not retain these independence results.
+ 
+@@ -29415,7 +29410,7 @@
+ 
+ A combination can produce a new description, reveal a distinction, make a task possible, or bring an arrangement into existence. These achievements can coincide, but each has its own comparison and evidence.
+ 
+-An ordered record can preserve information that a total omits. A new control action can open a route through an unchanged state space. A formation process can assemble existing components while leaving a desired operation unavailable. Newness alone does not identify which development has occurred.
++An ordered record can preserve information that a total omits. A new control action can open a route through an unchanged state carrier. A formation process can assemble existing components while leaving a desired operation unavailable. Newness alone does not identify which development has occurred.
+ 
+ Chapters 39 and 50 connected capability with admitted actions and trajectories. Chapters 111–116 examined constructions, readouts, and retained contribution. This chapter uses those distinctions to specify what is new, what becomes possible, and what process establishes formation.
+ 
+@@ -29636,7 +29631,7 @@
+ 
+ In the cycle model below, rotations preserve radius and commute with the dynamics. Radius nevertheless changes along most trajectories. Invariance under rotations and conservation during evolution are distinct claims.
+ 
+-An invariant set can contain continuing motion. Its members need not be fixed states. A useful account records which object is preserved: a value, set, relation, or dynamical rule.
++An invariant set can contain continuing motion. Its members need not be fixed points. A useful account records which object is preserved: a value, set, relation, or dynamical rule.
+ 
+ 118.2 Keep the Invariant Separate from the Full Configuration
+ 
+@@ -29669,7 +29664,7 @@
+ 
+ 118.4 Distinguish Stability from Attraction
+ 
+-For a total discrete evolution \(F:X\to X\) on a metric state space, let \(p\) be a fixed point. Lyapunov stability means
++For a total discrete evolution \(F:X\to X\) on a state carrier with a declared metric, let \(p\) be a fixed point. Lyapunov stability means
+ 
+ \[
+ \forall\varepsilon>0\ \exists\delta>0:\quad
+@@ -30112,7 +30107,7 @@
+ 
+ An application needs quantities, units, a common approach, and evidence for the dependence linking the factors. It also needs an account of amplitudes and the range in which approximation errors are controlled.
+ 
+-The useful questions are then specific. Which parameters are held fixed? Which can change the retained value? Is the approximation adequate near the boundary under one error estimate, or only at each fixed input? Does a normalization use an independently obtained reference or the very value being checked?
++The useful questions are then specific. Which parameters are held fixed? Which can change the retained value? Is the approximation adequate near the boundary under one error estimate, or only at each input held fixed? Does a normalization use an independently obtained reference or the very value being checked?
+ 
+ These questions can lead to measurements, a revised model, or a different observable. They do not reopen the already disproved claim that separate endpoint descriptions uniquely determine a raw product.
+ 
+@@ -30588,7 +30583,7 @@
+ 
+ 123.6 Retain Genuinely Joint Constraints
+ 
+-Some restrictions concern combinations that their pairwise projections cannot recover. Return to EX02's separate three-bit construction, developed in Chapter 34. Let \(B=\{0,1\}\) and admit exactly
++Some constraints concern combinations that their pairwise projections cannot recover. Return to EX02's separate three-bit construction, developed in Chapter 34. Let \(B=\{0,1\}\) and admit exactly
+ 
+ \[
+ R=\{000,011,101,110\}
+@@ -30599,7 +30594,7 @@
+ 
+ Yet 001 is forbidden. Its first-two-coordinate pair occurs in 000, its first-and-third pair in 011, and its second-and-third pair in 101. Each pair has an allowed witness, but the witnesses do not supply one allowed triple with all three values together.
+ 
+-A map retaining only those three projected relation tables therefore admits all eight bit triples when it checks their pairwise compatibility. It loses the restriction selecting the four even-parity assignments.
++A map retaining only those three projected relation tables therefore admits all eight bit triples when it checks their pairwise compatibility. It loses the constraint selecting the four even-parity assignments.
+ 
+ Retain the joint rule, its allowed-tuple table, or an equivalent representation from which that rule can be recovered. An auxiliary node can participate in such an encoding when its permitted values and incident relations are explicitly defined. The mere addition of a central node and three lines supplies no parity condition.
+ 
+@@ -30609,7 +30604,7 @@
+ 
+ For the sole-speaker inquiry, compare the full activity map with a report retaining only each participant's number of speaking cues. The original report is (3,1), in Mira–Sol order.
+ 
+-Construct a comparison record on the same people and four cues. Keep the original listening assignments unchanged. Its speaking sets are {Mira}, {Mira}, {Mira}, and {Sol}. Admit both records for this comparison, with no single-speaker restriction imposed on the original.
++Construct a comparison record on the same people and four cues. Keep the original listening assignments unchanged. Its speaking sets are {Mira}, {Mira}, {Mira}, and {Sol}. Admit both records for this comparison, with no single-speaker constraint imposed on the original.
+ 
+ | Record | Speaking-cue counts, Mira–Sol | Sole-speaker counts, Mira–Sol |
+ | --- | --- | --- |
+@@ -31382,7 +31377,7 @@
+ 
+ The two ramps and central plateau have total area one. This continuous piecewise linear input is absolutely continuous with square-integrable derivative. Its cost is 128/9; it is offered as a feasibility witness, not as the revised optimum.
+ 
+-The broken condition is identifiable: the original profile correspondence did not retain this additional amplitude restriction. Solving the restricted optimization requires a new argument or a corresponding restriction and analysis on the source side.
++The broken condition is identifiable: the original profile correspondence did not retain this additional amplitude constraint. Solving the constrained optimization requires a new argument or a corresponding constraint and analysis on the source side.
+ 
+ The example separates a failed extension of a transfer from a failure of the original theorem. It also shows why checking a candidate's output alone is insufficient when the receiving task adds path or input constraints.
+ 
+@@ -31633,7 +31628,7 @@
+ 
+ On \(X\), card \(b\) belongs to both categories and card \(d\) belongs to neither. The categories neither exclude one another nor cover the carrier.
+ 
+-The exercise is to retain the marking assignments, restrict the admitted cards, and classify the resulting pair. Exclusion means that the restricted sets have no common member. Coverage means that their union equals the new carrier.
++The exercise is to retain the marking assignments, restrict the admitted cards, and classify the resulting pair. Exclusion (Definition 13.1.1) means that the restricted sets have no common member. Coverage (Definition 13.1.2) means that their union equals the new carrier.
+ 
+ | Carrier \(Y\) | \(A\cap Y\) | \(B\cap Y\) | Exclude one another? | Cover \(Y\)? |
+ | --- | --- | --- | --- | --- |
+@@ -31689,7 +31684,7 @@
+ 
+ The witnesses are different triples. Pairwise availability supplies no single admitted triple satisfying all three assignments together.
+ 
+-The repair is to retain the joint constraint, here expressed by even parity, or an encoding that preserves the same information. The example does not show that binary notation or networks are inherently inadequate. It shows that these three pairwise projections, used alone, omit a consequential restriction.
++The repair is to retain the joint constraint, here expressed by even parity, or an encoding that preserves the same information. The example does not show that binary notation or networks are inherently inadequate. It shows that these three pairwise projections, used alone, omit a consequential constraint.
+ 
+ A learner who produces another forbidden triple should also provide its pairwise witnesses. The task is to construct and check the failure, rather than repeat “the whole is more than its parts.”
+ 
+@@ -32081,7 +32076,7 @@
+ 
+ This allows a reader to distinguish a complement from a converse, an inverse from an involution, and an equilibrium from an attracting state. Similar words or paired positions on a page do not establish these relationships.
+ 
+-A reader looking up an involution should be able to recover its defining equation and then ask whether it has fixed states. A reader looking up complementary predicates should be able to recover both exclusion and coverage on the declared carrier. The entry supplies a way to check the classification.
++A reader looking up an involution should be able to recover its defining equation and then ask whether it has fixed points. A reader looking up complementary predicates should be able to recover both exclusion and coverage on the declared carrier. The entry supplies a way to check the classification.
+ 
+ Completeness can be local. The four combinations of two Boolean questions exhaust those two questions. They do not exhaust every mathematical, physical, semantic, or practical meaning of opposition.
+ 
+@@ -32106,7 +32101,7 @@
+ | 2 | 1 | 2 |
+ | 3 | 0 | 1 |
+ 
+-Applying either map twice returns every state. Their fixed states differ:
++Applying either map twice returns every state. Their fixed points differ:
+ 
+ \[
+ J^2=K^2=\operatorname{id}_X,\qquad
+@@ -32114,15 +32109,15 @@
+ \operatorname{Fix}(K)=\{0,2\}.
+ \]
+ 
+-Both maps are involutions. Only \(J\) has no fixed state. The universal claim that every involution moves every state therefore fails; \(K(0)=0\) supplies a decisive witness.
++Both maps are involutions. Only \(J\) has no fixed point. The universal claim that every involution moves every state therefore fails; \(K(0)=0\) supplies a decisive witness.
+ 
+ This result answers the stated question. It does not tell us which map represents the appropriate opposition in some further subject. That requires grounds for choosing an operation and interpreting its states.
+ 
+-The example also shows why an atlas needs qualifications. “Involution” and “involution without fixed states” identify different conditions. A compact entry should preserve the difference rather than quietly exclude the fixed states from its carrier.
++The example also shows why an atlas needs qualifications. “Involution” and “involution without fixed points” identify different conditions. A compact entry should preserve the difference rather than quietly exclude the fixed points from its carrier.
+ 
+ 132.3 Leave a Bounded Result and a Precise Next Question
+ 
+-The reader can retain a short record: the question concerned involution and fixed states; the carrier was \(X\); the two maps were specified; all four states were checked; \(K\) supplied the counterexample; the remaining interpretive question is what would warrant selecting either map for another task.
++The reader can retain a short record: the question concerned involution and fixed points; the carrier was \(X\); the two maps were specified; all four states were checked; \(K\) supplied the counterexample; the remaining interpretive question is what would warrant selecting either map for another task.
+ 
+ No complete survey of opposites was needed to reach that result. The inquiry used enough structure to state and settle one claim.
+ 
+@@ -32194,7 +32189,7 @@
+ 
+ SOURCE NOTE
+ 
+-[132] The chapter returns to the atlas, open-question, and reference-appendix requirements developed in this book. The J and K maps are a new constructed finite control distinguishing involution from absence of fixed states. The field and transform prerequisites return to Chapter 28.12; the \(H_{2}\) and other deferred routes retain their status as proposed investigations. No exhaustive taxonomy, new molecular result, general transfer guarantee, or empirical educational or collaborative benefit is established by this closing synthesis.
++[132] The chapter returns to the atlas, open-question, and reference-appendix requirements developed in this book. The J and K maps are a new constructed finite control distinguishing involution from absence of fixed points. The field and transform prerequisites return to Chapter 28.12; the \(H_{2}\) and other deferred routes retain their status as proposed investigations. No exhaustive taxonomy, new molecular result, general transfer guarantee, or empirical educational or collaborative benefit is established by this closing synthesis.
+ 
+ 
+ 
+@@ -32293,21 +32288,21 @@
+ | Kind | Carrier and test | What the test establishes |
+ | --- | --- | --- |
+ | Two-sided function inverse | \(f:X\to Y\) and \(g:Y\to X\) with \(g\circ f=\mathrm{id}_{X}\) and \(f\circ g=\mathrm{id}_{Y}\) | Recovery on both complete declared carriers |
+-| Involution | \(I:X\to X\) with \(I^{2}=\mathrm{id}_{X}\) | Return after two applications; fixed states remain possible |
++| Involution | \(I:X\to X\) with \(I^{2}=\mathrm{id}_{X}\) | Return after two applications; fixed points remain possible |
+ | Positive reciprocal | \(\rho(x)=1/x\) on positive dimensionless reals | An involution fixing 1; its logarithmic representation is reflection |
+ 
+ A total function has a two-sided inverse exactly when it is bijective. Recovering one selected input is insufficient. A restricted inverse needs the restricted domain and codomain stated; an expression outside its domain is not a failed recovery experiment.
+ 
+ An arbitrary bijection need not be an involution. Chapter 130's composition of two self-undoing operations gives a three-cycle when they do not commute. Under that chapter's assumptions, their composition is involutive exactly when they commute.
+ 
+-EX03 makes fixed-state qualifications concrete. Encode \(H=\{0,1\}^{6}\) from bottom line to top line, with 0=yin and 1=yang for these calculations. Define
++EX03 makes fixed-point qualifications concrete. Encode \(H=\{0,1\}^{6}\) from bottom line to top line, with 0=yin and 1=yang for these calculations. Define
+ 
+ \[
+ C(x_1,\ldots,x_6)=(1-x_1,\ldots,1-x_6),\qquad
+ R(x_1,\ldots,x_6)=(x_6,\ldots,x_1).
+ \]
+ 
+-Both operations are involutions on all 64 words. \(C\) has no fixed word and gives 32 two-state orbits. \(R\) has eight fixed words and 28 two-state orbits. Reversal therefore does not partition the entire carrier into distinct pairs.
++Both operations are involutions on all 64 words. \(C\) has no fixed point and gives 32 two-state orbits. \(R\) has eight fixed points and 28 two-state orbits. Reversal therefore does not partition the entire carrier into distinct pairs.
+ 
+ Bit complementation here acts on words, or on their occupied line positions. It is not complementing a subset of the 64-word carrier. The choice of carrier prevents those operations from being conflated.
+ 
+@@ -32318,7 +32313,7 @@
+ \qquad x>0.
+ \]
+ 
+-The pair 4 and 1/4 is symmetric in logarithmic distance from the fixed value 1, while ordinary distances from 1 differ. Zero is excluded. Extending endpoint labels does not supply a rule for multiplying zero by infinity. Dimensioned quantities require an appropriate normalization before this dimensionless model is applied.
++The pair 4 and 1/4 is symmetric in logarithmic distance from the fixed point 1, while ordinary distances from 1 differ. Zero is excluded. Extending endpoint labels does not supply a rule for multiplying zero by infinity. Dimensioned quantities require an appropriate normalization before this dimensionless model is applied.
+ 
+ See Chapters 21–27, 114, 130, and 132; EX03–EX04.
+ 
+@@ -32326,12 +32321,12 @@
+ 
+ | Kind | Carrier and test | Example and common confusion |
+ | --- | --- | --- |
+-| Relational converse | \(R\subseteq X\times Y\); \(R^{\mathrm{op}}(y,x)\) holds exactly when \(R(x,y)\) holds | The same pairing is redescribed with exchanged positions; no reversed event follows |
++| Relational converse | \(R\subseteq X\times Y\); \(R^{\smile}(y,x)\) holds exactly when \(R(x,y)\) holds | The same pairing is redescribed with exchanged positions; no reversed event follows |
+ | Relational mutuality | On a common carrier, both \(R(x,y)\) and \(R(y,x)\) hold | This is an additional condition on \(R\), not a consequence of taking its converse |
+ | A specified duality | A declared correspondence transports one structure or operation into another | The correspondence and transported laws must be supplied; the label alone proves nothing |
+ | Orthogonal complement | For subspace \(M\), \(M^{\perp}\) contains vectors orthogonal to every member of \(M\) | It is a subspace construction, not the set complement of \(M\) |
+ 
+-Converse always satisfies \((R^{\mathrm{op}})^{\mathrm{op}}=R\), including for empty or symmetric relations. The converse of a bijection's graph is the graph of its inverse. An arbitrary relation still has a converse when it supplies no two-sided function inverse on the declared carriers.
++Converse always satisfies \((R^{\smile})^{\smile}=R\), including for empty or symmetric relations. The converse of a bijection's graph is the graph of its inverse. An arbitrary relation still has a converse when it supplies no two-sided function inverse on the declared carriers.
+ 
+ In a completed transfer, \(\operatorname{Sends}(\text{Mira},\text{Sol},m,e)\) and the defined converse description \(\operatorname{Receives}(\text{Sol},\text{Mira},m,e)\) concern the same message and event. \(\operatorname{Sends}(\text{Sol},\text{Mira},m,e)\) asserts a different transfer. Argument positions are distinct; whether their bearers may coincide depends on the declared relation. Roles do not divide persons into permanent kinds.
+ 
+@@ -32400,7 +32395,7 @@
+ 
+ An unresolved entry can retain the proposed kind, the known carrier and context, the missing information, and the next discriminating test. “Undetermined” is preferable to assigning a complement, inverse, or conflict without its conditions.
+ 
+-Keep observations separate from the interpretation of what was observed. Keep a source-supported reading separate from a new proposed application. Keep the witness when a result is compressed: (2,1), a fixed word, a both-case, or a neither-case can prevent an entire family of mistaken inferences.
++Keep observations separate from the interpretation of what was observed. Keep a source-supported reading separate from a new proposed application. Keep the witness when a result is compressed: (2,1), a fixed point, a both-case, or a neither-case can prevent an entire family of mistaken inferences.
+ 
+ Use the atlas to select the next relevant question and the fuller chapter that can support it. The classification remains answerable to the case.[A1]
+ 
+@@ -32612,13 +32607,15 @@
+ | \(X\) | A state carrier; a random variable; a parcel coordinate | Read the declared type before applying an operation |
+ | \(A\), \(B\) | Subsets; matrices; operators | Set operations and operator products are not interchangeable |
+ | \(H\) | Hexagram carrier; entropy; a locally declared space or Hamiltonian | The surrounding domain and formula determine the object |
+-| \(R\) | Relation; line reversal; resource bound | A shared letter supplies no shared mathematical role |
++| \(R\) | Relation; line reversal; resource bound; with a subscript, the reciprocal map \(R_K\) | A shared letter supplies no shared mathematical role |
+ | \(T\) | Update map; time horizon; bit rotation; grade conjunction | Restore its signature and parameter convention |
+ | \(\mu\) | Membership function; viscosity; a model parameter | A shared numerical symbol does not identify the quantities |
+ | \(\rho\) | Mass density; a quantum density operator; reciprocal map in Appendix A | Retain type, units, and domain |
+ | \(P\) | Predicate; probability notation; projector | An event, a truth-valued expression, and a linear operator require different arguments |
++| \(C\) | Coverage flag; six-bit complement map | A truth value and an operation on words are different objects |
++| \(\mathrm{Cov}\) | Coverage flag in Section 40.5, where \(C\) names the complement; covariance in Chapter 85 | A truth value and a statistic of two variables are different objects |
+ 
+-A source may use another symbol, composition order, or inner-product convention. Record the translation explicitly. Renaming must preserve types, units, parameter restrictions, and the original statement's scope. A changed convention can require changed conjugations or operation order, not merely replacement of a letter.
++A source may use another symbol, composition order, or inner-product convention. Record the translation explicitly. Renaming must preserve types, units, parameter constraints, and the original statement's scope. A changed convention can require changed conjugations or operation order, not merely replacement of a letter.
+ 
+ A paired expression has no automatic universal operator behind it. “Converse,” “inverse,” “complement,” “reversal,” and “counteraction” retain the definitions and input types given in the relevant entry.
+ 
+@@ -32864,7 +32861,7 @@
+ 
+ Moreover, \(|x(t)|\leq|x_{0}|\) and \(x(t)\to0\). Given any tolerance \(\varepsilon>0\), an initial magnitude below \(\varepsilon\) remains below \(\varepsilon\). Every real initial state also converges to zero. These facts prove stability and global attraction of zero for this model.
+ 
+-A fixed state alone would not establish either conclusion. For the discrete map \(x_{n+1}=-2x_n\), zero is fixed while nonzero magnitudes double. Alternating signs do not establish return of the full state.
++A fixed point alone would not establish either conclusion. For the discrete map \(x_{n+1}=-2x_n\), zero is fixed while nonzero magnitudes double. Alternating signs do not establish return of the full state.
+ 
+ Use Chapters 45 and 50–53; EX05.
+ 
+@@ -32963,7 +32960,7 @@
+ 
+ The examples give footholds for checking the book's arguments. They do not replace the regularity, domain, boundary, sampling, or interpretation conditions those arguments retain.
+ 
+-Further field constructions, transforms, and physical applications need the additional structure identified in their own entries. The next appendix collects transformations, their domains, their compositions, and their fixed-state tests.[C1]
++Further field constructions, transforms, and physical applications need the additional structure identified in their own entries. The next appendix collects transformations, their domains, their compositions, and their fixed-point tests.[C1]
+ 
+ SOURCE NOTE
+ 
+@@ -32986,7 +32983,7 @@
+ \operatorname{Fix}(I)=\{x\in X:I(x)=x\}.
+ \]
+ 
+-An involution satisfies \(I^{2}=\mathrm{id}_{X}\). Every state then lies in either a singleton fixed orbit or an exchanged pair. If \(X\) is finite with \(N\) states and \(f\) fixed states, there are \((N-f)/2\) exchanged pairs and \((N+f)/2\) orbits. This count assumes the involution law; an arbitrary bijection can have longer cycles.
++An involution satisfies \(I^{2}=\mathrm{id}_{X}\). Every state then lies in either a singleton fixed orbit or an exchanged pair. If \(X\) is finite with \(N\) states and \(f\) fixed points, there are \((N-f)/2\) exchanged pairs and \((N+f)/2\) orbits. This count assumes the involution law; an arbitrary bijection can have longer cycles.
+ 
+ Use Chapters 21–26 and Appendix B.
+ 
+@@ -32998,8 +32995,8 @@
+ | Binary negation | {0,1} | \(n(b)=1-b\) | None |
+ | Standard grade negation | [0,1] | \(n(u)=1-u\) | \(u=1/2\) |
+ | Reflection about \(o\) | \(\mathbb{R}^{n}\) | \(J_{o}(x)=2o-x\) | The point \(o\) |
+-| Positive reciprocal family | Positive dimensionless reals | \(\rho_{K}(x)=K/x\), \(K>0\) | \(x=\sqrt{K}\) |
+-| Relational converse | Relations \(X\to Y\), with output relations \(Y\to X\) | \(R^{\mathrm{op}}(y,x)\Leftrightarrow R(x,y)\) | Symmetric relations in the self-relation case \(X=Y\) |
++| Positive reciprocal family | Positive dimensionless reals | \(R_K(x)=K/x\), \(K>0\) | \(x=\sqrt{K}\) |
++| Relational converse | Relations \(X\to Y\), with output relations \(Y\to X\) | \(R^{\smile}(y,x)\Leftrightarrow R(x,y)\) | Symmetric relations in the self-relation case \(X=Y\) |
+ | Map inversion Inv | \(\operatorname{Bij}(X)\), the bijections \(X\to X\) | \(\operatorname{Inv}(f)=f^{-1}\) | Every involution on \(X\) |
+ | Orthogonal complement | Subspaces of a nonzero finite-dimensional real or complex Hilbert space | \(M\mapsto M^{\perp}\) | None |
+ 
+@@ -33022,7 +33019,7 @@
+ 
+ This holds for every admitted bijection. It does not assert that \(f\) itself returns each state after two applications.
+ 
+-Its fixed inputs satisfy
++Its fixed points satisfy
+ 
+ \[
+ \operatorname{Inv}(f)=f
+@@ -33034,7 +33031,7 @@
+ 
+ EX03's bit complement \(C\) fixes no binary word, yet \(\operatorname{Inv}(C)=C\). Line reversal \(R\) fixes eight words and is also fixed by map inversion. The first count concerns words; the second statement concerns a transformation as an input to Inv.
+ 
+-For \(f:X\to Y\) between different carriers, inversion instead has output type \(\operatorname{Bij}(Y,X)\). The double-inversion identity still holds with the exchanged types. A fixed-input comparison requires matching carriers or an explicitly declared identification.
++For \(f:X\to Y\) between different carriers, inversion instead has output type \(\operatorname{Bij}(Y,X)\). The double-inversion identity still holds with the exchanged types. A fixed-point comparison requires matching carriers or an explicitly declared identification.
+ 
+ Use Chapter 23.8–23.9.
+ 
+@@ -33082,7 +33079,7 @@
+ 
+ The composites are identity restricted to {0,1} and {1,2}, respectively. They agree where both are defined but are unequal partial maps. Neither is identity on all of \(S\).
+ 
+-A fixed-state claim for a partial operation requires both admission and \(f(x)=x\). Failure to supply a next value is not a fixed point. Likewise, restricting a total involution to \(Y\subseteq X\) requires \(I(Y)\subseteq Y\) if it is to remain a total self-map of \(Y\).
++A fixed-point claim for a partial operation requires both admission and \(f(x)=x\). Failure to supply a next value is not a fixed point. Likewise, restricting a total involution to \(Y\subseteq X\) requires \(I(Y)\subseteq Y\) if it is to remain a total self-map of \(Y\).
+ 
+ Use Chapters 18, 22.5–22.6, and 112.
+ 
+@@ -33092,11 +33089,11 @@
+ 
+ | Claim | Test | What it does not establish |
+ | --- | --- | --- |
+-| Fixed state | \(\sigma(x)=x\) | That \(\sigma\) fixes every other state |
++| Fixed point | \(\sigma(x)=x\) | That \(\sigma\) fixes every other state |
+ | Invariant set | \(\sigma[A]=A\) | That every member of \(A\) is individually fixed |
+ | Invariant observable | \(q(\sigma(x))=q(x)\) for all admitted \(x\) | That \(q\) determines the state |
+ 
+-For \(\sigma(x)=-x\) on \(\mathbb{R}\), the set \(A=\{-1,1\}\) is invariant, while its two members exchange. The observable \(q(x)=x^{2}\) is invariant too. Zero is the only fixed state on \(\mathbb{R}\), and it is absent from \(A\). Restricted to \(A\), this transformation has no fixed state.
++For \(\sigma(x)=-x\) on \(\mathbb{R}\), the set \(A=\{-1,1\}\) is invariant, while its two members exchange. The observable \(q(x)=x^{2}\) is invariant too. Zero is the only fixed point on \(\mathbb{R}\), and it is absent from \(A\). Restricted to \(A\), this transformation has no fixed point.
+ 
+ Similarly, a half-turn of the unit circle preserves its distances and its point set while moving every circle point. The geometric center lies outside that carrier. Adding a requirement that one marked point remain fixed changes the symmetry question.
+ 
+@@ -33104,7 +33101,7 @@
+ 
+ Use Chapters 24, 30, and 52.
+ 
+-D.7 Six-line operations and their fixed words
++D.7 Six-line operations and their fixed points
+ 
+ For EX03, \(H=\{0,1\}^{6}\) uses bottom-to-top coordinate order \(x_{1}\),…,\(x_{6}\), with 0=yin and 1=yang for the book's calculations. The operations are
+ 
+@@ -33119,14 +33116,14 @@
+ 
+ \(T\) moves the old first line to position two. The orientation convention belongs beside the formulas.
+ 
+-| Map | Order on \(H\) | Fixed words | Orbit structure under that map |
++| Map | Order on \(H\) | Fixed points | Orbit structure under that map |
+ | --- | --- | --- | --- |
+ | \(C\) | 2 | 0 | 32 exchanged pairs |
+ | \(R\) | 2 | 8 | 8 singletons and 28 pairs |
+ | \(S\) | 2 | 8 | 8 singletons and 28 pairs |
+ | \(T\) | 6 | 2 | 2 singletons, 1 orbit of length 2, 2 of length 3, 9 of length 6 |
+ 
+-For \(R\), the first three bits determine the last three by reversal. For \(S\), one block determines the other equal block. Each therefore has \(2^{3}\) fixed words. \(C\) would require a bit to equal its complement, which is impossible.
++For \(R\), the first three bits determine the last three by reversal. For \(S\), one block determines the other equal block. Each therefore has \(2^{3}\) fixed points. \(C\) would require a bit to equal its complement, which is impossible.
+ 
+ \(C\) commutes with each position permutation. \(R\) and \(S\) commute, \(S=T^{3}\), and \(RTR=T^{-1}\). \(R\) and \(T\) generally do not commute. These are specific composition laws, not consequences of calling the maps transformations.
+ 
+@@ -33136,22 +33133,22 @@
+ 
+ D.8 Reciprocal reflection and a coordinate change
+ 
+-For positive dimensionless \(x\) and \(K>0\), define \(\rho_{K}(x)=K/x\). Then \(\rho_{K}^{2}=\mathrm{id}\) and its positive fixed value is \(\sqrt{K}\).
++For positive dimensionless \(x\) and \(K>0\), define \(R_K(x)=K/x\). Then \(R_K^{2}=\mathrm{id}\) and its positive fixed point is \(\sqrt{K}\).
+ 
+ With the bijection \(L(x)=\ln x\),
+ 
+ \[
+-(L\circ\rho_K\circ L^{-1})(y)=\ln K-y.
++(L\circ R_K\circ L^{-1})(y)=\ln K-y.
+ \]
+ 
+-This is reflection about \((\ln K)/2\). For \(K=16\), the map exchanges 2 and 8 and fixes 4. Its fixed value is their geometric mean, while their arithmetic midpoint is 5. The chosen coordinates and distance determine the meaning of a center.
++This is reflection about \((\ln K)/2\). For \(K=16\), the map exchanges 2 and 8 and fixes 4. Its fixed point is their geometric mean, while their arithmetic midpoint is 5. The chosen coordinates and distance determine the meaning of a center.
+ 
+ Composition retains order:
+ 
+ \[
+-(\rho_K\circ\rho_J)(x)=\frac KJx,
++(R_K\circ R_J)(x)=\frac KJx,
+ \qquad
+-(\rho_J\circ\rho_K)(x)=\frac JKx.
++(R_J\circ R_K)(x)=\frac JKx.
+ \]
+ 
+ For \(K=16\) and \(J=4\), the two results are \(4x\) and \(x/4\). The components are involutions; those scaling maps are not. In this positive family the components commute exactly when \(K=J\).
+@@ -33195,7 +33192,7 @@
+ 
+ In EX05, \(F_{a}(e)=-ae\) with \(a>0\) and \(h(e)=\operatorname{sign}(e)\) give the exact report \(T(s)=-s\). Fine starts 1 and 2 have the same label. Fine magnitude can decay or grow while the nonzero sign labels alternate. A repeated report therefore need not be a repeated fine state.
+ 
+-If \(h\) is also injective, it is bijective and the update correspondence becomes conjugacy \(T=h\circ F\circ h^{-1}\). Fixed states and exact periods then correspond. A failure built by stitching incompatible coarse witnesses belongs to a different, inexact construction, not to this total exact semiconjugacy.
++If \(h\) is also injective, it is bijective and the update correspondence becomes conjugacy \(T=h\circ F\circ h^{-1}\). Fixed points and exact periods then correspond. A failure built by stitching incompatible coarse witnesses belongs to a different, inexact construction, not to this total exact semiconjugacy.
+ 
+ Use Chapters 20, 29–30, 45, and 118; EX05.
+ 
+@@ -33334,11 +33331,11 @@
+ 
+ The table lists states and their images, rather than choosing an opposite partner independently of an operation. Applying the appropriate column rule again restores a word for \(C,R,S\); \(T\) may require six applications.
+ 
+-E.4 Fixed states and pairs in the commuting family
++E.4 Fixed points and pairs in the commuting family
+ 
+ Let \(I=\mathrm{id}_{H}\). The following counts concern the bottom-to-top six-bit carrier just defined. A row counts iteration of that individual map, not the joint action of all the rows.
+ 
+-| Map | Fixed words | Exchanged pairs | Orbits of that map |
++| Map | Fixed points | Exchanged pairs | Orbits of that map |
+ | --- | --- | --- | --- |
+ | \(I\) | 64 | 0 | 64 |
+ | \(C\) | 0 | 32 | 32 |
+@@ -33353,7 +33350,7 @@
+ 
+ The fixed counts follow from coordinate constraints. \(C\) would require a binary bit to equal its complement. \(R\) requires \(x_{1}=x_{6}, x_{2}=x_{5}, x_{3}=x_{4}\); three freely chosen bits give eight words. \(S\) requires equal three-line blocks, again giving eight.
+ 
+-For \(CR\), reflected partners must complement one another. For \(CS\), the upper block must complement the lower block. Each condition leaves three free bits and gives eight fixed words.
++For \(CR\), reflected partners must complement one another. For \(CS\), the upper block must complement the lower block. Each condition leaves three free bits and gives eight fixed points.
+ 
+ \(RS\) reverses inside each block:
+ 
+@@ -33361,7 +33358,7 @@
+ RS(x)=(x_3,x_2,x_1,x_6,x_5,x_4).
+ \]
+ 
+-Its fixed conditions \(x_{1}=x_{3}\) and \(x_{4}=x_{6}\) leave four free bits, giving sixteen words. \(CRS\) has no fixed word: the middle bit of each block would have to equal its own complement.
++Its fixed conditions \(x_{1}=x_{3}\) and \(x_{4}=x_{6}\) leave four free bits, giving sixteen words. \(CRS\) has no fixed point: the middle bit of each block would have to equal its own complement.
+ 
+ The fixed sets differ. For example, 100001 is fixed by \(R\), 100100 by \(S\), and 101010 by \(CR\). Fixation under a composition does not require fixation under either component separately.
+ 
+@@ -33385,7 +33382,7 @@
+ 
+ Each orbit of period \(d\) contains \(d\) words, explaining the division in the final column. The all-zero and all-one words are separate singleton rotation orbits. The alternating words form the unique two-word orbit.
+ 
+-More generally, the permutation of positions induced by \(T^{k}\) has \(\gcd(6,k)\) cycles. A fixed word is constant on each cycle, so the fixed counts for \(k=0\),…,5 are 64,2,4,8,4,2, using \(\gcd(6,0)=6\). Their average is \(84/6=14\).
++More generally, the permutation of positions induced by \(T^{k}\) has \(\gcd(6,k)\) cycles. A fixed point is constant on each cycle, so the fixed counts for \(k=0\),…,5 are 64,2,4,8,4,2, using \(\gcd(6,0)=6\). Their average is \(84/6=14\).
+ 
+ This average counts cyclic orbits. It does not convert the longer cycles into opposite pairs.
+ 
+@@ -33399,7 +33396,7 @@
+ 
+ form the group generated by the three commuting involutions \(C,R,S\). Their fixed counts are the entries of §E.4.
+ 
+-For a finite group acting on a finite carrier, count incidences \((g,x)\) with \(g(x)=x\). An orbit of size \(d\) has a stabilizer of size \(|K|/d\) at each of its \(d\) states. It contributes \(|K|\) incidences. Therefore the average number of fixed states is the number of orbits:
++For a finite group acting on a finite carrier, count incidences \((g,x)\) with \(g(x)=x\). An orbit of size \(d\) has a stabilizer of size \(|K|/d\) at each of its \(d\) states. It contributes \(|K|\) incidences. Therefore the average number of fixed points is the number of orbits:
+ 
+ \[
+ \#(H/K)=\frac{64+0+8+8+8+8+16+0}{8}=14.
+@@ -33417,7 +33414,7 @@
+ 
+ These 24 maps are distinct. The twelve position maps differ on the six positions; complementation distinguishes the other twelve by their images of 000000.
+ 
+-For a position permutation \(p\) with \(c(p)\) cycles, a fixed word of its induced map \(P\) is constant on each cycle. A fixed word of \(CP\) must alternate along each cycle. Hence
++For a position permutation \(p\) with \(c(p)\) cycles, a fixed point of its induced map \(P\) is constant on each cycle. A fixed point of \(CP\) must alternate along each cycle. Hence
+ 
+ \[
+ |\operatorname{Fix}(P)|=2^{c(p)},\qquad
+@@ -33428,7 +33425,7 @@
+ \end{cases}
+ \]
+ 
+-The resulting fixed-word counts use the same bottom-to-top convention, with rightmost-first composition:
++The resulting fixed-point counts use the same bottom-to-top convention, with rightmost-first composition:
+ 
+ | \(k\) | \(T^{k}\) | \(T^{k}R\) | \(CT^{k}\) | \(CT^{k}R\) |
+ | --- | --- | --- | --- | --- |
+@@ -33497,7 +33494,7 @@
+ 
+ Read a row with its bottom-to-top convention. Select the operation before identifying a partner. For repeated operations, keep composition order and the acting family explicit.
+ 
+-For a fixed-state claim, solve \(P(x)=x\). For a pair partition, establish both involution and absence of fixed states. For an orbit statement, identify whether it concerns one map, \(K\), or \(G\). For an invariant, state its equation and whether it distinguishes complete orbits.
++For a fixed-point claim, solve \(P(x)=x\). For a pair partition, establish both involution and absence of fixed points. For an orbit statement, identify whether it concerns one map, \(K\), or \(G\). For an invariant, state its equation and whether it distinguishes complete orbits.
+ 
+ The table and counts are exact consequences of the declared binary model. They supply a reproducible structural reference; an interpretation of a figure or its use in a situation requires additional evidence and context.[E1]
+ 
+@@ -33512,7 +33509,7 @@
+ 
+ F.1 Read a model with its continuation conditions
+ 
+-A dynamic reference entry retains its state, time variable, parameters, initial data, available inputs, observation rule, and perturbation class. It also names the target: a fixed state, a periodic orbit, a bounded set, or eventual rest somewhere within an admitted region.
++A dynamic reference entry retains its state, time variable, parameters, initial data, available inputs, observation rule, and perturbation class. It also names the target: a fixed point, a periodic orbit, a bounded set, or eventual rest somewhere within an admitted region.
+ 
+ Discrete time \(n\in \mathbb{N}_{0}\) counts updates; continuous time \(t\geq0\) measures a declared time coordinate. A physical interpretation of one update requires its sampling convention.
+ 
+@@ -33632,9 +33629,9 @@
+ \theta(t)=\theta_0+\omega t.
+ \]
+ 
+-Every positive radius approaches \(r^{*}\). The circle \(\Gamma=\{z:|z|=r^{*}\}\) is an asymptotically stable periodic orbit, with basin \(\mathbb{C}\setminus\{0\}\) and fundamental period \(2\pi/\omega\). Its distance is \(d(z,\Gamma)=||z|-r^{*}|\). The origin is a separate unstable equilibrium; phase is undefined there.
++Every positive radius approaches \(r_{*}\). The circle \(\Gamma=\{z:|z|=r_{*}\}\) is an asymptotically stable periodic orbit, with basin \(\mathbb{C}\setminus\{0\}\) and fundamental period \(2\pi/\omega\). Its distance is \(d(z,\Gamma)=||z|-r_{*}|\). The origin is a separate unstable equilibrium; phase is undefined there.
+ 
+-Attraction to \(\Gamma\) does not restore a prescribed timing. Against \(z_{\mathrm{ref}}(t)=r^{*}\exp(i\omega t)\), an initial phase offset \(\eta\) gives
++Attraction to \(\Gamma\) does not restore a prescribed timing. Against \(z_{\mathrm{ref}}(t)=r_{*}\exp(i\omega t)\), an initial phase offset \(\eta\) gives
+ 
+ \[
+ \lim_{t\to\infty}|z(t)-z_{\mathrm{ref}}(t)|
+@@ -33892,9 +33889,9 @@
+ 
+ G04 — Complement has no fixed subset on a nonempty carrier
+ 
+-Statement and conditions: \(N_{X}(A)=X\setminus A\) has no fixed input when \(X\ne\varnothing\).
++Statement and conditions: \(N_{X}(A)=X\setminus A\) has no fixed point when \(X\ne\varnothing\).
+ 
+-Status and support: derived. If \(A=N_{X}(A)\), any chosen \(x\in X\) would belong to \(A\) exactly when it does not belong. The empty-carrier exception is decisive: \(N_{\varnothing}(\varnothing)=\varnothing\). The unrestricted assertion that complement never has a fixed input is therefore false.
++Status and support: derived. If \(A=N_{X}(A)\), any chosen \(x\in X\) would belong to \(A\) exactly when it does not belong. The empty-carrier exception is decisive: \(N_{\varnothing}(\varnothing)=\varnothing\). The unrestricted assertion that complement never has a fixed point is therefore false.
+ 
+ Location: Chapters 21–23; Appendix D.2; Result 23.4.1.
+ 
+@@ -33972,7 +33969,7 @@
+ 
+ G12 — Inverting a map twice is distinct from applying it twice
+ 
+-Statement and conditions: on \(\operatorname{Bij}(X)\), \(\operatorname{Inv}(f)=f^{-1}\) satisfies \(\operatorname{Inv}^{2}=\mathrm{id}\). Its fixed inputs are exactly the maps with \(f^{2}=\mathrm{id}_{X}\).
++Statement and conditions: on \(\operatorname{Bij}(X)\), \(\operatorname{Inv}(f)=f^{-1}\) satisfies \(\operatorname{Inv}^{2}=\mathrm{id}\). Its fixed points are exactly the maps with \(f^{2}=\mathrm{id}_{X}\).
+ 
+ Status and support: derived from inverse uniqueness. A three-cycle is restored by double inversion although its second iterate is not identity. Conversely, every nonidentity involution is fixed by Inv. EX03's bit complement fixes no word while itself being fixed under map inversion.
+ 
+@@ -34077,7 +34074,7 @@
+ 
+ G22 — Normalization does not remove every parameter
+ 
+-Statement and conditions: for EX07 with \(\mu,g,\omega>0\), set \(r^{*}=\sqrt{\mu/g}, u=r/r^{*}\), and \(\tau=\mu t\). Then
++Statement and conditions: for EX07 with \(\mu,g,\omega>0\), set \(r_{*}=\sqrt{\mu/g}, u=r/r_{*}\), and \(\tau=\mu t\). Then
+ 
+ \[
+ \frac{du}{d\tau}=u(1-u^2),\qquad
+@@ -34324,7 +34321,7 @@
+ | EX01 — Predicate regions | Which exclusion and coverage conditions hold? | Chapters 12–14, 129 | Fixed carrier and classical membership assignments |
+ | EX02 — Typed and joint relations | What do pair records or projections omit? | Chapters 15, 32, 43 | Relation kinds, event identity, arity, and any chosen distribution |
+ | EX03 — Six-line words | Which states pair, remain fixed, or share an orbit? | Chapters 25–26, 94; Appendix E | Bottom-to-top encoding and the acting map or family |
+-| EX04 — Reciprocal reflection | Which center and fixed value follow from the reciprocal rule? | Chapters 27, 114 | Positive domain, coefficient, units, and coordinates |
++| EX04 — Reciprocal reflection | Which center and fixed point follow from the reciprocal rule? | Chapters 27, 114 | Positive domain, coefficient, units, and coordinates |
+ | EX05 — Coarse dynamics | Does a report close exactly, and does a path have a fine realization? | Chapters 20, 45–46 | Total maps, fibers, observation, and retained history |
+ | EX06 — Resource repair | Which target and repair path are available? | Chapters 37, 104 | Budget, start, target, and admitted actions |
+ | EX07 — Attracting circle | What recovers, and what phase information persists? | Chapters 53, 118 | Positive parameters, basin, metric, and timed reference |
+@@ -34362,7 +34359,7 @@
+ 
+ I.1 Working meanings and locators
+ 
+-This glossary records selected working uses in this book. A term can have several legitimate senses; the entry identifies the sense needed for its present test rather than imposing one definition on every discipline.
++This glossary records selected working uses in this book. A term can have several legitimate senses; the entry identifies the sense needed for its present test rather than imposing one definition on every discipline. Where the book once used several names for one idea, the entry also gives the names the text now avoids.
+ 
+ Locators such as 28.6 name chapter sections; B.3 names an appendix section. They point to definitions or developed distinctions, not every occurrence. The conceptual index below groups questions that alphabetical order separates. Appendix H indexes worked cases; Appendix J supplies sources and further reading routes.
+ 
+@@ -34374,9 +34371,11 @@
+ 
+ Action — An admitted intervention or attempted execution under stated conditions. Selecting it, executing it, and obtaining the intended outcome can separate. [17.1–17.3; 101.3]
+ 
++Admissible — Admitted and satisfying the stated constraints of a problem, as in an admissible input, signal, or control. Admission declares membership in a carrier; admissibility adds the problem's constraints. [35.8; 47.2; 50.8]
++
+ Agency — The practical account's provisional capacity to form, assess, initiate, and revise responses within a situation; a formal choice set alone does not establish every sense of agency. [101.1–101.4]
+ 
+-Aggregation — Grouping fine states through a surjective report \(h:X\to Y\). Actual loss of discrimination occurs when different states share a label; a bijective report only relabels them. [44.1–44.2]
++Aggregation — Grouping fine states through a surjective report \(h:X\to Y\). Actual loss of discrimination occurs when different states share a label; a bijective report only relabels them. The atlas operation Aggregation and Thresholding uses this sense; the text avoids “coarse-graining”. [44.1–44.2]
+ 
+ Alternative — A proposed option or contrasting positive claim. Its exclusivity, coverage, and relation to denial must be tested rather than inferred from the word. [2.4; 14.1]
+ 
+@@ -34384,7 +34383,7 @@
+ 
+ Assertion — Putting a claim forward. Displaying or considering a formula is not necessarily asserting that it is true. [11.1]
+ 
+-Attraction — Approach to a specified state or set as time advances, measured by the declared distance. Attraction alone does not establish Lyapunov stability. [52.3; 52.5–52.7]
++Attraction — Approach to a specified state or set as time advances, measured by the declared distance. Attraction alone does not establish Lyapunov stability. [24.7; 52.3; 52.5–52.7]
+ 
+ Basin — The initial states whose trajectories approach the specified target. Its scope belongs with the attraction claim. [52.3; 53.5]
+ 
+@@ -34396,7 +34395,7 @@
+ 
+ Care — An adopted practical orientation toward participants, needs, burdens, and the conditions of response. Its application needs judgment; it is not derived from numerical symmetry. [105.1–105.3; 110.2]
+ 
+-Carrier — The active collection of admitted objects or cases. A coverage claim and its possible neither witnesses remain relative to that collection. [10.1–10.3]
++Carrier — The active collection of admitted objects or cases. A coverage claim and its possible neither witnesses remain relative to that collection. A state carrier is the carrier of a model's states, often called a state space elsewhere; the text keeps “state space” only for the quantum models of Chapters 67, 77, and 78. [10.1–10.3]
+ 
+ Characteristic function — The binary membership map \(\chi_{A}\):\(X\to\{0,1\}\), equal to one on \(A\) and zero outside \(A\) within \(X\). [B.2; 63.1]
+ 
+@@ -34410,17 +34409,17 @@
+ 
+ Computability — Existence of a uniform effective procedure that produces the required answer under the declared model. Existence does not imply an efficient resource bound. [72.2–72.3]
+ 
+-Configuration — The relevant objects together with their assignments, arrangement, relations, and context. A list of opposing values alone does not specify it. [31.1–31.2]
++Configuration — The relevant objects together with their assignments, arrangement, relations, and context. A list of opposing values alone does not specify it. The text uses “arrangement” only in its everyday sense; the analytic unit is a configuration. [1.2; 31.1–31.2]
+ 
+-Conjugacy — Exact update correspondence through a bijection \(h\), with \(T=hFh^{-1}\). It preserves fixed states and exact periods; noninjective aggregation has weaker conclusions. [29.7–29.8]
++Conjugacy — Exact update correspondence through a bijection \(h\), with \(T=hFh^{-1}\). It preserves fixed points and exact periods; noninjective aggregation has weaker conclusions. [29.7–29.8]
+ 
+ Consent — Agreement with a specified object, purpose, participants, and scope. Understanding and the conditions of refusal matter; one agreement does not authorize every later use. [105.4–105.5]
+ 
+-Constraint — A condition limiting admitted states, plans, or actions. Existence of a fitting endpoint does not by itself provide a route satisfying path constraints. [37.3–37.4; 50.4]
++Constraint — A condition limiting admitted states, plans, or actions. Existence of a fitting endpoint does not by itself provide a route satisfying path constraints. The text does not call a limiting condition a restriction; see Restriction. [37.3–37.4; 50.4]
+ 
+ Context — Conditions needed to interpret the present claim, including relevant participants, cue, reference, scale, or horizon. Changing them can change the question. [10.8–10.10; 100.2]
+ 
+-Converse — A relation with argument positions exchanged, retaining the corresponding sorts and event parameters. It is neither negation nor an action that reverses an event. [11.7–11.8; 126.7]
++Converse — A relation with argument positions exchanged, retaining the corresponding sorts and event parameters. It is neither negation nor an action that reverses an event. Written \(R^{\smile}\). [11.7–11.8; 15.4; 21.2; 126.7]
+ 
+ Cooperation — Participation in a specified shared undertaking with identifiable contributions and conditions. Common involvement alone does not settle incentives, fairness, or success. [102.4–102.7; 109.4]
+ 
+@@ -34428,7 +34427,7 @@
+ 
+ Counterweight — A task-relative adjustment addressing a neglected requirement or imbalance. Its adequacy depends on purpose, constraints, and the preserved function; reduction can be a repair. [104.3–104.7]
+ 
+-Coverage — \(A\cup B=X\) for the selected extensions and carrier. It does not require exclusion, equal population, or adequate knowledge of every membership. [14.1; 126.5]
++Coverage — \(A\cup B=X\) for the selected extensions and carrier. It does not require exclusion, equal population, or adequate knowledge of every membership. [13.1; 14.1; 126.5]
+ 
+ Criterion — A stated comparison or admission standard. Its content says what meets it; its grounds explain why that requirement belongs in the inquiry. [100.3; 100.6]
+ 
+@@ -34450,19 +34449,19 @@
+ 
+ Entanglement — Across declared subsystems, a pure state lacks product factorization; a mixed state lacks a convex product-state decomposition. Identical local states alone do not establish it. [68.1–68.4]
+ 
+-Entropy — For a specified finite probability law, \(H=-\sum p \log_{2}p\). It measures distributional uncertainty, not an isolated symbol's intrinsic meaning or importance. [43.2–43.3; 43.10]
++Entropy — For a specified finite probability law, \(H=-\sum p \log_{2}p\). It measures distributional uncertainty, not an isolated symbol's intrinsic meaning or importance. Also called Shannon entropy. [34.7; 43.2–43.3; 43.10]
+ 
+ Equilibrium — A state fixed throughout its admitted continuation: \(F(p)=p\) or \(f(p)=0\) in the stated autonomous model. For controlled evolution, identify the input or feedback maintaining it. [52.1; 56.3]
+ 
+ Evidence status — Whether an entry is defined, assumed, derived, exhaustively checked, numerically sampled, approximated, hypothesized, or empirically supported. The status must retain its scope. [20.3; G.1]
+ 
+-Exclusion — \(A\cap B=\varnothing\) for the declared extensions. Coverage is a separate condition; both together give classical complementation. [14.1; 14.6]
++Exclusion — \(A\cap B=\varnothing\) for the declared extensions. Coverage is a separate condition; both together give classical complementation. [13.1; 14.1; 14.6]
+ 
+ Extension — The admitted objects satisfying a predicate in the selected context. Equal extensions there do not establish identical meanings in every context. [11.2; 11.4]
+ 
+ Feasibility — Satisfaction of the model's stated performance, resource, timing, or admission conditions. Representing a plan does not establish feasibility; feasibility need not establish ethical permission. [100.3–100.4; 101.1–101.2]
+ 
+-Fiber — The inverse-image set \(h^{-1}(\{y\})\) of states producing label \(y\). An inverse image does not require an inverse function. [44.2; B.3]
++Fiber — The inverse-image set \(h^{-1}(\{y\})\) of states producing label \(y\). An inverse image does not require an inverse function. [20.5; 44.2; B.3]
+ 
+ Field — A quantity assigned across a spatial domain under its physical model. Retain scalar or vector type, sources, observation point, and governing law. [74.2–74.4]
+ 
+@@ -34470,7 +34469,7 @@
+ 
+ Fitting set — Represented feasible plans meeting the declared ethical and task requirements over the chosen horizon. Empty means none qualifies in that model, not that no physical action exists. [100.4; 100.7]
+ 
+-Fixed point — An admitted input \(x\) with \(f(x)=x\). Specify whether the input is a state, set, relation, or map; each carrier creates a different fixed-object question. [D.1–D.3]
++Fixed point — An admitted input \(x\) with \(f(x)=x\). Specify whether the input is a state, set, relation, or map; each carrier creates a different fixed-object question. The text uses this one term for states, words, values, and maps, not “fixed state”, “fixed word”, “fixed value”, or “fixed input”. [D.1–D.3]
+ 
+ Force — The vector interaction appearing in the declared mechanical law. Identify its recipient and units; opposite forces on different bodies do not cancel each body's response. [76.1–76.2; 125.5]
+ 
+@@ -34482,7 +34481,7 @@
+ 
+ Harmony — In the practical treatment, fitting relationships and responses under examinable purposes and commitments. It need not mean stillness, equal proportions, easy agreement, or absence of correction. [110.1–110.2; 104.8]
+ 
+-Identity — The transformation \(\mathrm{id}_{X}\) returning every admitted input unchanged. A fixed state of an action is not thereby the identity transformation. [B.3; 25.10]
++Identity — The transformation \(\mathrm{id}_{X}\) returning every admitted input unchanged. A fixed point of an action is not thereby the identity transformation. [B.3; 25.10]
+ 
+ Image — The outputs actually attained by a map on the specified inputs. A declared codomain can contain unattained values; restriction to the image supports a surjective report. [B.3; 44.1]
+ 
+@@ -34556,7 +34555,7 @@
+ 
+ Purpose — What an activity is intended to accomplish, attributed to those adopting it. A stated aim does not establish its legitimacy or the adequacy of its success criterion. [100.1–100.2]
+ 
+-Reciprocal — For admitted nonzero numerical inputs, a value such as \(1/x\) or \(K/x\). A reciprocal map can be involutive on its domain; it is not the general definition of a function inverse. [27.1–27.3; B.3]
++Reciprocal — For admitted nonzero numerical inputs, a value such as \(1/x\) or \(K/x\). A reciprocal map can be involutive on its domain; it is not the general definition of a function inverse. The reciprocal map is written \(R_K(x)=K/x\). [18.5; 27.1–27.3; B.3]
+ 
+ Recovery — Return or approach to a declared target under specified perturbations, observations, and available responses. Restoring one variable or report need not restore the full state. [53.7; 58.6]
+ 
+@@ -34572,7 +34571,7 @@
+ 
+ Responsibility — Specify causal contribution, prospective duty, answerability, blame, or repair obligation. These can overlap while requiring different grounds and capacities. [106.9–106.10]
+ 
+-Restriction — Retaining assignments on \(U\subseteq X\). A function restriction has domain \(U\) and keeps its earlier values; restriction does not require a rule sending every element of \(X\) into \(U\). [3.6; D.5]
++Restriction — Retaining assignments on \(U\subseteq X\). A function restriction has domain \(U\) and keeps its earlier values; restriction does not require a rule sending every element of \(X\) into \(U\). A condition limiting what is admitted is a constraint. [3.6; D.5]
+ 
+ Reversal — A specified transformation of direction, order, state, or process. Whether it is available, invertible, or involutive requires its actual rule. [5.2; 21.1]
+ 
+@@ -34588,7 +34587,7 @@
+ 
+ Sort — An admitted kind of object in the working language, such as a person, predicate, relation, or map. Sort and numerical dimension are distinct declarations. [10.4; B.1]
+ 
+-Stability — Lyapunov stability requires every sufficiently small initial deviation to remain within each prescribed tolerance for all future times. Boundedness alone is weaker; asymptotic stability adds local attraction. [52.2–52.3]
++Stability — Lyapunov stability requires every sufficiently small initial deviation to remain within each prescribed tolerance for all future times. Boundedness alone is weaker; asymptotic stability adds local attraction. [24.7; 52.2–52.3]
+ 
+ State — The data on which the declared evolution closes. A snapshot or observable may omit required history, velocity, phase, or internal configuration. [50.1; 46.1–46.2]
+ 
+@@ -35155,7 +35154,7 @@
+ 
+ Figure 11. One report can hide a relevant difference. Chapter 44, page 311.
+ The shaded band identifies the target at the fine level. The arrows show what the coarse report retains. Different fine values may reach the same label even when one belongs to the target and the other does not.
+-Operations: Coarse-graining and Thresholding, Voice Identity across Time, Row and Column Summaries, Contrast, Total, and Projection, Constant, Sum, and Pair Readouts, Functional Dependence versus Recovery, Task-sufficient Minimal Reports, Question-dependent Report Sufficiency.
++Operations: Aggregation and Thresholding, Voice Identity across Time, Row and Column Summaries, Contrast, Total, and Projection, Constant, Sum, and Pair Readouts, Functional Dependence versus Recovery, Task-sufficient Minimal Reports, Question-dependent Report Sufficiency.
+ 
+ Figure 12. Lost detail can coexist with exact prediction. Chapter 45, page 318.
+ The commuting square makes report-level prediction exact; the plot reveals different fine magnitudes under different positive gains. Identical sign sequences do not imply identical fine trajectories, boundedness, or convergence.
+@@ -35171,11 +35170,11 @@
+ 
+ Figure 31. One graded predicate, several crisp questions. Chapter 64, page 461.
+ The upper ramp assigns a grade to each selected tone. The lower three intervals are crisp subsets of the same carrier. All left endpoints are included because the cut uses \(\ge\), not \(>\).
+-Operations: Coarse-graining and Thresholding, Contrast, Total, and Projection, Closed versus Open Records.
++Operations: Aggregation and Thresholding, Contrast, Total, and Projection, Closed versus Open Records.
+ 
+ Figure 36. Identical outcome counts can conceal different states. Chapter 66, page 479.
+ All three rows have \(p_Z(0)=1/2\). In the \(X\) basis, the plus-outcome probabilities are \(1\), \(0\), and \(1/2\); the purities are \(1\), \(1\), and \(1/2\). The same visible balance therefore supports different underlying descriptions.
+-Operations: Coarse-graining and Thresholding, Functional Dependence versus Recovery.
++Operations: Aggregation and Thresholding, Functional Dependence versus Recovery.
+ 
+ Figure 39. Equal local states, unequal joint correlations. Chapter 68, page 496.
+ Each \(2\times2\) grid gives the joint probabilities for ordered outcomes \((A,B)\in\{+1,-1\}^2\). The upper row matches between preparations. The lower row separates them. Neither subsystem alone reveals the distinction because each local measurement is individually unbiased in both preparations.
+@@ -35373,7 +35372,7 @@
+ 
+ 4. Conjunction and Composition: Hold arguments fixed while changing a rule for combining them. Figures 30, 33, 34.
+ 
+-5. Coarse-graining and Thresholding: Specify the distinctions removed by a selected report. Figures 11, 31, 36.
++5. Aggregation and Thresholding: Specify the distinctions removed by a selected report. Figures 11, 31, 36.
+ 
+ 6. Constrained Optimization: Separate stationarity, admissibility, and minimum value. Figures 28, 45, 48, 49.
+ 

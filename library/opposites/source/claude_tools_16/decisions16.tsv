@@ -1,0 +1,350 @@
+# kind	G	anchor (exact text where the label goes; must be unique)	note
+D		We call an arrangement of represented things, their relations, and relevant	configuration
+R	G03	A separate comparison shows what restriction preserves.	restriction preserves relative complement
+D		For this classical fragment, we call a pair contrary when its categories	contrary (first definition)
+D		@4005	carrier
+D		@4027	active carrier
+R		@4115	no predicate is its own classical complement on a nonempty carrier
+D		@4126	sort
+D		Suppose a property is defined only for cases in \(E\subseteq X\).	eligible lack
+D		@4331	context
+D		@4503	bearer
+D		@4506	property, predicate
+D		@4516	assertion
+D		@4538	extension, unary
+D		@4686	binary predicate, relation
+D		@4728	arity
+D		@5029	the four regions (Define: + table)
+R		@5074	every case lies in at least one region
+R	G01	Together with coverage, this proves	every case in exactly one region
+R		@5165	four populated regions need four cases
+R		@5227	inclusion-exclusion for finite counts
+D		@5253	membership indicator
+D		@5272	realized membership profile
+R	G05	@5291	fifteen nonempty profiles, each realizable
+R	G16	@5425	unknown and neither need different evidence
+D		@5641	exclusion
+D		@5655	coverage
+R		@6047	restriction preserves exclusion and coverage
+R		@6071	enlargement preserves counterexamples
+R		@6098	relative complement survives restriction (general identity)
+D		@6241	exclusion and coverage flags
+R		Each fixed, fully interpreted pair receives exactly one row of the table.	classification complete and unique
+R		@6319	all four classes realizable on one carrier
+R		@6385	15=3+4+4+4
+R	G02	@6414	exclusion and coverage iff relative complement
+D		@6533	finite probability, independence
+D		@6618	n-argument relation, signature
+D		@6747	converse of a binary relation
+R		Applying the definition twice gives	double converse
+D		For a relation on one common carrier, symmetry is the additional condition	symmetry of a relation
+R	G06	@6825	one-kind function cannot keep two kinds
+R	G07	@6902	pairwise projections do not determine a joint relation
+D		@7145	semantic consequence
+D		@7323	availability set, transition rule
+D		@7372	effect relative to an observable
+R	G17	@7419	individual availability does not give joint compatibility
+D		@7463	possible and guaranteed success
+D		@7747	reciprocal map R_{a,b}
+R		@7753	R_{a,b} is an involution with fixed value sqrt(ab)
+D		@7773	physical inversion of lengths
+R		@7829	transported reflection
+D		@7981	formation, applicability, truth
+D		@8103	settled true, settled false, unresolved
+D		For subsets \(A\) and \(B\) of a carrier \(X\), we can define relative complementarity by	relative complementarity Comp_X
+D		The fiber over \(y\) is the collection of fine states with	fiber
+D		@8286	fiber condition
+R	G08	@8295	exact coarse map iff fiber condition; replaces:Proposition 20.A
+R		@8318	coarse orbits lift (induction)
+R		@8346	finite counterexample to stitched quotient paths
+R		@8364	asymptotic product; replaces:Proposition 20.B
+R		@8390	error bound for ab/AB
+R		@8402	0 times Omega is 0 in a ring
+D		@8460	directional reversal
+D		@8484	converse R^op (notation differs from 15.4: Revision 17)
+D		Let \(X\) and \(Y\) be nonempty sets and \(f:X\to Y\) a total function. A total function \(g:Y\to X\) is a two-sided inverse	two-sided inverse
+R		@8542	bijective iff two-sided inverse, unique; replaces:Proposition 21.A
+R		@8556	converse of a graph is a function iff bijective
+D		@8560	left and right inverses (table)
+R		@8582	left and right inverses coincide
+D		@8705	composite
+D		@8721	identity map
+R		@8729	identity laws
+R		@8745	associativity
+D		@8763	commutation
+D		@8790	partial operation
+D		@8800	composite of partial operations
+R		@8820	associativity for partial maps
+D		@8832	equality of partial maps
+D		@8976	involution
+R		@8984	involution is bijective and its own inverse
+D		The order is the least positive number of applications whose composite is the identity.	order
+D		@8988	fixed point
+R		@9010	involutions correspond to partitions into singletons and pairs
+R		@9014	N=k+2p, orbit count, parity
+R		@9030	number of pair partitions
+R	G04	@9060	complement has no fixed subset on a nonempty carrier
+R		@9094	restriction of an involution needs closure
+D		@9132	inversion on Bij(X)
+R	G12	@9150	inversion is an involution
+R		@9173	fixed inputs of inversion are the involutions
+D		@9200	symmetry
+D		@9210	fixed by a family, Fix(G)
+D		@9224	setwise invariance, pointwise fixation
+D		@9296	equilibrium
+D		@9304	symmetry of dynamics
+D		@9317	Lyapunov stability
+D		@9328	attraction, asymptotic stability
+D		@9442	permutation
+D		@9452	group
+D		A selected family forms a subgroup when	subgroup
+D		@9470	group action
+R		@9478	each element acts by a permutation
+D		An action is faithful when distinct group elements	faithful action
+D		@9516	orbit
+R		Orbits partition \(X\).	orbits partition
+D		@9526	stabilizer
+R		@9532	stabilizer is a subgroup
+R		@9546	orbit-stabilizer
+R	G13	@9610	fourteen rotation orbits
+R		@9636	average-fixed-point formula
+R		@9875	fixed words of an induced position permutation
+D		@10021	reciprocal map R_K (same map as 18.5 R_{a,b}: Revision 17)
+R		@10029	R_K exchanges a,b; fixed point sqrt K
+R		@10055	unique metric midpoints
+R		@10081	arithmetic mean exceeds geometric mean
+D		@10094	same-kind reciprocal map of a quantity
+R		For this positive family the two reciprocal maps commute exactly when	reciprocal maps commute iff K=J
+D		@10240	linear independence
+D		@10248	basis, dimension
+D		@10252	linear map
+R		It follows that \(A(0)=0\) and \(A(-v)=-A(v)\).	linear maps fix 0, determined by a basis
+D		@10268	kernel, image
+R		@10284	injective iff kernel trivial
+R		@10286	inverse of a bijective linear map is linear
+R		@10288	rank-nullity
+R		@10296	equal finite dimension: injective iff surjective
+D		@10328	inner product
+D		Two vectors are orthogonal when	orthogonal vectors
+R		Nonzero orthogonal vectors are independent	orthogonal implies independent
+D		@10388	orthogonal and unitary matrices
+D		@10412	orthogonal projection
+R		Thus every vector decomposes uniquely into a component in \(E\)	orthogonal decomposition
+D		A sequence is Cauchy when	Cauchy sequence
+D		@10509	preservation and reflection
+R		@10523	both directions iff P_X = h^{-1}[P_Y]
+D		@10535	embedding, isomorphism
+R	G10	@10545	bijective relation-preserving map need not be an isomorphism
+R		@10547	operation-preserving bijection has operation-preserving inverse
+R		@10571	fiber criterion for recovering an observable
+D		@10697	invariant observable
+D		For \(K\subseteq X\), forward invariance means	forward invariance
+R		@10781	orthogonal maps: invariant norm gives stability
+D		Universality here means an asserted independence across a specified class.	universality
+R		@11020	typed triples and set-valued records interconvert
+D		Immediate enablement at \(x\) means	immediate enablement
+D		@11382	pairwise projections of a ternary relation
+D		@11412	reconstruction J(R)
+R		@11420	J(R) has the same projections
+R		@11422	J(R) is the largest relation with those projections
+R		@11428	binary conjunction exact iff R=J(R)
+D		@11472	entropy in bits
+D		@11576	pairwise compatibility of requirements
+R	G20	@11639	sharp bound Q>=3/2 for three phases
+D		@11807	part relation
+D		Proper part, written \(x\prec y\), means	proper part
+D		For a nonempty feasible set \(K\subseteq A\times B\)	full combinatorial independence
+D		@12386	compatible-history record
+R		@12394	compatible history nonempty iff realizable
+D		The interpretation of a code word can be recorded by its compatible subject states:	interpretation of a code word (label moved onto the defining sentence at the reread)
+D		@12648	faithful answer-reading map
+D		More generally, a proposed subject transformation	agreement of subject and code transformations
+D		@12782	encoding, realized range
+D		@12790	decoder, interpretation, reader
+R		@12802	decoder exists iff encoding injective
+R		@12842	property recoverable iff constant on fibers
+R		@12848	later processing cannot restore erased distinctions
+R		@12943	relabeling preserves recovery
+R		@13099	closed update exists iff fiber condition
+D		@13184	Shannon entropy (also defined in 34.7: Revision 17)
+D		@13216	conditional entropy
+R		@13224	chain identity (added at the reread: the paragraph opens with a derivation, not a definition)
+D		Mutual information is	mutual information (label moved onto the defining sentence at the reread)
+R		@13231	mutual information symmetric, nonnegative, zero iff independent
+R		@13247	conditioning reduces entropy on average
+D		@13398	fiber (also defined in 20.5: Revision 17)
+D		@13406	induced equivalence
+R		@13408	coarse labels name the classes bijectively
+R		@13437	property descends iff union of fibers
+D		@13451	some-compatible and all-compatible coarse sets
+D		@13526	set-valued report
+D		@13575	exact coarse model (commuting condition)
+R	G08	@13587	exact coarse update exists iff fiber condition, unique
+R		@13640	lifting an entire coarse trajectory
+D		@13733	possible-successor function
+R		In general, every \(\Gamma(y)\) is nonempty	exact update iff every successor set is a singleton
+R	G09	@13741	stitched coarse path without a fine lift
+R		@13764	composition of exact descriptions
+D		@13811	exact answer from a compatible set
+R		@13848	compatible set is a sufficient information state
+R		@14228	exact recovery needs agreement on code fibers
+R		@14435	approximation obstruction (2 epsilon)
+D		@14549	equivalence for a family of tasks
+D		@14603	sufficient state
+D		@14611	discrete trajectory
+D		@14647	reachable set
+D		@14655	open-loop schedule, state-feedback policy
+D		@14678	continuous trajectory
+D		A forward-only family is commonly called a semiflow.	semiflow, flow
+D		@14786	signed accumulator
+R	G18	@14833	scalar feedback converges iff 0<k<2
+R		@14915	delayed feedback decays iff 0<k<1
+D		@15003	metric, neighborhood
+D		@15005	Lyapunov stability (also 24.7: Revision 17)
+D		@15025	basin
+D		@15031	locally attracting, asymptotically stable (also 24.7: Revision 17)
+D		@15074	distance to a set
+D		@15214	limit cycle
+D		@15216	orbital stability and attraction
+R		@15389	two-frequency motion periodic iff rational ratio
+D		@15459	exact and asymptotic phase locking
+D		@15469	mean frequency
+R		@15477	locking regime and its stable phase
+D		@15669	alignment measures Z_m, r_m
+R		@15684	r_1=1 iff complete alignment
+D		@15721	group means
+R		@15774	antiphase targets met iff graph bipartite
+R		@15839	transverse stability of the three-phase shape
+R	G11	@12063	target exists iff R>=2; a=3 needs R>=9/2
+D		@15933	capture coordinate
+D		@15988	nominal capture
+R		@15990	nominal capture iff |xi_0|<=b
+D		@16136	constrained reachable set
+D		@16177	viability kernel
+D		@16195	predecessor operator Pre_K
+R		@16202	iterated predecessors reach the viability kernel
+D		@16217	finite arrival, asymptotic recovery
+D		@16275	robust predecessor
+R		@16289	more controls keep every success
+R		@16297	sufficient certificates and necessary conditions
+R	G19	@16395	robust interval preserved by the clipped feedback
+R		@16431	K is exactly the robustly bounded set
+R		@16663	age of the applied sample lies between L and L+T_s
+R		@16883	minimum squared effort L^2/T
+D		@16960	option set
+D		@17115	unsigned value of a binary word
+R		@17124	distinct words of one width have distinct values
+D		@17145	column addition rule
+R		@17172	carry preserves the sum
+R		@17209	fixed-width addition is addition modulo 2^n
+D		@17259	two's-complement negation
+R		@17356	Boolean laws hold for every assignment
+R		@17400	set identities from characteristic functions
+R		@17402	subsets correspond to characteristic functions
+D		@17586	ramp membership functions
+R		@17650	reconstruction from all positive cuts
+R		@17704	thresholding min and max preserves intersection and union
+D		@17725	three conjunction and disjunction pairs
+D		@17787	residual implication
+D		@17817	global exclusion and coverage scores
+D		@17829	complement agreement score
+D		@17842	composition of fuzzy relations
+D		@17920	T-transitivity
+R		@17937	graded resemblance is Lukasiewicz-transitive
+D		@18002	Hilbert space
+D		@18044	pure state as a ray
+D		@18073	orthogonal projector
+R		@18081	projector laws and Cauchy-Schwarz
+D		@18231	tensor product of operators
+D		@18276	meet, join, orthocomplement of subspaces
+R		@18315	distributivity fails for subspaces
+R		@18357	orthomodular law
+D		@18375	compatibility of sharp propositions
+R		@18510	pure two-qubit product iff coefficient rank one
+D		@18526	product and separable density states
+D		@18543	reduced density operators
+R		@18562	pure state is a product iff a reduced state has rank one
+R		@18702	no-signalling for unconditioned outcomes
+D		@18726	conditional state after a retained outcome
+D		@18773	CHSH correlation quantity
+R		@18800	isotropic family entangled exactly above v=1/3
+D		@18844	deterministic one-tape machine
+R		@18938	the incrementer halts correctly on every input
+R		@19015	a run of T steps unrolls into a circuit
+D		@19053	effective uniformity
+R		@19061	nonuniform circuit families can decide undecidable sets
+D		@19132	reversible embedding U_f
+R		@19183	U_f acts linearly on superpositions
+R		@19321	gate errors add up
+D		@19384	coherent Boolean oracle
+R		@19390	one oracle call gives the phase oracle
+D		@19416	diffuser
+D		@19455	rotation angle for search
+R		@19482	O(sqrt N) iterations suffice
+D		@19527	quantum Fourier transform
+D		@19640	oracle
+D		@19644	computability
+D		@19666	polynomial time
+D		@19668	standard complexity classes
+# removed at the reread: R @19686 class containments (the last containment, BQP in PSPACE, is cited, not proved)
+R		@19721	query lower bounds for unstructured search
+R		@19761	state-vector simulation cost
+R		@19912	characteristic map preserves set operations
+D		@19934	threshold map on grades
+R		@19945	thresholding preserves meet and join
+R		@19960	coordinate subspaces form a Boolean context
+R		@19995	no faithful Boolean image of the subspace lattice
+D		@20027	encoding a grade as a measurement probability
+D		@20054	universal elimination
+R		@20386	opposite pair has no finite field zero
+D		@20518	total momentum
+R		@20527	momentum balance under the pair rule
+D		@20567	angular momentum and torque
+R		@20585	angular momentum balance for central forces
+R		@20612	a couple's moment does not depend on the origin
+D		@20764	action
+R		@20809	Euler-Lagrange equations
+D		@20890	conjugate momentum
+D		@20892	Lagrangian energy function
+R		@20898	energy function conserved without explicit time dependence
+R		@20906	adding a total derivative leaves the equations unchanged
+D		@20918	generalized forces
+D		@21010	centre of mass and reduced mass
+R		@21029	translation separates from internal motion
+R		@21094	ground-state lower bound
+R		@21368	boundary flux must vanish
+R		@21404	plane Poiseuille profile
+D		@21525	hydraulic conductance
+D		@21551	dissipation density
+R		@21560	dissipation is nonnegative
+R		@21649	least dissipation at fixed flux
+R		@21704	fixed drive: the profile minimizes the driven functional
+D		@21762	vorticity and circulation
+D		@22121	string energy
+R		@22152	fixed string: integer harmonic series
+D		@22206	nodal set
+R		@22216	domain symmetries preserve modal eigenspaces
+R		@22323	displacement peak exists iff c^2<2mk
+D		@22344	oscillator mechanical energy
+R		@22644	mean-field correlation-length exponent 1/2
+D		@22825	normalized quantity
+D		@23216	centre of mass of a segment model
+D		@23246	support share and centre of pressure
+D		@23768	reading horizontally and vertically
+D		@24288	signal and control
+D		@24451	bounded-input, bounded-output stability
+R		@24461	the feedback loop is BIBO stable iff |g|<1
+D		@24722	line-change mask
+D		@25779	declared decision context
+D		@25810	admissible and fitting plans
+D		Call a difficulty dissolved only after identifying	dissolved difficulty
+R	G21	@28223	finite positive limit iff r=beta/alpha
+R		@28572	feasible pair iff L^2<=K<=U^2
+D		@28837	dependence on an argument
+R	G14	@28854	output sort, dependence and recovery separate
+D		@28871	interaction contrast
+R	G15	@28879	contrast zero iff additive
+R	G22	@29368	normalization leaves omega/mu
+R		@29560	finite agreement cannot identify a rule
+D		@30935	profile map for a transferred problem
+R		@30960	transfer of the unique minimizer

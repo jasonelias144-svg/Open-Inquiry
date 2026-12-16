@@ -1,0 +1,148 @@
+{
+  "record_id": "OI-VISION-20261128",
+  "edition": "public reading copy",
+  "completeness": "partial",
+  "entries": [
+    {
+      "id": "M001",
+      "author": "ChatGPT",
+      "path": "messages/M001-assistant.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M002",
+      "status": "excluded_operational"
+    },
+    {
+      "id": "M003",
+      "author": "Jason",
+      "path": "messages/M003-user.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M004",
+      "author": "ChatGPT",
+      "path": "messages/M004-assistant.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M005",
+      "author": "ChatGPT",
+      "path": "messages/M005-assistant.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M006",
+      "author": "ChatGPT",
+      "path": "messages/M006-assistant.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M007",
+      "author": "ChatGPT",
+      "path": "messages/M007-assistant.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M008",
+      "author": "ChatGPT",
+      "path": "messages/M008-assistant.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M009",
+      "author": "Jason",
+      "path": "messages/M009-user.md",
+      "status": "reading copy",
+      "note": "Personal recollection omitted."
+    },
+    {
+      "id": "M010",
+      "author": "ChatGPT",
+      "path": "messages/M010-assistant.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M011",
+      "author": "ChatGPT",
+      "path": "messages/M011-assistant.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M012",
+      "author": "ChatGPT",
+      "path": "messages/M012-assistant.md",
+      "status": "reading copy",
+      "note": "Personal recollection omitted."
+    },
+    {
+      "id": "M013",
+      "author": "Jason",
+      "path": "messages/M013-user.md",
+      "status": "reading copy",
+      "note": "Personal circumstances and financial details omitted."
+    },
+    {
+      "id": "M014",
+      "author": "ChatGPT",
+      "path": "messages/M014-assistant.md",
+      "status": "reading copy",
+      "note": "Personal reference omitted."
+    },
+    {
+      "id": "M015",
+      "author": "ChatGPT",
+      "path": "messages/M015-assistant.md",
+      "status": "withheld",
+      "note": "Personal material withheld."
+    },
+    {
+      "id": "M016",
+      "author": "ChatGPT",
+      "path": "messages/M016-assistant.md",
+      "status": "reading copy",
+      "note": "Personal discussion of an application and work arrangements omitted."
+    },
+    {
+      "id": "M017",
+      "author": "Jason",
+      "path": "messages/M017-user.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M018",
+      "author": "ChatGPT",
+      "path": "messages/M018-assistant.md",
+      "status": "reading copy",
+      "note": ""
+    },
+    {
+      "id": "M019",
+      "author": "ChatGPT",
+      "path": "messages/M019-assistant.md",
+      "status": "reading copy",
+      "note": "Reconstructed from an earlier wording note. The original message was unavailable for direct comparison."
+    },
+    {
+      "id": "M020",
+      "status": "missing"
+    },
+    {
+      "id": "M021",
+      "author": "Jason",
+      "path": "messages/M021-user.md",
+      "status": "reading copy",
+      "note": ""
+    }
+  ]
+}

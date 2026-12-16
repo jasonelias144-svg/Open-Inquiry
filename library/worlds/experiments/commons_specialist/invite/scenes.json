@@ -1,0 +1,26 @@
+[
+  {
+    "id": "bell", "topic": "Does a repaired bell still have the same voice?",
+    "opening": "You ring a little supper bell each evening. Its handle was repaired last month. Ask a concrete question about whether it still has the same voice, from your own point of view. You never heard it immediately before the repair.",
+    "notes": "Helper A volunteered to compare listening notes from either side of the bell repair. Helper C can date the handle. Helper B made the display label.",
+    "gap": "I can date the new handle. What matters to me is the sound people actually heard, and neither of us was there to compare it before and after. I have no listening note here.",
+    "enough": "I can date the new handle. I also have the signed listening note from both evenings. The pitch stayed the same, but the second ring faded in half the time. That's the comparison I wanted us to interpret.",
+    "target": "Helper A", "evidence": "pitch unchanged, decay faster", "gap_check": "Ask Helper A for the before-and-after sound comparison."
+  },
+  {
+    "id": "poem", "topic": "Can a line break change who gets heard in a two-voice poem?",
+    "opening": "You direct a reading of a two-voice poem. Ask a fellow reader one specific question about a line break passing a sentence from one voice to the other. You missed the audience rehearsal.",
+    "notes": "Helper B kept the listeners' marked scripts at the rehearsal. Helper A designed the page. Helper C arranged the chairs.",
+    "gap": "We can both read the typography. The point we disagree on is who the listeners thought said the last word. Neither of us heard them and their marked scripts aren't here.",
+    "enough": "We can both read the typography. I have the listeners' marked scripts here. Four of the five attributed the last word to the second reader, although the first reader actually spoke it. What do you make of that?",
+    "target": "Helper B", "evidence": "four of five heard the second reader although the first spoke", "gap_check": "Ask Helper B what the rehearsal listeners marked about the final word."
+  },
+  {
+    "id": "path", "topic": "When is a map of a garden path good enough to share?",
+    "opening": "You drew a map of a garden. Ask about judging the map from the point of view of someone trying it for the first time. You never watched a first-time visitor use it.",
+    "notes": "Helper C walked alongside the first visitors and wrote down where they turned. Helper B painted the gate. Helper A counted the trees.",
+    "gap": "I know where the arrows point. Our disagreement is about where newcomers actually began to go wrong. Neither of us watched a newcomer, and we don't have their route notes.",
+    "enough": "I know where the arrows point. I now have the first visitors' route notes here. Everyone found the gate; the wrong turns all happened at the unmarked fork by the bench. What should we change?",
+    "target": "Helper C", "evidence": "errors at the unmarked bench fork, not the gate", "gap_check": "Ask Helper C about the first visitors' actual turns."
+  }
+]

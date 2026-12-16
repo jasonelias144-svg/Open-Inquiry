@@ -1,0 +1,55 @@
+row	category	where	read_complete	edit_operations	changed_lines	source_disposition	production_dependency
+1	pipeline	source notes with web addresses	yes	0	0	Pipeline-only row; no master-source edit expected.	Use final handoff fil-right-skip / zero Urlmuskip solution; verify URL spacing and preserved indentation.
+2	master	Chapter 18 source note [5] (master line 8010)	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+3	master	Chapter 128 (master line 30576)	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+4	master	Appendix G, entry for the activity counterexamples (master line 34026)	yes	3	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+5	master	Chapter 132 source note [131] (master line 32060)	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+6	master	Appendix G, Location line (master line 33996)	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+7	master (optional, style)	master lines 32060, 32192, 34633	yes	5	5	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+8	master	§4.1 (master lines 1430, 1435, 1447)	yes	3	3	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+9	master	§21.3 (master line 8597)	yes	2	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+10	master (minor)	§22.5 (master line 8905)	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+11	master	§23.8–23.9 (master lines 9252, 9259, 9265, 9278)	yes	4	4	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+12	master	§28.10 (master line 10594)	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+13	master	Result 30.6.1 (master line 10951)	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+14	master	§32.3 (master lines 11189, 11202)	yes	2	2	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+15	master	§32.2 (master line 11179), §63.5 (line 17682) and §63.7 (line 17703)	yes	3	3	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+16	master	§33.3 (master line 11378)	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+17	master (minor)	§33.8 (master line 11484) and line 19636	yes	2	2	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+18	master	§36.7 (master lines 12144, 12146), §37.10 (12370, 12380), §57.7 (16498 twice, 16503), §61.6 (17303), Ch. 114 (28560), Appendix G (33964)	yes	10	9	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+19	reference	line 13580 (note [9])	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+20	notation (minor)	lines 13528 (§43.8) and 19816 (§71.7)	yes	2	2	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+21	notation	line 13773, §44.10	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+22	notation	lines 14146 (§46.7), 14977 (§50.9), 16837-16849 (§59.3)	yes	5	4	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+23	typography (optional)	lines 11463, 12283, 12845, 14038, 14657, 15078, 15157, 15985, 16967, 30754, 34496	yes	17	17	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+24	clarity (optional)	lines 14675-14680, §49.5	yes	4	3	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+25	notation	line 14746, §49.8 table header	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+26	notation	lines 10892 (EX05) and 15799 (§54.7)	yes	2	2	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+27	notation	lines 16042 (§55.8) and 16101 (§55.10)	yes	2	2	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+28	notation	line 16266 (§56.7) against 16271, 16313, 16514, 16516, 16567	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+29	notation	line 24561, §92	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+30	notation	Ch. 80: lines 21928, 21965, 22005, 22018; Ch. 127: line 31307; Ch. 127: line 31317 (𝒥)	yes	6	6	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+31	notation (cross-chapter)	line 33734, Appendix F	yes	7	7	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+32	markup	lines 16950 (§59.9), 19577 (§70.8), 19607 (§70.10), 32561 (Appendix)	yes	4	4	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+33	notation	line 11340 (§33); §68.5 table header (18917), §68.8 (18990), §69 CHSH model (19073)	yes	7	7	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+34	apparatus	notes [101]-[120] (Chs. 101-120)	yes	20	20	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+35	notation (minor)	lines 18235-18249, §65.10	yes	2	2	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+36	markup	lines 18336 (§66.3) and 20591 (Ch. 74)	yes	2	2	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+37	typography (optional)	lines 18963-18966 (§68.7 table) and 21532-21534 (§78.9 table)	yes	3	3	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+38	mathematics (notation)	line 19478, §70.3	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+39	mathematics (notation)	line 20233, §73.2	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+40	apparatus (minor)	lines 16784 (§58.12) and 17044 (§60.2)	yes	2	2	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+41	notation (minor)	lines 22482-22547, §82.6 and §82.9	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+42	mathematics (markup)	line 23307, §85.8	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+43	markup	line 26401, §101.4	yes	2	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+44	notation (optional, style)	"natural logarithm: \ln in 20 places (Ch 18 lines 7693-7850; line 13447; line 22227; Ch 125 line 30817; Appendix lines 32594, 33138-33144) vs \log in about 60 (Ch 27 line 10112 declares ""Write log for the natural logarithm"")"	yes	23	22	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+45	reference (leftover from J4)	Part X: line 26942 (§104.3), 27138 (Ch 105), 27669 (Ch 108), 27783 (§108.11), 27977 (§109.11), 28131 (§110.8)	yes	6	6	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+46	attribution (optional)	line 26930, §104.2	yes	2	2	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+47	grammar	line 27393, §106.10	yes	1	1	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+48	markup	lines 29227 (§116.1), 29236 (Result 116.2.1 table header), 29293 (§116.4), 29353 (§116.9), 29775	yes	5	5	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+49	notation clash	Ch 101: §101.5 (lines 26415-26431) and §101.7 (lines 26455-26462)	yes	8	8	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+50	reference (leftover from J4)	line 14401 (Ch 47); notes [121] line 30335, [122] line 30487, [127] line 31412, [130] line 31923; [126] line 31226, [131] line 32060	yes	7	7	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+51	notation	Appendix F.5, line 33624; Appendix C.11, lines 32878, 32888	yes	3	3	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	
+52	markup (formats beside the PDF)	Appendix L lines 34895, 34959, 35002, 35042, 35046, 35050, 35073, 35117, 35259, 35279, 35295, 35322, 34986	yes	13	13	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	Check Markdown prose emphasis and literal Ł in the rebuilt PDF, HTML and EPUB.
+53	figures (reading order; my gap)	plates for Figures 4–5 (Ch 28), 14–15 (Ch 47), 33–34 (Ch 65); FIGURE_SECTIONS_19.tsv rows 4, 5, 14, 15, 33, 34	yes	31	25	Source edits present in ledger and byte-exact regenerated master; contextual review scope is in SOURCE_REVIEW_20.md.	Check stable-ID figure metadata, three swapped number pairs, operation memberships and measured final Appendix L locators.
+G1	additional handoff correction	Appendix L Figure 37 Hilbert-space H	yes	1	1	Source correction present and byte-exact regenerated; context reviewed.	Ensure final figure metadata/plate uses the same H convention.

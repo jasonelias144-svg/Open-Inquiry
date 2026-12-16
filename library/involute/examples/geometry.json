@@ -1,0 +1,12 @@
+{
+  "turns": [
+    {
+      "user": "What is the area of a square?",
+      "response": "For side $s$, the area is $s^2$."
+    },
+    {
+      "user": "Write the diagonal formula.",
+      "response": "$$d = s\\sqrt{2}$$"
+    }
+  ]
+}

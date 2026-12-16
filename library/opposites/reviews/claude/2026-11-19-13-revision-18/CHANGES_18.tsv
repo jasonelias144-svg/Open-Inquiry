@@ -1,0 +1,273 @@
+category	line_master17	chapter	old	new	reason
+N reciprocal-map notation	8676	Ch 21	define \(R(x)=1/x\). Then \(R(R(x))=x\), so \(R^{-1}=R\).	define \(R_{1}(x)=1/x\). Then \(R_{1}(R_{1}(x))=x\), so \(R_{1}^{-1}=R_{1}\).	the reciprocal map of Definition 18.5.1 with K=1; R names relations in this chapter
+N reciprocal-map notation	8678	Ch 21	More generally, for positive dimensionless \(a\) and \(b\),	More generally, for positive dimensionless \(a\) and \(b\), with \(K=ab\) as in Definition 18.5.1,	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	8681	Ch 21	R_{ab}(x)=\frac{ab}{x},	R_K(x)=\frac{K}{x},	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	8683	Ch 21	R_{ab}(R_{ab}(x))=x	R_K(R_K(x))=x	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	8692	Ch 21	\log(R_{ab}(x))	\log(R_K(x))	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	8703	Ch 21	\(R_{ab}\) also fixes	\(R_K\) also fixes	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	9200	Ch 23	For positive dimensionless \(a,b\) and \(x>0\),	For positive dimensionless \(a,b\), \(K=ab\) and \(x>0\),	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	9203	Ch 23	R_{ab}(x)=\frac{ab}{x},	R_K(x)=\frac{K}{x},	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	9205	Ch 23	R_{ab}^2=\operatorname{id}_{(0,\infty)}.	R_K^2=\operatorname{id}_{(0,\infty)}.	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	9382	Ch 24	the map \(R_{ab}(x)=ab/x\) fixes	the map \(R_K(x)=K/x\) with \(K=ab\) fixes	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	9385	Ch 24	\log R_{ab}(x)-c	\log R_K(x)-c	one notation for the reciprocal map (R_K)
+N reciprocal-map notation	10128	Ch 27	Let \(R(x)=1/x\) on the positive domain.	Let \(R_{1}(x)=1/x\) on the positive domain.	the reciprocal map of Definition 18.5.1 with K=1, as recalled in 27.3
+N reciprocal-map notation	10139	Ch 27	(L\circ R\circ L^{-1})(y)	(L\circ R_{1}\circ L^{-1})(y)	the reciprocal map with K=1
+V vectors and tensors	11056	Ch 31	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	11056	Ch 31	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	11080	Ch 31	\(\pm2a e_{x}\)	\(\pm2a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	12370	Ch 37	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	12370	Ch 37	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	14241	Ch 47	\(E(r,t)\)	\(\mathbf E(\mathbf r,t)\)	field and position are vectors, as in Chapter 74
+V vectors and tensors	14241	Ch 47	\(B(r,t)\)	\(\mathbf B(\mathbf r,t)\)	field and position are vectors
+V vectors and tensors	14243	Ch 47	\(e_{j}\)	\(\mathbf e_{j}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	14265	Ch 47	\(e_{0} = e_{x}\)	\(\mathbf e_{0} = \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	14265	Ch 47	\(e_{1} = e_{y}\)	\(\mathbf e_{1} = \mathbf e_{y}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	14283	Ch 47	\(e_{x}\) s	\(\mathbf e_{x}\) s	vector or tensor set as in the chapter's displays
+V vectors and tensors	14283	Ch 47	\(e_{x}\) a	\(\mathbf e_{x}\) a	vector or tensor set as in the chapter's displays
+V vectors and tensors	14283	Ch 47	\(e_{y}\)	\(\mathbf e_{y}\)	vector or tensor set as in the chapter's displays
+S scripts	14755	Ch 49	2^(-n)	2^{-n}	a script written with ( ) raised or lowered only the parenthesis
+B set braces	15338	Ch 52	\Gamma={z:|z|=r_{*}}	\Gamma=\{z:|z|=r_{*}\}	set braces written { } did not print; now \{ \}
+B set braces	15507	Ch 53	\Gamma={z:|z|=r_{*}}	\Gamma=\{z:|z|=r_{*}\}	set braces written { } did not print; now \{ \}
+B set braces	16514	Ch 57	C={|x+v/\omega_{0}|\leq b}	C=\{|x+v/\omega_{0}|\leq b\}	set braces written { } did not print; now \{ \}
+S scripts	17447	Ch 62	2c_(i+1)	2c_{i+1}	a script written with ( ) raised or lowered only the parenthesis
+B set braces	17923	Ch 64	\({g:\mu_{F}(g)>0}\)	\(\{g:\mu_{F}(g)>0\}\)	set braces written { } did not print; now \{ \}
+B set braces	17923	Ch 64	\({g:\mu_{F}(g)=1}\)	\(\{g:\mu_{F}(g)=1\}\)	set braces written { } did not print; now \{ \}
+B set braces	19081	Ch 68	B_{1}\in{\pm1}	B_{1}\in\{\pm1\}	set braces written { } did not print; now \{ \}
+B set braces	20291	Ch 73	{e_{x}:x\in X}	\{e_{x}:x\in X\}	set braces written { } did not print; now \{ \}
+V vectors and tensors	20435	Ch 74	\(C={(q_{i},r_{i})}\)	\(C=\{(q_{i},\mathbf r_{i})\}\)	positions bold; the set braces were unescaped and did not print
+V vectors and tensors	20435	Ch 74	\(r\)	\(\mathbf r\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20447	Ch 74	\(r\)	\(\mathbf r\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20462	Ch 74	\(r_{i}\)	\(\mathbf r_{i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20462	Ch 74	\(r\)	\(\mathbf r\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20463	Ch 74	\(F\)	\(\mathbf F\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20464	Ch 74	\(E\)	\(\mathbf E\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20472	Ch 74	\(d_{i}=r-r_{i}\)	\(\mathbf d_{i}=\mathbf r-\mathbf r_{i}\)	the displacement is a vector; its length follows
+V vectors and tensors	20512	Ch 74	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20512	Ch 74	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20512	Ch 74	\(e_{x}\)	\(\mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20514	Ch 74	\(r=(x,y,z)\)	\(\mathbf r=(x,y,z)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20522	Ch 74	\(\Omega=\mathbb{R}^{3}\setminus\{+a e_{x},-a e_{x}\}\)	\(\Omega=\mathbb{R}^{3}\setminus\{+a \mathbf e_{x},-a \mathbf e_{x}\}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20560	Ch 74	\(r/a\)	\(\mathbf r/a\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20560	Ch 74	\(a^{2}E/(k_{e}q)\)	\(a^{2}\mathbf E/(k_{e}q)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20567	Ch 74	\(r=2a e_{x}\)	\(\mathbf r=2a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20573	Ch 74	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20573	Ch 74	\(F_{+}=-k_{e}q^{2}e_{x}/(4a^{2})\)	\(\mathbf F_{+}=-k_{e}q^{2}\mathbf e_{x}/(4a^{2})\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20573	Ch 74	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20589	Ch 74	\(|r|\)	\(|\mathbf r|\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20599	Ch 74	\(Q E=-Q\nabla\varphi\)	\(Q \mathbf E=-Q\nabla\varphi\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20607	Ch 74	\(b\)	\(\mathbf b\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20607	Ch 74	\(r_{i}'=R r_{i}+b\)	\(\mathbf r_{i}'=R \mathbf r_{i}+\mathbf b\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20642	Ch 75	\(d=r_{1}-r_{2}\)	\(\mathbf d=\mathbf r_{1}-\mathbf r_{2}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20642	Ch 75	\(r=|d|>0\)	\(r=|\mathbf d|>0\)	r is the scalar distance here, not a position
+V vectors and tensors	20642	Ch 75	\(\hat{d}=d/r\)	\(\widehat{\mathbf d}=\mathbf d/r\)	unit vector as in the display (\widehat); r is the distance
+V vectors and tensors	20653	Ch 75	\(\hat{d}\)	\(\widehat{\mathbf d}\)	as in the display
+V vectors and tensors	20655	Ch 75	\(\hat{d}\)	\(\widehat{\mathbf d}\)	as in the display
+V vectors and tensors	20656	Ch 75	\(\hat{d}\)	\(\widehat{\mathbf d}\)	as in the display
+V vectors and tensors	20657	Ch 75	\(\hat{d}\)	\(\widehat{\mathbf d}\)	as in the display
+V vectors and tensors	20658	Ch 75	\(\hat{d}\)	\(\widehat{\mathbf d}\)	as in the display
+V vectors and tensors	20660	Ch 75	\(F_{\parallel}=F_{1\leftarrow2}\cdot\hat{d}=k_{e}q_{1}q_{2}/r^{2}\)	\(F_{\parallel}=\mathbf F_{1\leftarrow2}\cdot\widehat{\mathbf d}=k_{e}q_{1}q_{2}/r^{2}\)	F_parallel is the radial scalar; r the distance
+V vectors and tensors	20660	Ch 75	\(F_{x}=F_{\parallel}(\hat{d})_{x}\)	\(F_{x}=F_{\parallel}(\widehat{\mathbf d})_{x}\)	components and the radial scalar stay italic
+V vectors and tensors	20693	Ch 75	\(\varphi(r)=0\)	\(\varphi(\mathbf r)=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20694	Ch 75	\(E(r)=0\)	\(\mathbf E(\mathbf r)=\mathbf0\)	zero vector bold, as in the displays
+V vectors and tensors	20695	Ch 75	\(F_{i}^{\mathrm{total}}=0\)	\(\mathbf F_{i}^{\mathrm{total}}=\mathbf0\)	zero vector bold, as in the displays
+V vectors and tensors	20699	Ch 75	\(E=-\nabla\varphi\)	\(\mathbf E=-\nabla\varphi\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20705	Ch 75	\(\pm a e_{x}\)	\(\pm a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20707	Ch 75	\(E(0)\)	\(\mathbf E(\mathbf0)\)	the origin is bold 0 in the displays
+V vectors and tensors	20709	Ch 75	\(-2k_e q e_{x}/a^{2}\)	\(-2k_e q \mathbf e_{x}/a^{2}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20709	Ch 75	\(-F_{0} e_{x}\)	\(-F_{0} \mathbf e_{x}\)	F_0 is a magnitude
+V vectors and tensors	20710	Ch 75	\(+F_{0} e_{x}\)	\(+F_{0} \mathbf e_{x}\)	F_0 is a magnitude
+V vectors and tensors	20721	Ch 75	\(K(v)=v/|v|^{3}\)	\(K(\mathbf v)=\mathbf v/|\mathbf v|^{3}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20721	Ch 75	\(v\ne0\)	\(\mathbf v\ne\mathbf0\)	zero vector bold
+V vectors and tensors	20721	Ch 75	\(K(u)=K(v)\)	\(K(\mathbf u)=K(\mathbf v)\)	u and v are both vectors
+V vectors and tensors	20721	Ch 75	\(|u|=|v|\)	\(|\mathbf u|=|\mathbf v|\)	u and v are both vectors
+V vectors and tensors	20721	Ch 75	\(u=v\)	\(\mathbf u=\mathbf v\)	u and v are both vectors
+V vectors and tensors	20730	Ch 75	\(r-a e_{x}=r+a e_{x}\)	\(\mathbf r-a \mathbf e_{x}=\mathbf r+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20732	Ch 75	\(K(-v)=-K(v)\)	\(K(-\mathbf v)=-K(\mathbf v)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20732	Ch 75	\(r-a e_{x}=-(r+a e_{x})\)	\(\mathbf r-a \mathbf e_{x}=-(\mathbf r+a \mathbf e_{x})\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20732	Ch 75	\(r=0\)	\(\mathbf r=\mathbf0\)	the origin
+V vectors and tensors	20773	Ch 75	\(Q E'\)	\(Q \mathbf E'\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20785	Ch 75	\(E\)	\(\mathbf E\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20835	Ch 76	\(r_{i}\)	\(\mathbf r_{i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20835	Ch 76	\(v_{i}\)	\(\mathbf v_{i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20835	Ch 76	\(p_{i}=m_{i}v_{i}\)	\(\mathbf p_{i}=m_{i}\mathbf v_{i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20835	Ch 76	\(F_{i\leftarrow j}\)	\(\mathbf F_{i\leftarrow j}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20835	Ch 76	\(F_{i}^{\mathrm{ext}}\)	\(\mathbf F_{i}^{\mathrm{ext}}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20847	Ch 76	\(v(t)=v_{0}\)	\(\mathbf v(t)=\mathbf v_{0}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20847	Ch 76	\(r(t)=r_{0}+v_{0}t\)	\(\mathbf r(t)=\mathbf r_{0}+\mathbf v_{0}t\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20854	Ch 76	\(P=\sum_i p_i\)	\(\mathbf P=\sum_i \mathbf p_i\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20864	Ch 76	\(F_{i\leftarrow j}=-F_{j\leftarrow i}\)	\(\mathbf F_{i\leftarrow j}=-\mathbf F_{j\leftarrow i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20864	Ch 76	\(dP/dt=F_{\mathrm{net}}^{\mathrm{ext}}\)	\(d\mathbf P/dt=\mathbf F_{\mathrm{net}}^{\mathrm{ext}}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20864	Ch 76	\(P\)	\(\mathbf P\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20872	Ch 76	\(R=(\sum_i m_i r_i)/M\)	\(\mathbf R=(\sum_i m_i \mathbf r_i)/M\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20882	Ch 76	\(+v e_{x}\)	\(+v\mathbf e_{x}\)	v is the speed
+V vectors and tensors	20882	Ch 76	\(-v e_{x}\)	\(-v\mathbf e_{x}\)	v is the speed
+V vectors and tensors	20882	Ch 76	\(P=0\)	\(\mathbf P=\mathbf0\)	zero vector bold
+V vectors and tensors	20913	Ch 76	\(r_{i}\)	\(\mathbf r_{i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20913	Ch 76	\(F_{i}\)	\(\mathbf F_{i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20913	Ch 76	\(dL_{O}/dt=\tau_{O}\)	\(d\mathbf L_{O}/dt=\boldsymbol\tau_{O}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20913	Ch 76	\(v_{i}\times m_{i} v_{i}\)	\(\mathbf v_{i}\times m_{i} \mathbf v_{i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20924	Ch 76	\(r_{i} - r_{j}\)	\(\mathbf r_{i} - \mathbf r_{j}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20924	Ch 76	\(dL_O/dt=\tau_O^{\mathrm{ext}}\)	\(d\mathbf L_O/dt=\boldsymbol\tau_O^{\mathrm{ext}}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20939	Ch 76	\(e_{y}\times e_{x}=-e_{z}\)	\(\mathbf e_{y}\times \mathbf e_{x}=-\mathbf e_{z}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20943	Ch 76	\(F_{+}\)	\(\mathbf F_{+}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20943	Ch 76	\(F e_{x}\)	\(F\mathbf e_{x}\)	F is a magnitude
+V vectors and tensors	20943	Ch 76	\(-aF e_{z}\)	\(-aF\mathbf e_{z}\)	F is a magnitude
+V vectors and tensors	20944	Ch 76	\(F_{-}\)	\(\mathbf F_{-}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20944	Ch 76	\(-F e_{x}\)	\(-F\mathbf e_{x}\)	F is a magnitude
+V vectors and tensors	20944	Ch 76	\(-aF e_{z}\)	\(-aF\mathbf e_{z}\)	F is a magnitude
+V vectors and tensors	20945	Ch 76	\(-2aF e_{z}\)	\(-2aF\mathbf e_{z}\)	F is a magnitude
+V vectors and tensors	20952	Ch 76	origin by \(b\)	origin by \(\mathbf b\)	b is the shift vector
+V vectors and tensors	20952	Ch 76	\(\tau_{\mathrm{new}} = \tau_{\mathrm{old}}-b\times F_{\mathrm{net}}\)	\(\boldsymbol\tau_{\mathrm{new}} = \boldsymbol\tau_{\mathrm{old}}-\mathbf b\times \mathbf F_{\mathrm{net}}\)	b is the shift vector
+V vectors and tensors	20958	Ch 76	\(K=\sum_i m_i|v_i|^2/2\)	\(K=\sum_i m_i|\mathbf v_i|^2/2\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20964	Ch 76	\(F_{1\leftarrow2}\cdot v_{1}+F_{2\leftarrow1}\cdot v_{2}=F_{1\leftarrow2}\cdot(v_{1}-v_{2})\)	\(\mathbf F_{1\leftarrow2}\cdot \mathbf v_{1}+\mathbf F_{2\leftarrow1}\cdot \mathbf v_{2}=\mathbf F_{1\leftarrow2}\cdot(\mathbf v_{1}-\mathbf v_{2})\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20966	Ch 76	\(U(r_{1},\ldots,r_{N})\)	\(U(\mathbf r_{1},\ldots,\mathbf r_{N})\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20966	Ch 76	\(F_{i}^{\mathrm{cons}}=-\nabla_{i}U\)	\(\mathbf F_{i}^{\mathrm{cons}}=-\nabla_{i}U\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20966	Ch 76	\(F_{i}^{\mathrm{other}}\)	\(\mathbf F_{i}^{\mathrm{other}}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	20991	Ch 76	\(v_{\pm} = V_{C}+\omega\times r_{\pm}\)	\(\mathbf v_{\pm} = \mathbf V_{C}+\boldsymbol\omega\times \mathbf r_{\pm}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21008	Ch 76	\(r=|r_{1}-r_{2}|>0\)	\(r=|\mathbf r_{1}-\mathbf r_{2}|>0\)	r is the separation
+V vectors and tensors	21010	Ch 76	\(\dot{r} = \hat{d}\cdot(v_{1}-v_{2})\)	\(\dot{r} = \widehat{\mathbf d}\cdot(\mathbf v_{1}-\mathbf v_{2})\)	r is the separation; unit vector as in Chapter 75
+V vectors and tensors	21030	Ch 76	\(u=(U(y),0,0)\)	\(\mathbf u=(U(y),0,0)\)	the velocity field is a vector
+V vectors and tensors	21090	Ch 77	\(r_{i}(q,t)\)	\(\mathbf r_{i}(q,t)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21098	Ch 77	\(K=\sum_i m_i|\dot r_i|^2/2\)	\(K=\sum_i m_i|\dot{\mathbf r}_i|^2/2\)	accent over the bold letter needs braces
+V vectors and tensors	21151	Ch 77	\(m_i\ddot r_i=-\nabla_i U\)	\(m_i\ddot{\mathbf r}_i=-\nabla_i U\)	accent over the bold letter needs braces
+V vectors and tensors	21358	Ch 78	\(R\)	\(\mathbf R\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21358	Ch 78	\(r\)	\(\mathbf r\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21368	Ch 78	\(r=|r|\)	\(r=|\mathbf r|\)	r is the distance from the relative position
+V vectors and tensors	21374	Ch 78	H=-\frac{\hbar^2}{2\mu}\nabla_r^2-\frac{\kappa}{r}.	H=-\frac{\hbar^2}{2\mu}\nabla_{\mathbf r}^2-\frac{\kappa}{r}.	the Laplacian is in the relative position, as nabla_r is bold in Chapter 74; r is the distance
+V vectors and tensors	21386	Ch 78	\(\psi(r,t)=\exp(-iEt/\hbar)\varphi(r)\)	\(\psi(\mathbf r,t)=\exp(-iEt/\hbar)\varphi(\mathbf r)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21441	Ch 78	\(\operatorname{div}(\hat{r})=2/r\)	\(\operatorname{div}(\widehat{\mathbf r})=2/r\)	unit vector as in the display
+V vectors and tensors	21444	Ch 78	\(\nabla\psi=-\hat{r} \psi/a_{H}\)	\(\nabla\psi=-\widehat{\mathbf r}\psi/a_{H}\)	unit vector as in the display
+V vectors and tensors	21464	Ch 78	current \(j=(\hbar/\mu)\operatorname{Im}(\psi^{*}\nabla\psi)\)	current \(\mathbf j=(\hbar/\mu)\operatorname{Im}(\psi^{*}\nabla\psi)\)	the probability current is a vector field
+V vectors and tensors	21500	Ch 78	\(F=S_{e} + S_{p}\)	\(\mathbf F=\mathbf S_{e} + \mathbf S_{p}\)	total spin is a vector operator
+V vectors and tensors	21500	Ch 78	\(S_{e}^{2}=S_{p}^{2}=3\hbar^{2}/4\)	\(\mathbf S_{e}^{2}=\mathbf S_{p}^{2}=3\hbar^{2}/4\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21500	Ch 78	\(S_{e}\cdot S_{p}=(F^{2}-S_{e}^{2}-S_{p}^{2})/2\)	\(\mathbf S_{e}\cdot \mathbf S_{p}=(\mathbf F^{2}-\mathbf S_{e}^{2}-\mathbf S_{p}^{2})/2\)	total spin is a vector operator
+V vectors and tensors	21604	Ch 79	\(u(x,t)\)	\(\mathbf u(x,t)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21604	Ch 79	\(f_{b}=\rho g\)	\(\mathbf f_{b}=\rho \mathbf g\)	body-force density is a vector, as f is bold in Chapter 80
+V vectors and tensors	21608	Ch 79	\(u\)	\(\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21613	Ch 79	\(g\)	\(\mathbf g\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21614	Ch 79	| \(f_{b}\) | Body-force density |	| \(\mathbf f_{b}\) | Body-force density |	body-force density is a vector
+V vectors and tensors	21620	Ch 79	\(X(t)\)	\(\mathbf X(t)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21628	Ch 79	\(f(X(t),t)\)	\(f(\mathbf X(t),t)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21630	Ch 79	\(Du/Dt=\partial_t u+(u\cdot\nabla)u\)	\(D\mathbf u/Dt=\partial_t \mathbf u+(\mathbf u\cdot\nabla)\mathbf u\)	D/Dt is the material derivative
+V vectors and tensors	21647	Ch 79	\(\partial_t u=0\)	\(\partial_t \mathbf u=\mathbf0\)	zero vector bold
+S scripts	21647	Ch 79	e^(\alpha(t-t_{0}))	e^{\alpha(t-t_{0})}	a script written with ( ) raised or lowered only the parenthesis
+S scripts	21647	Ch 79	e^(-\alpha(t-t_{0}))	e^{-\alpha(t-t_{0})}	a script written with ( ) raised or lowered only the parenthesis
+V vectors and tensors	21665	Ch 79	\(\operatorname{div} u=0\)	\(\operatorname{div} \mathbf u=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21679	Ch 79	\(D\)	\(\mathsf D\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21681	Ch 79	\(\rho Du/Dt=\operatorname{div} \sigma+f_{b}\)	\(\rho D\mathbf u/Dt=\operatorname{div} \boldsymbol\sigma+\mathbf f_{b}\)	material derivative italic; body-force density bold
+V vectors and tensors	21681	Ch 79	\(\operatorname{div} u=0\)	\(\operatorname{div} \mathbf u=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21681	Ch 79	\(\operatorname{div} \sigma=-\nabla p+\mu\Delta u\)	\(\operatorname{div} \boldsymbol\sigma=-\nabla p+\mu\Delta \mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21699	Ch 79	\(g\)	\(\mathbf g\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21714	Ch 79	\(u(x,t_{0})=u_{0}(x)\)	\(\mathbf u(x,t_{0})=\mathbf u_{0}(x)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21714	Ch 79	\(\operatorname{div} u_{0}=0\)	\(\operatorname{div} \mathbf u_{0}=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21716	Ch 79	moving wall with velocity \(U_{w}\)	moving wall with velocity \(\mathbf U_{w}\)	wall velocity is a vector
+V vectors and tensors	21716	Ch 79	\((u-U_{w})\cdot n=0\)	\((\mathbf u-\mathbf U_{w})\cdot \mathbf n=0\)	wall velocity and normal are vectors
+V vectors and tensors	21716	Ch 79	\(u=U_{w}\)	\(\mathbf u=\mathbf U_{w}\)	wall velocity is a vector
+V vectors and tensors	21716	Ch 79	\(u=0\)	\(\mathbf u=\mathbf0\)	zero vector bold
+V vectors and tensors	21747	Ch 79	\(\operatorname{div} u=\partial_{x}U(y)=0\)	\(\operatorname{div} \mathbf u=\partial_{x}U(y)=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21747	Ch 79	\((u\cdot\nabla)u=U(y)\partial_x u=0\)	\((\mathbf u\cdot\nabla)\mathbf u=U(y)\partial_x \mathbf u=\mathbf0\)	zero vector bold
+V vectors and tensors	21836	Ch 80	\(\sigma\)	\(\boldsymbol\sigma\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21836	Ch 80	\(\tau\)	\(\boldsymbol\tau\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21836	Ch 80	\(D\) i	\(\mathsf D\) i	vector or tensor set as in the chapter's displays
+V vectors and tensors	21836	Ch 80	\(D\) h	\(\mathsf D\) h	vector or tensor set as in the chapter's displays
+V vectors and tensors	21838	Ch 80	\(u=(-\Omega y,\Omega x,0)\)	\(\mathbf u=(-\Omega y,\Omega x,0)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21838	Ch 80	\(D=0\)	\(\mathsf D=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21840	Ch 80	\(-u\)	\(-\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21840	Ch 80	\(\mu\nabla^{2}u\)	\(\mu\nabla^{2}\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21844	Ch 80	\(n\)	\(\mathbf n\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21844	Ch 80	\(u_{B}\)	\(\mathbf u_{B}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21844	Ch 80	\((u-u_{B})\cdot n=0\)	\((\mathbf u-\mathbf u_{B})\cdot \mathbf n=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21844	Ch 80	\(u=u_{B}\)	\(\mathbf u=\mathbf u_{B}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21846	Ch 80	With \(t\) any unit tangent	With \(\mathbf t\) any unit tangent	the unit tangent is a vector
+V vectors and tensors	21846	Ch 80	\(u\cdot n=0\)	\(\mathbf u\cdot \mathbf n=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21846	Ch 80	\(t\cdot\sigma n=0\)	\(\mathbf t\cdot\boldsymbol\sigma \mathbf n=0\)	the unit tangent is a vector
+V vectors and tensors	21850	Ch 80	\(u=0\)	\(\mathbf u=\mathbf0\)	zero vector bold
+V vectors and tensors	21851	Ch 80	\(u=u_{B}\)	\(\mathbf u=\mathbf u_{B}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21852	Ch 80	\(u\cdot n=0\)	\(\mathbf u\cdot \mathbf n=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21852	Ch 80	\(t\cdot\sigma n=0\)	\(\mathbf t\cdot\boldsymbol\sigma \mathbf n=0\)	the unit tangent is a vector
+V vectors and tensors	21852	Ch 80	for every tangent \(t\)	for every tangent \(\mathbf t\)	the unit tangent is a vector
+V vectors and tensors	21854	Ch 80	\(\partial_{t}F+u\cdot\nabla F=0\)	\(\partial_{t}F+\mathbf u\cdot\nabla F=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21856	Ch 80	\(u=(U(y),0,0)\)	\(\mathbf u=(U(y),0,0)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21894	Ch 80	\(\sigma n\)	\(\boldsymbol\sigma \mathbf n\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21894	Ch 80	\(n=+e_{y}\)	\(\mathbf n=+\mathbf e_{y}\)	unit vectors bold, as in Chapters 74-76
+V vectors and tensors	21894	Ch 80	\(n=-e_{y}\)	\(\mathbf n=-\mathbf e_{y}\)	unit vectors bold
+V vectors and tensors	21932	Ch 80	\(k=\rho|u|^{2}/2\)	\(k=\rho|\mathbf u|^{2}/2\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21932	Ch 80	\(u\)	\(\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21942	Ch 80	\(u\cdot(\nabla\cdot\sigma)=\nabla\cdot(\sigma u)-\sigma:\nabla u\)	\(\mathbf u\cdot(\nabla\cdot\boldsymbol\sigma)=\nabla\cdot(\boldsymbol\sigma \mathbf u)-\boldsymbol\sigma:\nabla \mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21942	Ch 80	\(\nabla\cdot u=0\)	\(\nabla\cdot \mathbf u=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	21944	Ch 80	\(u=0\)	\(\mathbf u=\mathbf0\)	zero vector bold
+V vectors and tensors	22120	Ch 81	\(u\)	\(\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	22130	Ch 81	\(\Gamma_{C}=\int_{S}\omega\cdot n\,dA\)	\(\Gamma_{C}=\int_{S}\boldsymbol\omega\cdot\mathbf n\,dA\)	the unit normal is a vector, bold in Chapters 79-80
+V vectors and tensors	22138	Ch 81	\(u\)	\(\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	22139	Ch 81	\(dX/dt=u(X(t),t)\)	\(d\mathbf X/dt=\mathbf u(\mathbf X(t),t)\)	parcel trajectory bold, as in the Chapter 79 display
+V vectors and tensors	22140	Ch 81	\(\omega\)	\(\boldsymbol\omega\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	22144	Ch 81	\(u=V(\sin kz,\cos kz,0)\)	\(\mathbf u=V(\sin kz,\cos kz,0)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	22144	Ch 81	\(\operatorname{div} u=0\)	\(\operatorname{div} \mathbf u=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	22144	Ch 81	\(\omega=ku\)	\(\boldsymbol\omega=k\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	22150	Ch 81	\(u=v_{\theta}(r)e_{\theta}\)	\(\mathbf u=v_{\theta}(r)\mathbf e_{\theta}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	22150	Ch 81	\(de_{\theta}/dt=-(v_{\theta}/r)e_{r}\)	\(d\mathbf e_{\theta}/dt=-(v_{\theta}/r)\mathbf e_{r}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	22234	Ch 81	\(\operatorname{div} u=\operatorname{div} \omega=0\)	\(\operatorname{div} \mathbf u=\operatorname{div} \boldsymbol\omega=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	22248	Ch 81	\(\partial_z u=0\)	\(\partial_z \mathbf u=\mathbf0\)	zero vector bold
+V vectors and tensors	22297	Ch 81	\(\operatorname{div} u=-\alpha/2-\alpha/2+\alpha=0\)	\(\operatorname{div} \mathbf u=-\alpha/2-\alpha/2+\alpha=0\)	vector or tensor set as in the chapter's displays
+S scripts	23000	Ch 84	\xi_-^(-2)	\xi_-^{-2}	a script written with ( ) raised or lowered only the parenthesis
+S scripts	23030	Ch 84	B'(\xi_{0}'^-)^(\beta/\nu)	B'(\xi_{0}'^-)^{\beta/\nu}	a script written with ( ) raised or lowered only the parenthesis
+S scripts	23030	Ch 84	=B(\xi_{0}^-)^(\beta/\nu)	=B(\xi_{0}^-)^{\beta/\nu}	a script written with ( ) raised or lowered only the parenthesis
+S scripts	23057	Ch 84	\xi_-^(\beta/\nu)	\xi_-^{\beta/\nu}	a script written with ( ) raised or lowered only the parenthesis
+V vectors and tensors	23583	Ch 87	\(r_{i}\)	\(\mathbf r_{i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	23815	Ch 88	\(v\)	\(\mathbf v\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	23872	Ch 88	\(v_{c}=0\)	\(\mathbf v_{c}=\mathbf0\)	contact velocity is a vector, bold in the display
+S scripts	28610	Ch 113	3t^(-3)	3t^{-3}	a script written with ( ) raised or lowered only the parenthesis
+S scripts	28610	Ch 113	a(t)^(3/2)b(t)	a(t)^{3/2}b(t)	a script written with ( ) raised or lowered only the parenthesis
+S scripts	28610	Ch 113	3\cdot2^(3/2)	3\cdot2^{3/2}	a script written with ( ) raised or lowered only the parenthesis
+S scripts	28643	Ch 113	3t^(-1)(1-t)	3t^{-1}(1-t)	a script written with ( ) raised or lowered only the parenthesis
+B set braces	29716	Ch 118	\Gamma={z:|z|=r_{*}}	\Gamma=\{z:|z|=r_{*}\}	set braces written { } did not print; now \{ \}
+S scripts	29791	Ch 118	(-1)^(n+1)	(-1)^{n+1}	a script written with ( ) raised or lowered only the parenthesis
+V vectors and tensors	30280	Ch 121	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30280	Ch 121	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30866	Ch 125	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30866	Ch 125	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30866	Ch 125	\(e_{x}\)	\(\mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30881	Ch 125	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30881	Ch 125	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30891	Ch 125	\(r_{i}\)	\(\mathbf r_{i}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30891	Ch 125	\(r\)	\(\mathbf r\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30891	Ch 125	\(k_{e} q_{i}(r-r_{i})/|r-r_{i}|^{3}\)	\(k_{e} q_{i}(\mathbf r-\mathbf r_{i})/|\mathbf r-\mathbf r_{i}|^{3}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30902	Ch 125	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30902	Ch 125	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30916	Ch 125	\(k_{e} q_{i}/|r-r_{i}|\)	\(k_{e} q_{i}/|\mathbf r-\mathbf r_{i}|\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30916	Ch 125	\(E=-\nabla\varphi\)	\(\mathbf E=-\nabla\varphi\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30967	Ch 125	\(\pm a e_{x}\)	\(\pm a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30967	Ch 125	\(\pm2a e_{x}\)	\(\pm2a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30967	Ch 125	\(-(E_{*}/4)e_{x}\)	\(-(E_{*}/4)\mathbf e_{x}\)	E_* is a magnitude
+V vectors and tensors	30968	Ch 125	\(+E_{*} e_{x}\)	\(+E_{*}\mathbf e_{x}\)	E_* is a magnitude
+V vectors and tensors	30969	Ch 125	\(e_{x}\)	\(\mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30969	Ch 125	\(e_{y}\)	\(\mathbf e_{y}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30969	Ch 125	\(-E_{*} e_{y}\)	\(-E_{*}\mathbf e_{y}\)	E_* is a magnitude
+V vectors and tensors	30970	Ch 125	| Translate both sources and the observation point by the same vector \(d\) | \(d\) |	| Translate both sources and the observation point by the same vector \(\mathbf d\) | \(\mathbf d\) |	the translation is a vector
+V vectors and tensors	30970	Ch 125	\(-E_{*} e_{x}\)	\(-E_{*}\mathbf e_{x}\)	E_* is a magnitude
+V vectors and tensors	30980	Ch 125	\(\varphi(-r)=-\varphi(r)\)	\(\varphi(-\mathbf r)=-\varphi(\mathbf r)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30980	Ch 125	\(E(-r)=E(r)\)	\(\mathbf E(-\mathbf r)=\mathbf E(\mathbf r)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30998	Ch 125	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	30998	Ch 125	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	31042	Ch 125	\(E=-\nabla\varphi\)	\(\mathbf E=-\nabla\varphi\)	vector or tensor set as in the chapter's displays
+B set braces	32441	App B	\chi_{A}:X\to{0,1}	\chi_{A}:X\to\{0,1\}	set braces written { } did not print; now \{ \}
+V vectors and tensors	32535	App B	\(\nabla\cdot u\)	\(\nabla\cdot \mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	32535	App B	\(\nabla\times u\)	\(\nabla\times \mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	32539	App B	\(u\)	\(\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	32584	App B	\(u\)	\(\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	32803	App C	\(u=(u_{x},u_{y},u_{z})\)	\(\mathbf u=(u_{x},u_{y},u_{z})\)	vector field bold as in the display; components italic
+V vectors and tensors	32823	App C	\(q=x^{2}+y^{2}, u=(x,-y,0)\)	\(q=x^{2}+y^{2}, \mathbf u=(x,-y,0)\)	x, y are coordinates; the field is a vector
+V vectors and tensors	32823	App C	\(w=(-y,x,0)\)	\(\mathbf w=(-y,x,0)\)	vector field, like u
+V vectors and tensors	32823	App C	\(\operatorname{div} u=0\)	\(\operatorname{div} \mathbf u=0\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	32823	App C	\(\operatorname{curl} u=0\)	\(\operatorname{curl} \mathbf u=\mathbf0\)	zero vector bold
+V vectors and tensors	32823	App C	\(\operatorname{div} w=0\)	\(\operatorname{div} \mathbf w=0\)	vector field, like u
+V vectors and tensors	32823	App C	\(\operatorname{curl} w=(0,0,2)\)	\(\operatorname{curl} \mathbf w=(0,0,2)\)	vector field, like u
+V vectors and tensors	32833	App C	\(\dot{x}(t)=u(x(t),t)\)	\(\dot{\mathbf x}(t)=\mathbf u(\mathbf x(t),t)\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	32845	App C	\(u=(x,-y,0)\)	\(\mathbf u=(x,-y,0)\)	x, y are coordinates
+V vectors and tensors	32845	App C	\(u\)	\(\mathbf u\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	32845	App C	\((u\cdot\nabla)u=(x,y,0)\)	\((\mathbf u\cdot\nabla)\mathbf u=(x,y,0)\)	x, y are coordinates
+V vectors and tensors	34185	App H	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	34185	App H	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	34193	App H	\(E:D\to \mathbb{R}^{3}\)	\(\mathbf E:D\to \mathbb{R}^{3}\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	34220	App H	\(E=-\nabla\varphi\)	\(\mathbf E=-\nabla\varphi\)	vector or tensor set as in the chapter's displays
+V vectors and tensors	34231	App H	\(E\)	\(\mathbf E\)	vector or tensor set as in the chapter's displays

@@ -1,0 +1,188 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.80}
+\definecolor{softgray}{gray}{0.94}
+\definecolor{halfgray}{gray}{0.57}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.50em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{19pt}{\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% 77 -----------------------------
+\figurehead{77}{97}{Reciprocal dependence is not yet contradiction}
+Two roles can depend on each other consistently. A conflict arises in this constructed model only after adding the stronger condition that one role is wholly independent of every distinct role under the \emph{same} relation.
+\[
+U=\{p,n\},\quad p\ne n,\qquad D=\{(p,n),(n,p)\},\qquad
+I(p)\Rightarrow\neg D(p,n).
+\]
+\vspace{-0.08cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries\scriptsize] at (2.7,5.32) {RELATIONAL MODEL};
+\node[font=\sffamily\bfseries\scriptsize] at (8.1,5.32) {ADDED INDEPENDENCE CLAIM};
+\foreach \s in {0,5.4}{
+ \draw[thin,midgray] (\s+0.3,1.48) rectangle (\s+5.05,4.88);
+ \node[circle,draw=black,fill=white,minimum size=11mm] at (\s+1.43,3.33) {$p$};
+ \node[circle,draw=black,fill=white,minimum size=11mm] at (\s+3.98,3.33) {$n$};
+ \draw[->,line width=0.8pt] (\s+1.95,3.61) to[bend left=33] node[above,font=\scriptsize] {$D(p,n)$} (\s+3.45,3.61);
+ \draw[->,line width=0.8pt] (\s+3.45,3.04) to[bend left=33] node[below,font=\scriptsize] {$D(n,p)$} (\s+1.95,3.04);
+}
+\node[font=\scriptsize,align=center] at (2.7,1.85) {Both claims hold\\in one classical model};
+\draw[rounded corners,fill=softgray,draw=midgray] (6.05,1.52) rectangle (10.16,2.27);
+\node[font=\scriptsize,align=center] at (8.1,1.90) {$I(p)$ also requires $\neg D(p,n)$\\but $D(p,n)$ is already assigned};
+\node[font=\scriptsize] at (8.1,1.10) {$D(p,n)\land \neg D(p,n)$};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.12cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{The added condition changes the logical status.} Reciprocal dependence alone is compatible with classical consistency.}}\end{center}
+\capline{Reading the figure}\par
+The first panel supplies a two-element model with reciprocal edges. The second adds $I(p)$, defined as independence from each distinct member of $U$ with respect to $D$; the original edge and its required denial cannot both hold.
+\scope{Chapter 97.5--97.7. The independence predicate is this inquiry's explicit reconstruction, \emph{not} a formal definition attributed to Hegel. The diagram tests one classical inference; it does not formalize or settle Hegel's entire dialectic.}
+\xref{FIGURE 21: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\xref{FIGURE 75: TWO SUMMARIES TOGETHER CAN STILL CONCEAL AN ASSIGNMENT}
+\newpage
+% 78 -----------------------------
+\figurehead{78}{98}{A signed contrast can hide two different states}
+For two stipulated coordinates $c,h\in[0,1]$, changing to contrast $d=c-h$ and total $s=c+h$ is invertible \emph{when both coordinates are kept}. Reporting only $d$ loses the total.
+\[
+(d,s)=(c-h,c+h),\qquad c=\tfrac{s+d}{2},\quad h=\tfrac{s-d}{2},\qquad |d|\leq s\leq 2-|d|.
+\]
+\vspace{-0.12cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=1,every node/.style={font=\scriptsize}]
+\node[font=\sffamily\bfseries\scriptsize] at (2.32,5.88) {ORIGINAL COORDINATES};
+\node[font=\sffamily\bfseries\scriptsize] at (8.06,5.88) {CONTRAST / TOTAL};
+% left square axes
+\draw[->] (0.85,1.07)--(0.85,4.9) node[above] {$h$};
+\draw[->] (0.85,1.07)--(4.67,1.07) node[right] {$c$};
+\draw[black,thick] (0.85,1.07) rectangle (4.25,4.47);
+\draw[palegray,dashed] (0.85,1.07)--(4.25,4.47);
+\node[below] at (0.85,1.02) {0}; \node[below] at (4.25,1.02) {1}; \node[left] at (0.78,4.47) {1};
+\fill[black] (0.85,1.07) circle (2.3pt);
+\fill[black] (4.25,4.47) circle (2.3pt);
+\node[anchor=west] at (1.06,0.35) {$A=(0,0)$};
+\node[anchor=west] at (2.60,4.90) {$B=(1,1)$};
+% transform arrow
+\draw[-{Stealth[length=3mm]}] (4.72,3.12)--(5.42,3.12);
+% right diamond: d x from -1 to1 scale 1.6 ; s y 0..2 scale 1.7
+\draw[->] (5.52,1.07)--(10.78,1.07) node[right] {$d$};
+\draw[->] (8.09,0.72)--(8.09,5.07) node[above] {$s$};
+\draw[thick] (8.09,1.07)--(9.79,2.77)--(8.09,4.47)--(6.39,2.77)--cycle;
+\draw[midgray,dashed] (8.09,1.07)--(8.09,4.47);
+\node[below] at (6.39,1.02) {$-1$};\node[anchor=north east] at (7.95,0.98) {0};\node[below] at (9.79,1.02) {$1$};
+\node[left] at (8.02,4.47) {2};
+\fill[black] (8.09,1.07) circle (2.3pt);
+\fill[black] (8.09,4.47) circle (2.3pt);
+\node[anchor=west] at (8.30,0.35) {$A:(d,s)=(0,0)$};
+\node[anchor=west] at (8.30,4.75) {$B:(d,s)=(0,2)$};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.15cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{The same contrast does not imply the same state.} Both marked cases have $d=0$ but different total $s$.}}\end{center}
+\capline{Reading the figure}\par
+The exchange $(c,h)\mapsto(h,c)$ reverses $d$ but leaves $s$ unchanged. Its fixed set is the line $c=h$, not one privileged midpoint. The diamond records the exact allowed region of $(d,s)$.
+\scope{Chapter 98.5. These are invented coordinates illustrating information loss, not validated measurements of care, hostility, or any person's mental state; no mental-transmutation claim follows from the geometry.}
+\xref{FIGURE 22: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 53: ONE GRADED PREDICATE, SEVERAL CRISP QUESTIONS}
+\xref{FIGURE 75: TWO SUMMARIES TOGETHER CAN STILL CONCEAL AN ASSIGNMENT}
+\newpage
+% 79 -----------------------------
+\figurehead{79}{99}{Contrary motion can preserve one projection}
+At the identified bar-line transition in Bach's \emph{Contrapunctus I}, one voice falls by two semitones while another rises by two. Both voices remain distinct, and their difference changes.
+\[
+(p_S,p_A): (74,67)\longrightarrow(72,69),\qquad
+\Delta p_S=-2,\quad \Delta p_A=+2.
+\]
+\vspace{-0.14cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries\scriptsize] at (5.3,6.14) {THE SAME TWO VOICES / TWO SUCCESSIVE SCORE POSITIONS};
+\draw[->] (1.3,0.85)--(1.3,5.58) node[above] {semitone number};
+\draw[->] (1.3,0.85)--(9.74,0.85) node[below] {score position};
+\foreach \v/\lab in {67/67,69/69,72/72,74/74}{
+ \pgfmathsetmacro\yy{1.2+(\v-65)*0.41}
+ \draw[palegray] (1.3,\yy)--(9.14,\yy);
+ \node[anchor=east,font=\scriptsize] at (1.12,\yy) {\lab};
+}
+\node[font=\scriptsize,align=center] at (3.4,0.39) {m.5, position 4};
+\node[font=\scriptsize,align=center] at (7.55,0.39) {m.6, position 1};
+% exact scaling y(74)=4.89  y(72)=4.07 y(69)=2.84 y(67)=2.02
+\draw[black,line width=1.25pt,-{Stealth[length=3mm]}] (3.4,4.89)--(7.55,4.07);
+\draw[midgray,line width=1.3pt,dashed,-{Stealth[length=3mm]}] (3.4,2.02)--(7.55,2.84);
+\fill[black] (3.4,4.89) circle (2.8pt);\fill[black] (7.55,4.07) circle (2.8pt);
+\fill[midgray] (3.4,2.02) circle (2.8pt);\fill[midgray] (7.55,2.84) circle (2.8pt);
+\node[anchor=west,font=\scriptsize] at (3.57,5.05) {Soprano: D5};
+\node[anchor=west,font=\scriptsize] at (7.82,4.42) {C5};
+\node[anchor=east,font=\scriptsize] at (3.21,1.78) {Alto: G4};
+\node[anchor=west,font=\scriptsize] at (7.82,3.10) {A4};
+\node[font=\scriptsize,fill=white,inner sep=2pt] at (5.5,4.75) {$-2$};
+\node[font=\scriptsize,fill=white,inner sep=2pt] at (5.45,2.12) {$+2$};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.06cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{One sum is invariant; the separation is not.}\quad
+$p_S+p_A:141\to141$, while $p_S-p_A:7\to3$.}}\end{center}
+\capline{Reading the figure}\par
+The simultaneous pitch sum is one selected numerical projection. Tracking the labeled voices and their directions reveals the continuing counterpoint that the invariant sum alone does not express.
+\scope{Chapter 99.4. The stated score positions and pitches follow this book's selected Bach example. Semitone numbers represent symbolic score pitches, not sound pressure, performed acoustics, or conserved physical energy.}
+\xref{FIGURE 70: EQUAL VERTICAL PITCHES CAN HIDE DIFFERENT VOICES}
+\xref{FIGURE 71: THE CARRIER DECIDES WHETHER A REFLECTION IS EXACT}
+\xref{FIGURE 75: TWO SUMMARIES TOGETHER CAN STILL CONCEAL AN ASSIGNMENT}
+\newpage
+% 80 -----------------------------
+\figurehead{80}{100}{A target can exist without a permitted repair}
+Let $G_4$ be the target configurations under a resource ceiling of four. From $s_0=(3,1)$, holding $a=3$ and only increasing $b$ cannot reach $G_4$; permitting a decrease in $a$ makes a qualifying endpoint available.
+\[
+G_4=\{(a,b):a\ge1,\ b\ge1,\ a\le2b,\ a+b\le4\},\qquad s_0=(3,1).
+\]
+\vspace{-0.16cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,scale=1,every node/.style={font=\scriptsize}]
+\node[font=\sffamily\bfseries\scriptsize] at (5.35,6.10) {SAME TARGET / DIFFERENT ACTION REPERTOIRES};
+\draw[->] (1.42,0.91)--(9.8,0.91) node[right] {$a$};
+\draw[->] (1.42,0.91)--(1.42,6.00) node[above left] {$b$};
+% coordinate origin at (1.42,0.91), 1unit =1.22cm ; target poly G4 x range [1, 8/3] with vertices (1,1), (2,1), (8/3,4/3), (1,3)
+\begin{scope}[shift={(1.42,0.91)},x=1.22cm,y=1.22cm]
+ \fill[softgray] (1,1)--(2,1)--(2.6667,1.3333)--(1,3)--cycle;
+ \draw[black,thick] (1,1)--(2,1)--(2.6667,1.3333)--(1,3)--cycle;
+ \draw[midgray,dashed] (0,4)--(4,0);
+ \draw[midgray,dashed] (0,0)--(3.28,1.64);
+ \fill[black] (3,1) circle (2.6pt);
+ \fill[black] (2,1) circle (2.6pt);
+ \draw[->,line width=1pt] (2.95,1)--(2.12,1);
+ \draw[->,line width=1.05pt,dashed,midgray] (3,1.04)--(3,1.47);
+ \draw[black,line width=0.8pt] (2.90,1.47)--(3.10,1.67);
+ \draw[black,line width=0.8pt] (2.90,1.67)--(3.10,1.47);
+ \node[anchor=west,font=\scriptsize,fill=white] at (3.21,0.87) {$s_0=(3,1)$};
+ \node[anchor=east,font=\scriptsize,fill=white] at (1.91,0.72) {$(2,1)$};
+ \node[anchor=west,font=\scriptsize] at (1.16,2.16) {$G_4$};
+\end{scope}
+\foreach \v in {1,2,3,4}{
+ \pgfmathsetmacro\xx{1.42+1.22*\v}\pgfmathsetmacro\yy{0.91+1.22*\v}
+ \draw (\xx,0.86)--(\xx,0.96); \node[below] at (\xx,0.83) {\v};
+ \draw (1.36,\yy)--(1.48,\yy); \node[left] at (1.34,\yy) {\v};
+}
+\node[anchor=north west,align=left,font=\scriptsize] at (5.15,5.15) {Solid arrow: permitted $a\downarrow$\\Dashed arrow: attempted $b\uparrow$\\Cross: resource ceiling blocks repair\\Upper diagonal: $a+b=4$\\Lower diagonal: $a=2b$};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.10cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{Target nonemptiness does not imply reachability.} Under addition-only changes the fitting action set is empty; allowing a decrease in $a$ changes that result.}}\end{center}
+\capline{Reading the figure}\par
+The endpoint $(2,1)$ is in $G_4$. Increasing $b$ with $a=3$ would require $b\ge3/2$ and total at least $9/2>4$. The shaded region therefore contains valid targets but none reachable by that restricted repair.
+\scope{Chapter 100.7--100.9. An explicitly constructed static target-and-action model. The ethical acceptability of reducing $a$ cannot be inferred from geometric feasibility; the purpose, burdens, and admissibility rules must be defended separately.}
+\xref{FIGURE 27: THE AVAILABLE REPAIR DEPENDS ON THE BOUNDARY}
+\xref{FIGURE 47: A POSSIBLE STATE IS NOT YET A REACHABLE STATE}
+\xref{FIGURE 74: A VALID WORD NEED NOT BE A PERMITTED CONFIGURATION}
+\end{document}

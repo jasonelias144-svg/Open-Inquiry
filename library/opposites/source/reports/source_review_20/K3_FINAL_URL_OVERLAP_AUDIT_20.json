@@ -1,0 +1,983 @@
+{
+  "method": "Longest-known-URL-first, nonoverlapping regex; same current-page start and next-400-character convention as supplied urlocc.py.",
+  "master_path": "BUILD_ROOT/rev20/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+  "master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "pdf_path": "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+  "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+  "pdf_pages": 1123,
+  "source_occurrences": 156,
+  "source_distinct": 146,
+  "pdf_whole_nonoverlapping_occurrences": 157,
+  "pdf_whitespace_removed_nonoverlapping_occurrences": 157,
+  "pdf_distinct_whole_nonoverlapping": 146,
+  "supplied_style_overlapping_occurrence_count": 159,
+  "overlapping_count_excess": 2,
+  "known_substring_pairs": [
+    {
+      "short": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/",
+      "long": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/soprano.ily",
+      "long_source_occurrences": 1
+    },
+    {
+      "short": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/",
+      "long": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/alto.ily",
+      "long_source_occurrences": 1
+    }
+  ],
+  "per_url_count_differences": [
+    {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": 1,
+      "pdf_whole": 2,
+      "pdf_whitespace_removed": 2
+    }
+  ],
+  "cc0_license_pdf_pages": [
+    2,
+    1123
+  ],
+  "matching_occurrences": [
+    {
+      "page": 2,
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "start": 65,
+      "end": 115
+    },
+    {
+      "page": 24,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law",
+      "start": 1384,
+      "end": 1461
+    },
+    {
+      "page": 24,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field",
+      "start": 1461,
+      "end": 1540
+    },
+    {
+      "page": 52,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law",
+      "start": 192,
+      "end": 269
+    },
+    {
+      "page": 52,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field",
+      "start": 269,
+      "end": 348
+    },
+    {
+      "page": 59,
+      "url": "https://www.mathnet.ru/eng/fssc12",
+      "start": 1148,
+      "end": 1181
+    },
+    {
+      "page": 66,
+      "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-a4.pdf",
+      "start": 420,
+      "end": 506
+    },
+    {
+      "page": 66,
+      "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/soprano.ily",
+      "start": 556,
+      "end": 651
+    },
+    {
+      "page": 66,
+      "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/alto.ily",
+      "start": 651,
+      "end": 743
+    },
+    {
+      "page": 140,
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values",
+      "start": 1346,
+      "end": 1464
+    },
+    {
+      "page": 140,
+      "url": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8",
+      "start": 1580,
+      "end": 1652
+    },
+    {
+      "page": 140,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-3-calculations-of-electric-potential",
+      "start": 1929,
+      "end": 2028
+    },
+    {
+      "page": 140,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-4-determining-field-from-potential",
+      "start": 2028,
+      "end": 2125
+    },
+    {
+      "page": 301,
+      "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+      "start": 1861,
+      "end": 1942
+    },
+    {
+      "page": 301,
+      "url": "https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/184197ca5d5418da2415d37e929860b9_MIT6_441S16_chapter_2.pdf",
+      "start": 2239,
+      "end": 2362
+    },
+    {
+      "page": 331,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves",
+      "start": 1360,
+      "end": 1453
+    },
+    {
+      "page": 331,
+      "url": "https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization",
+      "start": 1631,
+      "end": 1708
+    },
+    {
+      "page": 331,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations",
+      "start": 1964,
+      "end": 2049
+    },
+    {
+      "page": 331,
+      "url": "https://www.nist.gov/atomic-clocks/how-atomic-clocks-work/beams-atoms-first-atomic-clocks",
+      "start": 2170,
+      "end": 2259
+    },
+    {
+      "page": 331,
+      "url": "https://www.phys.lsu.edu/faculty/tohline/phys4412/howto/hologram.html",
+      "start": 2528,
+      "end": 2597
+    },
+    {
+      "page": 332,
+      "url": "https://authors.library.caltech.edu/records/9zps0-nn320",
+      "start": 166,
+      "end": 221
+    },
+    {
+      "page": 345,
+      "url": "https://www.preskill.caltech.edu/ph219/chap2_15.pdf",
+      "start": 2539,
+      "end": 2590
+    },
+    {
+      "page": 376,
+      "url": "https://underactuated.mit.edu/simple_legs.html",
+      "start": 1507,
+      "end": 1553
+    },
+    {
+      "page": 376,
+      "url": "https://underactuated.mit.edu/limit_cycles.html",
+      "start": 1553,
+      "end": 1600
+    },
+    {
+      "page": 384,
+      "url": "https://www.terpconnect.umd.edu/~nchopra/Publications_files/cdc05_Chopra.pdf",
+      "start": 1448,
+      "end": 1524
+    },
+    {
+      "page": 384,
+      "url": "https://arxiv.org/pdf/1704.03293",
+      "start": 1945,
+      "end": 1977
+    },
+    {
+      "page": 399,
+      "url": "https://arxiv.org/pdf/1703.00477",
+      "start": 1251,
+      "end": 1283
+    },
+    {
+      "page": 399,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+      "start": 1505,
+      "end": 1604
+    },
+    {
+      "page": 414,
+      "url": "https://arxiv.org/abs/1609.06408",
+      "start": 453,
+      "end": 485
+    },
+    {
+      "page": 414,
+      "url": "https://arxiv.org/abs/2303.11385",
+      "start": 761,
+      "end": 793
+    },
+    {
+      "page": 422,
+      "url": "https://arxiv.org/abs/2005.06418",
+      "start": 195,
+      "end": 227
+    },
+    {
+      "page": 429,
+      "url": "https://web.stanford.edu/~boyd/cvxbook/bv_cvxslides.pdf",
+      "start": 2126,
+      "end": 2181
+    },
+    {
+      "page": 429,
+      "url": "https://underactuated.mit.edu/trajopt.html",
+      "start": 2393,
+      "end": 2435
+    },
+    {
+      "page": 443,
+      "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s1/",
+      "start": 550,
+      "end": 633
+    },
+    {
+      "page": 443,
+      "url": "https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s1/",
+      "start": 638,
+      "end": 721
+    },
+    {
+      "page": 458,
+      "url": "https://www.sciencedirect.com/science/article/pii/S001999586590241X",
+      "start": 1121,
+      "end": 1188
+    },
+    {
+      "page": 467,
+      "url": "https://arxiv.org/abs/1304.1115",
+      "start": 924,
+      "end": 955
+    },
+    {
+      "page": 475,
+      "url": "https://www.preskill.caltech.edu/ph219/chap2_15.pdf",
+      "start": 1728,
+      "end": 1779
+    },
+    {
+      "page": 483,
+      "url": "https://sites.unimi.it/carati/didattica/fondamenti/BirkhoffVanNeumann.pdf",
+      "start": 1890,
+      "end": 1963
+    },
+    {
+      "page": 483,
+      "url": "https://www.preskill.caltech.edu/ph219/chap3_15.pdf",
+      "start": 2257,
+      "end": 2308
+    },
+    {
+      "page": 493,
+      "url": "https://www.preskill.caltech.edu/ph229/notes/chap4_01.pdf",
+      "start": 2280,
+      "end": 2337
+    },
+    {
+      "page": 493,
+      "url": "https://www.preskill.caltech.edu/ph219/chap2_15.pdf",
+      "start": 2337,
+      "end": 2388
+    },
+    {
+      "page": 501,
+      "url": "https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf",
+      "start": 1227,
+      "end": 1284
+    },
+    {
+      "page": 501,
+      "url": "https://cs.brown.edu/people/jsavage/book/pdfs/ModelsOfComputation_Chapter3.pdf",
+      "start": 1645,
+      "end": 1723
+    },
+    {
+      "page": 501,
+      "url": "https://cs.brown.edu/people/jsavage/book/pdfs/ModelsOfComputation_Chapter8.pdf",
+      "start": 1724,
+      "end": 1802
+    },
+    {
+      "page": 509,
+      "url": "https://worrydream.com/refs/Bennett_1973_-_Logical_Reversibility_of_Computation.pdf",
+      "start": 1587,
+      "end": 1670
+    },
+    {
+      "page": 509,
+      "url": "https://web.cs.miami.edu/home/burt/learning/csc595.251/Bernstein-Vazirani-QTM.pdf",
+      "start": 2049,
+      "end": 2130
+    },
+    {
+      "page": 518,
+      "url": "https://arxiv.org/pdf/quant-ph/9605034",
+      "start": 1173,
+      "end": 1211
+    },
+    {
+      "page": 518,
+      "url": "https://arxiv.org/pdf/quant-ph/9508027",
+      "start": 1585,
+      "end": 1623
+    },
+    {
+      "page": 518,
+      "url": "https://homepages.cwi.nl/~rdewolf/qcnotes.pdf",
+      "start": 1846,
+      "end": 1891
+    },
+    {
+      "page": 528,
+      "url": "https://arxiv.org/pdf/0804.3401",
+      "start": 611,
+      "end": 642
+    },
+    {
+      "page": 528,
+      "url": "https://arxiv.org/pdf/quant-ph/0406196",
+      "start": 820,
+      "end": 858
+    },
+    {
+      "page": 528,
+      "url": "https://arxiv.org/pdf/quant-ph/9701001",
+      "start": 1169,
+      "end": 1207
+    },
+    {
+      "page": 543,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law",
+      "start": 383,
+      "end": 460
+    },
+    {
+      "page": 543,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field",
+      "start": 460,
+      "end": 539
+    },
+    {
+      "page": 543,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-3-calculations-of-electric-potential",
+      "start": 539,
+      "end": 638
+    },
+    {
+      "page": 543,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/7-4-determining-field-from-potential",
+      "start": 639,
+      "end": 736
+    },
+    {
+      "page": 549,
+      "url": "https://home.cern/science/physics/antimatter/",
+      "start": 501,
+      "end": 546
+    },
+    {
+      "page": 549,
+      "url": "https://home.cern/cern-experiment-improves-precision-of-antiproton-mass-measurement-with-new-innovative-cooling-technique/",
+      "start": 547,
+      "end": 669
+    },
+    {
+      "page": 557,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law",
+      "start": 1044,
+      "end": 1127
+    },
+    {
+      "page": 557,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy",
+      "start": 1128,
+      "end": 1215
+    },
+    {
+      "page": 557,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum",
+      "start": 1216,
+      "end": 1296
+    },
+    {
+      "page": 557,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions",
+      "start": 1297,
+      "end": 1384
+    },
+    {
+      "page": 557,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum",
+      "start": 1384,
+      "end": 1480
+    },
+    {
+      "page": 557,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/10-6-torque",
+      "start": 1480,
+      "end": 1552
+    },
+    {
+      "page": 557,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum",
+      "start": 1553,
+      "end": 1635
+    },
+    {
+      "page": 557,
+      "url": "https://davidtong.org/pdfs/teaching/fluid-mechanics/fluids2.pdf",
+      "start": 1857,
+      "end": 1920
+    },
+    {
+      "page": 557,
+      "url": "https://openstax.org/books/university-physics-volume-2/pages/16-4-momentum-and-radiation-pressure",
+      "start": 2171,
+      "end": 2268
+    },
+    {
+      "page": 565,
+      "url": "https://davidtong.org/teaching/classical-dynamics/dynhtml/S2",
+      "start": 743,
+      "end": 803
+    },
+    {
+      "page": 565,
+      "url": "https://davidtong.org/pdfs/teaching/classical-dynamics/clas2.pdf",
+      "start": 803,
+      "end": 867
+    },
+    {
+      "page": 565,
+      "url": "https://www.feynmanlectures.caltech.edu/II_19.html",
+      "start": 1097,
+      "end": 1147
+    },
+    {
+      "page": 565,
+      "url": "https://metaphor.ethz.ch/x/2026/fs/401-2464-00L/newex/ps9sol.pdf",
+      "start": 1408,
+      "end": 1472
+    },
+    {
+      "page": 565,
+      "url": "https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/pages/lagrange-equations/",
+      "start": 1672,
+      "end": 1764
+    },
+    {
+      "page": 565,
+      "url": "https://underactuated.mit.edu/multibody.html",
+      "start": 2078,
+      "end": 2122
+    },
+    {
+      "page": 565,
+      "url": "https://underactuated.mit.edu/humanoids.html",
+      "start": 2122,
+      "end": 2166
+    },
+    {
+      "page": 573,
+      "url": "https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/439fc15f7ed10dd76c69dc3f7fea600e_MIT8_06S18ch2.pdf",
+      "start": 1475,
+      "end": 1590
+    },
+    {
+      "page": 573,
+      "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node98.html",
+      "start": 1989,
+      "end": 2051
+    },
+    {
+      "page": 573,
+      "url": "https://quantummechanics.ucsd.edu/ph130a/130_notes/node361.html",
+      "start": 2051,
+      "end": 2114
+    },
+    {
+      "page": 573,
+      "url": "https://www.energy.gov/science/doe-explainsprotons",
+      "start": 2413,
+      "end": 2463
+    },
+    {
+      "page": 573,
+      "url": "https://www.energy.gov/science/doe-explainsquantum-chromodynamics",
+      "start": 2463,
+      "end": 2528
+    },
+    {
+      "page": 573,
+      "url": "https://www.energy.gov/science/doe-explainsthe-weak-force",
+      "start": 2528,
+      "end": 2585
+    },
+    {
+      "page": 574,
+      "url": "https://physics.nist.gov/cgi-bin/Ionization/atom.php?element=H",
+      "start": 234,
+      "end": 296
+    },
+    {
+      "page": 574,
+      "url": "https://home.cern/science/physics/standard-model/",
+      "start": 614,
+      "end": 663
+    },
+    {
+      "page": 580,
+      "url": "https://davidtong.org/pdfs/teaching/fluid-mechanics/fluids1.pdf",
+      "start": 1607,
+      "end": 1670
+    },
+    {
+      "page": 580,
+      "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter30.pdf",
+      "start": 1950,
+      "end": 2041
+    },
+    {
+      "page": 580,
+      "url": "https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/16669ec637efae8468b8a85049bfbaf8_MIT2_29S15_Lecture18.pdf",
+      "start": 2341,
+      "end": 2469
+    },
+    {
+      "page": 589,
+      "url": "https://people.maths.ox.ac.uk/dellar/MMP_NonNewt_HT23.pdf",
+      "start": 1322,
+      "end": 1379
+    },
+    {
+      "page": 589,
+      "url": "https://arxiv.org/abs/2204.07240",
+      "start": 1657,
+      "end": 1689
+    },
+    {
+      "page": 589,
+      "url": "https://davidtong.org/pdfs/teaching/fluid-mechanics/fluids3.pdf",
+      "start": 2035,
+      "end": 2098
+    },
+    {
+      "page": 598,
+      "url": "https://web.mit.edu/fluids-modules/www/potential_flows/LecturesHTML/lec09/lecture9.html",
+      "start": 58,
+      "end": 145
+    },
+    {
+      "page": 607,
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/e4278fad9bdd90bc05f163fd7f670f65_MIT8_03SCF16_Lec9.pdf",
+      "start": 536,
+      "end": 668
+    },
+    {
+      "page": 607,
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/432d23acf0bce355921a8b9a4eefb0b6_MIT8_03SCF16_Lec13.pdf",
+      "start": 893,
+      "end": 1026
+    },
+    {
+      "page": 607,
+      "url": "https://link.springer.com/article/10.1007/s42452-020-04062-6",
+      "start": 1336,
+      "end": 1396
+    },
+    {
+      "page": 607,
+      "url": "https://sciencedemonstrations.fas.harvard.edu/presentations/chladni-plates",
+      "start": 1609,
+      "end": 1683
+    },
+    {
+      "page": 607,
+      "url": "https://www.feynmanlectures.caltech.edu/II_20.html",
+      "start": 2012,
+      "end": 2062
+    },
+    {
+      "page": 615,
+      "url": "https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/782069da3820fc514c10c26ae0c15b01_MIT8_03SCF16_Text_Ch2.pdf",
+      "start": 561,
+      "end": 697
+    },
+    {
+      "page": 615,
+      "url": "https://quantummaterials.uniandes.edu.co/research/resonant-ultrasound-spectroscopy-rus",
+      "start": 946,
+      "end": 1032
+    },
+    {
+      "page": 615,
+      "url": "https://www.nist.gov/pml/atomic-spectra-database",
+      "start": 1238,
+      "end": 1286
+    },
+    {
+      "page": 615,
+      "url": "https://thinksrs.com/downloads/pdfs/applicationnotes/Lock-In%20Basics.pdf",
+      "start": 1535,
+      "end": 1608
+    },
+    {
+      "page": 623,
+      "url": "https://www.damtp.cam.ac.uk/user/tong/sft/sfthtml/S1.html",
+      "start": 1580,
+      "end": 1637
+    },
+    {
+      "page": 623,
+      "url": "https://www.damtp.cam.ac.uk/user/tong/sft/sfthtml/S2.html",
+      "start": 1637,
+      "end": 1694
+    },
+    {
+      "page": 623,
+      "url": "https://arxiv.org/abs/cond-mat/0012164",
+      "start": 1985,
+      "end": 2023
+    },
+    {
+      "page": 623,
+      "url": "https://arxiv.org/html/cond-mat/0012164v6",
+      "start": 2024,
+      "end": 2065
+    },
+    {
+      "page": 631,
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.39.1201",
+      "start": 1697,
+      "end": 1762
+    },
+    {
+      "page": 631,
+      "url": "https://www.nobelprize.org/uploads/2018/06/kosterlitz-lecture-slides.pdf",
+      "start": 1762,
+      "end": 1834
+    },
+    {
+      "page": 640,
+      "url": "https://brennantranslation.wordpress.com/2013/05/25/the-taiji-classics/",
+      "start": 1269,
+      "end": 1340
+    },
+    {
+      "page": 640,
+      "url": "https://yangfamilytaichi.com/2019/08/28/the-ten-essentials-of-tai-chi-chuan/",
+      "start": 1754,
+      "end": 1830
+    },
+    {
+      "page": 647,
+      "url": "https://yangfamilytaichi.com/2015/08/29/bow-stance-of-traditional-yang-family-tai-chi-chuan/",
+      "start": 2059,
+      "end": 2151
+    },
+    {
+      "page": 647,
+      "url": "https://yangfamilytaichi.com/2015/08/28/empty-stance-of-yang-family-tai-chi-chuan/",
+      "start": 2152,
+      "end": 2234
+    },
+    {
+      "page": 647,
+      "url": "https://yangfamilytaichi.com/2015/08/27/standing-on-one-leg/",
+      "start": 2234,
+      "end": 2294
+    },
+    {
+      "page": 647,
+      "url": "https://yangfamilytaichi.com/2017/03/26/the-body-shape-of-traditional-yang-family-tai-chi-chuan-ii/",
+      "start": 2294,
+      "end": 2393
+    },
+    {
+      "page": 647,
+      "url": "https://research.rug.nl/en/publications/the-condition-for-dynamic-stability/",
+      "start": 2747,
+      "end": 2823
+    },
+    {
+      "page": 655,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/7-1-work",
+      "start": 2471,
+      "end": 2540
+    },
+    {
+      "page": 655,
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/7-4-power",
+      "start": 2540,
+      "end": 2610
+    },
+    {
+      "page": 671,
+      "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/",
+      "start": 531,
+      "end": 615
+    },
+    {
+      "page": 671,
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/species-counterpoint/",
+      "start": 946,
+      "end": 1019
+    },
+    {
+      "page": 679,
+      "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusIV/contrapunctusIV-a4.pdf",
+      "start": 221,
+      "end": 309
+    },
+    {
+      "page": 679,
+      "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusIV/contrapunctusIV.ly",
+      "start": 310,
+      "end": 394
+    },
+    {
+      "page": 679,
+      "url": "https://musictheory.pugetsound.edu/mt21c/FugueAnalysis.html",
+      "start": 765,
+      "end": 824
+    },
+    {
+      "page": 679,
+      "url": "https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html",
+      "start": 824,
+      "end": 887
+    },
+    {
+      "page": 687,
+      "url": "https://musictheory.pugetsound.edu/mt21c/PassingTones.html",
+      "start": 752,
+      "end": 810
+    },
+    {
+      "page": 687,
+      "url": "https://musictheory.pugetsound.edu/mt21c/Suspension.html",
+      "start": 810,
+      "end": 866
+    },
+    {
+      "page": 687,
+      "url": "https://sethares.engr.wisc.edu/papers/consance.html",
+      "start": 1271,
+      "end": 1322
+    },
+    {
+      "page": 696,
+      "url": "https://msp.ucsd.edu/techniques/latest/book-html/node47.html",
+      "start": 1912,
+      "end": 1972
+    },
+    {
+      "page": 696,
+      "url": "https://msp.ucsd.edu/techniques/latest/book-html/node77.html",
+      "start": 1972,
+      "end": 2032
+    },
+    {
+      "page": 696,
+      "url": "https://msp.ucsd.edu/techniques/latest/book-html/node79.html",
+      "start": 2032,
+      "end": 2092
+    },
+    {
+      "page": 696,
+      "url": "https://msp.ucsd.edu/techniques/latest/book-html/node109.html",
+      "start": 2092,
+      "end": 2153
+    },
+    {
+      "page": 696,
+      "url": "https://msp.ucsd.edu/techniques/latest/book-html/node129.html",
+      "start": 2153,
+      "end": 2214
+    },
+    {
+      "page": 696,
+      "url": "https://msp.ucsd.edu/techniques/latest/book-html/node148.html",
+      "start": 2214,
+      "end": 2275
+    },
+    {
+      "page": 696,
+      "url": "https://www.w3.org/TR/audio-eq-cookbook/",
+      "start": 2654,
+      "end": 2694
+    },
+    {
+      "page": 696,
+      "url": "https://www.dsprelated.com/freebooks/filters/Stability_Revisited.html",
+      "start": 3019,
+      "end": 3088
+    },
+    {
+      "page": 704,
+      "url": "https://ratmachines.com/philosophy/i-ching/appendix-5",
+      "start": 1499,
+      "end": 1552
+    },
+    {
+      "page": 704,
+      "url": "https://ratmachines.com/philosophy/i-ching/hexagram-63",
+      "start": 1853,
+      "end": 1907
+    },
+    {
+      "page": 704,
+      "url": "https://ratmachines.com/philosophy/i-ching/hexagram-64",
+      "start": 2221,
+      "end": 2275
+    },
+    {
+      "page": 712,
+      "url": "https://www.onlineclarity.co.uk/learn/beginners/trace-the-changes/",
+      "start": 1591,
+      "end": 1657
+    },
+    {
+      "page": 712,
+      "url": "https://www.onlineclarity.co.uk/learn/beginners/change/",
+      "start": 1657,
+      "end": 1712
+    },
+    {
+      "page": 720,
+      "url": "https://www.gutenberg.org/files/216/216-h/216-h.htm",
+      "start": 870,
+      "end": 921
+    },
+    {
+      "page": 720,
+      "url": "https://satyori.com/source-texts/tao-te-ching/2/",
+      "start": 921,
+      "end": 969
+    },
+    {
+      "page": 720,
+      "url": "https://satyori.com/source-texts/tao-te-ching/8/",
+      "start": 969,
+      "end": 1017
+    },
+    {
+      "page": 720,
+      "url": "https://satyori.com/source-texts/tao-te-ching/11/",
+      "start": 1017,
+      "end": 1066
+    },
+    {
+      "page": 720,
+      "url": "https://satyori.com/source-texts/tao-te-ching/22/",
+      "start": 1066,
+      "end": 1115
+    },
+    {
+      "page": 720,
+      "url": "https://satyori.com/source-texts/tao-te-ching/40/",
+      "start": 1115,
+      "end": 1164
+    },
+    {
+      "page": 720,
+      "url": "https://satyori.com/source-texts/tao-te-ching/42/",
+      "start": 1164,
+      "end": 1213
+    },
+    {
+      "page": 729,
+      "url": "https://www.gutenberg.org/files/55108/55108-h/55108-h.htm",
+      "start": 841,
+      "end": 898
+    },
+    {
+      "page": 729,
+      "url": "https://www.marxists.org/reference/archive/hegel/works/sl/slessenc.htm",
+      "start": 898,
+      "end": 968
+    },
+    {
+      "page": 729,
+      "url": "https://www.marxists.org/admin/books/hegels-logic/Hegels-Logic.pdf",
+      "start": 968,
+      "end": 1034
+    },
+    {
+      "page": 738,
+      "url": "https://us.macmillan.com/books/9781250619297/thekybalion/",
+      "start": 1435,
+      "end": 1492
+    },
+    {
+      "page": 747,
+      "url": "https://sulukpress.com/books/the-music-of-life-hazrat-inayat-khan-book-sufism-effects-sound/",
+      "start": 407,
+      "end": 499
+    },
+    {
+      "page": 747,
+      "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-a4.pdf",
+      "start": 499,
+      "end": 585
+    },
+    {
+      "page": 747,
+      "url": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusIV/contrapunctusIV-a4.pdf",
+      "start": 586,
+      "end": 674
+    },
+    {
+      "page": 1091,
+      "url": "https://plato.stanford.edu/entries/square/",
+      "start": 325,
+      "end": 367
+    },
+    {
+      "page": 1091,
+      "url": "https://www.vrin.fr/livre/9782711600731/structures-intellectuelles",
+      "start": 601,
+      "end": 667
+    },
+    {
+      "page": 1091,
+      "url": "https://doi.org/10.35662/unine-thesis-2116",
+      "start": 853,
+      "end": 895
+    },
+    {
+      "page": 1091,
+      "url": "https://www.lorenzdemey.eu/papers",
+      "start": 1206,
+      "end": 1239
+    },
+    {
+      "page": 1091,
+      "url": "https://link.springer.com/book/10.1007/978-3-032-13067-9",
+      "start": 1484,
+      "end": 1540
+    },
+    {
+      "page": 1091,
+      "url": "https://openlibrary.org/works/OL3027006W/Opposition",
+      "start": 1759,
+      "end": 1810
+    },
+    {
+      "page": 1123,
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "start": 876,
+      "end": 926
+    }
+  ]
+}

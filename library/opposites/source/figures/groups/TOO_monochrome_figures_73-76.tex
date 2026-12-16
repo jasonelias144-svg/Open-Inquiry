@@ -1,0 +1,260 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.80}
+\definecolor{softgray}{gray}{0.94}
+\definecolor{halfgray}{gray}{0.55}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.50em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{19pt}{\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% 73 ----------------------------------------------------
+\figurehead{73}{93}{Operation order changes the same two frequencies}
+The carrier and modulator are fixed: $x(t)=\cos(2\pi\cdot440t)\,\mathrm V$, $m(t)=\cos(2\pi\cdot110t)$, and the first-order low-pass filter $\mathcal F$ has a $440\,\mathrm{Hz}$ cutoff. Compare multiplying before filtering with filtering before multiplying, after transients decay.
+\[
+y_A=\mathcal F[mx],\qquad y_B=m\mathcal F[x],\qquad
+|H(f)|=\frac{1}{\sqrt{1+(f/440)^2}}.
+\]
+\vspace{-0.06cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries\scriptsize] at (5.45,5.86) {THE SAME INPUTS / TWO ROUTES};
+\foreach \sh/\lab in {0/{A: MULTIPLY, THEN FILTER},5.35/{B: FILTER, THEN MULTIPLY}} {
+  \node[font=\sffamily\bfseries\scriptsize,align=center] at (2.67+\sh,5.28) {\lab};
+}
+\foreach \sh/\lone/\ltwo in {0/Multiply/Filter,5.35/Filter/Multiply} {
+ \draw[black,rounded corners=0.07cm] (0.28+\sh,4.32) rectangle (2.01+\sh,4.80);
+ \node[font=\scriptsize] at (1.145+\sh,4.56) {\lone};
+ \draw[black,rounded corners=0.07cm] (3.12+\sh,4.32) rectangle (4.86+\sh,4.80);
+ \node[font=\scriptsize] at (3.99+\sh,4.56) {\ltwo};
+ \draw[-{Stealth[length=2.5mm]},black] (2.02+\sh,4.56)--(3.11+\sh,4.56);
+}
+\node[font=\scriptsize\color{midgray}] at (5.4,3.96) {Peak sideband voltage after settling};
+\draw[->] (1.06,1.20)--(10.3,1.20) node[below] {frequency (Hz)};
+\draw[->] (1.06,1.20)--(1.06,3.74) node[above] {$\mathrm{V}$};
+\foreach \tick/\lab in {1.20/0,2.30/{0.2},3.40/{0.4}} {
+ \draw[black] (0.99,\tick)--(1.10,\tick); \node[anchor=east,font=\scriptsize] at (0.89,\tick) {\lab};
+}
+\draw[palegray] (1.07,2.30)--(10.18,2.30);
+\draw[palegray] (1.07,3.40)--(10.18,3.40);
+\foreach \x/\lab in {3.44/330,7.95/550}{
+ \node[font=\scriptsize] at (\x,0.98) {\lab};
+}
+% Scale = 5.5 cm/volt; rise 0.400 -> 2.2cm, 0.354 -> 1.947cm, 0.312 ->1.716cm.
+\fill[black] (2.94,1.20) rectangle (3.38,3.40);
+\fill[halfgray] (3.49,1.20) rectangle (3.93,3.145);
+\fill[black] (7.45,1.20) rectangle (7.89,2.916);
+\fill[halfgray] (8.00,1.20) rectangle (8.44,3.145);
+\node[font=\scriptsize,anchor=south east] at (3.33,3.43) {$0.400$};
+\node[font=\scriptsize,anchor=south west] at (3.51,3.43) {$0.354$};
+\node[font=\scriptsize,anchor=south east] at (7.89,3.43) {$0.312$};
+\node[font=\scriptsize,anchor=south west] at (8.02,3.43) {$0.354$};
+\fill[black] (3.92,0.38) rectangle (4.13,0.53);
+\node[anchor=west,font=\scriptsize] at (4.2,0.45) {$y_A$};
+\fill[halfgray] (5.20,0.38) rectangle (5.41,0.53);
+\node[anchor=west,font=\scriptsize] at (5.48,0.45) {$y_B$};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.20cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{The same operations need not commute.} Filtering each newly created sideband differs from filtering the carrier before creating those sidebands.}}\end{center}
+\capline{Reading the figure}\par
+Route A's sideband peaks are $0.400$ and approximately $0.312\,\mathrm V$; route B produces approximately $0.354\,\mathrm V$ at both frequencies. The spectrum locations agree, but their amplitudes and phases need not.
+\scope{Chapter 93.6. Ideal product modulator and continuous-time linear low-pass in sinusoidal steady state. Values are constructed from the stated equations, not an audio measurement. A fixed scalar gain does commute with this linear filter; noncommutation is not universal.}
+\xref{FIGURE 55: THE NEGATION STAYS FIXED WHILE THE CONJUNCTION CHANGES}
+\xref{FIGURE 56: THE SAME RELATIONS YIELD DIFFERENT COMPOSITIONS}
+\newpage
+% 74 ----------------------------------------------------
+\figurehead{74}{94}{A valid word need not be a permitted configuration}
+The six-line syntax admits all $2^6=64$ words. A constructed report procedure admits only those satisfying five prerequisite implications. Syntax alone does not enforce the procedure.
+\[
+A=\bigl\{x\in\{0,1\}^6:\;
+ x_3\leq x_1,\ x_3\leq x_2,\ x_5\leq x_3,\ x_5\leq x_4,\ x_6\leq x_5\bigr\},\quad |A|=12.
+\]
+\vspace{-0.03cm}
+\begin{center}
+\begin{tikzpicture}[x=0.78cm,y=0.78cm,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries\scriptsize] at (5.5,9.98) {ALL 64 WORDS LEGIBLE / TWELVE FITTING REPORTS};
+\node[font=\scriptsize\color{midgray}] at (5.5,9.47) {Column: upper trigram $x_4x_5x_6$};
+\node[rotate=90,font=\scriptsize\color{midgray}] at (0.08,4.62) {Row: lower trigram $x_1x_2x_3$};
+\node[font=\ttfamily\scriptsize] at (2.220,8.95) {000};
+\node[font=\ttfamily\scriptsize,anchor=east] at (1.50,8.210) {000};
+\node[font=\ttfamily\scriptsize] at (3.150,8.95) {001};
+\node[font=\ttfamily\scriptsize,anchor=east] at (1.50,7.410) {001};
+\node[font=\ttfamily\scriptsize] at (4.080,8.95) {010};
+\node[font=\ttfamily\scriptsize,anchor=east] at (1.50,6.610) {010};
+\node[font=\ttfamily\scriptsize] at (5.010,8.95) {011};
+\node[font=\ttfamily\scriptsize,anchor=east] at (1.50,5.810) {011};
+\node[font=\ttfamily\scriptsize] at (5.940,8.95) {100};
+\node[font=\ttfamily\scriptsize,anchor=east] at (1.50,5.010) {100};
+\node[font=\ttfamily\scriptsize] at (6.870,8.95) {101};
+\node[font=\ttfamily\scriptsize,anchor=east] at (1.50,4.210) {101};
+\node[font=\ttfamily\scriptsize] at (7.800,8.95) {110};
+\node[font=\ttfamily\scriptsize,anchor=east] at (1.50,3.410) {110};
+\node[font=\ttfamily\scriptsize] at (8.730,8.95) {111};
+\node[font=\ttfamily\scriptsize,anchor=east] at (1.50,2.610) {111};
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (1.755,7.800) rectangle (2.665,8.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (2.685,7.800) rectangle (3.595,8.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (3.615,7.800) rectangle (4.525,8.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (4.545,7.800) rectangle (5.455,8.580);
+\node[font=\scriptsize] at (5.000,8.190) {C};
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (5.475,7.800) rectangle (6.385,8.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (6.405,7.800) rectangle (7.315,8.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (7.335,7.800) rectangle (8.245,8.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (8.265,7.800) rectangle (9.175,8.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (1.755,7.000) rectangle (2.665,7.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (2.685,7.000) rectangle (3.595,7.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (3.615,7.000) rectangle (4.525,7.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (4.545,7.000) rectangle (5.455,7.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (5.475,7.000) rectangle (6.385,7.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (6.405,7.000) rectangle (7.315,7.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (7.335,7.000) rectangle (8.245,7.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (8.265,7.000) rectangle (9.175,7.780);
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (1.755,6.200) rectangle (2.665,6.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (2.685,6.200) rectangle (3.595,6.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (3.615,6.200) rectangle (4.525,6.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (4.545,6.200) rectangle (5.455,6.980);
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (5.475,6.200) rectangle (6.385,6.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (6.405,6.200) rectangle (7.315,6.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (7.335,6.200) rectangle (8.245,6.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (8.265,6.200) rectangle (9.175,6.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (1.755,5.400) rectangle (2.665,6.180);
+\draw[draw=midgray,fill=white,line width=0.35pt] (2.685,5.400) rectangle (3.595,6.180);
+\draw[draw=midgray,fill=white,line width=0.35pt] (3.615,5.400) rectangle (4.525,6.180);
+\draw[draw=midgray,fill=white,line width=0.35pt] (4.545,5.400) rectangle (5.455,6.180);
+\draw[draw=midgray,fill=white,line width=0.35pt] (5.475,5.400) rectangle (6.385,6.180);
+\draw[draw=midgray,fill=white,line width=0.35pt] (6.405,5.400) rectangle (7.315,6.180);
+\draw[draw=midgray,fill=white,line width=0.35pt] (7.335,5.400) rectangle (8.245,6.180);
+\draw[draw=midgray,fill=white,line width=0.35pt] (8.265,5.400) rectangle (9.175,6.180);
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (1.755,4.600) rectangle (2.665,5.380);
+\draw[draw=midgray,fill=white,line width=0.35pt] (2.685,4.600) rectangle (3.595,5.380);
+\draw[draw=midgray,fill=white,line width=0.35pt] (3.615,4.600) rectangle (4.525,5.380);
+\draw[draw=midgray,fill=white,line width=0.35pt] (4.545,4.600) rectangle (5.455,5.380);
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (5.475,4.600) rectangle (6.385,5.380);
+\draw[draw=midgray,fill=white,line width=0.35pt] (6.405,4.600) rectangle (7.315,5.380);
+\draw[draw=midgray,fill=white,line width=0.35pt] (7.335,4.600) rectangle (8.245,5.380);
+\draw[draw=midgray,fill=white,line width=0.35pt] (8.265,4.600) rectangle (9.175,5.380);
+\draw[draw=midgray,fill=white,line width=0.35pt] (1.755,3.800) rectangle (2.665,4.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (2.685,3.800) rectangle (3.595,4.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (3.615,3.800) rectangle (4.525,4.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (4.545,3.800) rectangle (5.455,4.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (5.475,3.800) rectangle (6.385,4.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (6.405,3.800) rectangle (7.315,4.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (7.335,3.800) rectangle (8.245,4.580);
+\draw[draw=midgray,fill=white,line width=0.35pt] (8.265,3.800) rectangle (9.175,4.580);
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (1.755,3.000) rectangle (2.665,3.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (2.685,3.000) rectangle (3.595,3.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (3.615,3.000) rectangle (4.525,3.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (4.545,3.000) rectangle (5.455,3.780);
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (5.475,3.000) rectangle (6.385,3.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (6.405,3.000) rectangle (7.315,3.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (7.335,3.000) rectangle (8.245,3.780);
+\draw[draw=midgray,fill=white,line width=0.35pt] (8.265,3.000) rectangle (9.175,3.780);
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (1.755,2.200) rectangle (2.665,2.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (2.685,2.200) rectangle (3.595,2.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (3.615,2.200) rectangle (4.525,2.980);
+\draw[draw=midgray,fill=white,line width=0.35pt] (4.545,2.200) rectangle (5.455,2.980);
+\draw[draw=midgray,fill=black,line width=0.35pt] (5.475,2.200) rectangle (6.385,2.980);
+\node[font=\scriptsize,text=white] at (5.930,2.590) {A};
+\draw[draw=midgray,fill=white,line width=0.35pt] (6.405,2.200) rectangle (7.315,2.980);
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (7.335,2.200) rectangle (8.245,2.980);
+\draw[draw=midgray,fill=halfgray,line width=0.35pt] (8.265,2.200) rectangle (9.175,2.980);
+\node[font=\scriptsize,anchor=west] at (1.75,0.87) {\textbf{A:} $111100\in A$};
+\node[font=\scriptsize,anchor=west] at (5.60,0.87) {\textbf{C:} $000011\notin A$};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.10cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{A bijection of the carrier need not preserve the fitting subset.} Here $C(111100)=000011$ is a valid six-bit word but violates the report prerequisites.}}\end{center}
+\capline{Reading the figure}\par
+Shaded cells satisfy all five declared dependencies; the unshaded ones remain syntactically possible. The marked black cell A has passed its evidence and draft conditions but not review or authorization; complementing all positions leads to C outside the stipulated fitting set.
+\scope{Chapter 94.4--94.8. The report roles and prerequisites are constructed for illustration; the shaded set is not the traditional meaning of any hexagram. Changing a record's bits is not the same as performing the corresponding practical actions.}
+\xref{FIGURE 17: TWO-STEP RETURN DOES NOT REQUIRE EXCHANGE}
+\xref{FIGURE 21: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\newpage
+% 75 ----------------------------------------------------
+\figurehead{75}{95}{Two summaries together can still conceal an assignment}
+The same six-bit report can be grouped by participant or by cue. Knowing both marginal counts does not always identify the underlying matrix of who spoke when.
+\[
+B(x)=(x_1+x_2+x_3,\;x_4+x_5+x_6),\qquad
+K(x)=(x_1+x_4,\;x_2+x_5,\;x_3+x_6).
+\]
+\vspace{-0.03cm}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\small}]
+\foreach \sh/\title/\word/\a/\b/\c/\d/\e/\f in {
+  0/{CASE A}/{100010}/1/0/0/0/1/0,
+  5.5/{CASE B}/{010100}/0/1/0/1/0/0
+}{
+ \node[font=\sffamily\bfseries\scriptsize] at (2.40+\sh,5.28) {\title\quad $x=\word$};
+ \node[font=\scriptsize\color{midgray}] at (2.38+\sh,4.80) {Cue 1\quad Cue 2\quad Cue 3};
+ \node[font=\scriptsize,anchor=east] at (0.80+\sh,4.02) {Mira};
+ \node[font=\scriptsize,anchor=east] at (0.80+\sh,2.90) {Sol};
+ \foreach \x/\y/\v in {1.00/3.55/\a,2.04/3.55/\b,3.08/3.55/\c,1.00/2.43/\d,2.04/2.43/\e,3.08/2.43/\f}{
+  \ifnum\v=1
+   \fill[black] (\sh+\x,\y) rectangle (\sh+\x+0.88,\y+0.88);
+   \node[text=white,font=\scriptsize] at (\sh+\x+0.44,\y+0.44) {1};
+  \else
+   \draw[black,fill=white] (\sh+\x,\y) rectangle (\sh+\x+0.88,\y+0.88);
+   \node[font=\scriptsize] at (\sh+\x+0.44,\y+0.44) {0};
+  \fi
+ }
+ \node[font=\scriptsize] at (2.48+\sh,1.80) {$B=(1,1)$};
+ \node[font=\scriptsize] at (2.48+\sh,1.38) {$K=(1,1,0)$};
+}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.01cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{Even the combined reports $B$ and $K$ are not globally sufficient.} Equal row sums and column sums can conceal different assignments to labeled cells.}}\end{center}
+\capline{Reading the figure}\par
+Mira speaks at cue 1 in A but cue 2 in B; Sol occupies the other cue. Each participant speaks exactly once and exactly one participant speaks at each of the first two cues. The summaries therefore match even though $100010\ne010100$.
+\scope{Chapter 95.5--95.8. This is a constructed speaking-predicate record, not an observed conversation or a judgment about communication quality. In another stipulated case, the two summaries do recover the full word; the failure demonstrated here is not a universal failure of every report.}
+\xref{FIGURE 22: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 70: EQUAL VERTICAL PITCHES CAN HIDE DIFFERENT VOICES}
+\newpage
+% 76 ----------------------------------------------------
+\figurehead{76}{96}{Useful absence depends on a present arrangement}
+The Tao Te Ching's vessel example invites a functional distinction: material occupies a supporting region, while an available interior permits a particular use. The presence of an interior is neither absence everywhere nor a guarantee of usefulness in every task.
+\[
+M\ne\varnothing,\qquad I\ne\varnothing,\qquad M\cap I=\varnothing.
+\]
+\vspace{-0.07cm}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries\scriptsize] at (2.66,5.55) {MATERIAL + INTERIOR};
+\node[font=\sffamily\bfseries\scriptsize] at (8.03,5.55) {FILLED MATERIAL};
+% Outer silhouette same width and bottom height, deliberately illustrative open-topped section
+\fill[halfgray] (1.24,1.18) rectangle (1.86,4.66);
+\fill[halfgray] (3.54,1.18) rectangle (4.16,4.66);
+\fill[halfgray] (1.24,1.18) rectangle (4.16,1.78);
+\draw[black,line width=0.8pt] (1.24,4.66)--(1.24,1.18)--(4.16,1.18)--(4.16,4.66);
+\draw[black,line width=0.8pt] (1.86,4.66)--(1.86,1.78)--(3.54,1.78)--(3.54,4.66);
+\node at (2.68,3.05) {$I$};
+\node[text=white] at (1.55,3.03) {$M$};
+\fill[halfgray] (6.58,1.18) rectangle (9.50,4.66);
+\draw[black,line width=0.8pt] (6.58,1.18) rectangle (9.50,4.66);
+\node[text=white] at (8.04,3.05) {$M$};
+\draw[gray,dashed] (6.58,4.95)--(9.50,4.95);
+\draw[gray,dashed] (1.24,4.95)--(4.16,4.95);
+\node[font=\scriptsize\color{midgray}] at (2.68,0.72) {Interior region unoccupied by $M$};
+\node[font=\scriptsize\color{midgray}] at (8.03,0.72) {No corresponding interior region};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.08cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{An absence is specified relative to a material, a place, and a use.} More material is not necessarily more capacity; removing the support would not necessarily improve the vessel.}}\end{center}
+\capline{Reading the figure}\par
+The cross-sections share an outer width and height. The left has walls and an unoccupied region. Filling that region removes the specified internal availability without changing the outer silhouette. A functional claim about holding liquid would additionally require conditions on openings, enclosure, load, and orientation.
+\scope{Chapter 96.5, in conversation with Laozi chapter 11 as rendered by Legge. These drawings are a stipulated geometric analogy, not a translation of metaphysical non-being. They do not establish that all absences are useful or that the depicted shape is a working vessel under all conditions.}
+\xref{FIGURE 46: A REPORT IS SUFFICIENT ONLY RELATIVE TO ITS TASK}
+\xref{FIGURE 54: THE MIDDLE CAN BE FULLY PRESENT}
+\end{document}

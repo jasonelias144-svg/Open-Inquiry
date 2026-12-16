@@ -1,0 +1,176 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.78in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,array}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\pagestyle{empty}\setlength{\parindent}{0pt}\setlength{\parskip}{0.43em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad APPENDIX #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{17pt}{\sffamily\bfseries\Large #3}\par\vspace{8pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.35em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.19em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% 117
+\figurehead{117}{E}{Equal orbit counts need not give equal partitions}
+Two distinct transformation families act on the same 64 six-bit words. Each produces fourteen orbits, but they do not divide the carrier into the same classes.
+\[
+H=\{0,1\}^6,\quad T(x_1,\ldots,x_6)=(x_6,x_1,\ldots,x_5),\quad
+K=\langle C,R,S\rangle.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries] at (2.65,3.8) {Rotation family $\langle T\rangle$};
+\node[font=\sffamily\bfseries] at (8.5,3.8) {Commuting family $K$};
+\draw[dashed,gray!50] (5.55,0.40)--(5.55,3.70);
+\node[draw,circle,minimum size=13mm] (a) at (1.62,2.65) {$000000$};
+\node[draw,circle,minimum size=13mm] (b) at (3.80,2.65) {$111111$};
+\draw[->,thick] (a) edge[loop below,min distance=11mm] (a);
+\draw[->,thick] (b) edge[loop below,min distance=11mm] (b);
+\node[font=\footnotesize,align=center] at (2.70,0.97) {two distinct singleton orbits};
+\node[draw,circle,minimum size=13mm] (c) at (7.35,2.65) {$000000$};
+\node[draw,circle,minimum size=13mm] (d) at (9.7,2.65) {$111111$};
+\draw[<->,thick] (c)--node[above,font=\footnotesize] {$C$}(d);
+\node[font=\footnotesize,align=center] at (8.53,0.97) {one two-state orbit};
+\end{tikzpicture}
+\end{center}
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Acting family & \multicolumn{4}{c}{Orbit-size distribution}\\
+\cmidrule(l){2-5}
+$\langle T\rangle$ & $2\times 1$ & $1\times 2$ & $2\times 3$ & $9\times 6$ \\
+$K$ & $4\times 2$ & $6\times 4$ & $4\times 8$ & --- \\
+\bottomrule
+\end{tabular}
+\end{center}
+\[
+\#(H/\langle T\rangle)=14,\qquad \#(H/K)=14,
+\qquad H/\langle T\rangle\ne H/K.
+\]
+\capline{Reading the figure}\par
+The matching totals count \emph{classes}, not identical classes. Rotation fixes both uniform words; bit complementation, present in $K$, exchanges them. Orbit length is information that the count alone omits.
+\scope{Appendix E.5--E.6; exact finite binary actions, with words printed bottom-to-top and composition rightmost-first. No traditional hexagram reading or empirical meaning follows from these orbit counts.}
+\xref{FIGURE 17: TWO-STEP RETURN DOES NOT REQUIRE EXCHANGE}
+\xref{FIGURE 25: THE SAME MATRIX CAN LOSE ITS INVERSE}
+\xref{FIGURE 112: AN INVOLUTION MAY EXCHANGE STATES OR FIX THEM}
+\newpage
+% 118
+\figurehead{118}{F}{One delayed observation changes the stability range}
+The same additive plant and gain lead to different continuation rules when the controller uses the current error or an error from the previous update.
+\[
+\text{Immediate: }e_{n+1}=(1-k)e_n,\qquad
+\text{Delayed: }e_{n+1}=e_n-ke_{n-1}.
+\]
+\begin{center}
+\begin{tikzpicture}[x=2.0cm,y=1cm]
+\node[anchor=west,font=\sffamily\bfseries\small] at (-0.2,3.34) {Open gain intervals yielding attraction to zero};
+\draw[->] (-0.1,2.50)--(3.13,2.50) node[below] {$k$};
+\foreach \x in {0,1,2,3}{\draw (\x,2.44)--(\x,2.56);\node[below,font=\footnotesize] at (\x,2.43) {$\x$};}
+\draw[line width=3.4pt,gray!35] (0,2.93)--(2,2.93);
+\draw[line width=2pt] (0,2.93)--(2,2.93);
+\draw[fill=white,thick] (0,2.93) circle (2.5pt);\draw[fill=white,thick] (2,2.93) circle (2.5pt);
+\node[anchor=west,font=\footnotesize] at (2.22,2.94) {immediate};
+\draw[line width=3.4pt,gray!35] (0,1.86)--(1,1.86);
+\draw[line width=2pt,dashed] (0,1.86)--(1,1.86);
+\draw[fill=white,thick] (0,1.86) circle (2.5pt);\draw[fill=white,thick] (1,1.86) circle (2.5pt);
+\node[anchor=west,font=\footnotesize] at (1.15,1.85) {one-step delay};
+\node[anchor=west,font=\footnotesize] at (0,0.91) {Both intervals have open endpoints: boundary gains may be stable without attraction.};
+\end{tikzpicture}
+\end{center}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=12.6cm,height=4.55cm,xmin=-0.14,xmax=6.2,ymin=-1.28,ymax=1.34,
+ axis lines=left,xtick={0,1,2,3,4,5,6},ytick={-1,0,1},xlabel={$n$},ylabel={$e_n$},
+ grid=major,grid style={gray!17},ticklabel style={font=\footnotesize},label style={font=\small},legend style={draw=none,fill=none,font=\footnotesize,at={(0.5,1.16)},anchor=south},legend columns=2]
+\addplot[black,thick,mark=*,mark size=1.8pt] coordinates {(0,1)(1,0)(2,0)(3,0)(4,0)(5,0)(6,0)};
+\addlegendentry{immediate, $k=1$}
+\addplot[gray,thick,dashed,mark=square*,mark size=1.7pt] coordinates {(0,1)(1,1)(2,0)(3,-1)(4,-1)(5,0)(6,1)};
+\addlegendentry{delayed, $k=1$}
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+At $k=1$, immediate feedback reaches zero in one update. With delayed history $e_{-1}=0$, $e_0=1$, the error returns in a six-step cycle. Equal gain does not imply equal stability when the observation contract changes.
+\scope{Appendix F.2--F.3. Exact scalar additive models, real increments with no saturation or disturbance. Immediate initial data are $e_0$; the delayed system requires the pair $(e_{-1},e_0)$. For these models, asymptotic attraction holds for $0<k<2$ and $0<k<1$, respectively.}
+\xref{FIGURE 18: STABILITY INCLUDES STATES THAT DO NOT ATTRACT}
+\xref{FIGURE 48: REACHING ZERO DOES NOT DETERMINE WHAT HAPPENS NEXT}
+\xref{FIGURE 98: THE ATTRACTING SHAPE NEED NOT HAVE ONE AMPLITUDE}
+\newpage
+% 119
+\figurehead{119}{G}{Every pairwise projection can miss a joint condition}
+The complete even-parity relation and the unconstrained binary cube agree on each two-coordinate report. The difference appears only when all three coordinates are tested together.
+\[
+J=\{000,011,101,110\}\subsetneq X=\{0,1\}^3,
+\qquad J=\{(a,b,c):a\oplus b\oplus c=0\}.
+\]
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\node[font=\sffamily\bfseries] at (2.57,3.85) {Admitted triples in $J$};
+\foreach \x/\lab/\filled in {0/000/1,1/001/0,2/010/0,3/011/1,4/100/0,5/101/1,6/110/1,7/111/0}{
+ \pgfmathtruncatemacro{\col}{mod(\x,4)}
+ \pgfmathtruncatemacro{\row}{floor(\x/4)}
+ \ifnum\filled=1 \node[draw,circle,fill=black,text=white,minimum size=9.5mm] at (0.57+\col*1.32,2.95-\row*1.16) {\lab};
+ \else\node[draw,circle,fill=white,minimum size=9.5mm] at (0.57+\col*1.32,2.95-\row*1.16) {\lab};\fi
+}
+\node[font=\footnotesize,align=left] at (2.47,0.37) {Filled: admissible; open: excluded.};
+\draw[dashed,gray!45] (5.65,0.30)--(5.65,4.04);
+\node[font=\sffamily\bfseries] at (8.42,3.85) {All three pair reports};
+\foreach \j/\caption in {0/{$(a,b)$},1/{$(a,c)$},2/{$(b,c)$}}{
+ \pgfmathsetmacro{\xx}{6.10+1.78*\j}
+ \node[font=\footnotesize] at (\xx+0.64,3.26) {\caption};
+ \foreach \r in {0,1}{\foreach \c in {0,1}{
+ \draw[fill=gray!16] (\xx+\c*0.65,1.69+\r*0.65) rectangle ++(0.65,0.65);
+ \node at (\xx+0.325+\c*0.65,2.015+\r*0.65) {$\bullet$};
+ }}
+}
+\node[font=\footnotesize,align=center] at (8.39,0.87) {Every pair is present\\in each projection.};
+\end{tikzpicture}
+\end{center}
+\[
+\pi_{ab}(J)=\pi_{ac}(J)=\pi_{bc}(J)=\{0,1\}^2,
+\qquad 001\notin J\quad\text{but}\quad001\in X.
+\]
+\capline{Reading the figure}\par
+All pairwise questions receive the same answer for $J$ and for $X$. Yet the complete triple $001$ is admitted only by $X$. A theorem about all three inputs cannot be reconstructed from these three projections alone.
+\scope{Appendix G.3, result G07; exhaustive finite counterexample on the full three-bit carrier. Coordinates, tuple identities, and the projection operation are fixed. A richer report retaining shared tuple identifiers could preserve the joint constraint.}
+\xref{FIGURE 21: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\xref{FIGURE 75: TWO SUMMARIES TOGETHER CAN STILL CONCEAL AN ASSIGNMENT}
+\xref{FIGURE 100: THE MINIMUM REPORT DEPENDS ON THE QUESTIONS ASKED}
+\newpage
+% 120
+\figurehead{120}{H}{A change of carrier is not a change of membership}
+In the worked speaking/listening record, the original two participants both perform both activities at cue two. Enlarge the carrier by one participant who performs neither: earlier assignments stay fixed, yet coverage changes.
+\[
+X=\{\mathrm{Mira},\mathrm{Sol}\},\quad S=L=X,\qquad
+X'=X\cup\{\mathrm{Rao}\},\quad S'=S,\ L'=L.
+\]
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\node[font=\sffamily\bfseries] at (2.8,4.28) {Original carrier $X$};
+\node[font=\sffamily\bfseries] at (8.55,4.28) {Expanded carrier $X'$};
+\draw[rounded corners=7pt,thick] (0.38,1.15) rectangle (5.24,3.78);
+\draw[rounded corners=7pt,thick] (5.92,1.15) rectangle (11.22,3.78);
+\foreach \x/\lab in {1.68/Mira,3.9/Sol}{\node[draw,circle,fill=black,text=white,minimum size=13mm] at (\x,2.72) {\scriptsize S,L};\node[font=\footnotesize] at (\x,1.65) {\lab};}
+\foreach \x/\lab in {7.00/Mira,8.69/Sol}{\node[draw,circle,fill=black,text=white,minimum size=13mm] at (\x,2.72) {\scriptsize S,L};\node[font=\footnotesize] at (\x,1.65) {\lab};}
+\node[draw,circle,minimum size=13mm] at (10.37,2.72) {$\varnothing$};\node[font=\footnotesize] at (10.37,1.65) {Rao};
+\node[font=\footnotesize] at (2.8,0.64) {$S\cup L=X$ (coverage)};
+\node[font=\footnotesize] at (8.55,0.64) {$S'\cup L'\subsetneq X'$ (gap)};
+\draw[->,very thick] (5.30,2.50)--(5.83,2.50);
+\end{tikzpicture}
+\end{center}
+\[
+S\cap L=X,\quad S\cup L=X;
+\qquad S'\cap L'=X,\quad X'\setminus(S'\cup L')=\{\mathrm{Rao}\}.
+\]
+\capline{Reading the figure}\par
+The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were \emph{unreported} rather than stipulated negative, the new coverage flag would instead remain undetermined.
+\scope{Appendix H.5--H.6; constructed EX19 cue-two assignments and an explicitly enlarged carrier. Filled symbols indicate both activities; the open symbol indicates neither by stipulation. No empirical claim about actual people or communicative effectiveness is made.}
+\xref{FIGURE 109: THE SAME MARKINGS, FOUR DIFFERENT CLASSIFICATIONS}
+\xref{FIGURE 102: A RECORDED ABSENCE IS NOT AN UNFILLED ENTRY}
+\xref{FIGURE 106: FOUR ACTIVITY PROFILES FROM ONE PAIR OF PREDICATES}
+\end{document}

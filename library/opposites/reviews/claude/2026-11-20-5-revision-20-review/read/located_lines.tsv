@@ -1,0 +1,221 @@
+1430	39	for the claim and not-\(P\) for its classical denial.
+1435		| \(P\) | not-\(P\) |
+1447	39	and not-\(P\) to hold of the same case under the retained interpretation.
+7693		Let \(g(x)=\log x\), the natural logarithm, on the positive real numbers. With \(f(x)=1/x\) as above,
+7703		(g\circ f)(x)=\log(1/x)=-\log x.
+7711		(f\circ g)(x)=\frac1{\log x}.
+7768		y=\log(Q/Q_0)
+7779		\log(Q/Q_1)=\log(Q/Q_0)+\log(Q_0/Q_1).
+7785	137	For a signed nonzero quantity, taking \(\log(|Q|/Q_0)\) records magnitude.
+7798	137	and in the coordinate \(y=\log x\) the map becomes \(y\mapsto-y\).
+7820		y\mapsto\log(ab)-y=2y_c-y,
+7821		\qquad y_c=\frac{\log a+\log b}{2}.
+7825	137	\(5\). The logarithmic midpoint is \(\log4\). These centers answer different
+7850		centered at \(\log k\), rather than necessarily at zero.
+8010	140	[5] NIST, Guide to the SI, Chapter 7, especially sections 7.1, 7.10, and 7.14:
+8597	155	\(\operatorname{Transfer}(\text{Sol},\text{Mira},m,e_1)\), by contrast, is false in that table. It exchanges the participants inside the original tran
+8905	162	whereas \(p\circ q\) has value \(1/x-1\) and domain \(\mathbb{R}\setminus\{0\}\). An input can admit one sequence while excluding the other. At \(0\),
+9252	171	The proof uses the inverse identities. If \(f^{-1}\) undoes \(f\), those same two equations say that \(f\) undoes \(f^{-1}\). Uniqueness of the invers
+9259		| Map inversion \(\mathcal I\) | \(f\in\operatorname{Bij}(X)\) | \((f^{-1})^{-1}=f\), for every admitted bijection |
+9265		On \(\operatorname{Bij}(X)\), a fixed point of \(\mathcal I\) satisfies
+9278	171	The complement map \(C\) makes the levels especially clear. On \(H\), \(C\) has no fixed point. On \(\operatorname{Bij}(H)\), \(C\) is a fixed point o
+10594	207	Every vector satisfies \(x\oplus x=0\), so \(-x=x\). Additive negation is the identity map on \(V_2\). The real-space argument that \(-x=x\) forces \(
+10892		\qquad h(e)=\operatorname{sign}(e),
+10951	219	An invariant can establish stability when it controls the relevant distance. Let \(Q\) be an orthogonal real matrix and use \(F(x)=Qx\) on \(\mathbb R
+11179	229	In particular, a structured value can retain several kinds. A set-valued assignment \(\kappa:N\times N\to\mathcal P(K)\) can assign \(\{\text{sends-to
+11189	229	The entries \((\text{Mira},\text{sends-to},\text{Sol})\) and \((\text{Mira},\text{trusts},\text{Sol})\) are different triples and may both belong to \
+11202	229	For each \(k\), one can also recover its binary relation \(R_{k}=\{(u,v):(u,k,v)\in\mathcal R\}\). A typed network therefore retains a family of relat
+11340	234	Both models give probability one half to \((X,Y)=(0,0)\) and one half to \((1,1)\). The variables are statistically dependent: \(\Pr(X=0,Y=0)=1/2\), w
+11378	235	Action \(a\) enables \(b\) while leaving the display unchanged. It nevertheless changes the full state through \(p\). A variant \(F_{a,c}(0,y)=(1,y+c)
+11463	236	For \(\lambda\leq1\), a single step satisfies \(y^{2}+\lambda^{2}x^{2}\leq x^{2}+y^{2}\), proving stability in Euclidean distance. For \(\lambda<1\), 
+11484		Its bounds \(\min(\lambda,1)\|(x,y)\|^{2}\leq H\leq\max(\lambda,1)\|(x,y)\|^{2}\) show that conservation controls Euclidean distance. Zero is stable f
+12144	256	These are capacity changes on retained objects. Removing an object would also require revising the inventory and connection record. The unchanged maxi
+12146	257	Equal role names also need not imply interchangeability. Swapping \(u\) and \(v\) in the feasible state \((0,3,3)\) gives \((3,0,3)\), which violates 
+12283	261	For \(2\leq R<4\), a budget-feasible path cannot begin at \((3,1)\), because that point is already outside \(B_{R}\). One would need a different start
+12370	264	In the separate electrostatic case, let \(a\) now denote a distance. Place \(+q\) at \(+a \mathbf e_{x}\) and \(-q\) at \(-a \mathbf e_{x}\), with \(q
+12380	264	Changing \(a\) while retaining the charge values changes the midpoint field. Doubling \(a\) reduces its magnitude to one quarter. Zero total source ch
+12845	279	If the selected question is \(q:X\to V\), a proposed answer-reading map \(d:H\to V\) is faithful for that question when
+13444	298	Here is a finite proof. Write \(r(a,b)=p_{XY}(a,b)\) and \(s(a,b)=p_{X}(a)p_{Y}(b)\). Wherever \(r>0\), \(s>0\). Expanding the entropy expressions wit
+13447		I(X;Y)\log2
+13448		=\sum_{r>0}r\log(r/s)
+13452	298	The first inequality uses \(-\log t\geq1-t\) with \(t=s/r\); the second uses the total \(s\)-mass being one. Equality requires \(r=s\) on positive cel
+13528	300	The weight report leaves substantial positional uncertainty while answering the weight question exactly. It also answers the parity question \(Q=K\bmo
+13580	301	MIT 6.441, Spring 2016, Chapter 2, “Information Measures: Mutual Information.”
+13773	307	If the original next-\(h\)-label question must be retained, one remedy is to split \(\{b,c\}\). Whether a proposed refinement is sufficient should be 
+14038	315	For a current-state question \(q:X\to V\), a nonempty compatible set \(I\) supports an exact answer when \(q\) has the same value throughout \(I\). Un
+14146	319	To see the bound, set \(e=\xi-\hat{\xi}\). Its solution is the initial error multiplied by \(\exp(\omega_0\tau)\), plus the integral of the disturbanc
+14401	331	Broader field-based accounts of memory or consciousness, including neural-field and holographic proposals, remain conjectural here. Their assessment r
+14657	340	An exact failure can still permit an acceptable approximation. For a real-valued target \(q\) and tolerance \(\varepsilon\geq0\), a uniform error requ
+14675		Model 1 sets \(A=U\) and \(B=A\).
+14676		Model 2 sets \(B=U\) and \(A=B\).
+14680	342	Define an intervention by replacing only the equation for \(A\) with \(A=1\), leaving \(U\)'s law and the other equation unchanged. Model 1 then gives
+14746	343	| Quantity | Bell preparation \(\rho_{\mathrm B}\) | Mixture \(\rho_{\mathrm M}\) |
+14977		e_{n+1}=\exp(-\lambda\Delta)\,e_n
+15078	356	At \(k=3\), a start \(e_{0}=1\) gives \(1,-2,4,-8\),…. Every selected input opposes the error present when it is chosen, but each update lands farther
+15157	358	At \(k=0\), a root at one permits persistent residual error. At \(k=1\), the roots have unit modulus and the return described below occurs. For \(k<0\
+15799		\nu_\Delta=\operatorname{sign}(\delta)\sqrt{\delta^2-4K^2},\qquad
+15985	388	Complete global alignment \(r_{1}=1\) forces every nonempty subgroup to be internally aligned. Near-complete alignment supplies weaker information. Fo
+16042		Let \(S=\exp(i\theta_1)+\exp(i\theta_2)+\exp(i\theta_3)\). Expanding its squared magnitude gives \(|S|^{2}=3+2\sum_{i<j}\cos(\theta_{i} - \theta_{j})\
+16101	391	The common-shift direction has zero quadratic cost. On centered perturbations satisfying \(\sum_j\eta_j=0\), the sum of pairwise squared differences i
+16149	393	The horizontal state is \((x,v)\in \mathbb{R}^{2}\). The fixed support region is \([-b,b]\), with \(b>0\). A pressure point \(p(t)\) can be selected w
+16266		C=\left\{(x,v):\left|x+\frac{v}{\omega_0}\right|\le b\right\}.
+16498	404	First permit waits and increases of \(b\) while keeping \(a\) fixed, with the adjustment path remaining in \(K_{R}\). In an expanded repertoire, also 
+16503	404	| \(R=4\), addition to \(b\) only | No target is reachable with \(a\) fixed at 3 |
+16784	412	Barrier-function methods provide a broader framework linking preservation of sets to inequalities enforced by admitted feedback. Robust versions retai
+16841		e(t)=\exp(\omega_0t)\,e(0)+
+16842		\int_0^t \exp(\omega_0(t-s))\,d(s)\,ds.
+16950	420	where \(v\) is the commanded pressure and \(\tau_{a}\geq0\) is the delay. Initial command history on \([-\tau_{a},0]\) is needed. This equation does n
+16967	420	With \(D=\varepsilon=0\) and an old pressure \(p_{0}=0\), a nonzero initial \(\hat{\xi}\) evolves as \(\hat{\xi}e^{\omega_{0}t}\). Holding \(p=\hat{\x
+17043	424	Here \(\Phi\) evaluates the terminal state, while \(\ell\) assigns a running cost. Initial conditions, evolution, and any input, path, or terminal req
+17303	433	Return to EX06 at resource ceiling \(B=4\) and allocation \((3,1)\). With \(a,b\geq1\) and \(a+b\leq4\), waiting is feasible, but adding to \(b\) alon
+17682	447	Conversely, every function \(f:X\to\mathbb B\) is the characteristic function of the unique subset \(\{x\in X:f(x)=1\}\). Thus the power set \(\mathca
+17703	448	The classical set complement is the function \(N_{X}:\mathcal P(X)\to\mathcal P(X)\), defined by \(N_{X}(A)=X\setminus A\). Its carrier is the collect
+18235		Pattern A: \((0.2,0.2,0.8,0.8)\).
+18237		Pattern B: \((0.2,0.8,0.2,0.8)\).
+18336	469	In the finite quantum model used here, a pure state is represented by a nonzero vector up to multiplication by a nonzero complex scalar. This equivale
+18917	486	| Preparation and local tests | \(\Pr(+,+)\) | \(\Pr(+,-)\) | \(\Pr(-,+)\) | \(\Pr(-,-)\) | Mean product |
+18964		| \(\Phi^{-}\) | 1 | −1 | 1 |
+18966		| \(\Psi^{-}\) | −1 | −1 | −1 |
+18990		\Pr(s,t\mid a,b)=\frac{1-st\,a\cdot b}{4},
+18992		E(a,b)=\sum_{s,t}st\,\Pr(s,t\mid a,b)=-a\cdot b.
+19073		\Pr(s,t\mid x,y)
+19075		\Pr(s\mid x,\lambda)\,\Pr(t\mid y,\lambda).
+19478	503	Unwanted workspace records can obstruct later interference. In a state \(\sum_x\alpha_x|x\rangle|g_x\rangle\), tracing out the workspace multiplies an
+19577	507	For a square finite-dimensional matrix, orthonormal columns imply unitarity. In an infinite-dimensional space, an isometry can fail to be onto. The on
+19607	507	For a declared projective readout \(\{P_{y}\}\) with \(\sum_y P_y=I\), a density state \(\rho\) gives
+19636	508	Approximate gates also accumulate error. Suppose ideal and implemented unitary gates satisfy \(\|U_{j}-V_{j}\|\leq\varepsilon_{j}\) in operator norm. 
+19816		Consider \(g(x)=2^x\bmod 15\). Its repeating values are:
+20233	530	For example, restrict subsets of \(\{a,b\}\) to \(\{a\}\), using \(r(A)=A\cap\{a\}\). This map preserves intersection, union, both bounds, and complem
+20591	542	For a probe \(Q\) and the same fixed sources, the interaction energy is \(U_{Q}=Q\varphi\).[45] Between permitted points \(A\) and \(B\),
+21534		| Triplet \(t_{0}\) | −1 | +1 | \(+A/4\) |
+21928	584	The units of \(\mathcal D[U]\) are W/m². It is power divided by both a streamwise length and a spanwise width. Multiplying by \(LW\) restores total di
+21965	586	The dissipation is \(\mathcal D[U]=(2/3)\times10^{-6}\) W/m², giving total power \(P_{\mathrm{diss}}=(2/3)\times10^{-7}\) W, exactly equal to \(\Delta
+22005	586	The minimum value is \(\mathcal D_{\min}=3\mu J^{2}/(2h^{3})\). The result is global within the declared one-dimensional class: the exact identity cov
+22018	587	It is positive definite: zero squared norm requires a constant function, and the endpoint conditions make that constant zero. The fixed-flux candidate
+22227		\left[\frac14+\log\left(\frac{R_o}{R_c}\right)\right].
+22547	605	Here \(\nabla^{4}\) means applying the Laplacian twice. For the plate, \(h_{p}\) is full thickness, \(\rho_{p}\) volume density, and \(B=E_{Y}h_{p}^{3
+23307	629	Offsets generally survive. With \(y_{\pm}=gX_{\pm}+\delta_{\pm}\), the quotient is
+23652	644	To isolate the role of velocity, return to the fixed-height planar model. Let \(x\) be horizontal center-of-mass position, \(h>0\) its fixed height, a
+23715	646	If the current report is \(\hat{\xi}\) and the true state lies in \([\hat{\xi}-\varepsilon,\hat{\xi}+\varepsilon]\), with \(\varepsilon\geq0\), member
+24561	684	Here the candidate carrier \(\mathcal K\) and the tests must be supplied for the musical practice and task. The line condition can concern approach an
+25228	710	For this particular \(x\), \(B=(3,1)\) and \(K=(1,2,1)\) together recover the complete word. Mira's total 3 forces her block to be 111. Subtracting th
+26401	760	Distinguish the plans an observer represents as available, \(\widehat A_H^{\,i}\), from those feasible for participant \(i\) under the model, \(K_H^{\
+26454	763	The support model supplies another distinction. Retain the ideal fixed-height planar model and its coordinate \(\xi=x+\dot x/\omega_0\), with \(\omega
+26459		0\le D<\omega_0b,\qquad r=b-\frac{D}{\omega_0}>0.
+26462	763	Here \(p\) is the support control, not a person's decision or will. With continuous exact state information and the previously declared instantaneous 
+26464	763	An amplitude-admissible command need not preserve this set. At \(\xi=r\), demanding a nonpositive derivative for every admitted disturbance requires
+26467		\omega_0(r-p)+D\le0
+26482		\qquad |\hat\xi|+w(\tau)\le r.
+26487	764	For a declared numerical example, let \(\omega_0=1\ \mathrm{s}^{-1}\), \(b=1\ \mathrm{m}\), \(D=0.2\ \mathrm{m/s}\), \(\hat\xi=0.4\ \mathrm{m}\), and 
+26543	766	The record states the modeled conditions of choice and identifies which conditions could be changed. It does not make the choice set a complete descri
+26732	774	A fitting relation between part and whole can involve mutual support without erasing difference. Its adequacy lies in what the arrangement enables, wh
+26891	781	Seeing and changing can support each other when the intervention remains answerable to what is discovered. Acceptance connects them by allowing an unw
+26930	784	Consider Mary Parker Follett's window example: opposed demands about opening and closing it are reconsidered through ventilation and warmth. The struc
+26942	784	A counterweight's practical aim of preventing excess can therefore be examined through an explicit question: which excess, measured or judged against 
+27086	790	This turns the counterweight from a general image of balance into an inspectable correction. Its adequacy lies in what it restores and preserves under
+27092	790	[104] The counterweight conditions and repair witness come from the EX06 model. The additional \(a\ge3\) requirement, slack comparison, and planned-ex
+27138	792	The phrase “Firm in boundary. Soft in heart.” proposes retaining a limit without making hostility its purpose. The legitimacy of a limit does not depe
+27252	798	Care, boundaries, and consent can thus support one another. Their coordination preserves a relationship between particular participants rather than tr
+27393	804	An unforeseen consequence differs from a disclosed risk knowingly imposed. A missing resource differs from a resource deliberately withheld. A misunde
+27421	805	This retains authority as a justified relation rather than a conclusion drawn from successful control. It also retains responsibility as an account of
+27613	813	This makes time part of the structure of fitting response. A present achievement can be assessed together with its duration, consequences, and continu
+27669	815	The caution that goodwill alone cannot make incompatible requirements fit is exact within this construction. A willingness to cooperate can support a 
+27783	820	A principle of non-defeat directs attention toward shared victory and the creation of paths beyond an inherited contest. It encourages inquiry into wh
+27799	821	This permits negotiated improvement without requiring a fiction of complete satisfaction. The account remains answerable both to what the response acc
+27977	829	Forgiveness, where a participant chooses it, need not entail renewed access, automatic confidence, or reconciliation. Releasing hatred is distinct fro
+27995	829	This makes trust answerable to conduct without reducing a person to one performance. It makes cooperation available within a stated scope without requ
+28131	837	The spiral of seeing, accepting, and loving offers a form for continuing practice. After acting, return to the situation with the evidence the action 
+28189	839	This closes the Part on choice, value, and ethical life. Its practical commitments retain their stated grounds. They do not await a mathematical equat
+28329	847	The following chapters develop these questions through domains and boundary cases, limiting processes, reciprocal families, joint dependence, retained
+28535	854	This makes the operation available for reliable reuse. A reader can determine which expressions are admitted, which rearrangements are justified, and 
+28560	855	The shared parameter records a dependence. Changing how \(b\) is paired with \(a\) can change the product even when \(a\) still approaches zero and \(
+28767	861	The finite value is then accompanied by the information that determines it. That makes the result available for comparison, transfer, and correction w
+28994	868	The construction then supports several precise conclusions: reciprocal exchange is reversible; the equal positive pair is fixed; normalized families c
+29194	877	Where an opposition constrains the contributors, add that relation to the admitted domain and state which variations preserve it. The type signature a
+29227	878	For \(F(a,b)=ab\) on bits, changing \(a\) matters when \(b=1\) and makes no difference when \(b=0\). The function depends on both arguments over the f
+29236	879	| Rule | Depends on \(a\)? | Depends on \(b\)? | Recovers the ordered pair? |
+29293	880	Recovering \(a\) uses \(q(a,b)=a\); recovering \(b\) uses \(q(a,b)=b\). Recovering the entire ordered pair requires \(F\) to be injective on \(D\).
+29353	883	Return to a real-valued report on the full Boolean square and compare \(F(0,0)\) with \(F(1,1)\). One accounting rule changes \(a\) first and assigns 
+29398	884	These records make the contributors' roles assessable without assuming that one successful test establishes every form of contribution. They also prep
+29600	891	The question of generation then becomes concrete: which difference has occurred, what has become possible, and through what process?[117]
+29775	897	Over the entire open range \(0<a<1\), there is no such uniform convergence from \(e_{0}=1\). At every fixed finite \(n\), \(a^{n}\) approaches one as 
+29815	898	These records allow strong results without making one achievement stand for another. A conserved product, a common normalized equation, an attracting 
+30010	905	A counterexample then contributes more than rejection. It identifies a boundary and helps determine what can be said accurately on either side of it.[
+30160	912	Those questions remain open to the subject. A new context can require another representation, reveal an omitted constraint, or supply an interaction t
+30335	921	[121] The method returns to Chapter 1's five questions and to the explicitly constructed EX19 and ideal-model EX13 cases in Chapter 31. The equal-repo
+30487	929	[122] The EX13 model and EX19 activity assignments return to Chapter 31; the distinction between participant and cue readings returns to Chapter 95. T
+30576	932	A representation assigning exactly one primitive kind to each ordered pair cannot retain both as separate values. Typed triples can. So can a set-valu
+30754	940	For \(B\geq4\), a cost-minimizing repair lies on \(r+2s=1\). Otherwise both changes can be scaled down until equality, lowering cost. The resulting en
+30817	942	For a concrete calculation in declared compatible units, set \(\omega_{0}=1\), \(b=1\), \(D=1/4\), \(\hat{\xi}=0\), and \(\varepsilon=1/4\). Then \(R=
+31226	959	[126] EX19 is the constructed passage and complete membership specification of Chapter 31, used there and in later representation cases. The region pa
+31307	962	where \(\mathcal D[U]=\mu\int(U')^{2}\,dy\). The identity follows by expanding the square and integrating the cross term by parts. Zero endpoint varia
+31317	964	There is no amplitude or input-rate bound in this first receiving problem. Signed inputs are allowed. Minimize the assigned input-change cost \(\mathc
+31412	966	[127] The preservation tests return to Chapter 29. The sign values come from EX13; the cue-indexed complement tests use EX19 and Chapter 126. EX14 and
+31923	987	[130] The shared-seed and branch-comparison protocol distinguishes common input, separate composition, and constructive comparison. The two-involution
+32060	993	[131] EX06 and repair R4 supply the counterweight conditions, resource thresholds, and \((2,1)\) witness, developed in §100.8. This chapter reuses an 
+32192	999	[132] The chapter returns to the atlas, open-question, and reference-appendix requirements developed in this book. The J and K maps are a new construc
+32561	1016	For a normalized state \(\psi\) in the specified finite quantum model and an orthonormal measurement basis \(\{e_{j}\}\),
+32572	1016	\(\Pr(E\mid F)\) requires a declared conditioning event and, in the elementary ratio definition, \(\Pr(F)>0\). An unknown probability is not automatic
+32594		x=Q/Q_0>0,\qquad y=\log(Q/Q_0).
+32610	1017	| \(R\) | Relation; line reversal; resource bound; support half-width (\(r\) in Chapters 101 and 107); with a subscript, the reciprocal map \(R_K\) | 
+32614	1017	| \(P\) | Predicate; projector | A truth-valued expression and a linear operator require different arguments |
+32760	1023	Projection extracts a component. On \(\mathbb{R}^{2}\), \(P(x,y)=(x,0)\) projects onto the first coordinate axis, and \((I-P)(x,y)=(0,y)\) extracts th
+32878	1025	The candidate \(f_{*}(t)=t\) has cost one. Write any competitor as \(f=t+w\). The endpoint conditions give \(w(0)=w(1)=0\), so
+32888	1025	Equality requires \(w'=0\) throughout the interval: its square is continuous, nonnegative, and has zero integral. The endpoint condition then makes \(
+33138	1033	With the bijection \(L(x)=\log x\),
+33141		(L\circ R_K\circ L^{-1})(y)=\log K-y.
+33144	1033	This is reflection about \((\log K)/2\). For \(K=16\), the map exchanges 2 and 8 and fixes 4. Its fixed point is their geometric mean, while their ari
+33624	1046	For \(q_{0}=r_{0}^{2}>0\) and \(q_{*}=\mu/g\), the exact forward solution is
+33682	1048	EX09 stipulates a planar point mass at fixed height \(h>0\) above stationary level ground, gravity \(G>0\), and a fixed support region \([-b,b]\), wit
+33734		K=[-R,R],\qquad
+33738	1049	The clipped law is globally Lipschitz and gives unique global forward solutions for the declared disturbances. Inside \(K\), clipping is inactive. Wit
+33746	1049	This bound keeps the candidate solution inside the unclipped region and proves invariance under the globally specified feedback. For \(D=0\), \(d=0\) 
+33750	1050	For \(\xi_{0}>R\), the admitted disturbance \(d=D\) forces every admissible controller to satisfy \(\xi(t)\geq R+(\xi_{0}-R)\exp(\omega_{0}t)\). The r
+33761		I\subseteq K
+33767	1050	Directly substituting the estimate can defeat invariance. For \(D>0\), take \(0<\varepsilon<R/2\), actual \(\xi=R\), and \(\hat{\xi}=R-\varepsilon\). 
+33786	1050	All candidates remain in \(K\) through the gap and enter the preserved regime at handover exactly when
+33964	1056	Thus “addition at fixed \(a\) fails” does not imply “both variables must change.” For \(R<2\), no target exists; for \(2\leq R<4\), targets exist but 
+33996		*Location:* Chapters 111.2–111.4 and 116.1–116.2; EX21; R6; Result 116.2.1.
+34026	1057	*Status and support:* constructed finite counterexamples. The profile \((\text{speak},\text{listen})\) is admitted despite the opposed role descriptio
+34496	1074	**Inverse** — For \(f:X\to Y\), a map \(g:Y\to X\) satisfying \(gf=\mathrm{id}_{X}\) and \(fg=\mathrm{id}_{Y}\). Distinguish this from reciprocal valu
+34633	1079	The following are reading handles for the identified instructional witnesses discussed in Chapters 86–88. Their glosses are contextual interpretations
+34890		Figure 5. Opposition, orthogonality, independence. Chapter 28, page 205.
+34895	1099	The two panels preserve the states \(u,v\) and their shared report. Only the acceptability sets change. The left task permits the common policy action
+34907		Every distinct middle ray meets another middle ray in the zero subspace; every two distinct rays span \(H\). Hence \(B\vee C=H\) even though neither \
+34959		The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Ra
+34973	1102	Figure 3. Six-line rotation: one orbit of length six. Chapter 25, page 181.
+34977	1102	Figure 4. The same matrix can lose its inverse. Chapter 28, page 203.
+34981		Figure 33. The negation stays fixed while the conjunction changes. Chapter 65, page 461.
+34982		The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses Łukasiewicz strong conjunction. Each is evalua
+34985		Figure 34. The same relations yield different compositions. Chapter 65, page 465.
+34986		The two highlighted paths above show how one output entry is computed. The three matrices below evaluate all four input/output pairs. No input edge we
+35002		The vertical dotted lines mark the core boundary \(s=1\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the *same* 
+35042		The unrestricted map has two inputs for the output \(4\), so it has no inverse *function* on those carriers. Restricting the input carrier changes the
+35046	1104	Inversion on \(\operatorname{Bij}(X)\) is an involution. The map \(f\) on \(X\) is *not* an involution. The input carriers differ: bijections in one c
+35050		The matching totals count *classes*, not identical classes. Rotation fixes both uniform words; bit complementation, present in \(K\), exchanges them. 
+35073		The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available *wait* action, not a missing 
+35117	1106	The permitted \(G_4\) maps to the shaded quadrilateral in slack coordinates. \((2,2)\) retains more ratio slack than \((1,1)\) but less unused resourc
+35167	1107	Figure 22. Amplitude recovery with phase retention. Chapter 53, page 373.
+35238		Figure 14. A reference turns phase into a readable distinction. Chapter 47, page 325.
+35239		Opposite phases produce the same mean squared field, but opposite in-phase quadratures. A shared time origin and calibrated reference determine which 
+35240		Operations: Sampling and Reconstruction.
+35242		Figure 15. Resonance is a response, not a guaranteed reception. Chapter 47, page 328.
+35243		The solid and dashed curves use the same axes and forcing scale, changing only damping. Their peak locations lie below \(\omega_0\); greater damping b
+35244		Operations: Observation, Inference, and Deadlines.
+35259		The four labels in each panel refer to that panel's *first* and *second* tests. Reversing the order changes both the joint distribution and the select
+35279		A reported 11:40 handover implies 12:10 completion *under the specified thirty-minute integration rule*. The file's absence at 11:00 did not establish
+35295	1111	For the first statement, choose \(y=x\) separately for each row. For the second, a *single* column would need to contain a true cell in every row; non
+35322		At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipa
+35381	1113	8. Measurement and Projection: Name the observable and test what it can distinguish. Figures 5, 16, 38, 39, 40.
+35383	1113	9. Inversion and Information Retention: Decide when inputs can be reconstructed from outputs. Figures 4, 17, 42.
+35393	1114	14. Sampling and Reconstruction: Determine which missing data the observation can recover. Figures 10, 13, 14, 52.
+35423	1114	29. Observation, Inference, and Deadlines: Track when a statement becomes evidence for a timing claim. Figures 13, 15, 27, 53, 74.
+35441	1115	38. Partial Operations and Boundary Completion: Test the admitted domain and whether changed operations inherit familiar algebraic laws. Figures 4, 19
+35473	1116	54. Period-obstructed Commuting Maps: Test exact preservation of temporal updates, not only a similarity of labels. Figures 2, 4, 85, 100.
+35491	1116	63. Orbit Partitions and Acting Families: Distinguish equal class counts from equal orbits and memberships. Figures 2, 4, 104, 109.
+35514		| 4 | The same matrix can lose its inverse | Transform | 203 |
+35515	1116	| 5 | Opposition, orthogonality, independence | Distinguish | 205 |
+35524		| 14 | A reference turns phase into a readable distinction | Observe | 325 |
+35525		| 15 | Resonance is a response, not a guaranteed reception | Observe | 328 |
+35543		| 33 | The negation stays fixed while the conjunction changes | Transform | 461 |
+35544	1117	| 34 | The same relations yield different compositions | Transform | 465 |

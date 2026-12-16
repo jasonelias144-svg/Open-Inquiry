@@ -1,0 +1,242 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.43}
+\definecolor{palegray}{gray}{0.85}
+\definecolor{softgray}{gray}{0.925}
+\definecolor{quartergray}{gray}{0.73}
+\definecolor{halfgray}{gray}{0.42}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.27em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+
+% ------ Figure 29 ------------------------------------------------------------
+\figurehead{29}{28}{Opposition, orthogonality, independence}
+A shared coordinate plane can show three relations without changing the reference vectors. Write $e_1=(1,0)$ and $e_2=(0,1)$ in $\mathbb R^2$ with the standard inner product.
+\vspace{0.65cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+ \foreach \cx/\nm in {2.10/1,6.62/2,11.14/3} {
+   \begin{scope}[shift={(\cx,2.0)}]
+    \draw[->,palegray,line width=0.85pt] (-1.60,0)--(1.60,0);
+    \draw[->,palegray,line width=0.85pt] (0,-1.32)--(0,1.50);
+    \fill (0,0) circle (1.5pt);
+   \end{scope}
+ }
+ \begin{scope}[shift={(2.10,2.0)}]
+   \draw[->,very thick] (0,0)--(1.26,0) node[above right=-1pt] {$e_1$};
+   \draw[->,very thick] (0,0)--(-1.26,0) node[above left=-1pt] {$-e_1$};
+ \end{scope}
+ \begin{scope}[shift={(6.62,2.0)}]
+   \draw[->,very thick] (0,0)--(1.26,0) node[below right=-1pt] {$e_1$};
+   \draw[->,very thick] (0,0)--(0,1.24) node[above right=-1pt] {$e_2$};
+   \draw (0.26,0)--(0.26,0.26)--(0,0.26);
+ \end{scope}
+ \begin{scope}[shift={(11.14,2.0)}]
+   \draw[->,very thick] (0,0)--(1.26,0) node[below right=-1pt] {$e_1$};
+   \draw[->,very thick] (0,0)--(0.92,0.92) node[above right=-1pt] {$e_1+e_2$};
+ \end{scope}
+ \node[font=\footnotesize\sffamily\bfseries] at (2.10,0.07) {ADDITIVE OPPOSITES};
+ \node[font=\footnotesize\sffamily\bfseries] at (6.62,0.07) {ORTHOGONAL};
+ \node[font=\footnotesize\sffamily\bfseries] at (11.14,0.07) {INDEPENDENT, NOT ORTHOGONAL};
+\end{tikzpicture}
+\end{center}
+\vspace{0.30cm}
+\begin{align*}
+\langle e_1,-e_1\rangle&=-1, &\det[e_1\; -e_1]&=0,\\
+\langle e_1,e_2\rangle&=0, &\det[e_1\; e_2]&=1,\\
+\langle e_1,e_1+e_2\rangle&=1, &\det[e_1\; e_1+e_2]&=1.
+\end{align*}
+\vspace{0.25cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{One carrier, three tests.} Additive opposition reverses a vector; orthogonality tests an inner product; independence tests whether a nonzero linear relation exists.
+}}\end{center}
+\vspace{0.25cm}
+\capline{Reading the figure}\par
+In the first panel, two arrows occupy the same line with opposite orientations, so they are dependent. The second panel shows independent perpendicular directions. The third retains independence without perpendicularity: a diagonal can be independent of a horizontal vector even when their inner product is nonzero.
+\scope{The claims use nonzero vectors in Euclidean $\mathbb R^2$ with its stated inner product. Changing the scalar field or geometry can change the classification. A vector opposite is not the same as a quantum-state orthocomplement.}
+\xref{FIGURE 25: THE SAME MATRIX CAN LOSE ITS INVERSE}
+\xref{FIGURE 31: THE JOIN IS A SPAN, NOT A SET UNION}
+
+\newpage
+% ------ Figure 30 ------------------------------------------------------------
+\figurehead{30}{63}{Inclusive OR and exclusive OR}
+Keep the same sets $A$ and $B$. Only the operation changes. Inclusive OR includes the shared region; XOR removes it.
+\[
+ p\lor q=1\iff p=1\ \text{or}\ q=1\quad(\text{including both}),\qquad
+ p\oplus q=(p\land\neg q)\lor(\neg p\land q).
+\]
+\vspace{0.48cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+ \begin{scope}[shift={(3.30,0)}]
+   \fill[softgray] (-0.69,2.13) circle[radius=1.48];
+   \fill[softgray] ( 0.69,2.13) circle[radius=1.48];
+   \draw[line width=1.24pt] (-0.69,2.13) circle[radius=1.48];
+   \draw[line width=1.24pt] (0.69,2.13) circle[radius=1.48];
+   \node[anchor=south] at (-1.33,3.73) {$A$};
+   \node[anchor=south] at ( 1.33,3.73) {$B$};
+   \node at (-1.32,2.13) {$10$}; \node at (0,2.13) {$11$}; \node at (1.32,2.13) {$01$};
+   \node at (0,0.20) {$00$};
+   \node[font=\footnotesize\sffamily\bfseries] at (0,4.38) {OR: $A\cup B$};
+   \node[font=\footnotesize] at (0,-0.37) {The overlap is included};
+ \end{scope}
+ \begin{scope}[shift={(10.08,0)}]
+   \fill[softgray] (-0.69,2.13) circle[radius=1.48];
+   \fill[softgray] (0.69,2.13) circle[radius=1.48];
+   \begin{scope}
+    \clip (-0.69,2.13) circle[radius=1.48];
+    \fill[white] (0.69,2.13) circle[radius=1.48];
+   \end{scope}
+   \draw[line width=1.24pt] (-0.69,2.13) circle[radius=1.48];
+   \draw[line width=1.24pt] (0.69,2.13) circle[radius=1.48];
+   \node[anchor=south] at (-1.33,3.73) {$A$};
+   \node[anchor=south] at ( 1.33,3.73) {$B$};
+   \node at (-1.32,2.13) {$10$}; \node at (0,2.13) {$11$}; \node at (1.32,2.13) {$01$};
+   \node at (0,0.20) {$00$};
+   \node[font=\footnotesize\sffamily\bfseries] at (0,4.38) {XOR: $A\mathbin\triangle B$};
+   \node[font=\footnotesize] at (0,-0.37) {The overlap is excluded};
+ \end{scope}
+\end{tikzpicture}
+\end{center}
+\vspace{0.45cm}
+\begin{center}
+\begin{tabular}{c c|c c|l}
+$p$&$q$&$p\lor q$&$p\oplus q$&status\\\hline
+$0$&$0$&$0$&$0$&neither\\
+$1$&$0$&$1$&$1$&first only\\
+$0$&$1$&$1$&$1$&second only\\
+$1$&$1$&\textbf{$1$}&\textbf{$0$}&both: the decisive difference
+\end{tabular}
+\end{center}
+\vspace{0.36cm}
+\capline{Reading the figure}\par
+The diagrams hold the regions fixed while changing only which regions are admitted. Their different treatment of the overlap corresponds exactly to the last row of the truth table. A common two-input alphabet does not determine a common operation.
+\scope{These are classical Boolean operations on the declared binary carrier, and the sets are their characteristic-function representation. Shading means membership in the output set, not probability or degree of belief.}
+\xref{FIGURE 1: FOUR REGIONS OF A PREDICATE PAIR}
+\xref{FIGURE 29: OPPOSITION, ORTHOGONALITY, INDEPENDENCE}
+
+\newpage
+% ------ Figure 31 ------------------------------------------------------------
+\figurehead{31}{67}{The join is a span, not a set union}
+Sharp quantum propositions are subspaces of $H=\mathbb C^2$, ordered by inclusion. Here the middle nodes denote four distinct one-dimensional subspaces:
+\[
+ A=\operatorname{span}|0\rangle,\quad D=\operatorname{span}|1\rangle,\quad
+ B=\operatorname{span}|+\rangle,\quad C=\operatorname{span}|-\rangle.
+\]
+\vspace{0.17cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small},>=Stealth]
+  \node[draw,rounded corners=0.5pt,minimum width=2.2cm,minimum height=0.68cm] (H) at (6.75,4.76) {$H$};
+  \node[draw,circle,minimum size=0.94cm] (A) at (1.96,2.57) {$A$};
+  \node[draw,circle,minimum size=0.94cm] (D) at (5.12,2.57) {$D$};
+  \node[draw,circle,minimum size=0.94cm] (B) at (8.28,2.57) {$B$};
+  \node[draw,circle,minimum size=0.94cm] (C) at (11.44,2.57) {$C$};
+  \node[draw,rounded corners=0.5pt,minimum width=2.2cm,minimum height=0.68cm] (O) at (6.75,0.32) {$\{0_{H}\}$};
+  \foreach \nodeName in {A,D,B,C} {\draw[line width=1.03pt] (H)--(\nodeName); \draw[line width=1.03pt] (\nodeName)--(O);}
+  \node[font=\footnotesize\sffamily] at (0.98,4.02) {SIX-ELEMENT};
+  \node[font=\footnotesize\sffamily] at (0.98,3.61) {SUBLATTICE};
+  \node[font=\footnotesize,anchor=north] at (3.53,-0.30) {$A^\perp=D$};
+  \node[font=\footnotesize,anchor=north] at (9.86,-0.30) {$B^\perp=C$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.23cm}
+\[
+\begin{aligned}
+ A\wedge(B\vee C)&=A\wedge H=A,\\
+ (A\wedge B)\vee(A\wedge C)&=\{0_{H}\}\vee\{0_{H}\}=\{0_{H}\}.
+\end{aligned}
+\]
+\begin{center}
+\fbox{\parbox{0.88\textwidth}{\small\centering
+ $\boxed{\ A\wedge(B\vee C)\ne(A\wedge B)\vee(A\wedge C)\ }$
+ \quad Classical distributivity fails for these subspace operations.
+}}\end{center}
+\vspace{0.24cm}
+\capline{Reading the figure}\par
+Every distinct middle ray meets another middle ray in the zero subspace; every two distinct rays span $H$. Hence $B\vee C=H$ even though neither $B$ nor $C$ contains $A$. The upper and lower nodes are not Boolean truth values, and the zero subspace is not the empty set.
+\scope{A selected finite sublattice of the full qubit-subspace lattice, not the whole lattice. For subspaces, meet is intersection, join is linear span, and orthocomplement is defined by the inner product. This example establishes failure of distributivity, not failure of all lattice laws.}
+\xref{FIGURE 30: INCLUSIVE OR AND EXCLUSIVE OR}
+\xref{FIGURE 29: OPPOSITION, ORTHOGONALITY, INDEPENDENCE}
+
+\newpage
+% ------ Figure 32 ------------------------------------------------------------
+\figurehead{32}{68}{Equal local states, unequal joint correlations}
+Two preparations have exactly the same reduced density operators, $\rho_A=\rho_B=I_2/2$, yet can be distinguished by comparing outcomes of complementary joint measurements:
+\[
+\rho_{\Phi}=|\Phi^+\rangle\langle\Phi^+|,\quad
+|\Phi^+\rangle=\frac{|00\rangle+|11\rangle}{\sqrt2},\qquad
+\rho_{\mathrm{mix}}=\frac{|00\rangle\langle00|+|11\rangle\langle11|}{2}.
+\]
+\vspace{0.10cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+% cell symbol: x/y positions, probabilities manually assigned; each cell is 0.98cm.
+\newcommand{\mgrid}[4]{%
+ \begin{scope}[shift={(#1,#2)}]
+  \foreach \xx/\yy/\lab/\tone in {0/1/$\tfrac12$/halfgray,1/1/$0$/white,0/0/$0$/white,1/0/$\tfrac12$/halfgray} {
+    \fill[\tone] (\xx,\yy) rectangle +(1,1);\draw (\xx,\yy) rectangle +(1,1);
+    \ifnum\pdfstrcmp{\tone}{halfgray}=0
+      \node[text=white] at (\xx+0.50,\yy+0.50) {\lab};
+    \else
+      \node[text=black] at (\xx+0.50,\yy+0.50) {\lab};
+    \fi
+  }
+  \node[font=\scriptsize] at (1.0,2.52) {$B$};
+  \node[font=\scriptsize] at (0.50,2.25) {$+1$};
+  \node[font=\scriptsize] at (1.50,2.25) {$-1$};
+  \node[font=\scriptsize,anchor=east] at (-0.10,1.50) {$A=+1$};
+  \node[font=\scriptsize,anchor=east] at (-0.10,0.50) {$A=-1$};
+ \end{scope}}
+\newcommand{\mgridflat}[2]{%
+ \begin{scope}[shift={(#1,#2)}]
+  \foreach \xx/\yy in {0/1,1/1,0/0,1/0} {
+    \fill[quartergray] (\xx,\yy) rectangle +(1,1);\draw (\xx,\yy) rectangle +(1,1);
+    \node at (\xx+0.50,\yy+0.50) {$\tfrac14$};
+  }
+  \node[font=\scriptsize] at (1.0,2.52) {$B$};
+  \node[font=\scriptsize] at (0.50,2.25) {$+1$};
+  \node[font=\scriptsize] at (1.50,2.25) {$-1$};
+  \node[font=\scriptsize,anchor=east] at (-0.10,1.50) {$A=+1$};
+  \node[font=\scriptsize,anchor=east] at (-0.10,0.50) {$A=-1$};
+ \end{scope}}
+ \node[font=\footnotesize\sffamily\bfseries] at (3.33,6.59) {COHERENT BELL PAIR};
+ \node[font=\footnotesize\sffamily\bfseries] at (10.35,6.59) {SEPARABLE MIXTURE};
+ \node[font=\footnotesize\sffamily] at (0.30,4.69) {$Z\otimes Z$};
+ \node[font=\footnotesize\sffamily] at (0.30,1.31) {$X\otimes X$};
+ \mgrid{2.62}{3.44}{}{}
+ \mgrid{9.64}{3.44}{}{}
+ \mgrid{2.62}{0.12}{}{}
+ \mgridflat{9.64}{0.12}
+ \draw[palegray,line width=0.85pt] (0,3.13)--(13.2,3.13);
+ \node[font=\footnotesize,anchor=west] at (5.03,4.36) {$\langle Z\otimes Z\rangle=1$};
+ \node[font=\footnotesize,anchor=west] at (12.03,4.36) {$1$};
+ \node[font=\footnotesize,anchor=west] at (5.03,1.02) {$\langle X\otimes X\rangle=1$};
+ \node[font=\footnotesize,anchor=west] at (12.03,1.02) {$0$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.32cm}
+\begin{center}\fbox{\parbox{0.91\textwidth}{\small\centering
+ \textbf{Same marginals, different wholes.} Both $Z\!Z$ tests are perfectly correlated, but the $X\!X$ test is perfectly correlated only for the Bell preparation. The mixture is uniform over all four $X\!X$ outcomes.
+}}\end{center}
+\vspace{0.20cm}
+\capline{Reading the figure}\par
+Each $2\times2$ grid gives the joint probabilities for ordered outcomes $(A,B)\in\{+1,-1\}^2$. The upper row matches between preparations. The lower row separates them. Neither subsystem alone reveals the distinction because each local measurement is individually unbiased in both preparations.
+\scope{The probabilities are for the two stated states and matched local Pauli $Z$ or $X$ tests on identically prepared pairs. The statistics distinguish these preparations; this comparison alone is not a universal entanglement test. Shading encodes probability, not an extra outcome.}
+\xref{FIGURE 30: INCLUSIVE OR AND EXCLUSIVE OR}
+\xref{FIGURE 22: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\end{document}

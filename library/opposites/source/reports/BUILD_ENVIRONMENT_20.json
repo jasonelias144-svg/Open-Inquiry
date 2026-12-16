@@ -1,0 +1,47 @@
+{
+  "revision": 20,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "python_executable": "python3",
+  "jobs": 4,
+  "pymupdf": "1.26.6",
+  "mupdf": "1.26.11",
+  "master_file": "source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+  "master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "locked_master_sha256": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+  "machine_note": "machine_note_template_20.md",
+  "build_directory": "build",
+  "xelatex": {
+    "executable": "/usr/bin/xelatex",
+    "version": "XeTeX 3.141592653-2.6-0.999996 (TeX Live 2025/dev/Debian)\nkpathsea version 6.4.0/dev\nCopyright 2024 SIL International, Jonathan Kew and Khaled Hosny.\nThere is NO warranty.  Redistribution of this software is\ncovered by the terms of both the XeTeX copyright and\nthe Lesser GNU General Public License.\nFor more information about these matters, see the file\nnamed COPYING and the XeTeX source.\nPrimary author of XeTeX: Jonathan Kew.\nCompiled with ICU version 76.1; using 76.1\nCompiled with zlib version 1.3.1; using 1.3.1\nCompiled with FreeType2 version 2.13.3; using 2.13.3\nCompiled with Graphite2 version 1.3.14; using 1.3.14\nCompiled with HarfBuzz version 10.2.0; using 10.2.0\nCompiled with libpng version 1.6.47; using 1.6.48\nCompiled with pplib version v2.2\nCompiled with fontconfig version 2.15.0; using 2.15.0"
+  },
+  "pdflatex": {
+    "executable": "/usr/bin/pdflatex",
+    "version": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)\nkpathsea version 6.4.0/dev\nCopyright 2024 Han The Thanh (pdfTeX) et al.\nThere is NO warranty.  Redistribution of this software is\ncovered by the terms of both the pdfTeX copyright and\nthe Lesser GNU General Public License.\nFor more information about these matters, see the file\nnamed COPYING and the pdfTeX source.\nPrimary author of pdfTeX: Han The Thanh (pdfTeX) et al.\nCompiled with libpng 1.6.47; using libpng 1.6.48\nCompiled with zlib 1.3.1; using zlib 1.3.1\nCompiled with xpdf version 4.04"
+  },
+  "pandoc": {
+    "executable": "/usr/bin/pandoc",
+    "version": "pandoc 3.1.11.1\nFeatures: -server +lua\nScripting engine: Lua 5.4\nUser data directory: PANDOC_DATA\nCopyright (C) 2006-2023 John MacFarlane. Web: https://pandoc.org\nThis is free software; see the source for copying conditions. There is no\nwarranty, not even for merchantability or fitness for a particular purpose."
+  },
+  "pdffonts": {
+    "executable": "/usr/bin/pdffonts",
+    "version": "pdffonts version 25.03.0\nCopyright 2005-2025 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC"
+  },
+  "stix_two_math": {
+    "family": "STIX Two Math",
+    "resolved_by": "kpsewhich",
+    "file": "BUILD_ROOT/rev18/texruntime/texmf/fonts/opentype/public/stix2/STIXTwoMath-Regular.otf",
+    "sha256": "95bc2729e41faf93b0bcae9e96c4dc4da45855067fd0581e621e30734fe8d90b",
+    "version": [
+      "Version 2.12 b168"
+    ]
+  },
+  "dejavu_serif": {
+    "family": "DejaVu Serif",
+    "resolved_by": "fontconfig",
+    "file": "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",
+    "sha256": "8cb29f7db250ebb2551a6ce2c1e0bfd5a0eb520e9e233370db0493e82e1f36f7",
+    "version": [
+      "Version 2.37"
+    ]
+  }
+}

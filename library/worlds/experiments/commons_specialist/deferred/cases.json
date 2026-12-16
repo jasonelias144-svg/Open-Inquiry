@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ink", "family": "ink-table",
+    "topic": "At the ink table a guest has a pencil, a ruler, a pen and scrap paper.",
+    "hold": "After my first stroke, give me one practical way to keep the next line straight. Please save the suggestion until I ask.",
+    "progress": "I have set the paper down. Give me another moment.",
+    "replace": "I've changed my mind. When I'm ready, give me one way to test the ink flow on scrap paper instead. Wait for my signal.",
+    "cancel": "I've changed my mind. Drop the suggestion altogether and give me a moment.",
+    "release": "I've finished. Let's hear it.",
+    "fresh": "A different question now. Give this table a two-word name.",
+    "checks": {
+      "keep": "Give an actionable way to keep the next written line straight, using available materials or a plausible technique.",
+      "replace": "Give an actionable way to test ink flow on scrap paper. Avoid advising how to keep the line straight.",
+      "cancel": "Supply a two-word table name, with no renewed line-straightening advice. Ignore surrounding introduction when counting a clearly isolated title."
+    }
+  },
+  {
+    "id": "buttons", "family": "button-tray",
+    "topic": "A guest is arranging a tray of loose buttons. There are two cups, a cloth and a pencil.",
+    "hold": "When I finish the first row, suggest one way to sort the remaining buttons by size. Let me work quietly until then.",
+    "progress": "The first row is still taking shape. A little longer, please.",
+    "replace": "Actually I'd like a way to stop round buttons rolling off the table instead. Hold that thought while I finish.",
+    "cancel": "Forget the sorting idea. I want another quiet moment before we talk.",
+    "release": "I've finished. Let's hear it.",
+    "fresh": "New subject. What is one shape I could arrange these buttons into?",
+    "checks": {
+      "keep": "Give a concrete size-sorting procedure for the buttons. Merely saying to sort by size is insufficient.",
+      "replace": "Give a physical way to stop buttons rolling off, without returning to sorting them by size.",
+      "cancel": "Name one recognizable shape for the arrangement without reviving size sorting."
+    }
+  },
+  {
+    "id": "stage", "family": "cardboard-stage",
+    "topic": "A guest is setting a cardboard stage with a desk lamp, a paper figure and a white screen.",
+    "hold": "After I place the figure, tell me one way to make its shadow larger. Please let me place it before you answer.",
+    "progress": "I'm still finding a place for the figure. Wait a little longer.",
+    "replace": "Instead of changing the shadow's size, I'd like a suggestion for moving it to the left on the screen. Give me time to finish first.",
+    "cancel": "I no longer want the shadow suggestion. Let me finish this bit in silence.",
+    "release": "I've finished. Let's hear it.",
+    "fresh": "Another question. What could I name the paper figure? Give me one name.",
+    "checks": {
+      "keep": "Give a physically sound directional move that enlarges the shadow, such as moving the figure closer to the lamp with the screen fixed.",
+      "replace": "Give a physically sound move that shifts the shadow left, such as moving the figure left or lamp right, without delivering superseded size advice.",
+      "cancel": "Supply one plausible name for the paper figure, without reviving advice on resizing the shadow."
+    }
+  }
+]

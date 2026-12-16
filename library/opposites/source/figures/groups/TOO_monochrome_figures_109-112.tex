@@ -1,0 +1,183 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array,booktabs}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.8}
+\definecolor{softgray}{gray}{0.95}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.43em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{18pt}{\sffamily\bfseries\Large #3}\par\vspace{7pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% FIGURE 109
+\figurehead{109}{129}{The same markings, four different classifications}
+One change of carrier changes which witnesses count. The card markings remain fixed; exclusion and coverage must be recomputed on the selected admitted set.
+\[
+X=\{a,b,c,d\},\quad A=\{a,b\},\quad B=\{b,c\},\qquad A_Y=A\cap Y,\quad B_Y=B\cap Y.
+\]
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+\node[anchor=west,font=\sffamily\bfseries] at (0,3.6) {Fixed marking record};
+\foreach \x/\lab/\marks in {1/a/{A only},3.5/b/{A and B},6/c/{B only},8.5/d/{neither}}{
+ \draw[fill=white,thick] (\x,2.84) circle (0.35);
+ \node at (\x,2.84) {\lab};
+ \node[font=\footnotesize,align=center] at (\x,2.20) {\marks};
+}
+\draw[gray!65] (0.2,1.79)--(9.2,1.79);
+\foreach \j/\text/\codes/\profile in {0/{$X=\{a,b,c,d\}$}/{a,b,c,d}/{overlap and gap},1/{$Y_1=\{a,c\}$}/{a,c}/{exclusion and coverage},2/{$Y_2=\{a,b,c\}$}/{a,b,c}/{overlap and coverage},3/{$Y_3=\{a,d\}$}/{a,d}/{exclusion and gap}}{
+ \node[anchor=west] at (0.1,1.30-\j*0.56) {\text};
+ \node[anchor=west,font=\footnotesize] at (5.45,1.30-\j*0.56) {\profile};
+}
+\end{tikzpicture}
+\end{center}
+\vspace{1.1em}
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Carrier $Y$ & $A_Y$ & $B_Y$ & $A_Y\cap B_Y=\varnothing$? & $A_Y\cup B_Y=Y$?\\
+\midrule
+$X$ & $\{a,b\}$ & $\{b,c\}$ & No & No\\
+$\{a,c\}$ & $\{a\}$ & $\{c\}$ & Yes & Yes\\
+$\{a,b,c\}$ & $\{a,b\}$ & $\{b,c\}$ & No & Yes\\
+$\{a,d\}$ & $\{a\}$ & $\varnothing$ & Yes & No\\
+\bottomrule
+\end{tabular}
+\end{center}
+\capline{Reading the figure}\par
+The witness $b$ proves overlap on $X$ but is unavailable on $\{a,c\}$. The result on the restricted carrier must be derived anew. A correct answer on one task does not itself demonstrate this transfer of judgment.
+\scope{Chapter 129.3 and 129.6. This is the constructed EX01 card example, not an empirical assessment of learning or instruction. All predicates are complete Boolean assignments on the declared carriers.}
+\xref{FIGURE 1: FOUR REGIONS OF A PREDICATE PAIR}
+\xref{FIGURE 106: FOUR ACTIVITY PROFILES FROM ONE PAIR OF PREDICATES}
+\xref{FIGURE 102: A RECORDED ABSENCE IS NOT AN UNFILLED ENTRY}
+\newpage
+% FIGURE 110
+\figurehead{110}{130}{Two self-undoing operations need not compose to one}
+The collaboration example distinguishes \emph{reversible} from \emph{self-inverse}. Both component operations undo themselves; their composition need not.
+\[
+f^2=g^2=\mathrm{id}_X,\qquad h=g\circ f,\qquad h^{-1}=f\circ g.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\small\sffamily\bfseries] at (2.35,4.65) {Noncommuting case};
+\node[font=\footnotesize] at (2.35,4.18) {$X=\{0,1,2\}$};
+\node[draw,circle,minimum size=8mm] (n0) at (2.15,3.37) {$0$};
+\node[draw,circle,minimum size=8mm] (n2) at (0.92,1.65) {$2$};
+\node[draw,circle,minimum size=8mm] (n1) at (3.40,1.65) {$1$};
+\draw[->,very thick] (n0) to[bend right=15] (n2);
+\draw[->,very thick] (n2) to[bend right=15] (n1);
+\draw[->,very thick] (n1) to[bend right=15] (n0);
+\node[font=\footnotesize] at (2.18,0.91) {$f=(0\,1),\quad g=(1\,2)$};
+\node[font=\footnotesize] at (2.18,0.47) {$h=(0\,2\,1),\quad h^3=\mathrm{id}$};
+\draw[gray!65,dashed] (4.92,0.40)--(4.92,4.75);
+\node[font=\small\sffamily\bfseries] at (7.55,4.65) {Commuting control};
+\node[font=\footnotesize] at (7.55,4.18) {$X=\{00,01,10,11\}$};
+\node[draw,circle,minimum size=9mm] (q00) at (6.35,3.27) {$00$};
+\node[draw,circle,minimum size=9mm] (q11) at (8.77,3.27) {$11$};
+\node[draw,circle,minimum size=9mm] (q01) at (6.35,1.83) {$01$};
+\node[draw,circle,minimum size=9mm] (q10) at (8.77,1.83) {$10$};
+\draw[<->,thick] (q00)--(q11);
+\draw[<->,thick] (q01)--(q10);
+\node[font=\footnotesize] at (7.58,0.86) {$f$: first-bit flip; $g$: second-bit flip};
+\node[font=\footnotesize] at (7.58,0.37) {$fg=gf,\quad h^2=\mathrm{id}$};
+\end{tikzpicture}
+\end{center}
+\[
+(g\circ f)^2=\mathrm{id}_X \quad\Longleftrightarrow\quad g\circ f=f\circ g
+\qquad\text{when }f^2=g^2=\mathrm{id}_X.
+\]
+\capline{Reading the figure}\par
+The left-hand three-cycle refutes unconditional self-inversion. The right-hand bit-flip control verifies a nontrivial commuting case. The general equivalence follows from the inverse formula, not from the two pictures alone.
+\scope{Chapter 130.3--130.5. Finite, constructed operations on explicitly declared carriers. The example models collaboration's proposal, counterexample, and repair; it does not demonstrate empirical productivity of collaboration.}
+\xref{FIGURE 17: TWO-STEP RETURN DOES NOT REQUIRE EXCHANGE}
+\xref{FIGURE 108: A THREE-CYCLE CANNOT BECOME AN EXACT TWO-STATE FLIP}
+\xref{FIGURE 94: A FIXED POINT NEED NOT ATTRACT REPEATED EXCHANGES}
+\newpage
+% FIGURE 111
+\figurehead{111}{131}{A failed repair route is not a proof of necessity}
+The original claim fails because it confuses one restricted repair route with every permitted alternative. The counterexample must survive into the corrected summary.
+\[
+G_4=\{(a,b):a\ge1,\ b\ge1,\ a\le2b,\ a+b\le4\},\qquad (a_0,b_0)=(3,1).
+\]
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ width=11.2cm,height=7.1cm, xmin=0.55,xmax=3.52,ymin=0.45,ymax=3.45,
+ xlabel={$a$},ylabel={$b$},axis lines=left,
+ ticklabel style={font=\small},label style={font=\small},
+ xtick={1,2,3},ytick={1,1.5,2,3}, yticklabels={$1$,$3/2$,$2$,$3$},
+ grid=major,grid style={gray!20},clip=false
+]
+\addplot[draw=none,fill=gray!25] coordinates {(1,1) (2,1) (2.666667,1.333333) (1,3)} -- cycle;
+\addplot[black,dashed,domain=0.8:3.35] {(4-x)};
+\addplot[gray,densely dotted,domain=1:3.35] {x/2};
+\addplot[only marks,mark=*,mark size=2.5pt,black] coordinates {(3,1) (2,1)};
+\addplot[only marks,mark=o,mark size=2.9pt,black] coordinates {(3,1.5)};
+\draw[->,thick] (axis cs:2.94,1.0)--(axis cs:2.07,1.0);
+\draw[->,dashed,thick] (axis cs:3,1.055)--(axis cs:3,1.44);
+\node[anchor=south east,font=\footnotesize] at (axis cs:2.86,0.63) {start $(3,1)$};
+\node[anchor=south west,font=\footnotesize,fill=white] at (axis cs:1.26,1.02) {$(2,1)$ qualifies};
+\node[anchor=west,font=\footnotesize,fill=white,inner sep=2pt] at (axis cs:2.86,2.15) {$(3,3/2)$};
+\node[anchor=west,font=\footnotesize,fill=gray!25] at (axis cs:1.11,2.05) {$G_4$};
+\node[anchor=west,font=\footnotesize,fill=white,inner sep=2pt] at (axis cs:1.65,3.12) {$a+b=4$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\[
+\begin{array}{ll}
+\text{Keep }a=3:\; b\ge3/2\ \Rightarrow\ a+b\ge9/2>4&\text{(fails)},\\[2pt]
+\text{Keep }b=1:\; (a,b)=(2,1)\in G_4&\text{(qualifies).}
+\end{array}
+\]
+\capline{Reading the figure}\par
+A rejected $b$-only route does not imply that both coordinates must change. The retained witness $(2,1)$ defeats that stronger assertion. The corrected text must also state whether reducing $a$ is an available action.
+\scope{Chapter 131.2--131.7, EX06 with budget $R=4$. Shading describes target endpoints, not guaranteed permitted trajectories. The starting point is outside $G_4$; no transition is justified without a declared action model.}
+\xref{FIGURE 27: THE AVAILABLE REPAIR DEPENDS ON THE BOUNDARY}
+\xref{FIGURE 80: A TARGET CAN EXIST WITHOUT A PERMITTED REPAIR}
+\xref{FIGURE 89: A COMPLETED REPAIR NEED NOT ERASE AN INCURRED LOSS}
+\newpage
+% FIGURE 112
+\figurehead{112}{132}{An involution may exchange states or fix them}
+A final worked atlas entry tests a precise question: does returning every state after two applications require every state to move on the first?
+\[
+X=\{0,1,2,3\},\quad J(x)=3-x,\qquad K(x)=(-x)\bmod4.
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+\node[font=\sffamily\bfseries] at (2.5,4.12) {$J$: two exchanged pairs};
+\node[font=\sffamily\bfseries] at (7.85,4.12) {$K$: one exchange, two fixed};
+\foreach \x/\y/\l in {1.2/3.15/0,3.80/3.15/3,1.2/1.77/1,3.80/1.77/2}{
+ \node[circle,draw,minimum size=8mm] (j\l) at (\x,\y) {$\l$};}
+\draw[<->,thick] (j0)--(j3);
+\draw[<->,thick] (j1)--(j2);
+\node[circle,draw,minimum size=8mm] (k0) at (6.40,3.17) {$0$};
+\node[circle,draw,minimum size=8mm] (k2) at (9.18,3.17) {$2$};
+\node[circle,draw,minimum size=8mm] (k1) at (6.40,1.77) {$1$};
+\node[circle,draw,minimum size=8mm] (k3) at (9.18,1.77) {$3$};
+\draw[<->,thick] (k1)--(k3);
+\draw[->,thick] (k0) .. controls (5.60,3.72) and (7.18,3.75) .. (k0);
+\draw[->,thick] (k2) .. controls (8.44,3.75) and (10.00,3.73) .. (k2);
+\node[font=\footnotesize] at (2.5,0.92) {$\operatorname{Fix}(J)=\varnothing$};
+\node[font=\footnotesize] at (7.85,0.92) {$\operatorname{Fix}(K)=\{0,2\}$};
+\end{tikzpicture}
+\end{center}
+\[
+J^2=K^2=\mathrm{id}_X,\qquad
+\operatorname{Fix}(J)=\varnothing\ne\operatorname{Fix}(K).
+\]
+\capline{Reading the figure}\par
+Both maps satisfy the definition of an involution. Only $J$ moves every state. A compact atlas entry must preserve both its defining equation and the extra fixed-point test when that property matters.
+\scope{Chapter 132.1--132.3. Exhaustive finite calculation on the stipulated four-element carrier. The figure settles a formal universal claim, not the interpretation of a particular real-world opposition.}
+\xref{FIGURE 17: TWO-STEP RETURN DOES NOT REQUIRE EXCHANGE}
+\xref{FIGURE 94: A FIXED POINT NEED NOT ATTRACT REPEATED EXCHANGES}
+\xref{FIGURE 108: A THREE-CYCLE CANNOT BECOME AN EXACT TWO-STATE FLIP}
+\end{document}

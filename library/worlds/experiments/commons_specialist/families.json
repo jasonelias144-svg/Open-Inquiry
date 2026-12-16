@@ -1,0 +1,65 @@
+{
+  "bread-circle": {
+    "split": "training-reserve"
+  },
+  "button-tray": {
+    "split": "development"
+  },
+  "cardboard-stage": {
+    "split": "development"
+  },
+  "chimes": {
+    "split": "training-reserve"
+  },
+  "consciousness": {
+    "split": "training-reserve"
+  },
+  "fountain-yard": {
+    "split": "development"
+  },
+  "ink-table": {
+    "split": "development"
+  },
+  "kiln-shelf": {
+    "split": "development"
+  },
+  "listening-booth": {
+    "split": "training-reserve"
+  },
+  "loom-table": {
+    "split": "training-reserve"
+  },
+  "map-desk": {
+    "split": "training-reserve"
+  },
+  "night-watch": {
+    "split": "development"
+  },
+  "orchard-supper": {
+    "split": "development"
+  },
+  "paper-lanterns": {
+    "split": "development"
+  },
+  "pinboard": {
+    "split": "development"
+  },
+  "reading-peace": {
+    "split": "training-reserve"
+  },
+  "shell-cabinet": {
+    "split": "development"
+  },
+  "spool-desk": {
+    "split": "development"
+  },
+  "station-clock": {
+    "split": "development"
+  },
+  "translation-club": {
+    "split": "training-reserve"
+  },
+  "type-cabinet": {
+    "split": "development"
+  }
+}

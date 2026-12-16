@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-20",
+  "phase": "final release",
+  "pdf_path": "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+  "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+  "pdf_pages": 1123,
+  "source_master_path": "BUILD_ROOT/rev20/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+  "source_master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "comparison_pdf": "BUILD_ROOT/rev19/clean_release/pdf/AMTO_Revision_19_Complete.pdf",
+  "checks": [
+    {
+      "name": "urlocc",
+      "command": "'python3' '-I' '-B' 'BUILD_ROOT/rev20/review_source/run_tools/urlocc.py' 'BUILD_ROOT/rev20/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt' 'BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf'",
+      "exit_code": 0,
+      "stdout": "printed occurrences: whole 159, with gaps 0\n"
+    },
+    {
+      "name": "urlgaps",
+      "command": "'python3' '-I' '-B' 'BUILD_ROOT/rev20/review_source/run_tools/urlgaps.py' 'BUILD_ROOT/rev20/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt' 'BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf'",
+      "exit_code": 0,
+      "stdout": "addresses 146: printed whole 146, with gaps 0, not found 0\n"
+    },
+    {
+      "name": "noteindent",
+      "command": "'python3' '-I' '-B' 'BUILD_ROOT/rev20/review_source/run_tools/noteindent2.py' 'BUILD_ROOT/rev19/clean_release/pdf/AMTO_Revision_19_Complete.pdf' 'BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf'",
+      "exit_code": 0,
+      "stdout": "notes compared 119; indented A 50, B 50; changed 0: []\n"
+    },
+    {
+      "name": "overlap_audit",
+      "command": "'python3' '-I' '-B' 'BUILD_ROOT/rev20/review_source/run_tools/audit_url_occurrences.py' 'BUILD_ROOT/rev20/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt' 'BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf' 'BUILD_ROOT/rev20/review_source/K3_FINAL_URL_OVERLAP_AUDIT_20.json'",
+      "exit_code": 0,
+      "stdout": "{\n  \"method\": \"Longest-known-URL-first, nonoverlapping regex; same current-page start and next-400-character convention as supplied urlocc.py.\",\n  \"master_path\": \"BUILD_ROOT/rev20/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt\",\n  \"master_sha256\": \"66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37\",\n  \"pdf_path\": \"BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf\",\n  \"pdf_sha256\": \"3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d\",\n  \"pdf_pages\": 1123,\n  \"source_occurrences\": 156,\n  \"source_distinct\": 146,\n  \"pdf_whole_nonoverlapping_occurrences\": 157,\n  \"pdf_whitespace_removed_nonoverlapping_occurrences\": 157,\n  \"pdf_distinct_whole_nonoverlapping\": 146,\n  \"supplied_style_overlapping_occurrence_count\": 159,\n  \"overlapping_count_excess\": 2,\n  \"known_substring_pairs\": [\n    {\n      \"short\": \"https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/\",\n      \"long\": \"https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/soprano.ily\",\n      \"long_source_occurrences\": 1\n    },\n    {\n      \"short\": \"https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/\",\n      \"long\": \"https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/alto.ily\",\n      \"long_source_occurrences\": 1\n    }\n  ],\n  \"per_url_count_differences\": [\n    {\n      \"url\": \"https://creativecommons.org/publicdomain/zero/1.0/\",\n      \"source\": 1,\n      \"pdf_whole\": 2,\n      \"pdf_whitespace_removed\": 2\n    }\n  ],\n  \"cc0_license_pdf_pages\": [\n    2,\n    1123\n  ]\n}\n"
+    }
+  ],
+  "counts": {
+    "source_url_occurrences": 156,
+    "distinct_urls": 146,
+    "actual_printed_nonoverlapping_occurrences": 157,
+    "printed_occurrences_with_gaps": 0,
+    "distinct_urls_missing": 0,
+    "supplied_tool_matches": 159,
+    "supplied_overlapping_prefix_match_excess": 2,
+    "notes_compared": 119,
+    "previous_indented": 50,
+    "final_indented": 50,
+    "changed_indent_status": 0
+  },
+  "finding": "PASS. All recognized source URLs are present and printed whole. Additional genuine PDF occurrence is CC0 on the copyright page (also on the final license page). Two extra supplied-tool matches are overlapping Mutopia directory prefixes. All 119 notes retain their previous indentation classification.",
+  "scope": "Independent execution of fully inspected supplied scripts plus independent overlap-aware audit. Printed URL text/geometry checks; not external-link availability or a whole-book visual/proof audit.",
+  "overlap_audit": "K3_FINAL_URL_OVERLAP_AUDIT_20.json",
+  "reusable_overlap_audit": "run_tools/audit_url_occurrences.py"
+}

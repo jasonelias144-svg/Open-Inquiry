@@ -1,0 +1,42 @@
+{
+  "smoke": {
+    "fit": [
+      "bell-without-sound",
+      "smudged-score",
+      "role-swap"
+    ],
+    "validation": [
+      "unreported-dream",
+      "no-answer-yet",
+      "whose-analogy"
+    ]
+  },
+  "evidence": {
+    "fit": [
+      "bell-without-sound",
+      "smudged-score",
+      "role-swap",
+      "map-legend",
+      "map-name",
+      "loom-swap",
+      "loom-sample",
+      "bread-variables",
+      "bread-memory",
+      "booth-cut",
+      "booth-air",
+      "translation-ambiguity",
+      "translation-play",
+      "reading-invited",
+      "reading-attended",
+      "name-unchecked",
+      "name-checked",
+      "booth-floor-wait",
+      "booth-floor-ask"
+    ],
+    "validation": [
+      "unreported-dream",
+      "no-answer-yet",
+      "whose-analogy"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+PASS D1 changed lines = CHANGES_20.tsv
+PASS D2 every change names a read-log row
+PASS D3 formulas and emphasis well formed on changed lines
+PASS D4 whole-book notation rules
+PASS D5 no pointer to the group's own texts
+PASS D6 every note called out
+PASS D7 the variable a is never plain text in the listed places
+PASS D8 probability written \Pr
+PASS D9 Appendix L consistent
+PASS D10 EX09 interval K and Chapter 101 half-width r
+checks failed: 0

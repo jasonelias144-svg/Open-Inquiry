@@ -1,0 +1,18 @@
+% Source: Master 19, section 32.5, five typed connections.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[TOO diagram node] (M) at (-2.6,0) {Mira};
+\node[TOO diagram node] (S) at (2.6,0) {Sol};
+\node[TOO diagram node] (P) at (0,-2.25) {Proposal \(p\)};
+\draw[TOO diagram arrow] (M.north) to[out=55,in=125]
+  node[TOO diagram label,above,pos=.5]{sends-to} (S.north);
+\draw[TOO diagram arrow] (M.east) --
+  node[TOO diagram label,above,pos=.5]{trusts} (S.west);
+\draw[TOO diagram arrow] (S.south west) to[out=205,in=-25]
+  node[TOO diagram label,below,pos=.5]{approval-condition} (M.south east);
+\draw[TOO diagram arrow] (M.south west) to[out=-115,in=165]
+  node[TOO diagram label,left,pos=.53]{supports} (P.west);
+\draw[TOO diagram arrow] (S.south east) to[out=-65,in=15]
+  node[TOO diagram label,right,pos=.53]{opposes} (P.east);
+\end{tikzpicture}
+\end{center}

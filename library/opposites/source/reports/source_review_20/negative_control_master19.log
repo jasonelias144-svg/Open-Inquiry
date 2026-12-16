@@ -1,0 +1,56 @@
+FAIL D1 changed lines = CHANGES_20.tsv (221)
+      1430: listed but unchanged
+      1435: listed but unchanged
+      1447: listed but unchanged
+      7693: listed but unchanged
+      7703: listed but unchanged
+      7711: listed but unchanged
+PASS D2 every change names a read-log row
+PASS D3 formulas and emphasis well formed on changed lines
+FAIL D4 whole-book notation rules (58)
+      \ln at 7693: Let \(g(x)=\ln x\) on the positive real numbers. With \(f(x)=1/x\) as above,
+      \ln at 7703: (g\circ f)(x)=\ln(1/x)=-\ln x.
+      \ln at 7711: (f\circ g)(x)=\frac1{\ln x}.
+      \ln at 7768: y=\ln(Q/Q_0)
+      \ln at 7779: \ln(Q/Q_1)=\ln(Q/Q_0)+\ln(Q_0/Q_1).
+      \ln at 7785: For a signed nonzero quantity, taking \(\ln(|Q|/Q_0)\) records magnitude.
+FAIL D5 no pointer to the group's own texts (17)
+      the project's at 14401
+      The source's practical aim at 26942
+      Codex at 27138
+      strategic caution at 27669
+      Principle of Non-defeat at 27783
+      practical sources at 27977
+FAIL D6 every note called out (40)
+      [101] not called out
+      [102] not called out
+      [103] not called out
+      [104] not called out
+      [105] not called out
+      [106] not called out
+FAIL D7 the variable a is never plain text in the listed places (16)
+      Action a enables at 11378
+      disabling a concerns at 12144
+      violates a's at 12146
+      let a now at 12370
+      Doubling a reduces at 12380
+      keeping a fixed at 16498
+FAIL D8 probability written \Pr (6)
+      11340: Both models give probability one half to \((X,Y)=(0,0)\) and one half to \((1,1)
+      18917: | Preparation and local tests | \(P(+,+)\) | \(P(+,-)\) | \(P(-,+)\) | \(P(-,-)\
+      18990: P(s,t\mid a,b)=\frac{1-st\,a\cdot b}{4},
+      19073: P(s,t\mid x,y)
+      19075: P_A(s\mid x,\lambda)P_B(t\mid y,\lambda).
+      32614: B.8 row still lists probability
+FAIL D9 Appendix L consistent (3)
+      register page drops at Figure 5
+      register page drops at Figure 15
+      register page drops at Figure 34
+FAIL D10 EX09 interval K and Chapter 101 half-width r (8)
+      Appendix F interval
+      26459: R in 101.7-101.8: 0\le D<\omega_0b,\qquad R=b-\frac{D}{\omega_0}>0.
+      26462: R in 101.7-101.8: Here \(p\) is the support control, not a person's decision or will. Wi
+      26464: R in 101.7-101.8: An amplitude-admissible command need not preserve this set. At \(\xi=R
+      26467: R in 101.7-101.8: \omega_0(R-p)+D\le0
+      26482: R in 101.7-101.8: \qquad |\hat\xi|+w(\tau)\le R.
+checks failed: 8

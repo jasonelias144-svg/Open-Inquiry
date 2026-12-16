@@ -1,0 +1,357 @@
+{
+  "date": "2026-11-20",
+  "associated_final_pdf": "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+  "associated_final_pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+  "associated_final_pdf_pages": 1123,
+  "locked_master20_sha256": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+  "final_master20_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "source_scope": "Independent review of supplied changed source and targeted context, not a new whole-book proof audit. Source-only evidence preserves its original input identities.",
+  "final_pdf_scope": "Printed recognized URL presence and gap counts, preserved note-indent classification, and manual visual review of30 selected pages covering31 anchors.",
+  "final_k3_counts": {
+    "actual_printed_url_occurrences": 157,
+    "distinct_urls": 146,
+    "supplied_overlapping_matches": 159,
+    "notes_compared": 119,
+    "previous_and_final_indented": 50,
+    "changed_indent_classifications": 0
+  },
+  "visual_reviewed_pages": 30,
+  "visual_target_defects_found": 0,
+  "files": [
+    {
+      "path": "FINAL_TARGETED_VISUAL_REVIEW_20.md",
+      "bytes": 7041,
+      "sha256": "785feb8e7ce6fc58007c32003edbb246f4b57cd976a01db607d3f44254c75792"
+    },
+    {
+      "path": "K3_FINAL_URL_OVERLAP_AUDIT_20.json",
+      "bytes": 25982,
+      "sha256": "1454eb8d1dd4c5bf6af0555bffd4c70c824e707da482a068fd08fc06ef47486d"
+    },
+    {
+      "path": "K3_FINAL_VALIDATION_20.json",
+      "bytes": 5298,
+      "sha256": "aad212ce359f357a7e6e16b4a280ec7236d5f69dd59223af99747784e544a743"
+    },
+    {
+      "path": "K3_FINAL_VALIDATION_20.md",
+      "bytes": 2870,
+      "sha256": "cc61c125abc93e1816c62adb1b2f41b0205a5e974ba05e3e0ef2b7cb65912d4e"
+    },
+    {
+      "path": "READ_LOG_DISPOSITION_20.tsv",
+      "bytes": 10945,
+      "sha256": "eb944beb034a9d5eeede8857a62d042859f726352bc25c9175dbf4381caf36a0"
+    },
+    {
+      "path": "RENDERED_RISK_TARGETS_20.md",
+      "bytes": 4258,
+      "sha256": "b2223f11e1fe11b25650a9ed0ec20ae2c64170295e32d2355ddd5aa0df6c82fe"
+    },
+    {
+      "path": "SOURCE_REVIEW_20.md",
+      "bytes": 18363,
+      "sha256": "4e80d31df5d402ed5bbbd84e1f93da1e34067ac0008d6335a45da58718d0c673"
+    },
+    {
+      "path": "URL_FOLLOWUP_20.json",
+      "bytes": 1534,
+      "sha256": "a6f287b9ae2f12ed8f35c76b7acacc00db57923824414bce3757e9bc884ce525"
+    },
+    {
+      "path": "check_master20.log",
+      "bytes": 445,
+      "sha256": "4c1a768127b189cd5dbf8fba307bfaf43771dc2ad2858babdca22299c61a0edb"
+    },
+    {
+      "path": "contexts/risk_appendices.txt",
+      "bytes": 9476,
+      "sha256": "a83a6c47addc0efd5eef42f5b471b00143bdae18229ee9a11f04a380f0ea01f0"
+    },
+    {
+      "path": "contexts/risk_math_1.txt",
+      "bytes": 17641,
+      "sha256": "1f9da62a1186b092fca7d61ea898b3f885107c3e2ffc7ffecd0bb1ba47d5a3f4"
+    },
+    {
+      "path": "contexts/risk_math_2.txt",
+      "bytes": 23678,
+      "sha256": "73dcd8e81cd358191a08c0c12a6003ce7f79938dd8f55e0e7fca5002c9b2f45c"
+    },
+    {
+      "path": "contexts/risk_notation.txt",
+      "bytes": 20825,
+      "sha256": "24d96f325be343c13a45ce062414bd1d36d6c47362edc945404d978b24cc6f8b"
+    },
+    {
+      "path": "contexts/risk_references.txt",
+      "bytes": 30041,
+      "sha256": "9a72c3a8b5de87e56dbc4fe9ce045ee1b633b3de610a09e9367ec1486b233127"
+    },
+    {
+      "path": "executed_checks.json",
+      "bytes": 8434,
+      "sha256": "c2d886c9ca2d8d2e460c2c716bfec4f9d52d9de052ba16df6e8ef1ad5a89145f"
+    },
+    {
+      "path": "final_visual/page_0136.png",
+      "bytes": 117931,
+      "sha256": "03d1598140dfbf221af7d2a2e1e3f72c5a4c3bfc7ea24972220b90fe9c5d126f"
+    },
+    {
+      "path": "final_visual/page_0162.png",
+      "bytes": 154615,
+      "sha256": "ba47daa63aca4ef911dfd6ead9e4a710595f9e4e2e29ea44dde314e65906234e"
+    },
+    {
+      "path": "final_visual/page_0297.png",
+      "bytes": 145375,
+      "sha256": "dd4441a70ecbbf311e543b50d2f83523dc9f7a1e11f31c43c5bb0b2c24e8438d"
+    },
+    {
+      "path": "final_visual/page_0298.png",
+      "bytes": 145242,
+      "sha256": "f8c0370bc5b93673dc50719efccb7dfa0cf6f8a8abfc0afdd89612a59e2d4975"
+    },
+    {
+      "path": "final_visual/page_0319.png",
+      "bytes": 151572,
+      "sha256": "ca683b619b1ef7b13102db2143b4432bee8a01a193d7f983e4c42b5038fc0ab5"
+    },
+    {
+      "path": "final_visual/page_0343.png",
+      "bytes": 129675,
+      "sha256": "95aba11dd5d12ee0ed12f04802c5a3f9dbbc3c8f32e78d5a561ddf47136a58c6"
+    },
+    {
+      "path": "final_visual/page_0353.png",
+      "bytes": 153589,
+      "sha256": "66b16458c9ffc61328385710a7da8a74b4e98369dd65cd381d1a44176767c0e9"
+    },
+    {
+      "path": "final_visual/page_0389.png",
+      "bytes": 156652,
+      "sha256": "434f709821edc3fe7252cb9589c4056e1e3a1fe00057955404a80e24e2b41620"
+    },
+    {
+      "path": "final_visual/page_0391.png",
+      "bytes": 164502,
+      "sha256": "2c5d30204a5523f7a999f59a95b094228ea429e08991e35d5dcbb752517dabff"
+    },
+    {
+      "path": "final_visual/page_0416.png",
+      "bytes": 145752,
+      "sha256": "63b4795eb1509177b9530908df22644aa733967589c3b39b11b7548985a32234"
+    },
+    {
+      "path": "final_visual/page_0486.png",
+      "bytes": 99022,
+      "sha256": "c1fb7ab36a5e2ed4957ffd762b912694b47148a94d137aba325b28ca4e970905"
+    },
+    {
+      "path": "final_visual/page_0488.png",
+      "bytes": 127112,
+      "sha256": "be9e75fde012476e1a66910a5a115da5ea8f63bfc0c3cdf82a0a14903bc393c3"
+    },
+    {
+      "path": "final_visual/page_0489.png",
+      "bytes": 133661,
+      "sha256": "10647e6c50ffbe572991f82574ec33dc25995904b59bfefb61048aefbc4ac4f2"
+    },
+    {
+      "path": "final_visual/page_0492.png",
+      "bytes": 142419,
+      "sha256": "be8bdc45db4a9a5f1b062c748f514009bf0fc0c9e9a6c368d43369d585614e2b"
+    },
+    {
+      "path": "final_visual/page_0503.png",
+      "bytes": 130209,
+      "sha256": "bbf17346ce9c8fdd1ec147d4d8dd32f28aff255fa54083be509adc3b86ef1d05"
+    },
+    {
+      "path": "final_visual/page_0605.png",
+      "bytes": 154898,
+      "sha256": "e1061191004fc7395e4fcaa252a3a62f496b9e7442b7727a1d00072079f3aa1f"
+    },
+    {
+      "path": "final_visual/page_0629.png",
+      "bytes": 146165,
+      "sha256": "a2db71eb9456bc63d73ba4f67282057f8853241ea1b41114c6f32964890f74cb"
+    },
+    {
+      "path": "final_visual/page_0760.png",
+      "bytes": 167360,
+      "sha256": "d34156b166da5fb59fffd9c8d4b40e918dbf9cdf3ee883b7752457a05b96793f"
+    },
+    {
+      "path": "final_visual/page_0763.png",
+      "bytes": 146181,
+      "sha256": "e1a47e57c59017bfc61f9d668e1c08180f7da0f76b956c31ec77fd5623a11deb"
+    },
+    {
+      "path": "final_visual/page_0764.png",
+      "bytes": 166842,
+      "sha256": "7d8045baa2fbca4ba1620d5edc184e46aaefccd2c711fc549945effb197b01bb"
+    },
+    {
+      "path": "final_visual/page_0784.png",
+      "bytes": 166083,
+      "sha256": "94b30cfe0fb9fc86a88c03f370415b42f3db09714d6f4c1c06763b0682a488ce"
+    },
+    {
+      "path": "final_visual/page_0790.png",
+      "bytes": 129005,
+      "sha256": "4b01cd76aea9e0a1d24609e059554d607f81442d237344d5715163092a991f05"
+    },
+    {
+      "path": "final_visual/page_1016.png",
+      "bytes": 140840,
+      "sha256": "4928558348fde30079b4ec410d2d47044bc7f8f6db38ab6c3f99c432b4d35d9a"
+    },
+    {
+      "path": "final_visual/page_1025.png",
+      "bytes": 136157,
+      "sha256": "ccd9ab63d5185954e47cf381470686d71f2e30c86bb7078edfff82ecc702c613"
+    },
+    {
+      "path": "final_visual/page_1046.png",
+      "bytes": 142609,
+      "sha256": "3702de0d4eeda5a0bd4cca50763ee9ec6b5afc1e61e569ade2f0caab9d65cb6b"
+    },
+    {
+      "path": "final_visual/page_1049.png",
+      "bytes": 134509,
+      "sha256": "6866f4c80729e5843e0718a4ecffb080b8e491e4f9e4bdcb24ac7eb675ba2e77"
+    },
+    {
+      "path": "final_visual/page_1050.png",
+      "bytes": 150764,
+      "sha256": "00f5a104014b029877a9a4a546989c8ae748c8ba6b47f6aee7e7d622d254d60e"
+    },
+    {
+      "path": "final_visual/page_1099.png",
+      "bytes": 134882,
+      "sha256": "38d9ed8817ae7738853518ead46597fca99d0ef209cdd663c0d775db5d690e4e"
+    },
+    {
+      "path": "final_visual/page_1100.png",
+      "bytes": 213509,
+      "sha256": "cae2eba530f16da51908dfd2f879793266b77c4d545da1caa68029e01acd2b15"
+    },
+    {
+      "path": "final_visual/page_1102.png",
+      "bytes": 214053,
+      "sha256": "633fb46dbf0a5cbb3406ec00af485adc52432d9952f6a82fbdda8381c8ed987f"
+    },
+    {
+      "path": "final_visual/render_manifest.json",
+      "bytes": 54135,
+      "sha256": "bc4f6b7004c65324d91a85452f52ba4a95b7f7c061ffa63499951ad0dabb3e48"
+    },
+    {
+      "path": "k3_final_noteindent.log",
+      "bytes": 55,
+      "sha256": "23fd1a335a37391e2a77ae6bbed23a56de61989b235d985a2943b4b6a58d1b3b"
+    },
+    {
+      "path": "k3_final_overlap_audit.log",
+      "bytes": 1668,
+      "sha256": "64dfc38844d19e071fdb6cc855a058d5149d5e8325206a354addaa9c5994b1b5"
+    },
+    {
+      "path": "k3_final_urlgaps.log",
+      "bytes": 59,
+      "sha256": "b5a5f99717fbbf6a71c0b522821259aa91b30d63c7ba0bac8478650041d4552d"
+    },
+    {
+      "path": "k3_final_urlocc.log",
+      "bytes": 44,
+      "sha256": "ce3c36e864a972d2bc6b3ecf16c53d9706c3902df636d7d0b55f8176ec69d7fa"
+    },
+    {
+      "path": "k3_tool_reading.json",
+      "bytes": 885,
+      "sha256": "5d2144334cf8b8465a4a70bd4685f15eb68f9866d8062ec4f2d9b5a3a60c7376"
+    },
+    {
+      "path": "negative_control_master19.log",
+      "bytes": 2510,
+      "sha256": "7e355ec0712548f030983606f6d78d5d1c8164dae7804ef00db6947f93e4347f"
+    },
+    {
+      "path": "planted_faults.log",
+      "bytes": 1520,
+      "sha256": "3497e0687265d96382c5ac6d87afdcc78ee0eeb8403fa6632473f45a1d035995"
+    },
+    {
+      "path": "run_tools/audit_url_occurrences.py",
+      "bytes": 4091,
+      "sha256": "c210b14dddce60e64d4292dc1d0cb6136402930378316783196b317bd8526665"
+    },
+    {
+      "path": "run_tools/check20.py",
+      "bytes": 9953,
+      "sha256": "6565402c58cbc3b5384ad53dbb602e41ce4d5aea5f2f88e148d6bac42ae6b04c"
+    },
+    {
+      "path": "run_tools/noteindent2.py",
+      "bytes": 1036,
+      "sha256": "d2ab847ae349828cc137b35c30f75dc34575b47ca2a7018e2ca2061b21cc5df7"
+    },
+    {
+      "path": "run_tools/patch/edits_a.py",
+      "bytes": 3023,
+      "sha256": "682ce1a245536acdea946e2c7e5536b1815fae3d141c5f1f02f091638faedbe2"
+    },
+    {
+      "path": "run_tools/patch/edits_b.py",
+      "bytes": 4692,
+      "sha256": "a4f114c850ee378918827195845a9d58184d65a6d00c6f647c6c81f85692934e"
+    },
+    {
+      "path": "run_tools/patch/edits_c.py",
+      "bytes": 4815,
+      "sha256": "ed7a30f9cf828f336cab54888589eb52dc5abc42b2a648caa6dd35cb9c357d53"
+    },
+    {
+      "path": "run_tools/patch/edits_d.py",
+      "bytes": 7096,
+      "sha256": "79b788530504c23e86f6ae92727b9a986068b915e94164a623e17fe6c42ea629"
+    },
+    {
+      "path": "run_tools/patch/make20.py",
+      "bytes": 10579,
+      "sha256": "3f1f723dcc18ec7c05e84a32589668415ff5a5f93fa620d3fa87b16ba804c876"
+    },
+    {
+      "path": "run_tools/planted20.py",
+      "bytes": 4637,
+      "sha256": "5f989d4f8155e587c7d7d295046779bbe59d25c8a775a0056442ce9ae69ae5b3"
+    },
+    {
+      "path": "run_tools/render_review_pages.py",
+      "bytes": 4027,
+      "sha256": "5f182282a850d25b78864d15f3c9a9848ddbd13ca8f82c77c60c48c99a2861f0"
+    },
+    {
+      "path": "run_tools/urlgaps.py",
+      "bytes": 972,
+      "sha256": "3fa43d494f772804ecebc255243aaa343e545700b6ed24e12dc9f65ea4fa7b06"
+    },
+    {
+      "path": "run_tools/urlocc.py",
+      "bytes": 1260,
+      "sha256": "e9b101f3dc99260322a60d59dbd816e89515f2bc3b9d563fd29554424ecebaba"
+    },
+    {
+      "path": "source_audit.json",
+      "bytes": 11718,
+      "sha256": "1f18e38c179b02790e0072803072124b3cdc94a22b225dad82f491fdfc53cbdc"
+    },
+    {
+      "path": "visual_target_anchors.json",
+      "bytes": 2822,
+      "sha256": "90f0456d8441b3efdeb066f09fd1df7eb8834daab381c0cef8f88f0d08ab3562"
+    }
+  ]
+}

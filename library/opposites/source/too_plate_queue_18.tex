@@ -1,0 +1,34 @@
+% AMTO Revision 18: FIFO full-page plates at a completed text-page boundary.
+% Avoid afterpage's output-routine \aftergroup, which the bundled XeTeX drops.
+% A longtable owns its output routine until the environment finishes.
+\makeatletter
+\newif\ifTOOlongtable
+\newif\ifTOOplacingplate
+\newtoks\TOOplatequeue
+\AddToHook{env/longtable/begin}{\global\TOOlongtabletrue}
+\AddToHook{env/longtable/after}{\global\TOOlongtablefalse}
+\newcommand{\TOOqueueplate}[2]{%
+  \global\TOOplatequeue\expandafter{\the\TOOplatequeue\TOOemitplate{#1}{#2}}}
+\newcommand{\TOOemitplate}[2]{%
+  \begingroup
+    \AddToShipoutPictureBG*{\AtPageCenter{\makebox(0,0){%
+      \includegraphics[page=#1,width=.90\paperwidth,height=.90\paperheight,keepaspectratio]{#2}}}}%
+    \setbox\@outputbox\vbox to\textheight{\vfil}%
+    \thispagestyle{plain}%
+    \TOOoriginaloutputpage
+  \endgroup}
+\def\TOOdrainplates{%
+  \ifTOOlongtable\else
+    \ifTOOplacingplate\else
+      \global\TOOplacingplatetrue
+      \begingroup
+        \edef\TOOpending{\unexpanded\expandafter{\the\TOOplatequeue}}%
+        \global\TOOplatequeue{}%
+        \TOOpending
+      \endgroup
+      \global\TOOplacingplatefalse
+    \fi
+  \fi}
+\let\TOOoriginaloutputpage\@outputpage
+\def\@outputpage{\TOOoriginaloutputpage\TOOdrainplates}
+\makeatother

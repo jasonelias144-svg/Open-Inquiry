@@ -1,0 +1,14 @@
+{
+  "revision": 19,
+  "tex_file": "Volume_III.tex",
+  "counts": {
+    "short_tables_boxed": 107,
+    "witness_table_column_widths": 1,
+    "long_table_leadins_in_first_head": 6,
+    "table_leadins_kept": 71,
+    "display_leadins_joined": 235,
+    "display_continuations_joined": 10
+  },
+  "input_sha256": "44258370186f0666da9ccec43b935638f891c2885c48e169eae22051fc3e134c",
+  "output_sha256": "1dc873f073b79016ef862996dbbae938d03913ed52f17a61d8e673db29e495a3"
+}

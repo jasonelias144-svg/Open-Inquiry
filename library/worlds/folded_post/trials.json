@@ -1,0 +1,74 @@
+[
+  {
+    "mode": "matched",
+    "bells": 2,
+    "reachable": 20,
+    "roundtrip_directions": 18,
+    "indirect": 10,
+    "multihop": 2
+  },
+  {
+    "mode": "matched",
+    "bells": 3,
+    "reachable": 31,
+    "roundtrip_directions": 30,
+    "indirect": 21,
+    "multihop": 8
+  },
+  {
+    "mode": "matched",
+    "bells": 4,
+    "reachable": 40,
+    "roundtrip_directions": 36,
+    "indirect": 30,
+    "multihop": 17
+  },
+  {
+    "mode": "brass",
+    "bells": 2,
+    "reachable": 32,
+    "roundtrip_directions": 28,
+    "indirect": 22,
+    "multihop": 6
+  },
+  {
+    "mode": "brass",
+    "bells": 3,
+    "reachable": 46,
+    "roundtrip_directions": 44,
+    "indirect": 36,
+    "multihop": 12
+  },
+  {
+    "mode": "brass",
+    "bells": 4,
+    "reachable": 52,
+    "roundtrip_directions": 52,
+    "indirect": 42,
+    "multihop": 18
+  },
+  {
+    "mode": "open",
+    "bells": 2,
+    "reachable": 54,
+    "roundtrip_directions": 52,
+    "indirect": 22,
+    "multihop": 6
+  },
+  {
+    "mode": "open",
+    "bells": 3,
+    "reachable": 56,
+    "roundtrip_directions": 56,
+    "indirect": 24,
+    "multihop": 6
+  },
+  {
+    "mode": "open",
+    "bells": 4,
+    "reachable": 56,
+    "roundtrip_directions": 56,
+    "indirect": 24,
+    "multihop": 6
+  }
+]

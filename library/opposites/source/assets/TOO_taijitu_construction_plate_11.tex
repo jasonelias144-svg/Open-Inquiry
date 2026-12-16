@@ -1,0 +1,82 @@
+% Rev11: labels separated from dimension lines by open breaks; pure black origin.
+% An exact black-and-white construction plate. Coordinates and arcs are specified,
+% not approximated by polylines. O is the origin and the two lobe centres are C+/C-.
+\documentclass[border=0pt]{standalone}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\begin{document}
+\begin{minipage}[t]{6.55in}
+\centering
+{\sffamily\bfseries\normalsize CONSTRUCTION PLATE}\par
+\vspace{3pt}
+{\sffamily\small The unit circle, the two lobes, and their transformation}\par
+\vspace{7pt}
+\begin{tikzpicture}[x=2.80cm,y=2.80cm]
+ \useasboundingbox (-1.95,-1.87) rectangle (2.10,1.78);
+ % Exact filled region.
+ \path[fill=black] (0,1) arc[start angle=90,end angle=-90,radius=1]
+   arc[start angle=270,end angle=450,radius=.5]
+   arc[start angle=270,end angle=90,radius=.5] -- cycle;
+ \draw[black,line width=.72pt] (0,0) circle[radius=1];
+ \fill[white] (0,.5) circle[radius={1/6}];
+ \fill[black] (0,-.5) circle[radius={1/6}];
+ % Full construction circles; dotted, exactly radius 1/2.
+ \draw[black!48,densely dotted,line width=.48pt] (0,.5) circle[radius=.5];
+ \draw[black!48,densely dotted,line width=.48pt] (0,-.5) circle[radius=.5];
+ % Uniform grey Cartesian coordinate axes and quarter ticks.
+ \draw[-{Stealth[length=1.9mm,width=1.2mm]},black!43,line width=.82pt] (-1.39,0)--(1.39,0);
+ \draw[-{Stealth[length=1.9mm,width=1.2mm]},black!43,line width=.82pt] (0,-1.39)--(0,1.39);
+ \foreach \t in {-1,-.75,-.5,-.25,.25,.5,.75,1} {
+   \draw[black!43,line width=.82pt] (\t,-.023)--(\t,.023);
+   \draw[black!43,line width=.82pt] (-.023,\t)--(.023,\t);
+ }
+ \fill[black] (0,0) circle[radius=.008];
+ \node[font=\scriptsize,anchor=north east,inner sep=0pt] at (-1.115,-.095) {$-1$};
+ \node[font=\scriptsize,anchor=north west,inner sep=0pt] at (1.115,-.095) {$1$};
+ \node[font=\scriptsize,anchor=south east,inner sep=0pt] at (-.095,1.11) {$1$};
+ \node[font=\scriptsize,anchor=north east,inner sep=0pt] at (-.095,-1.11) {$-1$};
+ \node[font=\small,anchor=west,inner sep=0pt] at (1.42,.08) {$x$};
+ \node[font=\small,anchor=south,inner sep=0pt] at (.08,1.42) {$y$};
+ % Centre definitions as dimensioned points, kept outside filled portions.
+ \fill[black!43] (0,.5) circle[radius=.012];
+ \fill[black!43] (0,-.5) circle[radius=.012];
+ % Diameter D: extensions at x= +/-1 and dimension line lower than circle.
+ \draw[black!50,line width=.47pt] (-1,-1.03)--(-1,-1.56) (1,-1.03)--(1,-1.56);
+ \draw[{Stealth[length=1.6mm]}-,black!50,line width=.47pt] (-1,-1.50)--(-.17,-1.50);
+ \draw[-{Stealth[length=1.6mm]},black!50,line width=.47pt] (.17,-1.50)--(1,-1.50);
+ \node[font=\scriptsize,fill=white,inner sep=2pt] at (0,-1.50) {$D$};
+ % Half diameter from origin to the right edge, outside circle above.
+ \draw[black!50,line width=.47pt] (0,1.04)--(0,1.65) (1,1.04)--(1,1.65);
+ \draw[{Stealth[length=1.6mm]}-,black!50,line width=.47pt] (0,1.58)--(.29,1.58);
+ \draw[-{Stealth[length=1.6mm]},black!50,line width=.47pt] (.71,1.58)--(1,1.58);
+ \node[font=\scriptsize,fill=white,inner sep=2pt] at (.5,1.58) {$D/2$};
+ % Quarter diameter along top edge to eye centre; right-side line.
+ \draw[black!50,line width=.47pt] (1.04,1)--(1.79,1) (.19,.5)--(1.79,.5);
+ \draw[{Stealth[length=1.6mm]}-{Stealth[length=1.6mm]},black!50,line width=.47pt] (1.72,.5)--(1.72,1);
+ \node[font=\scriptsize,fill=white,inner sep=2pt,anchor=west] at (1.89,.75) {$D/4$};
+ % Eye diameter: dimension line left of eye to avoid crossing the yin-yang.
+ \draw[black!50,line width=.47pt] (-.18,1/3)--(-1.57,1/3) (-.18,2/3)--(-1.57,2/3);
+ \draw[{Stealth[length=1.5mm]}-{Stealth[length=1.5mm]},black!50,line width=.47pt] (-1.50,1/3)--(-1.50,2/3);
+ \node[font=\scriptsize,fill=white,inner sep=2pt,anchor=east] at (-1.72,.5) {$D/6$};
+\end{tikzpicture}\par
+\vspace{4pt}
+\begin{minipage}{6.25in}
+\setlength{\parindent}{0pt}
+\sffamily\footnotesize
+\textbf{Geometry and transformations}\par\vspace{5pt}
+\normalfont\small
+\(x^{2}+y^{2}=1,\qquad C_{\pm}=(0,\pm\tfrac12),\qquad r_{\mathrm{lobe}}=\tfrac12,\quad r_{\mathrm{eye}}=\tfrac16.\)\par\vspace{5pt}
+\(D_{\mathrm{eye}}:D_{\mathrm{lobe}}:D_{\mathrm{outer}}=1:3:6.\)\par\vspace{5pt}
+\(x=-\sqrt{\tfrac14-(y-\tfrac12)^2},\quad 0\leq y\leq 1\)\par\vspace{4pt}
+\(x=\sqrt{\tfrac14-(y+\tfrac12)^2},\quad -1\leq y\leq 0.\)\par\vspace{5pt}
+\((x,y)\mapsto(-x,-y)\) exchanges the black and white regions.\par\vspace{4pt}
+\(\operatorname{Area}_{\mathrm{black}}=\operatorname{Area}_{\mathrm{white}}=\tfrac\pi2,\qquad \operatorname{Area}_{\mathrm{each\ eye}}=\tfrac\pi{36}.\)\par\vspace{6pt}
+{\footnotesize\itshape A sine wave may resemble the S-curve; it is not the curve's equation.}\par
+\end{minipage}
+\end{minipage}
+\end{document}

@@ -1,0 +1,349 @@
+label	kind	register	section	line_in_master_16	line_in_master_15	paragraph_split	first_words	claude_note
+Definition 1.2.1	Definition		1.2	394	392	no	We call an arrangement of represented things, their relations, and	configuration
+Result 3.6.1 (G03)	Result	G03	3.6	1251	1248	no	A separate comparison shows what restriction preserves. Retain the	restriction preserves relative complement
+Definition 4.2.1	Definition		4.2	1481	1477	no	For this classical fragment, we call a pair contrary when its	contrary (first definition)
+Definition 10.1.1	Definition		10.1	4010	4005	no	A carrier is a declared set of cases.	carrier
+Definition 10.1.2	Definition		10.1	4033	4027	no	The active carrier is the collection over	active carrier
+Result 10.3.1	Result		10.3	4122	4115	no	The convention also matters for self-pairing.	no predicate is its own classical complement on a nonempty carrier
+Definition 10.4.1	Definition		10.4	4134	4126	no	A sort declares the kind of input or object	sort
+Definition 10.7.1	Definition		10.7	4314	4303	yes	Suppose a property is defined	eligible lack
+Definition 10.8.1	Definition		10.8	4343	4331	no	A context holds the conditions	context
+Definition 11.1.1	Definition		11.1	4516	4503	no	A bearer is something to which a condition	bearer
+Definition 11.1.2	Definition		11.1	4520	4506	no	A property is the feature being attributed	property, predicate
+Definition 11.1.3	Definition		11.1	4531	4516	no	An assertion puts a claim forward.	assertion
+Definition 11.2.1	Definition		11.2	4554	4538	no	The extension of a unary predicate is	extension, unary
+Definition 11.5.1	Definition		11.5	4703	4686	no	A predicate can have more than	binary predicate, relation
+Definition 11.5.2	Definition		11.5	4746	4728	no	The number of argument places	arity
+Definition 12.1.1	Definition		12.1	5048	5029	no	Define:	the four regions (Define: + table)
+Result 12.2.1	Result		12.2	5094	5074	no	The classical membership decisions exhaust	every case lies in at least one region
+Result 12.3.1 (G01)	Result	G01	12.3	5137	5116	no	Together with coverage, this proves	every case in exactly one region
+Result 12.4.1	Result		12.4	5187	5165	no	Realizing all four regions requires	four populated regions need four cases
+Result 12.5.1	Result		12.5	5250	5227	no	The shared cases appear in each	inclusion-exclusion for finite counts
+Definition 12.6.1	Definition		12.6	5277	5253	no	Define the membership indicator	membership indicator
+Definition 12.6.2	Definition		12.6	5297	5272	no	Write the realized membership	realized membership profile
+Result 12.6.3 (G05)	Result	G05	12.6	5317	5291	no	Allowing the carrier and predicates	fifteen nonempty profiles, each realizable
+Result 12.8.1 (G16)	Result	G16	12.8	5452	5425	no	Unknown and neither thus	unknown and neither need different evidence
+Definition 13.1.1	Definition		13.1	5669	5641	no	Exclusion means	exclusion
+Definition 13.1.2	Definition		13.1	5684	5655	no	Coverage means	coverage
+Result 13.8.1	Result		13.8	6077	6047	no	If the original both	restriction preserves exclusion and coverage
+Result 13.8.2	Result		13.8	6102	6071	no	Enlargement behaves differently.	enlargement preserves counterexamples
+Result 13.9.1	Result		13.9	6130	6098	no	Suppose \(B_0=X\setminus A_0\).	relative complement survives restriction (general identity)
+Definition 14.1.1	Definition		14.1	6274	6241	no	Define the exclusion flag \(E\) and coverage flag \(C\) by	exclusion and coverage flags
+Result 14.2.1	Result		14.2	6308	6272	yes	Each fixed, fully interpreted pair receives exactly one row of the	classification complete and unique
+Result 14.3.1	Result		14.3	6356	6319	no	All four combinations are therefore realizable on one common carrier, even	all four classes realizable on one carrier
+Result 14.5.1	Result		14.5	6423	6385	no	Consequently, a class is coarser than the occupied-region profile. On a	15=3+4+4+4
+Result 14.6.1 (G02)	Result	G02	14.6	6453	6414	no	Exclusion and coverage together are equivalent to relative complementation:	exclusion and coverage iff relative complement
+Definition 14.9.1	Definition		14.9	6573	6533	no	For a finite illustration, assign weights \(w(x)\geq0\) to the cases with	finite probability, independence
+Definition 15.1.1	Definition		15.1	6659	6618	no	An \(n\)-argument relation, for an integer \(n\geq1\), has \(n\) argument	n-argument relation, signature
+Definition 15.4.1	Definition		15.4	6789	6747	no	For any binary relation \(R\subseteq X\times Y\), define its converse by	converse of a binary relation
+Result 15.4.2	Result		15.4	6798	6753	yes	Applying the definition	double converse
+Definition 15.4.3	Definition		15.4	6812	6765	yes	For a relation on one common carrier, symmetry is the additional condition	symmetry of a relation
+Result 15.6.1 (G06)	Result	G06	15.6	6873	6825	no	A function assigning one kind in \(K\) to each retained ordered person-pair	one-kind function cannot keep two kinds
+Result 15.8.1 (G07)	Result	G07	15.8	6951	6902	no	This proves a precise limit: pairwise projections on the original coordinates	pairwise projections do not determine a joint relation
+Definition 16.5.1	Definition		16.5	7195	7145	no	Semantic consequence makes the wider range explicit. Write	semantic consequence
+Definition 17.1.1	Definition		17.1	7374	7323	no	An action label \(u\) belongs to an action carrier \(U\). To describe	availability set, transition rule
+Definition 17.3.1	Definition		17.3	7424	7372	no	Choose a real-valued observable \(q:X\to\mathbb R\). For an admitted pair,	effect relative to an observable
+Result 17.4.1 (G17)	Result	G17	17.4	7472	7419	no	Individual availability therefore does not establish joint compatibility.	individual availability does not give joint compatibility
+Definition 17.6.1	Definition		17.6	7517	7463	no	To allow several modeled outcomes, replace the deterministic result by a	possible and guaranteed success
+Definition 18.5.1	Definition		18.5	7802	7747	no	More generally, for positive dimensionless \(a,b\), define	reciprocal map R_{a,b}
+Result 18.5.2	Result		18.5	7809	7753	no	It exchanges \(a\) and \(b\), and	R_{a,b} is an involution with fixed value sqrt(ab)
+Definition 18.6.1	Definition		18.6	7830	7773	no	If \(\ell\) is a positive length, \(1/\ell\) has dimension inverse length.	physical inversion of lengths
+Result 18.7.1	Result		18.7	7887	7829	no	An operation must be transported too. The old reflection \(x\mapsto-x\)	transported reflection
+Definition 19.1.1	Definition		19.1	8040	7981	no	Formation asks whether an expression follows the declared grammar, arity, and	formation, applicability, truth
+Definition 19.6.1	Definition		19.6	8163	8103	no	Call the sentence settled true relative to \(K\) if every candidate makes	settled true, settled false, unresolved
+Definition 20.2.1	Definition		20.2	8278	8215	yes	For subsets \(A\) and \(B\) of a carrier \(X\), we can define	relative complementarity Comp_X
+Definition 20.5.1	Definition		20.5	8350	8284	yes	The fiber over \(y\) is the collection of fine states with \(h(x)=y\).	fiber
+Definition 20.5.2	Definition		20.5	8353	8286	no	Define the fiber condition:	fiber condition
+Result 20.5.3 (G08)	Result	G08	20.5	8363	8295	no	There is a unique total map \(T:Y\to Y\) satisfying	exact coarse map iff fiber condition; replaces:Proposition 20.A
+Result 20.5.4	Result		20.5	8387	8318	no	Induction then gives	coarse orbits lift (induction)
+Result 20.6.1	Result		20.6	8416	8346	no	This is an exact finite counterexample to an unrestricted assertion that every	finite counterexample to stitched quotient paths
+Result 20.7.1	Result		20.7	8435	8364	no	For a real exponent \(r\),	asymptotic product; replaces:Proposition 20.B
+Result 20.7.2	Result		20.7	8462	8390	no	If \(|u|\),\(|v|\leq\delta<1\) throughout a stated regime, then	error bound for ab/AB
+Result 20.7.3	Result		20.7	8475	8402	no	A literal algebra containing an infinite element raises a further question. In	0 times Omega is 0 in a ring
+Definition 21.1.1	Definition		21.1	8534	8460	no	Let \(V\) be a real vector space. Define directional reversal by the	directional reversal
+Definition 21.2.1	Definition		21.2	8559	8484	no	Let \(R\subseteq X\times Y\) be a binary relation. Define its converse by	converse R^op (notation differs from 15.4: Revision 17)
+Definition 21.4.1	Definition		21.4	8606	8530	no	Let \(X\) and \(Y\) be nonempty sets and \(f:X\to Y\) a total	two-sided inverse
+Result 21.4.2	Result		21.4	8619	8542	no	A total function has a two-sided inverse exactly when it is bijective,	bijective iff two-sided inverse, unique; replaces:Proposition 21.A
+Result 21.4.3	Result		21.4	8634	8556	no	The graph of any function has a relational converse. That converse is	converse of a graph is a function iff bijective
+Definition 21.5.1	Definition		21.5	8639	8560	no	The two identities can be required separately.	left and right inverses (table)
+Result 21.5.2	Result		21.5	8662	8582	no	If a left inverse \(l\) and a right inverse \(s\) exist for	left and right inverses coincide
+Definition 22.1.1	Definition		22.1	8786	8705	no	Let \(X\), \(Y\), and \(Z\) be nonempty carriers, and let \(f:X\to Y\)	composite
+Definition 22.2.1	Definition		22.2	8803	8721	no	The identity map returns each input unchanged:	identity map
+Result 22.2.2	Result		22.2	8812	8729	no	For \(f:X\to Y\), the identity laws are	identity laws
+Result 22.3.1	Result		22.3	8829	8745	no	Let \(h:Z\to W\) be another total map, with \(W\) nonempty. Then	associativity
+Definition 22.3.2	Definition		22.3	8848	8763	no	For maps \(p,q:X\to X\), commutation means \(p\circ q=q\circ p\) throughout \(X\). It	commutation
+Definition 22.5.1	Definition		22.5	8876	8790	no	A partial-operation record specifies an ambient input carrier \(X\), an output carrier	partial operation
+Definition 22.5.2	Definition		22.5	8887	8800	no	For another partial operation \(g:Y\rightharpoonup Z\), the composite has domain	composite of partial operations
+Result 22.5.3	Result		22.5	8908	8820	no	Associativity remains valid for partial maps with compatible ambient carriers. For three	associativity for partial maps
+Definition 22.6.1	Definition		22.6	8921	8832	no	For partial maps with the same ambient input and output carriers, equality	equality of partial maps
+Definition 23.1.1	Definition		23.1	9066	8976	no	Let \(X\) be a nonempty carrier and \(f:X\to X\) a total map.	involution
+Result 23.1.2	Result		23.1	9075	8984	no	Every involution is bijective, with \(f\) itself as its inverse. Both restoration	involution is bijective and its own inverse
+Definition 23.1.3	Definition		23.1	9080	8986	yes	The order is the least positive number of applications whose composite is	order
+Definition 23.1.4	Definition		23.1	9083	8988	no	A fixed point is an input left unchanged:	fixed point
+Result 23.2.1	Result		23.2	9106	9010	no	Involutions therefore correspond exactly to such partitions. Fixed-point-free involutions correspond to partitions	involutions correspond to partitions into singletons and pairs
+Result 23.3.1	Result		23.3	9111	9014	no	Suppose \(X\) has \(N\) elements, with \(k\) fixed points and \(p\) exchanged	N=k+2p, orbit count, parity
+Result 23.3.2	Result		23.3	9128	9030	no	Even cardinality does not select a unique pairing. On a labeled carrier	number of pair partitions
+Result 23.4.1 (G04)	Result	G04	23.4	9159	9060	no	The set version has the same classical obstruction. For a nonempty underlying	complement has no fixed subset on a nonempty carrier
+Result 23.6.1	Result		23.6	9194	9094	no	Restricting an involution requires closure. For a nonempty subset \(Y\subseteq X\), the	restriction of an involution needs closure
+Definition 23.8.1	Definition		23.8	9233	9132	no	Fix a nonempty carrier \(X\), and let \(\operatorname{Bij}(X)\) be the carrier of	inversion on Bij(X)
+Result 23.8.2 (G12)	Result	G12	23.8	9252	9150	no	The proof uses the inverse identities. If \(f^{-1}\) undoes \(f\), those same	inversion is an involution
+Result 23.9.1	Result		23.9	9276	9173	no	The fixed inputs of map inversion are therefore all involutions on \(X\),	fixed inputs of inversion are the involutions
+Definition 24.1.1	Definition		24.1	9304	9200	no	Let \(X\) be a nonempty space with specified structure. A symmetry is	symmetry
+Definition 24.1.2	Definition		24.1	9315	9210	no	A specified nonempty family \(G\) of such transformations acts on states by	fixed by a family, Fix(G)
+Definition 24.2.1	Definition		24.2	9330	9224	no	For a subset \(A\subseteq X\), setwise invariance means	setwise invariance, pointwise fixation
+Definition 24.6.1	Definition		24.6	9403	9296	no	An equilibrium is fixed by the system's specified evolution. For a discrete	equilibrium
+Definition 24.6.2	Definition		24.6	9412	9304	no	A symmetry of the dynamics must respect evolution, rather than only a	symmetry of dynamics
+Definition 24.7.1	Definition		24.7	9426	9317	no	Fix a metric \(d\) and a forward evolution. An equilibrium \(p\) is	Lyapunov stability
+Definition 24.7.2	Definition		24.7	9438	9328	no	Attraction adds convergence: some neighborhood of \(p\) consists of initial states whose	attraction, asymptotic stability
+Definition 25.1.1	Definition		25.1	9553	9442	no	A permutation of \(X\) is a bijection \(X\to X\). The carrier matters.	permutation
+Definition 25.2.1	Definition		25.2	9564	9452	no	A group \(G\) has an associative operation, an identity element \(e\), and	group
+Definition 25.2.2	Definition		25.2	9569	9454	yes	A selected family forms a subgroup when it contains the identity and	subgroup
+Definition 25.3.1	Definition		25.3	9586	9470	no	An action of \(G\) on \(X\) is a map \(G\times X\to X\),	group action
+Result 25.3.2	Result		25.3	9595	9478	no	For each \(g\), its action on \(X\) is a permutation: acting by	each element acts by a permutation
+Definition 25.3.3	Definition		25.3	9600	9480	yes	An action is faithful when distinct group elements determine distinct maps on	faithful action
+Definition 25.5.1	Definition		25.5	9637	9516	no	The orbit of \(x\) under \(G\) is	orbit
+Result 25.5.2	Result		25.5	9648	9524	yes	Orbits partition \(X\). If \(y=g\cdot x\), then acting by \(g^{-1}\) returns \(x\);	orbits partition
+Definition 25.5.3	Definition		25.5	9651	9526	no	The stabilizer of \(x\) is	stabilizer
+Result 25.5.4	Result		25.5	9658	9532	no	It is a subgroup: the identity fixes \(x\), products of fixing operations	stabilizer is a subgroup
+Result 25.6.1	Result		25.6	9673	9546	no	For finite \(G\),	orbit-stabilizer
+Result 25.8.1 (G13)	Result	G13	25.8	9738	9610	no	The full carrier therefore has two singleton orbits, one orbit of length	fourteen rotation orbits
+Result 25.9.1	Result		25.9	9765	9636	no	More generally, for a finite group acting on a finite carrier, this	average-fixed-point formula
+Result 26.8.1	Result		26.8	10005	9875	no	The fixed counts have a uniform derivation. Let \(p\) permute the six	fixed words of an induced position permutation
+Definition 27.3.1	Definition		27.3	10152	10021	no	For positive dimensionless \(a\) and \(b\), put \(K=ab\) and define	reciprocal map R_K (same map as 18.5 R_{a,b}: Revision 17)
+Result 27.3.2	Result		27.3	10161	10029	no	This map exchanges \(a\) and \(b\). Its positive fixed point satisfies \(x^{2}=K\)	R_K exchanges a,b; fixed point sqrt K
+Result 27.4.1	Result		27.4	10188	10055	no	A metric midpoint \(m\) of \(a\) and \(b\) must satisfy \(d(a,m)=d(m,b)=d(a,b)/2\). For	unique metric midpoints
+Result 27.5.1	Result		27.5	10215	10081	no	At \(t=1/2\), they give the arithmetic and geometric means. Their difference is	arithmetic mean exceeds geometric mean
+Definition 27.6.1	Definition		27.6	10229	10094	no	For a positive physical quantity \(Q\) of a specified kind, a same-kind	same-kind reciprocal map of a quantity
+Result 27.7.1	Result		27.7	10269	10131	yes	For this positive family the two reciprocal maps commute exactly when \(K=J\),	reciprocal maps commute iff K=J
+Definition 28.1.1	Definition		28.1	10379	10240	no	The span of vectors \(v_{1},\ldots,v_{k}\) consists of their linear combinations. They are	linear independence
+Definition 28.1.2	Definition		28.1	10388	10248	no	A basis is an independent spanning family. Every vector then has a	basis, dimension
+Definition 28.2.1	Definition		28.2	10393	10252	no	For vector spaces \(V\) and \(W\) over the same field \(F\), a	linear map
+Result 28.2.2	Result		28.2	10402	10258	yes	It follows that \(A(0)=0\) and \(A(-v)=-A(v)\). A linear map is determined by	linear maps fix 0, determined by a basis
+Definition 28.3.1	Definition		28.3	10413	10268	no	For a linear map \(A:V\to W\), define	kernel, image
+Result 28.3.2	Result		28.3	10430	10284	no	Consequently, \(A\) is injective exactly when its kernel is {0}. It is	injective iff kernel trivial
+Result 28.3.3	Result		28.3	10433	10286	no	The inverse of a bijective linear map is linear. To see this,	inverse of a bijective linear map is linear
+Result 28.3.4	Result		28.3	10436	10288	no	For finite-dimensional \(V\), the rank-nullity identity is	rank-nullity
+Result 28.3.5	Result		28.3	10445	10296	no	Thus, for finite-dimensional \(V\) and \(W\) of equal dimension, injectivity and surjectivity	equal finite dimension: injective iff surjective
+Definition 28.5.1	Definition		28.5	10478	10328	no	A vector space alone does not define lengths or perpendicularity. For those	inner product
+Definition 28.5.2	Definition		28.5	10490	10339	no	Two vectors are orthogonal when \(\langle u,v\rangle=0\). The zero vector is orthogonal	orthogonal vectors
+Result 28.6.1	Result		28.6	10513	10359	yes	Nonzero orthogonal vectors are independent: taking inner products with \(u\) and \(v\)	orthogonal implies independent
+Definition 28.8.1	Definition		28.8	10543	10388	no	A real square matrix \(Q\) is orthogonal when \(Q^{T}Q=I\). A complex square	orthogonal and unitary matrices
+Definition 28.9.1	Definition		28.9	10568	10412	no	Choose an orthonormal basis \(e_{1},\ldots,e_{k}\) of \(E\). The orthogonal projection is \(P_Ev=\sum_j	orthogonal projection
+Result 28.9.2	Result		28.9	10571	10412	yes	Thus every vector decomposes uniquely into a component in \(E\) and a	orthogonal decomposition
+Definition 28.12.1	Definition		28.12	10635	10473	yes	A sequence is Cauchy when, for every positive tolerance, all sufficiently late	Cauchy sequence
+Definition 29.2.1	Definition		29.2	10672	10509	no	For the selected binary relations, preservation means	preservation and reflection
+Result 29.2.2	Result		29.2	10687	10523	no	For unary predicates \(P_{X}\subseteq X\) and \(P_{Y}\subseteq Y\), both directions hold exactly	both directions iff P_X = h^{-1}[P_Y]
+Definition 29.3.1	Definition		29.3	10700	10535	no	For the selected structure, an embedding is an injective map preserving operations	embedding, isomorphism
+Result 29.3.2 (G10)	Result	G10	29.3	10711	10545	no	A bijective relation-preserving map need not be an isomorphism. On \(X=\{0,1\}\), give	bijective relation-preserving map need not be an isomorphism
+Result 29.3.3	Result		29.3	10714	10547	no	For structures consisting only of total operations, a bijective operation-preserving map does	operation-preserving bijection has operation-preserving inverse
+Result 29.5.1	Result		29.5	10739	10571	no	Suppose \(h\) is surjective. Its fiber over \(y\) is \(h^{-1}[\{y\}]\), the source	fiber criterion for recovering an observable
+Definition 30.1.1	Definition		30.1	10866	10697	no	Let \(F:X\to X\) be a total map and \(I:X\to Z\) an observable.	invariant observable
+Definition 30.5.1	Definition		30.5	10935	10765	no	For \(K\subseteq X\), forward invariance means \(F[K]\subseteq K\). Every level set of	forward invariance
+Result 30.6.1	Result		30.6	10952	10781	no	An invariant can establish stability when it controls the relevant distance. Let	orthogonal maps: invariant norm gives stability
+Definition 30.8.1	Definition		30.8	11013	10841	no	Universality here means an asserted independence across a specified class. It is	universality
+Result 32.3.1	Result		32.3	11193	11020	no	This representation and the set-valued record are exactly interconvertible:	typed triples and set-valued records interconvert
+Definition 33.3.1	Definition		33.3	11361	11185	yes	Immediate enablement at \(x\) means	immediate enablement
+Definition 34.3.1	Definition		34.3	11559	11382	no	For a ternary \(R\), define	pairwise projections of a ternary relation
+Definition 34.4.1	Definition		34.4	11590	11412	no	Define the relation reconstructed from the three projections by	reconstruction J(R)
+Result 34.4.2	Result		34.4	11599	11420	no	Moreover, \(J(R)\) has exactly the same three pairwise projections as \(R\). Inclusion	J(R) has the same projections
+Result 34.4.3	Result		34.4	11602	11422	no	It follows that \(J(R)\) is the largest relation with those projections. Any	J(R) is the largest relation with those projections
+Result 34.5.1	Result		34.5	11609	11428	no	The reconstruction gives an exact criterion. A ternary relation can be represented	binary conjunction exact iff R=J(R)
+Definition 34.7.1	Definition		34.7	11654	11472	no	For a finite random variable \(Z\), define entropy in bits by	entropy in bits
+Definition 35.1.1	Definition		35.1	11759	11576	no	Pairwise compatibility of requirements means \(C_{i}\cap C_{j}\) is nonempty for each distinct	pairwise compatibility of requirements
+Result 35.5.1 (G20)	Result	G20	35.5	11823	11639	no	Introduce three unit complex numbers \(z_j=\exp(i\theta_j)\), and put \(S=z_1+z_2+z_3\). Expanding the squared	sharp bound Q>=3/2 for three phases
+Definition 36.1.1	Definition		36.1	11992	11807	no	Let \(O\) be a carrier of objects. Choose a part relation \(\preceq\)	part relation
+Definition 36.1.2	Definition		36.1	12003	11815	yes	Proper part, written \(x\prec y\), means \(x\preceq y\) and \(x\ne y\). It	proper part
+Definition 37.2.1	Definition		37.2	12235	12044	yes	For a nonempty feasible set \(K\subseteq A\times B\), let PA and PB	full combinatorial independence
+Result 37.3.1 (G11)	Result	G11	37.3	12255	12063	no	Take \(R\geq0\). The target set is nonempty exactly when \(R\geq2\): every target	target exists iff R>=2; a=3 needs R>=9/2
+Definition 38.9.1	Definition		38.9	12579	12386	no	For a proposed finite report sequence \(y_{0},\ldots,y_{n}\), retain the fine possibilities compatible	compatible-history record
+Result 38.9.2	Result		38.9	12588	12394	no	At each step, update the retained fine states and keep only those	compatible history nonempty iff realizable
+Definition 40.3.1	Definition		40.3	12837	12640	yes	The interpretation of a code word can be recorded by its compatible	interpretation of a code word (label moved onto the defining sentence at the reread)
+Definition 40.3.2	Definition		40.3	12846	12648	no	If the selected question is \(q:X\to V,\) a proposed answer-reading map \(d:H\to	faithful answer-reading map
+Definition 40.6.1	Definition		40.6	12908	12709	no	More generally, a proposed subject transformation \(f:X\to X\) and code transformation \(\tau:H\to	agreement of subject and code transformations
+Definition 41.1.1	Definition		41.1	12982	12782	no	Let \(X\) be a nonempty subject carrier, \(P\) a pattern carrier, and	encoding, realized range
+Definition 41.1.2	Definition		41.1	12991	12790	no	A proposed state decoder is \(d:A\to X\). An interpretation can be written	decoder, interpretation, reader
+Result 41.2.1	Result		41.2	13004	12802	no	Such a decoder exists on \(A\) exactly when \(e\) is injective. To	decoder exists iff encoding injective
+Result 41.4.1	Result		41.4	13045	12842	no	The necessary and sufficient condition is that \(q\) be constant on each	property recoverable iff constant on fibers
+Result 41.4.2	Result		41.4	13052	12848	no	No later deterministic processing can restore a distinction already erased by \(e\)	later processing cannot restore erased distinctions
+Result 41.10.1	Result		41.10	13148	12943	no	Suppose \(b:P\to P'\) is a bijective relabeling. Define	relabeling preserves recovery
+Result 42.7.1	Result		42.7	13305	13099	no	Such a \(G\) exists exactly when \(o(F(x))\) agrees for every pair of	closed update exists iff fiber condition
+Definition 43.2.1	Definition		43.2	13391	13184	no	For a finite variable, define Shannon entropy in bits by	Shannon entropy (also defined in 34.7: Revision 17)
+Definition 43.4.1	Definition		43.4	13424	13216	no	For finite \(X,Y\) with a specified joint law, define	conditional entropy
+Result 43.4.2	Result		43.4	13433	13224	no	Expanding the logarithm of \(p_{XY} = p_{Y} p_{X|Y}\) gives the chain identity	chain identity (added at the reread: the paragraph opens with a derivation, not a definition)
+Definition 43.4.3	Definition		43.4	13436	13224	yes	Mutual information is	mutual information (label moved onto the defining sentence at the reread)
+Result 43.4.4	Result		43.4	13444	13231	no	It is symmetric in \(X,Y\). For finite variables, it is nonnegative and	mutual information symmetric, nonnegative, zero iff independent
+Result 43.5.1	Result		43.5	13461	13247	no	The identity above implies \(H(X|Y)\leq H(X)\). This compares average conditional uncertainty with	conditioning reduces entropy on average
+Definition 44.2.1	Definition		44.2	13613	13398	no	The fiber over \(y\) is	fiber (also defined in 20.5: Revision 17)
+Definition 44.2.2	Definition		44.2	13622	13406	no	Define \(x\sim x'\) when \(h(x)=h(x')\). Equality of labels makes this relation reflexive,	induced equivalence
+Result 44.2.3	Result		44.2	13625	13408	no	The quotient \(X/\sim\) is the set of those classes. The assignment	coarse labels name the classes bijectively
+Result 44.4.1	Result		44.4	13655	13437	no	Let \(G\subseteq X\) be a fine property or target set. Its membership	property descends iff union of fibers
+Definition 44.5.1	Definition		44.5	13670	13451	no	When \(G\) cuts through a fiber, two useful coarse questions remain. Define	some-compatible and all-compatible coarse sets
+Definition 44.8.1	Definition		44.8	13746	13526	no	One can still define the set-valued report	set-valued report
+Definition 45.1.1	Definition		45.1	13796	13575	no	Let \(X,Y\) be nonempty carriers. Declare total maps \(F:X\to X\) and \(T:Y\to	exact coarse model (commuting condition)
+Result 45.2.1 (G08)	Result	G08	45.2	13809	13587	no	An exact total \(T\) exists precisely when	exact coarse update exists iff fiber condition, unique
+Result 45.5.1	Result		45.5	13863	13640	no	Take any coarse initial state \(y_{0}\) and its trajectory \(y_{n}=T^{n}(y_{0})\). Surjectivity supplies	lifting an entire coarse trajectory
+Definition 45.9.1	Definition		45.9	13957	13733	no	The possible-successor function remains well defined:	possible-successor function
+Result 45.9.2	Result		45.9	13966	13739	yes	In general, every \(\Gamma(y)\) is nonempty under the totality and surjectivity assumptions.	exact update iff every successor set is a singleton
+Result 45.9.3 (G09)	Result	G09	45.9	13969	13741	no	The graph path \(0\to1\to2\) is permitted by its separate edges, witnessed by	stitched coarse path without a fine lift
+Result 45.11.1	Result		45.11	13993	13764	no	Suppose \(h:X\to Y\) and \(k:Y\to Z\) are surjective, with total updates \(F,T,U\)	composition of exact descriptions
+Definition 46.2.1	Definition		46.2	14041	13811	no	For a current-state question \(q:X\to V,\) a nonempty compatible set \(I\) supports	exact answer from a compatible set
+Result 46.4.1	Result		46.4	14079	13848	no	Any two histories with the same current compatible set give the same	compatible set is a sufficient information state
+Result 48.2.1	Result		48.2	14460	14228	no	Let \(X\) be the admitted situations, \(e:X\to H\) an encoding into a	exact recovery needs agreement on code fibers
+Result 49.4.1	Result		49.4	14668	14435	no	If two states in one fiber have target values differing by more	approximation obstruction (2 epsilon)
+Definition 49.10.1	Definition		49.10	14783	14549	no	One representation may be assessed against several questions. For a declared family	equivalence for a family of tasks
+Definition 50.1.1	Definition		50.1	14838	14603	no	A state is sufficient for a specified update when its retained coordinates,	sufficient state
+Definition 50.2.1	Definition		50.2	14847	14611	no	For a total map \(F:X\to X\), choose \(x_{0}\in X\) and define	discrete trajectory
+Definition 50.4.1	Definition		50.4	14884	14647	no	For a nonnegative horizon \(N\), define the reachable set from \(x_{0}\) to	reachable set
+Definition 50.5.1	Definition		50.5	14893	14655	no	An open-loop action schedule specifies \(u_{n}\) in advance. It still needs availability	open-loop schedule, state-feedback policy
+Definition 50.6.1	Definition		50.6	14917	14678	no	A trajectory is a differentiable function on a time interval satisfying the	continuous trajectory
+Definition 50.6.2	Definition		50.6	14929	14689	no	A forward-only family is commonly called a semiflow. A two-sided flow additionally	semiflow, flow
+Definition 51.1.1	Definition		51.1	15027	14786	no	For a specified initial value \(z_{0}\), define a signed accumulator by	signed accumulator
+Result 51.3.1 (G18)	Result	G18	51.3	15075	14833	no	Consequently every initial error converges to zero exactly for \(0<k<2\). Every initial	scalar feedback converges iff 0<k<2
+Result 51.8.1	Result		51.8	15158	14915	no	For \(0<k<1/4\), both roots lie between zero and one. At \(k=1/4\), the	delayed feedback decays iff 0<k<1
+Definition 52.2.1	Definition		52.2	15247	15003	no	Declare a metric \(d\) on \(X\): it is nonnegative, \(d(x,y)=0\) exactly when	metric, neighborhood
+Definition 52.2.2	Definition		52.2	15250	15005	no	An equilibrium \(p\) is Lyapunov stable when	Lyapunov stability (also 24.7: Revision 17)
+Definition 52.3.1	Definition		52.3	15271	15025	no	The basin of an equilibrium \(p\) is	basin
+Definition 52.3.2	Definition		52.3	15278	15031	no	Call \(p\) locally attracting when its basin contains a neighborhood of \(p\).	locally attracting, asymptotically stable (also 24.7: Revision 17)
+Definition 52.6.1	Definition		52.6	15322	15074	no	For a nonempty closed target set \(A\), define distance to it by	distance to a set
+Definition 53.2.1	Definition		53.2	15463	15214	no	In the planar smooth autonomous systems considered here, call a nonconstant periodic	limit cycle
+Definition 53.2.2	Definition		53.2	15466	15216	no	Apply Chapter 52's separate tests. Orbital Lyapunov stability means that sufficiently small	orbital stability and attraction
+Result 53.12.1	Result		53.12	15640	15389	no	A second distinction appears when the full state contains two angular variables.	two-frequency motion periodic iff rational ratio
+Definition 54.3.1	Definition		54.3	15711	15459	no	Call a trajectory exactly phase locked when \(\Delta\) is constant modulo \(2\pi\).	exact and asymptotic phase locking
+Definition 54.3.2	Definition		54.3	15722	15469	no	Long-time mean frequency is another quantity. For a lifted phase, define \(\nu_{i}=\lim_{t\to\infty}[\theta_{i}(t)-\theta_{i}(0)]/t\)	mean frequency
+Result 54.4.1	Result		54.4	15731	15477	no	A fixed relative phase satisfies \(\sin\Delta^{*}=\delta/(2K)\). When \(|\delta|<2K\), there are two distinct	locking regime and its stable phase
+Definition 55.1.1	Definition		55.1	15924	15669	no	For each positive integer \(m\), define	alignment measures Z_m, r_m
+Result 55.2.1	Result		55.2	15940	15684	no	The equality \(r_{1}=1\) holds exactly when all unit vectors \(\exp(i\theta_j)\) coincide. To	r_1=1 iff complete alignment
+Definition 55.4.1	Definition		55.4	15978	15721	no	Declare a partition into nonempty groups \(C_{a}\), with sizes \(n_{a}\). Define each	group means
+Result 55.7.1	Result		55.7	16032	15774	no	More generally, all antiphase targets on a graph can be met exactly	antiphase targets met iff graph bipartite
+Result 55.11.1	Result		55.11	16098	15839	no	At the equally spaced three-phase configuration, the gradient vanishes. Let \(H\) be	transverse stability of the three-phase shape
+Definition 56.4.1	Definition		56.4	16193	15933	no	Write horizontal linear momentum as \(\ell=Mv\). Its rate is \(\dot\ell=M\omega_0^2(x-p)\). Define the	capture coordinate
+Definition 56.7.1	Definition		56.7	16249	15988	no	Define nominal capture as existence of an admitted pressure history such that	nominal capture
+Result 56.7.2	Result		56.7	16252	15990	no	The constant-pressure construction proves sufficiency when \(|\xi_{0}|\leq b\). To prove necessity for	nominal capture iff |xi_0|<=b
+Definition 57.2.1	Definition		57.2	16399	16136	no	For continuous time \(T\geq0\), define the constrained reachable set by	constrained reachable set
+Definition 57.4.1	Definition		57.4	16441	16177	no	Define the nominal viability kernel of \(K\) as	viability kernel
+Definition 57.5.1	Definition		57.5	16460	16195	no	For a finite state carrier with deterministic update \(F\) on admitted pairs	predecessor operator Pre_K
+Result 57.5.2	Result		57.5	16468	16202	no	Set \(V_{0}=K\) and \(V_{n+1} = \operatorname{Pre}_{K}(V_{n})\). These decreasing sets retain the starts	iterated predecessors reach the viability kernel
+Definition 57.6.1	Definition		57.6	16484	16217	no	Finite arrival means \(z(T)\in G\) for some finite \(T\). Asymptotic recovery means	finite arrival, asymptotic recovery
+Definition 57.10.1	Definition		57.10	16543	16275	no	For a discrete rule \(F(x,u,d)\), assume each listed available action has a	robust predecessor
+Result 57.11.1	Result		57.11	16558	16289	no	Hold dynamics, constraints, target, horizon, information, and disturbance assumptions fixed. Adding admitted	more controls keep every success
+Result 57.12.1	Result		57.12	16567	16297	no	Let \(A\subseteq X\) contain the starts with the specified property. A sufficient	sufficient certificates and necessary conditions
+Result 58.5.1 (G19)	Result	G19	58.5	16666	16395	no	The inequality uses \(D/\gamma=R\). If \(|\xi_{0}|\leq R\), its right side is at	robust interval preserved by the clipped feedback
+Result 58.7.1	Result		58.7	16703	16431	no	Combined with the preserving policy, this proves that \(K\) is exactly the	K is exactly the robustly bounded set
+Result 59.8.1	Result		59.8	16936	16663	no	Suppose acquisitions occur every \(T_{s}\) and each corresponding update takes effect after	age of the applied sample lies between L and L+T_s
+Result 60.9.1	Result		60.9	17157	16883	no	For a separate scalar construction, let \(\dot{z}=u\), \(z(0)=0, z(T)=L>0\), and \(0\leq u\leq	minimum squared effort L^2/T
+Definition 61.1.1	Definition		61.1	17235	16960	no	For a precise nominal construction, take a deterministic discrete model with state	option set
+Definition 62.1.1	Definition		62.1	17391	17115	no	Let \(B=\{0,1\}\) be the digit alphabet. For a fixed positive width \(n\),	unsigned value of a binary word
+Result 62.1.2	Result		62.1	17401	17124	no	At fixed width, different words have different unsigned values. At the highest	distinct words of one width have distinct values
+Definition 62.3.1	Definition		62.3	17423	17145	no	To add words \(a\) and \(b\) of width \(n\), retain an incoming	column addition rule
+Result 62.4.1	Result		62.4	17451	17172	no	Each column satisfies \(q_{i} = s_{i}+2c_(i+1)\). Multiplying by its positional weight gives	carry preserves the sum
+Result 62.6.1	Result		62.6	17489	17209	no	Keeping only \(n\) output bits defines arithmetic modulo \(2^{n}\):	fixed-width addition is addition modulo 2^n
+Definition 62.8.1	Definition		62.8	17540	17259	no	Define \(N_{n}(w)\) by complementing and then adding one while retaining \(n\) bits.	two's-complement negation
+Result 63.3.1	Result		63.3	17638	17356	no	Each equality holds for every assignment of the displayed inputs in \(\mathbb	Boolean laws hold for every assignment
+Result 63.5.1	Result		63.5	17683	17400	no	Here \(A\triangle B=(A\setminus B)\cup(B\setminus A)\) is symmetric difference. Each identity follows by	set identities from characteristic functions
+Result 63.5.2	Result		63.5	17686	17402	no	Conversely, every function \(f:X\to\mathbb B\) is the characteristic function of the unique	subsets correspond to characteristic functions
+Definition 64.5.1	Definition		64.5	17871	17586	no	The two transition endpoints are modelling choices. More generally, for \(0\leq\ell<h\leq1\), define	ramp membership functions
+Result 64.8.1	Result		64.8	17936	17650	no	The complete family of positive cuts retains more information:	reconstruction from all positive cuts
+Result 64.10.1	Result		64.10	17991	17704	no	Thresholding min and max does preserve intersection and union at a common	thresholding min and max preserves intersection and union
+Definition 65.2.1	Definition		65.2	18013	17725	no	Retain standard negation \(n(u)=1-u\). The initial conjunction and disjunction are min and	three conjunction and disjunction pairs
+Definition 65.5.1	Definition		65.5	18076	17787	no	For each of the three continuous \(t\)-norms above, define its residual implication	residual implication
+Definition 65.6.1	Definition		65.6	18107	17817	no	Let \(X\) now be finite and nonempty, and write \(a_{x} = \mu_{A}(x)\),\(b_{x}	global exclusion and coverage scores
+Definition 65.6.2	Definition		65.6	18120	17829	no	Exact agreement with a chosen negation is another question. Define	complement agreement score
+Definition 65.7.1	Definition		65.7	18134	17842	no	Take finite nonempty carriers \(X,Y,Z\), with \(R:X\times Y\to[0,1]\) and \(Q:Y\times Z\to[0,1]\). Define	composition of fuzzy relations
+Definition 65.9.1	Definition		65.9	18213	17920	no	For a relation \(R\) on one carrier, define \(T\)-transitivity by	T-transitivity
+Result 65.9.2	Result		65.9	18231	17937	no	Indeed, the triangle inequality gives \(|a-c|\leq|a-b|+|b-c|\). Subtraction from 1 gives the sum-minus-one	graded resemblance is Lukasiewicz-transitive
+Definition 66.1.1	Definition		66.1	18297	18002	no	We now change the mathematical carrier. A complex Hilbert space is a	Hilbert space
+Definition 66.3.1	Definition		66.3	18340	18044	no	In the finite quantum model used here, a pure state is represented	pure state as a ray
+Definition 66.5.1	Definition		66.5	18370	18073	no	Choose an orthonormal basis \(u_{1},\ldots,u_{r}\) of \(M\). Its orthogonal projector is	orthogonal projector
+Result 66.5.2	Result		66.5	18379	18081	no	It satisfies \(P_{M}^{2}=P_{M}\) and \(P_{M}^{\dagger}=P_{M}\). Every \(v\) decomposes into orthogonal terms \(P_{M}v\)	projector laws and Cauchy-Schwarz
+Definition 66.11.1	Definition		66.11	18530	18231	no	For operators \(A\) on \(H_{A}\) and \(B\) on \(H_{B}\), define	tensor product of operators
+Definition 67.2.1	Definition		67.2	18576	18276	no	Order propositions by subspace inclusion. Define	meet, join, orthocomplement of subspaces
+Result 67.4.1	Result		67.4	18616	18315	no	Use the shared qubit construction:	distributivity fails for subspaces
+Result 67.5.1	Result		67.5	18659	18357	no	A retained law uses an inclusion premise:	orthomodular law
+Definition 67.6.1	Definition		67.6	18678	18375	no	For two sharp propositions, compatibility means	compatibility of sharp propositions
+Result 68.1.1	Result		68.1	18814	18510	no	For a normalized two-qubit vector,	pure two-qubit product iff coefficient rank one
+Definition 68.2.1	Definition		68.2	18831	18526	no	A product density state is \(\rho_{A}\otimes\rho_{B}\). Its local measurement probabilities factor. A	product and separable density states
+Definition 68.3.1	Definition		68.3	18849	18543	no	Define the local density operators by \(\rho_A=\operatorname{tr}_B\rho_{AB}\) and \(\rho_B=\operatorname{tr}_A\rho_{AB}\). In a product	reduced density operators
+Result 68.3.2	Result		68.3	18869	18562	no	The two local families are orthonormal. Partial tracing gives reduced eigenvalues \(\lambda_{r}\)	pure state is a product iff a reduced state has rank one
+Result 68.9.1	Result		68.9	19010	18702	no	Suppose Alice applies a local operation, keeps no selected outcome, and has	no-signalling for unconditioned outcomes
+Definition 68.10.1	Definition		68.10	19035	18726	no	If outcome \(k\) is retained, define its unnormalized Bob state and its	conditional state after a retained outcome
+Definition 68.12.1	Definition		68.12	19083	18773	no	The same \(p(\lambda)\) is assumed independent of the chosen settings. Define the	CHSH correlation quantity
+Result 68.13.1	Result		68.13	19111	18800	no	The separability boundary can be proved directly. At \(v=1/3\), uniformly mix the	isotropic family entangled exactly above v=1/3
+Definition 69.1.1	Definition		69.1	19156	18844	no	Use a deterministic one-tape machine	deterministic one-tape machine
+Result 69.5.1	Result		69.5	19251	18938	no	Let \(k\) be the number of trailing ones in an \(n\)-bit input.	the incrementer halts correctly on every input
+Result 69.8.1	Result		69.8	19329	19015	no	Fix a machine \(M\), an input length \(n\), and a positive step	a run of T steps unrolls into a circuit
+Definition 69.10.1	Definition		69.10	19368	19053	no	One fixed combinational circuit has finitely many inputs. For arbitrary input lengths	effective uniformity
+Result 69.10.2	Result		69.10	19377	19061	no	Uniformity prevents a hidden source of answers. If \(A\) is an undecidable	nonuniform circuit families can decide undecidable sets
+Definition 70.2.1	Definition		70.2	19449	19132	no	More generally, for a specified Boolean function \(f\) with an \(m\)-bit output,	reversible embedding U_f
+Result 70.5.1	Result		70.5	19501	19183	no	Consequently, Toffoli and the reversible map \(U_{f}\) act consistently on superpositions:	U_f acts linearly on superpositions
+Result 70.11.1	Result		70.11	19640	19321	no	Approximate gates also accumulate error. Suppose ideal and implemented unitary gates satisfy	gate errors add up
+Definition 71.2.1	Definition		71.2	19704	19384	no	A coherent Boolean oracle acts by	coherent Boolean oracle
+Result 71.2.2	Result		71.2	19711	19390	no	Prepare its target as \(\lvert-\rangle=(\lvert0\rangle-\lvert1\rangle)/\sqrt{2}\). Since \(X\lvert-\rangle=-\lvert-\rangle\),	one oracle call gives the phase oracle
+Definition 71.3.1	Definition		71.3	19738	19416	no	Define \(D=2|s\rangle\langle s|-I\). Because \(P=|s\rangle\langle s|\) satisfies \(P^{2}=P=P^{\dagger}\), we have \(D^{\dagger}=D\) and	diffuser
+Definition 71.5.1	Definition		71.5	19778	19455	no	For \(N\geq2\) candidates with one mark, define the normalized unmarked state \(|r\rangle\)	rotation angle for search
+Result 71.5.2	Result		71.5	19806	19482	no	For large \(N\), choosing an integer \(k\) near \(\pi/(4\theta)-1/2\) gives \(O(\sqrt{N})\) iterations	O(sqrt N) iterations suffice
+Definition 71.8.1	Definition		71.8	19852	19527	no	Define the positive-sign quantum Fourier transform by	quantum Fourier transform
+Definition 72.1.1	Definition		72.1	19966	19640	no	For a promise problem, correctness is required on promised inputs; outside them	oracle
+Definition 72.2.1	Definition		72.2	19971	19644	no	For a total classical function, computability means that one finite effective program	computability
+Definition 72.3.1	Definition		72.3	19994	19666	no	Let \(n\) be the input length. Polynomial time means a bound by	polynomial time
+Definition 72.3.2	Definition		72.3	19997	19668	no	For classical binary decision problems, the standard classes used here are:	standard complexity classes
+Result 72.6.1	Result		72.6	20051	19721	no	Fix \(N\geq2\) candidates, exactly one unknown mark \(w\), coherent Boolean predicate access,	query lower bounds for unstructured search
+Result 72.8.1	Result		72.8	20092	19761	no	A \(q\)-qubit pure state can be written with \(2^q\) amplitudes. For \(T\)	state-vector simulation cost
+Result 73.3.1	Result		73.3	20244	19912	no	Define \(\Phi(A)(x)=1\) when \(x\in A\) and 0 otherwise. The characteristic-function correspondence gives	characteristic map preserves set operations
+Definition 73.4.1	Definition		73.4	20267	19934	no	A threshold produces a different map. For \(0<\alpha\leq1\), define \(C_{\alpha}(\mu)=\{x:\mu(x)\geq \alpha\}\). Then	threshold map on grades
+Result 73.4.2	Result		73.4	20279	19945	no	A minimum meets the threshold exactly when both inputs do; a maximum	thresholding preserves meet and join
+Result 73.5.1	Result		73.5	20295	19960	no	Now take \(H=C^X\) with orthonormal basis \({e_{x}:x\in X}\). Map a subset \(A\)	coordinate subspaces form a Boolean context
+Result 73.6.1	Result		73.6	20331	19995	no	There can be no injective map of this whole lattice into a	no faithful Boolean image of the subspace lattice
+Definition 73.8.1	Definition		73.8	20364	20027	no	A legitimate bridge can be constructed deliberately. For \(u\in[0,1]\), define	encoding a grade as a measurement probability
+Definition 73.9.1	Definition		73.9	20392	20054	no	Universal elimination can be defined by complementing, existentially eliminating, and complementing again,	universal elimination
+Result 75.5.1	Result		75.5	20725	20386	no	The opposite pair has no finite field-zero point outside its sources. Define	opposite pair has no finite field zero
+Definition 76.2.1	Definition		76.2	20858	20518	no	Define total mechanical momentum \(P=\sum_i p_i\). Summing the particle equations and grouping	total momentum
+Result 76.2.2	Result		76.2	20868	20527	no	Now assume the instantaneous Newtonian pair rule \(F_{i\leftarrow j}=-F_{j\leftarrow i}\). Each parenthesis	momentum balance under the pair rule
+Definition 76.5.1	Definition		76.5	20909	20567	no	About a fixed inertial origin \(O\), define angular momentum and torque by	angular momentum and torque
+Result 76.5.2	Result		76.5	20928	20585	no	For central forces, whose line is along \(r_{i} - r_{j}\), this is	angular momentum balance for central forces
+Result 76.6.1	Result		76.6	20956	20612	no	For a shift of origin by \(b\), the moment changes according to	a couple's moment does not depend on the origin
+Definition 77.2.1	Definition		77.2	21109	20764	no	Fix times \(t_{0}<t_{1}\) and endpoint configurations \(q(t_{0})=q_{A}, q(t_{1})=q_{B}\). For sufficiently smooth paths	action
+Result 77.3.1	Result		77.3	21155	20809	no	These are the Euler–Lagrange equations.[50,51] For Cartesian particles with constant masses and	Euler-Lagrange equations
+Definition 77.7.1	Definition		77.7	21237	20890	no	Define the momentum conjugate to \(q_{a}\) as \(p_{a}=\partial L/\partial\dot{q}_{a}\). If \(L\) is	conjugate momentum
+Definition 77.7.2	Definition		77.7	21240	20892	no	Define the Lagrangian energy function	Lagrangian energy function
+Result 77.7.3	Result		77.7	21247	20898	no	Differentiating, the terms \(\ddot{q}_{a} p_{a}\) cancel those from differentiating \(L\). Along an	energy function conserved without explicit time dependence
+Result 77.8.1	Result		77.8	21256	20906	no	Let \(f(q,t)\) be a smooth scalar with units J·s and define \(L'=L+df/dt\).	adding a total derivative leaves the equations unchanged
+Definition 77.9.1	Definition		77.9	21269	20918	no	For forces not already represented in \(U\), define generalized forces through virtual	generalized forces
+Definition 78.2.1	Definition		78.2	21362	21010	no	Define \(M=m_{e} + m_{p}\), the center of mass \(R\), relative position \(r\),	centre of mass and reduced mass
+Result 78.2.2	Result		78.2	21382	21029	no	The change of variables cancels the mixed kinetic derivatives and uses \(1/\mu=1/m_{e}+1/m_{p}\).	translation separates from internal motion
+Result 78.5.1	Result		78.5	21448	21094	no	The square is nonnegative, proving \(\langle H\rangle\geq E_{1}\) throughout that domain. Equality	ground-state lower bound
+Result 79.7.1	Result		79.7	21723	21368	no	For a fixed domain with velocity prescribed over its whole boundary, the	boundary flux must vanish
+Result 79.9.1	Result		79.9	21760	21404	no	Integrating twice gives \(U(y)=-G_{p} y^{2}/(2\mu)+C_{1}y+C_{2}\). The two equal wall values require \(C_{1}=0\)	plane Poiseuille profile
+Definition 80.3.1	Definition		80.3	21882	21525	no	Writing \(Q=C\Delta p\) defines the hydraulic conductance of this ideal segment:	hydraulic conductance
+Definition 80.5.1	Definition		80.5	21909	21551	no	For the declared constitutive law, define the mechanical-energy dissipation density by	dissipation density
+Result 80.5.2	Result		80.5	21919	21560	no	This has units W/m³. Positivity follows from \(\mu>0\) and the sum of	dissipation is nonnegative
+Result 80.8.1	Result		80.8	22009	21649	no	The minimum value is \(D_{\min}=3\mu J^{2}/(2h^{3})\). The result is global within the	least dissipation at fixed flux
+Result 80.10.1	Result		80.10	22065	21704	no	Here flux preservation is unnecessary because the driving term cancels the linear	fixed drive: the profile minimizes the driven functional
+Definition 81.1.1	Definition		81.1	22124	21762	no	For a sufficiently smooth velocity field \(u\), define vorticity and circulation by	vorticity and circulation
+Definition 82.6.1	Definition		82.6	22484	22121	no	For the undamped string, define	string energy
+Result 82.7.1	Result		82.7	22516	22152	no	The ideal string has \(f_{n}=nf_{1}\): an integer harmonic series. This property follows	fixed string: integer harmonic series
+Definition 82.10.1	Definition		82.10	22571	22206	no	For a pure mode \(w=A\Phi(x,y)\cos(\omega t)\), define its persistent nodal set \(N(\Phi)=\{(x,y):\Phi=0\}\).	nodal set
+Result 82.10.2	Result		82.10	22582	22216	no	A symmetry that preserves the complete domain, material law, and boundary conditions	domain symmetries preserve modal eigenspaces
+Result 83.4.1	Result		83.4	22690	22323	no	Assume \(F_{d}>0\) and hold it fixed while sweeping \(\Omega\geq0\). Maximizing \(A\) is	displacement peak exists iff c^2<2mk
+Definition 83.5.1	Definition		83.5	22712	22344	no	Define mechanical energy \(E=m\dot{x}^{2}/2+kx^{2}/2\). Multiplying the equation of motion by \(\dot{x}\) yields	oscillator mechanical energy
+Result 84.6.1	Result		84.6	23013	22644	no	The mean-field correlation-length exponent is \(\nu=1/2\). The factor two follows from expansion	mean-field correlation-length exponent 1/2
+Definition 85.3.1	Definition		85.3	23195	22825	no	For a quantity \(X\) and a nonzero reference \(X_{\mathrm{ref}}\), define \(\hat{X}=X/X_{\mathrm{ref}}\). If	normalized quantity
+Definition 87.2.1	Definition		87.2	23587	23216	no	For a segment model with masses \(m_{i}\) and segment centers \(r_{i}\), define	centre of mass of a segment model
+Definition 87.4.1	Definition		87.4	23618	23246	no	For two contacts with normal forces \(N_{L}\),\(N_{R}\geq0\) and positive total, define the	support share and centre of pressure
+Definition 90.3.1	Definition		90.3	24141	23768	no	Reading horizontally means following events along one part: pitch succession, rhythm, holds,	reading horizontally and vertically
+Definition 93.1.1	Definition		93.1	24662	24288	no	A signal is a quantity varying over an index such as time.	signal and control
+Definition 93.9.1	Definition		93.9	24826	24451	no	For this zero-state linear delay system, bounded-input, bounded-output stability means that every	bounded-input, bounded-output stability
+Result 93.9.2	Result		93.9	24837	24461	no	Consequently this loop is bounded-input, bounded-output stable exactly when \(|g|<1\). Its poles	the feedback loop is BIBO stable iff |g|<1
+Definition 95.1.1	Definition		95.1	25099	24722	no	Retain the bottom-to-top encoding \(x=(x_{1},\ldots,x_{6})\in\mathcal{H}=\{0,1\}^{6}\), with 0=yin and 1=yang. Let \(m\in\mathcal H\)	line-change mask
+Definition 100.2.1	Definition		100.2	26157	25779	no	The result is a declared decision context, denoted by \(\theta\). It includes	declared decision context
+Definition 100.4.1	Definition		100.4	26189	25810	no	Let \(E_\theta(a)\) state that a plan meets the adopted ethical admission conditions,	admissible and fitting plans
+Definition 108.6.1	Definition		108.6	27741	27361	no	Call a difficulty dissolved only after identifying the premise, demand, or relation	dissolved difficulty
+Result 113.3.1 (G21)	Result	G21	113.3	28604	28223	no	The final two factors approach one. A finite positive limit therefore occurs	finite positive limit iff r=beta/alpha
+Result 114.9.1	Result		114.9	28954	28572	no	More generally, a feasible pair exists under these symmetric interval bounds exactly	feasible pair iff L^2<=K<=U^2
+Definition 116.1.1	Definition		116.1	29220	28837	no	Let \(F:D\to Z\), with \(D\subseteq X\times Y\). Say that \(F\) depends on	dependence on an argument
+Result 116.2.1 (G14)	Result	G14	116.2	29238	28854	no	Take \(a,b\in\{0,1\}\) and admit all four pairs. In the following table, dependence	output sort, dependence and recovery separate
+Definition 116.3.1	Definition		116.3	29256	28871	no	For a real-valued report on the full Boolean square, define the contrast	interaction contrast
+Result 116.3.2 (G15)	Result	G15	116.3	29265	28879	no	On this square, \(\Delta F=0\) holds exactly when the report can be	contrast zero iff additive
+Result 118.8.1 (G22)	Result	G22	118.8	29755	29368	no	Normalize radius by \(r_{*}\) and time by \(\mu\). With \(u=r/r_{*}\) and \(\tau=\mu	normalization leaves omega/mu
+Result 119.7.1	Result		119.7	29948	29560	no	More generally, for \(k\geq1\) distinct sampled real inputs \(x_{1},\ldots,x_{k}\) and any rule	finite agreement cannot identify a rule
+Definition 127.6.1	Definition		127.6	31324	30935	no	Define the profile map by	profile map for a transferred problem
+Result 127.7.1	Result		127.7	31350	30960	no	The positive cost factor preserves every cost ranking. The bijection ensures that	transfer of the unique minimizer

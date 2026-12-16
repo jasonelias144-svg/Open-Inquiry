@@ -1,0 +1,238 @@
+line	old	new	why
+11056	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+11056	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+11080	\(\pm2a e_{x}\)	\(\pm2a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+12370	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+12370	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+14241	\(E(r,t)\)	\(\mathbf E(\mathbf r,t)\)	V: field and position are vectors, as in Chapter 74
+14241	\(B(r,t)\)	\(\mathbf B(\mathbf r,t)\)	V: field and position are vectors
+14243	\(e_{j}\)	\(\mathbf e_{j}\)	V: vector or tensor set as in the chapter's displays
+14265	\(e_{0} = e_{x}\)	\(\mathbf e_{0} = \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+14265	\(e_{1} = e_{y}\)	\(\mathbf e_{1} = \mathbf e_{y}\)	V: vector or tensor set as in the chapter's displays
+14283	\(e_{x}\) s	\(\mathbf e_{x}\) s	V: vector or tensor set as in the chapter's displays
+14283	\(e_{x}\) a	\(\mathbf e_{x}\) a	V: vector or tensor set as in the chapter's displays
+14283	\(e_{y}\)	\(\mathbf e_{y}\)	V: vector or tensor set as in the chapter's displays
+20435	\(C={(q_{i},r_{i})}\)	\(C=\{(q_{i},\mathbf r_{i})\}\)	V: positions bold; the set braces were unescaped and did not print
+20435	\(r\)	\(\mathbf r\)	V: vector or tensor set as in the chapter's displays
+20447	\(r\)	\(\mathbf r\)	V: vector or tensor set as in the chapter's displays
+20462	\(r_{i}\)	\(\mathbf r_{i}\)	V: vector or tensor set as in the chapter's displays
+20462	\(r\)	\(\mathbf r\)	V: vector or tensor set as in the chapter's displays
+20463	\(F\)	\(\mathbf F\)	V: vector or tensor set as in the chapter's displays
+20464	\(E\)	\(\mathbf E\)	V: vector or tensor set as in the chapter's displays
+20472	\(d_{i}=r-r_{i}\)	\(\mathbf d_{i}=\mathbf r-\mathbf r_{i}\)	V: the displacement is a vector; its length follows
+20512	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+20512	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+20512	\(e_{x}\)	\(\mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+20514	\(r=(x,y,z)\)	\(\mathbf r=(x,y,z)\)	V: vector or tensor set as in the chapter's displays
+20522	\(\Omega=\mathbb{R}^{3}\setminus\{+a e_{x},-a e_{x}\}\)	\(\Omega=\mathbb{R}^{3}\setminus\{+a \mathbf e_{x},-a \mathbf e_{x}\}\)	V: vector or tensor set as in the chapter's displays
+20560	\(r/a\)	\(\mathbf r/a\)	V: vector or tensor set as in the chapter's displays
+20560	\(a^{2}E/(k_{e}q)\)	\(a^{2}\mathbf E/(k_{e}q)\)	V: vector or tensor set as in the chapter's displays
+20567	\(r=2a e_{x}\)	\(\mathbf r=2a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+20573	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+20573	\(F_{+}=-k_{e}q^{2}e_{x}/(4a^{2})\)	\(\mathbf F_{+}=-k_{e}q^{2}\mathbf e_{x}/(4a^{2})\)	V: vector or tensor set as in the chapter's displays
+20573	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+20589	\(|r|\)	\(|\mathbf r|\)	V: vector or tensor set as in the chapter's displays
+20599	\(Q E=-Q\nabla\varphi\)	\(Q \mathbf E=-Q\nabla\varphi\)	V: vector or tensor set as in the chapter's displays
+20607	\(b\)	\(\mathbf b\)	V: vector or tensor set as in the chapter's displays
+20607	\(r_{i}'=R r_{i}+b\)	\(\mathbf r_{i}'=R \mathbf r_{i}+\mathbf b\)	V: vector or tensor set as in the chapter's displays
+20642	\(d=r_{1}-r_{2}\)	\(\mathbf d=\mathbf r_{1}-\mathbf r_{2}\)	V: vector or tensor set as in the chapter's displays
+20642	\(r=|d|>0\)	\(r=|\mathbf d|>0\)	V: r is the scalar distance here, not a position
+20642	\(\hat{d}=d/r\)	\(\widehat{\mathbf d}=\mathbf d/r\)	V: unit vector as in the display (\widehat); r is the distance
+20653	\(\hat{d}\)	\(\widehat{\mathbf d}\)	V: as in the display
+20655	\(\hat{d}\)	\(\widehat{\mathbf d}\)	V: as in the display
+20656	\(\hat{d}\)	\(\widehat{\mathbf d}\)	V: as in the display
+20657	\(\hat{d}\)	\(\widehat{\mathbf d}\)	V: as in the display
+20658	\(\hat{d}\)	\(\widehat{\mathbf d}\)	V: as in the display
+20660	\(F_{\parallel}=F_{1\leftarrow2}\cdot\hat{d}=k_{e}q_{1}q_{2}/r^{2}\)	\(F_{\parallel}=\mathbf F_{1\leftarrow2}\cdot\widehat{\mathbf d}=k_{e}q_{1}q_{2}/r^{2}\)	V: F_parallel is the radial scalar; r the distance
+20660	\(F_{x}=F_{\parallel}(\hat{d})_{x}\)	\(F_{x}=F_{\parallel}(\widehat{\mathbf d})_{x}\)	V: components and the radial scalar stay italic
+20693	\(\varphi(r)=0\)	\(\varphi(\mathbf r)=0\)	V: vector or tensor set as in the chapter's displays
+20694	\(E(r)=0\)	\(\mathbf E(\mathbf r)=\mathbf0\)	V: zero vector bold, as in the displays
+20695	\(F_{i}^{\mathrm{total}}=0\)	\(\mathbf F_{i}^{\mathrm{total}}=\mathbf0\)	V: zero vector bold, as in the displays
+20699	\(E=-\nabla\varphi\)	\(\mathbf E=-\nabla\varphi\)	V: vector or tensor set as in the chapter's displays
+20705	\(\pm a e_{x}\)	\(\pm a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+20707	\(E(0)\)	\(\mathbf E(\mathbf0)\)	V: the origin is bold 0 in the displays
+20709	\(-2k_e q e_{x}/a^{2}\)	\(-2k_e q \mathbf e_{x}/a^{2}\)	V: vector or tensor set as in the chapter's displays
+20709	\(-F_{0} e_{x}\)	\(-F_{0} \mathbf e_{x}\)	V: F_0 is a magnitude
+20710	\(+F_{0} e_{x}\)	\(+F_{0} \mathbf e_{x}\)	V: F_0 is a magnitude
+20721	\(K(v)=v/|v|^{3}\)	\(K(\mathbf v)=\mathbf v/|\mathbf v|^{3}\)	V: vector or tensor set as in the chapter's displays
+20721	\(v\ne0\)	\(\mathbf v\ne\mathbf0\)	V: zero vector bold
+20721	\(K(u)=K(v)\)	\(K(\mathbf u)=K(\mathbf v)\)	V: u and v are both vectors
+20721	\(|u|=|v|\)	\(|\mathbf u|=|\mathbf v|\)	V: u and v are both vectors
+20721	\(u=v\)	\(\mathbf u=\mathbf v\)	V: u and v are both vectors
+20730	\(r-a e_{x}=r+a e_{x}\)	\(\mathbf r-a \mathbf e_{x}=\mathbf r+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+20732	\(K(-v)=-K(v)\)	\(K(-\mathbf v)=-K(\mathbf v)\)	V: vector or tensor set as in the chapter's displays
+20732	\(r-a e_{x}=-(r+a e_{x})\)	\(\mathbf r-a \mathbf e_{x}=-(\mathbf r+a \mathbf e_{x})\)	V: vector or tensor set as in the chapter's displays
+20732	\(r=0\)	\(\mathbf r=\mathbf0\)	V: the origin
+20773	\(Q E'\)	\(Q \mathbf E'\)	V: vector or tensor set as in the chapter's displays
+20785	\(E\)	\(\mathbf E\)	V: vector or tensor set as in the chapter's displays
+20835	\(r_{i}\)	\(\mathbf r_{i}\)	V: vector or tensor set as in the chapter's displays
+20835	\(v_{i}\)	\(\mathbf v_{i}\)	V: vector or tensor set as in the chapter's displays
+20835	\(p_{i}=m_{i}v_{i}\)	\(\mathbf p_{i}=m_{i}\mathbf v_{i}\)	V: vector or tensor set as in the chapter's displays
+20835	\(F_{i\leftarrow j}\)	\(\mathbf F_{i\leftarrow j}\)	V: vector or tensor set as in the chapter's displays
+20835	\(F_{i}^{\mathrm{ext}}\)	\(\mathbf F_{i}^{\mathrm{ext}}\)	V: vector or tensor set as in the chapter's displays
+20847	\(v(t)=v_{0}\)	\(\mathbf v(t)=\mathbf v_{0}\)	V: vector or tensor set as in the chapter's displays
+20847	\(r(t)=r_{0}+v_{0}t\)	\(\mathbf r(t)=\mathbf r_{0}+\mathbf v_{0}t\)	V: vector or tensor set as in the chapter's displays
+20854	\(P=\sum_i p_i\)	\(\mathbf P=\sum_i \mathbf p_i\)	V: vector or tensor set as in the chapter's displays
+20864	\(F_{i\leftarrow j}=-F_{j\leftarrow i}\)	\(\mathbf F_{i\leftarrow j}=-\mathbf F_{j\leftarrow i}\)	V: vector or tensor set as in the chapter's displays
+20864	\(dP/dt=F_{\mathrm{net}}^{\mathrm{ext}}\)	\(d\mathbf P/dt=\mathbf F_{\mathrm{net}}^{\mathrm{ext}}\)	V: vector or tensor set as in the chapter's displays
+20864	\(P\)	\(\mathbf P\)	V: vector or tensor set as in the chapter's displays
+20872	\(R=(\sum_i m_i r_i)/M\)	\(\mathbf R=(\sum_i m_i \mathbf r_i)/M\)	V: vector or tensor set as in the chapter's displays
+20882	\(+v e_{x}\)	\(+v\mathbf e_{x}\)	V: v is the speed
+20882	\(-v e_{x}\)	\(-v\mathbf e_{x}\)	V: v is the speed
+20882	\(P=0\)	\(\mathbf P=\mathbf0\)	V: zero vector bold
+20913	\(r_{i}\)	\(\mathbf r_{i}\)	V: vector or tensor set as in the chapter's displays
+20913	\(F_{i}\)	\(\mathbf F_{i}\)	V: vector or tensor set as in the chapter's displays
+20913	\(dL_{O}/dt=\tau_{O}\)	\(d\mathbf L_{O}/dt=\boldsymbol\tau_{O}\)	V: vector or tensor set as in the chapter's displays
+20913	\(v_{i}\times m_{i} v_{i}\)	\(\mathbf v_{i}\times m_{i} \mathbf v_{i}\)	V: vector or tensor set as in the chapter's displays
+20924	\(r_{i} - r_{j}\)	\(\mathbf r_{i} - \mathbf r_{j}\)	V: vector or tensor set as in the chapter's displays
+20924	\(dL_O/dt=\tau_O^{\mathrm{ext}}\)	\(d\mathbf L_O/dt=\boldsymbol\tau_O^{\mathrm{ext}}\)	V: vector or tensor set as in the chapter's displays
+20939	\(e_{y}\times e_{x}=-e_{z}\)	\(\mathbf e_{y}\times \mathbf e_{x}=-\mathbf e_{z}\)	V: vector or tensor set as in the chapter's displays
+20943	\(F_{+}\)	\(\mathbf F_{+}\)	V: vector or tensor set as in the chapter's displays
+20943	\(F e_{x}\)	\(F\mathbf e_{x}\)	V: F is a magnitude
+20943	\(-aF e_{z}\)	\(-aF\mathbf e_{z}\)	V: F is a magnitude
+20944	\(F_{-}\)	\(\mathbf F_{-}\)	V: vector or tensor set as in the chapter's displays
+20944	\(-F e_{x}\)	\(-F\mathbf e_{x}\)	V: F is a magnitude
+20944	\(-aF e_{z}\)	\(-aF\mathbf e_{z}\)	V: F is a magnitude
+20945	\(-2aF e_{z}\)	\(-2aF\mathbf e_{z}\)	V: F is a magnitude
+20952	origin by \(b\)	origin by \(\mathbf b\)	V: b is the shift vector
+20952	\(\tau_{\mathrm{new}} = \tau_{\mathrm{old}}-b\times F_{\mathrm{net}}\)	\(\boldsymbol\tau_{\mathrm{new}} = \boldsymbol\tau_{\mathrm{old}}-\mathbf b\times \mathbf F_{\mathrm{net}}\)	V: b is the shift vector
+20958	\(K=\sum_i m_i|v_i|^2/2\)	\(K=\sum_i m_i|\mathbf v_i|^2/2\)	V: vector or tensor set as in the chapter's displays
+20964	\(F_{1\leftarrow2}\cdot v_{1}+F_{2\leftarrow1}\cdot v_{2}=F_{1\leftarrow2}\cdot(v_{1}-v_{2})\)	\(\mathbf F_{1\leftarrow2}\cdot \mathbf v_{1}+\mathbf F_{2\leftarrow1}\cdot \mathbf v_{2}=\mathbf F_{1\leftarrow2}\cdot(\mathbf v_{1}-\mathbf v_{2})\)	V: vector or tensor set as in the chapter's displays
+20966	\(U(r_{1},\ldots,r_{N})\)	\(U(\mathbf r_{1},\ldots,\mathbf r_{N})\)	V: vector or tensor set as in the chapter's displays
+20966	\(F_{i}^{\mathrm{cons}}=-\nabla_{i}U\)	\(\mathbf F_{i}^{\mathrm{cons}}=-\nabla_{i}U\)	V: vector or tensor set as in the chapter's displays
+20966	\(F_{i}^{\mathrm{other}}\)	\(\mathbf F_{i}^{\mathrm{other}}\)	V: vector or tensor set as in the chapter's displays
+20991	\(v_{\pm} = V_{C}+\omega\times r_{\pm}\)	\(\mathbf v_{\pm} = \mathbf V_{C}+\boldsymbol\omega\times \mathbf r_{\pm}\)	V: vector or tensor set as in the chapter's displays
+21008	\(r=|r_{1}-r_{2}|>0\)	\(r=|\mathbf r_{1}-\mathbf r_{2}|>0\)	V: r is the separation
+21010	\(\dot{r} = \hat{d}\cdot(v_{1}-v_{2})\)	\(\dot{r} = \widehat{\mathbf d}\cdot(\mathbf v_{1}-\mathbf v_{2})\)	V: r is the separation; unit vector as in Chapter 75
+21030	\(u=(U(y),0,0)\)	\(\mathbf u=(U(y),0,0)\)	V: the velocity field is a vector
+21090	\(r_{i}(q,t)\)	\(\mathbf r_{i}(q,t)\)	V: vector or tensor set as in the chapter's displays
+21098	\(K=\sum_i m_i|\dot r_i|^2/2\)	\(K=\sum_i m_i|\dot{\mathbf r}_i|^2/2\)	V: accent over the bold letter needs braces
+21151	\(m_i\ddot r_i=-\nabla_i U\)	\(m_i\ddot{\mathbf r}_i=-\nabla_i U\)	V: accent over the bold letter needs braces
+21358	\(R\)	\(\mathbf R\)	V: vector or tensor set as in the chapter's displays
+21358	\(r\)	\(\mathbf r\)	V: vector or tensor set as in the chapter's displays
+21368	\(r=|r|\)	\(r=|\mathbf r|\)	V: r is the distance from the relative position
+21374	H=-\frac{\hbar^2}{2\mu}\nabla_r^2-\frac{\kappa}{r}.	H=-\frac{\hbar^2}{2\mu}\nabla_{\mathbf r}^2-\frac{\kappa}{r}.	V: the Laplacian is in the relative position, as nabla_r is bold in Chapter 74; r is the distance
+21386	\(\psi(r,t)=\exp(-iEt/\hbar)\varphi(r)\)	\(\psi(\mathbf r,t)=\exp(-iEt/\hbar)\varphi(\mathbf r)\)	V: vector or tensor set as in the chapter's displays
+21441	\(\operatorname{div}(\hat{r})=2/r\)	\(\operatorname{div}(\widehat{\mathbf r})=2/r\)	V: unit vector as in the display
+21444	\(\nabla\psi=-\hat{r} \psi/a_{H}\)	\(\nabla\psi=-\widehat{\mathbf r}\psi/a_{H}\)	V: unit vector as in the display
+21464	current \(j=(\hbar/\mu)\operatorname{Im}(\psi^{*}\nabla\psi)\)	current \(\mathbf j=(\hbar/\mu)\operatorname{Im}(\psi^{*}\nabla\psi)\)	V: the probability current is a vector field
+21500	\(F=S_{e} + S_{p}\)	\(\mathbf F=\mathbf S_{e} + \mathbf S_{p}\)	V: total spin is a vector operator
+21500	\(S_{e}^{2}=S_{p}^{2}=3\hbar^{2}/4\)	\(\mathbf S_{e}^{2}=\mathbf S_{p}^{2}=3\hbar^{2}/4\)	V: vector or tensor set as in the chapter's displays
+21500	\(S_{e}\cdot S_{p}=(F^{2}-S_{e}^{2}-S_{p}^{2})/2\)	\(\mathbf S_{e}\cdot \mathbf S_{p}=(\mathbf F^{2}-\mathbf S_{e}^{2}-\mathbf S_{p}^{2})/2\)	V: total spin is a vector operator
+21604	\(u(x,t)\)	\(\mathbf u(x,t)\)	V: vector or tensor set as in the chapter's displays
+21604	\(f_{b}=\rho g\)	\(\mathbf f_{b}=\rho \mathbf g\)	V: body-force density is a vector, as f is bold in Chapter 80
+21608	\(u\)	\(\mathbf u\)	V: vector or tensor set as in the chapter's displays
+21613	\(g\)	\(\mathbf g\)	V: vector or tensor set as in the chapter's displays
+21614	| \(f_{b}\) | Body-force density |	| \(\mathbf f_{b}\) | Body-force density |	V: body-force density is a vector
+21620	\(X(t)\)	\(\mathbf X(t)\)	V: vector or tensor set as in the chapter's displays
+21628	\(f(X(t),t)\)	\(f(\mathbf X(t),t)\)	V: vector or tensor set as in the chapter's displays
+21630	\(Du/Dt=\partial_t u+(u\cdot\nabla)u\)	\(D\mathbf u/Dt=\partial_t \mathbf u+(\mathbf u\cdot\nabla)\mathbf u\)	V: D/Dt is the material derivative
+21647	\(\partial_t u=0\)	\(\partial_t \mathbf u=\mathbf0\)	V: zero vector bold
+21665	\(\operatorname{div} u=0\)	\(\operatorname{div} \mathbf u=0\)	V: vector or tensor set as in the chapter's displays
+21679	\(D\)	\(\mathsf D\)	V: vector or tensor set as in the chapter's displays
+21681	\(\rho Du/Dt=\operatorname{div} \sigma+f_{b}\)	\(\rho D\mathbf u/Dt=\operatorname{div} \boldsymbol\sigma+\mathbf f_{b}\)	V: material derivative italic; body-force density bold
+21681	\(\operatorname{div} u=0\)	\(\operatorname{div} \mathbf u=0\)	V: vector or tensor set as in the chapter's displays
+21681	\(\operatorname{div} \sigma=-\nabla p+\mu\Delta u\)	\(\operatorname{div} \boldsymbol\sigma=-\nabla p+\mu\Delta \mathbf u\)	V: vector or tensor set as in the chapter's displays
+21699	\(g\)	\(\mathbf g\)	V: vector or tensor set as in the chapter's displays
+21714	\(u(x,t_{0})=u_{0}(x)\)	\(\mathbf u(x,t_{0})=\mathbf u_{0}(x)\)	V: vector or tensor set as in the chapter's displays
+21714	\(\operatorname{div} u_{0}=0\)	\(\operatorname{div} \mathbf u_{0}=0\)	V: vector or tensor set as in the chapter's displays
+21716	moving wall with velocity \(U_{w}\)	moving wall with velocity \(\mathbf U_{w}\)	V: wall velocity is a vector
+21716	\((u-U_{w})\cdot n=0\)	\((\mathbf u-\mathbf U_{w})\cdot \mathbf n=0\)	V: wall velocity and normal are vectors
+21716	\(u=U_{w}\)	\(\mathbf u=\mathbf U_{w}\)	V: wall velocity is a vector
+21716	\(u=0\)	\(\mathbf u=\mathbf0\)	V: zero vector bold
+21747	\(\operatorname{div} u=\partial_{x}U(y)=0\)	\(\operatorname{div} \mathbf u=\partial_{x}U(y)=0\)	V: vector or tensor set as in the chapter's displays
+21747	\((u\cdot\nabla)u=U(y)\partial_x u=0\)	\((\mathbf u\cdot\nabla)\mathbf u=U(y)\partial_x \mathbf u=\mathbf0\)	V: zero vector bold
+21836	\(\sigma\)	\(\boldsymbol\sigma\)	V: vector or tensor set as in the chapter's displays
+21836	\(\tau\)	\(\boldsymbol\tau\)	V: vector or tensor set as in the chapter's displays
+21836	\(D\) i	\(\mathsf D\) i	V: vector or tensor set as in the chapter's displays
+21836	\(D\) h	\(\mathsf D\) h	V: vector or tensor set as in the chapter's displays
+21838	\(u=(-\Omega y,\Omega x,0)\)	\(\mathbf u=(-\Omega y,\Omega x,0)\)	V: vector or tensor set as in the chapter's displays
+21838	\(D=0\)	\(\mathsf D=0\)	V: vector or tensor set as in the chapter's displays
+21840	\(-u\)	\(-\mathbf u\)	V: vector or tensor set as in the chapter's displays
+21840	\(\mu\nabla^{2}u\)	\(\mu\nabla^{2}\mathbf u\)	V: vector or tensor set as in the chapter's displays
+21844	\(n\)	\(\mathbf n\)	V: vector or tensor set as in the chapter's displays
+21844	\(u_{B}\)	\(\mathbf u_{B}\)	V: vector or tensor set as in the chapter's displays
+21844	\((u-u_{B})\cdot n=0\)	\((\mathbf u-\mathbf u_{B})\cdot \mathbf n=0\)	V: vector or tensor set as in the chapter's displays
+21844	\(u=u_{B}\)	\(\mathbf u=\mathbf u_{B}\)	V: vector or tensor set as in the chapter's displays
+21846	With \(t\) any unit tangent	With \(\mathbf t\) any unit tangent	V: the unit tangent is a vector
+21846	\(u\cdot n=0\)	\(\mathbf u\cdot \mathbf n=0\)	V: vector or tensor set as in the chapter's displays
+21846	\(t\cdot\sigma n=0\)	\(\mathbf t\cdot\boldsymbol\sigma \mathbf n=0\)	V: the unit tangent is a vector
+21850	\(u=0\)	\(\mathbf u=\mathbf0\)	V: zero vector bold
+21851	\(u=u_{B}\)	\(\mathbf u=\mathbf u_{B}\)	V: vector or tensor set as in the chapter's displays
+21852	\(u\cdot n=0\)	\(\mathbf u\cdot \mathbf n=0\)	V: vector or tensor set as in the chapter's displays
+21852	\(t\cdot\sigma n=0\)	\(\mathbf t\cdot\boldsymbol\sigma \mathbf n=0\)	V: the unit tangent is a vector
+21852	for every tangent \(t\)	for every tangent \(\mathbf t\)	V: the unit tangent is a vector
+21854	\(\partial_{t}F+u\cdot\nabla F=0\)	\(\partial_{t}F+\mathbf u\cdot\nabla F=0\)	V: vector or tensor set as in the chapter's displays
+21856	\(u=(U(y),0,0)\)	\(\mathbf u=(U(y),0,0)\)	V: vector or tensor set as in the chapter's displays
+21894	\(\sigma n\)	\(\boldsymbol\sigma \mathbf n\)	V: vector or tensor set as in the chapter's displays
+21894	\(n=+e_{y}\)	\(\mathbf n=+\mathbf e_{y}\)	V: unit vectors bold, as in Chapters 74-76
+21894	\(n=-e_{y}\)	\(\mathbf n=-\mathbf e_{y}\)	V: unit vectors bold
+21932	\(k=\rho|u|^{2}/2\)	\(k=\rho|\mathbf u|^{2}/2\)	V: vector or tensor set as in the chapter's displays
+21932	\(u\)	\(\mathbf u\)	V: vector or tensor set as in the chapter's displays
+21942	\(u\cdot(\nabla\cdot\sigma)=\nabla\cdot(\sigma u)-\sigma:\nabla u\)	\(\mathbf u\cdot(\nabla\cdot\boldsymbol\sigma)=\nabla\cdot(\boldsymbol\sigma \mathbf u)-\boldsymbol\sigma:\nabla \mathbf u\)	V: vector or tensor set as in the chapter's displays
+21942	\(\nabla\cdot u=0\)	\(\nabla\cdot \mathbf u=0\)	V: vector or tensor set as in the chapter's displays
+21944	\(u=0\)	\(\mathbf u=\mathbf0\)	V: zero vector bold
+22120	\(u\)	\(\mathbf u\)	V: vector or tensor set as in the chapter's displays
+22130	\(\Gamma_{C}=\int_{S}\omega\cdot n\,dA\)	\(\Gamma_{C}=\int_{S}\boldsymbol\omega\cdot\mathbf n\,dA\)	V: the unit normal is a vector, bold in Chapters 79-80
+22138	\(u\)	\(\mathbf u\)	V: vector or tensor set as in the chapter's displays
+22139	\(dX/dt=u(X(t),t)\)	\(d\mathbf X/dt=\mathbf u(\mathbf X(t),t)\)	V: parcel trajectory bold, as in the Chapter 79 display
+22140	\(\omega\)	\(\boldsymbol\omega\)	V: vector or tensor set as in the chapter's displays
+22144	\(u=V(\sin kz,\cos kz,0)\)	\(\mathbf u=V(\sin kz,\cos kz,0)\)	V: vector or tensor set as in the chapter's displays
+22144	\(\operatorname{div} u=0\)	\(\operatorname{div} \mathbf u=0\)	V: vector or tensor set as in the chapter's displays
+22144	\(\omega=ku\)	\(\boldsymbol\omega=k\mathbf u\)	V: vector or tensor set as in the chapter's displays
+22150	\(u=v_{\theta}(r)e_{\theta}\)	\(\mathbf u=v_{\theta}(r)\mathbf e_{\theta}\)	V: vector or tensor set as in the chapter's displays
+22150	\(de_{\theta}/dt=-(v_{\theta}/r)e_{r}\)	\(d\mathbf e_{\theta}/dt=-(v_{\theta}/r)\mathbf e_{r}\)	V: vector or tensor set as in the chapter's displays
+22234	\(\operatorname{div} u=\operatorname{div} \omega=0\)	\(\operatorname{div} \mathbf u=\operatorname{div} \boldsymbol\omega=0\)	V: vector or tensor set as in the chapter's displays
+22248	\(\partial_z u=0\)	\(\partial_z \mathbf u=\mathbf0\)	V: zero vector bold
+22297	\(\operatorname{div} u=-\alpha/2-\alpha/2+\alpha=0\)	\(\operatorname{div} \mathbf u=-\alpha/2-\alpha/2+\alpha=0\)	V: vector or tensor set as in the chapter's displays
+23583	\(r_{i}\)	\(\mathbf r_{i}\)	V: vector or tensor set as in the chapter's displays
+23815	\(v\)	\(\mathbf v\)	V: vector or tensor set as in the chapter's displays
+23872	\(v_{c}=0\)	\(\mathbf v_{c}=\mathbf0\)	V: contact velocity is a vector, bold in the display
+30280	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30280	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30866	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30866	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30866	\(e_{x}\)	\(\mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30881	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30881	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30891	\(r_{i}\)	\(\mathbf r_{i}\)	V: vector or tensor set as in the chapter's displays
+30891	\(r\)	\(\mathbf r\)	V: vector or tensor set as in the chapter's displays
+30891	\(k_{e} q_{i}(r-r_{i})/|r-r_{i}|^{3}\)	\(k_{e} q_{i}(\mathbf r-\mathbf r_{i})/|\mathbf r-\mathbf r_{i}|^{3}\)	V: vector or tensor set as in the chapter's displays
+30902	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30902	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30916	\(k_{e} q_{i}/|r-r_{i}|\)	\(k_{e} q_{i}/|\mathbf r-\mathbf r_{i}|\)	V: vector or tensor set as in the chapter's displays
+30916	\(E=-\nabla\varphi\)	\(\mathbf E=-\nabla\varphi\)	V: vector or tensor set as in the chapter's displays
+30967	\(\pm a e_{x}\)	\(\pm a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30967	\(\pm2a e_{x}\)	\(\pm2a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30967	\(-(E_{*}/4)e_{x}\)	\(-(E_{*}/4)\mathbf e_{x}\)	V: E_* is a magnitude
+30968	\(+E_{*} e_{x}\)	\(+E_{*}\mathbf e_{x}\)	V: E_* is a magnitude
+30969	\(e_{x}\)	\(\mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30969	\(e_{y}\)	\(\mathbf e_{y}\)	V: vector or tensor set as in the chapter's displays
+30969	\(-E_{*} e_{y}\)	\(-E_{*}\mathbf e_{y}\)	V: E_* is a magnitude
+30970	| Translate both sources and the observation point by the same vector \(d\) | \(d\) |	| Translate both sources and the observation point by the same vector \(\mathbf d\) | \(\mathbf d\) |	V: the translation is a vector
+30970	\(-E_{*} e_{x}\)	\(-E_{*}\mathbf e_{x}\)	V: E_* is a magnitude
+30980	\(\varphi(-r)=-\varphi(r)\)	\(\varphi(-\mathbf r)=-\varphi(\mathbf r)\)	V: vector or tensor set as in the chapter's displays
+30980	\(E(-r)=E(r)\)	\(\mathbf E(-\mathbf r)=\mathbf E(\mathbf r)\)	V: vector or tensor set as in the chapter's displays
+30998	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+30998	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+31042	\(E=-\nabla\varphi\)	\(\mathbf E=-\nabla\varphi\)	V: vector or tensor set as in the chapter's displays
+32535	\(\nabla\cdot u\)	\(\nabla\cdot \mathbf u\)	V: vector or tensor set as in the chapter's displays
+32535	\(\nabla\times u\)	\(\nabla\times \mathbf u\)	V: vector or tensor set as in the chapter's displays
+32539	\(u\)	\(\mathbf u\)	V: vector or tensor set as in the chapter's displays
+32584	\(u\)	\(\mathbf u\)	V: vector or tensor set as in the chapter's displays
+32803	\(u=(u_{x},u_{y},u_{z})\)	\(\mathbf u=(u_{x},u_{y},u_{z})\)	V: vector field bold as in the display; components italic
+32823	\(q=x^{2}+y^{2}, u=(x,-y,0)\)	\(q=x^{2}+y^{2}, \mathbf u=(x,-y,0)\)	V: x, y are coordinates; the field is a vector
+32823	\(w=(-y,x,0)\)	\(\mathbf w=(-y,x,0)\)	V: vector field, like u
+32823	\(\operatorname{div} u=0\)	\(\operatorname{div} \mathbf u=0\)	V: vector or tensor set as in the chapter's displays
+32823	\(\operatorname{curl} u=0\)	\(\operatorname{curl} \mathbf u=\mathbf0\)	V: zero vector bold
+32823	\(\operatorname{div} w=0\)	\(\operatorname{div} \mathbf w=0\)	V: vector field, like u
+32823	\(\operatorname{curl} w=(0,0,2)\)	\(\operatorname{curl} \mathbf w=(0,0,2)\)	V: vector field, like u
+32833	\(\dot{x}(t)=u(x(t),t)\)	\(\dot{\mathbf x}(t)=\mathbf u(\mathbf x(t),t)\)	V: vector or tensor set as in the chapter's displays
+32845	\(u=(x,-y,0)\)	\(\mathbf u=(x,-y,0)\)	V: x, y are coordinates
+32845	\(u\)	\(\mathbf u\)	V: vector or tensor set as in the chapter's displays
+32845	\((u\cdot\nabla)u=(x,y,0)\)	\((\mathbf u\cdot\nabla)\mathbf u=(x,y,0)\)	V: x, y are coordinates
+34185	\(+a e_{x}\)	\(+a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+34185	\(-a e_{x}\)	\(-a \mathbf e_{x}\)	V: vector or tensor set as in the chapter's displays
+34193	\(E:D\to \mathbb{R}^{3}\)	\(\mathbf E:D\to \mathbb{R}^{3}\)	V: vector or tensor set as in the chapter's displays
+34220	\(E=-\nabla\varphi\)	\(\mathbf E=-\nabla\varphi\)	V: vector or tensor set as in the chapter's displays
+34231	\(E\)	\(\mathbf E\)	V: vector or tensor set as in the chapter's displays

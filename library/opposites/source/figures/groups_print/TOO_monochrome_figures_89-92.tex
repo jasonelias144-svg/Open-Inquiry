@@ -1,0 +1,179 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.80}
+\definecolor{softgray}{gray}{0.94}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.47em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{18pt}{\sffamily\bfseries\Large #3}\par\vspace{7pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% 89 ----------------------------------------------------------------
+\figurehead{80}{109}{A completed repair need not erase an incurred loss}
+A stipulated failed handover leaves two units of unfinished work and one unit of workaround effort already spent. Replacing the missing contribution can clear the backlog, but does not reverse the earlier expenditure.
+$B$: remaining backlog; $E$: effort already expended.
+\[
+(B,E):\qquad
+(2,1)\xrightarrow{\text{complete 2 units}}(0,1)\ne(0,0).
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\foreach \x/\ttl/\b/\e in {0/{AFTER FAILURE}/2/1,5.45/{AFTER COMPLETION}/0/1}{
+  \begin{scope}[shift={(\x,0)}]
+  \node[font=\sffamily\bfseries\small] at (2.1,4.62) {\ttl};
+  \draw[black] (0.22,0.73) rectangle (4.05,3.93);
+  \draw[gray!55] (0.22,2.33)--(4.05,2.33);
+  \node[font=\scriptsize,anchor=west] at (0.37,3.63) {unfinished work};
+  \node[font=\scriptsize,anchor=west] at (0.37,2.05) {past workaround};
+  \ifnum\b>0\foreach \j in {1,...,\b}{\fill[black] ({0.57+(0.73*(\j-1))},2.63) rectangle ++(0.55,0.56);}\fi
+  \foreach \j in {1,...,\e}{\fill[gray!55] ({0.57+(0.73*(\j-1))},1.08) rectangle ++(0.55,0.55);}
+  \node[font=\large] at (3.48,2.92) {$\b$};
+  \node[font=\large] at (3.48,1.38) {$\e$};
+  \end{scope}
+}
+\draw[-{Stealth[length=4mm]},line width=1.0pt] (4.37,2.22)--(5.28,2.22);
+\node[font=\scriptsize,fill=white,inner sep=1pt] at (4.82,2.59) {repair};
+\end{tikzpicture}
+\end{center}
+\capline{Reading the figure}\par
+The repair changes $B$ without changing the recorded past $E$. Acknowledgment, correction, restitution, changed conduct, and renewed cooperation are distinct possible contributions. The amount still owed, if any, is not determined by these numbers.
+\scope{Chapter 109.8. These are stipulated accounting coordinates, not a moral valuation of a person's suffering or an automatic compensation rule. Prior effort cannot be undone by completing the late task.}
+\xref{FIGURE 79: EQUAL TOTAL SHORTFALL DOES NOT ALLOCATE THE SAME LOSS}
+\xref{FIGURE 78: AN EARLIER ARRIVAL NEED NOT LEAVE A LARGER RESERVE}
+\xref{FIGURE 29: WAITING CAN PRESERVE THE STATE WHILE CLOSING ITS OPTIONS}
+\newpage
+% 90 ----------------------------------------------------------------
+\figurehead{81}{110}{Three movements across three domains}
+Seeing, accepting, and loving orient an inquiry toward the self, other people, and the conditions of life. Nine distinct questions result, without imposing a nine-stage procedure or a single numerical scale.
+\[
+\mathcal{Q}=\{\text{self},\text{others},\text{life}\}\times
+\{\text{seeing},\text{accepting},\text{loving}\}.
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\def\left{1.32}
+\def\top{4.22}
+\foreach \i/\name in {0/SEE,1/ACCEPT,2/LOVE}{
+ \node[font=\sffamily\bfseries\small] at ({2.72+\i*2.72},4.62) {\name};}
+\foreach \j/\name in {0/SELF,1/OTHERS,2/LIFE}{
+ \node[font=\sffamily\bfseries\small,anchor=east] at (0.99,{3.71-\j*1.31}) {\name};}
+\foreach \i in {0,1,2}{\foreach \j in {0,1,2}{
+ \fill[gray!5] ({1.33+\i*2.72},{3.12-\j*1.31}) rectangle ++(2.62,1.19);
+ \draw[gray!80,line width=0.8pt] ({1.33+\i*2.72},{3.12-\j*1.31}) rectangle ++(2.62,1.19);
+}}
+\node[font=\scriptsize,align=center] at (2.64,3.73) {conduct, claims,\\capacity,\\uncertainty};
+\node[font=\scriptsize,align=center] at (5.35,3.73) {acknowledge what\\is established};
+\node[font=\scriptsize,align=center] at (8.08,3.73) {care with\\responsibility};
+\node[font=\scriptsize,align=center] at (2.64,2.42) {words, actions,\\circumstances};
+\node[font=\scriptsize,align=center] at (5.35,2.42) {agency, difference,\\refusal};
+\node[font=\scriptsize,align=center] at (8.08,2.42) {respect\\particularity\\and those affected};
+\node[font=\scriptsize,align=center] at (2.64,1.10) {resources, change,\\dependencies};
+\node[font=\scriptsize,align=center] at (5.35,1.10) {present conditions,\\limits, uncertainty};
+\node[font=\scriptsize,align=center] at (8.08,1.10) {care within\\available means};
+\end{tikzpicture}
+\end{center}
+\begin{center}\fbox{\parbox{0.89\textwidth}{\small\centering Nine prompts for inquiry; no required order, total score, or ideal numerical proportion.}}\end{center}
+\capline{Reading the figure}\par
+Each cell identifies a distinct line of attention, not a verdict that its work is complete. A difficult correction may express care; accepting a limit may clarify rather than terminate action. The three movements can recur within one case.
+\scope{Chapter 110.2 and 110.6. The product-set notation describes an editorial grid of questions; it does not establish independence of the activities, a psychological measurement, or universal agreement about their ethical interpretation.}
+\xref{FIGURE 60: ONE TRANSFER, SEVERAL SIMULTANEOUS QUESTIONS}
+\xref{FIGURE 75: TWO RESERVES ARE NOT ONE MEASURE OF SUCCESS}
+\xref{FIGURE 76: ACCESS DOES NOT EXTEND AN AGREEMENT}
+\newpage
+% 91 ----------------------------------------------------------------
+\figurehead{82}{111}{Combining inputs does not determine what survives}
+Three explicit functions accept the same four binary input pairs but retain different distinctions: a constant map, ordinary sum, and ordered pairing.
+\[
+ f_0(a,b)=z,\qquad f_\Sigma(a,b)=a+b,\qquad f_\times(a,b)=(a,b),
+ \quad a,b\in\{0,1\}.
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\small}]
+ \foreach \x/\t in {0.4/{Input},3.11/{Constant},5.79/{Sum},8.48/{Ordered pair}} {
+   \node[font=\sffamily\bfseries\small] at ({\x+1.08},4.65) {\t};}
+ \foreach \j/\inp/\su in {0/{$(0,0)$}/0,1/{$(0,1)$}/1,2/{$(1,0)$}/1,3/{$(1,1)$}/2}{
+   \fill[gray!7] (0.4,{3.48-\j*0.79}) rectangle ++(2.15,0.66);
+   \draw[gray!65] (0.4,{3.48-\j*0.79}) rectangle ++(2.15,0.66);
+   \node at (1.48,{3.81-\j*0.79}) {\inp};
+   \draw[gray!65] (3.11,{3.48-\j*0.79}) rectangle ++(2.15,0.66);
+   \node at (4.18,{3.81-\j*0.79}) {$z$};
+   \fill[gray!7] (5.79,{3.48-\j*0.79}) rectangle ++(2.15,0.66);
+   \draw[gray!65] (5.79,{3.48-\j*0.79}) rectangle ++(2.15,0.66);
+   \node at (6.86,{3.81-\j*0.79}) {$\su$};
+   \fill[gray!7] (8.48,{3.48-\j*0.79}) rectangle ++(2.15,0.66);
+   \draw[gray!65] (8.48,{3.48-\j*0.79}) rectangle ++(2.15,0.66);
+   \node at (9.55,{3.81-\j*0.79}) {\inp};
+ }
+ \node[font=\scriptsize,align=center] at (4.18,0.70) {1 output\\class};
+ \node[font=\scriptsize,align=center] at (6.86,0.70) {3 output\\classes};
+ \node[font=\scriptsize,align=center] at (9.55,0.70) {4 output\\classes};
+\end{tikzpicture}
+\end{center}
+\[
+ K=\{(0,1),(1,0)\}\quad\Longrightarrow\quad
+ f_\Sigma(K)=\{1\},\qquad |f_\times(K)|=2.
+\]
+\capline{Reading the figure}\par
+The sum depends on each argument on the full input carrier but cannot recover which input supplied a one. Pairing retains both positions. On the complementary-pair subdomain $K$, even the sum becomes constant, while ordered pairs remain distinct.
+\scope{Chapter 111.2--111.6. Output distinctions do not themselves prove physical interaction, causality, an executable formation process, or a new practical capability. Recoverability is relative to the received report and task.}
+\xref{FIGURE 11: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 66: TWO SUMMARIES TOGETHER CAN STILL CONCEAL AN ASSIGNMENT}
+\xref{FIGURE 42: A REVERSIBLE COMPUTATION RETAINS THE DISTINCTION}
+\newpage
+% 92 ----------------------------------------------------------------
+\figurehead{83}{112}{A boundary rule changes the law of composition}
+Take the bounded carrier $S=\{-1,0,1\}$. Partial addition $p$ admits a pair only if its ordinary sum remains in $S$. Clipped addition $c$ instead saturates every result at the boundary.
+\[
+ p(a,b)=a+b\quad\text{if }a+b\in S;\qquad
+ c(a,b)=\max(-1,\min(1,a+b)).
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={font=\small}]
+\foreach \x/\title in {0/{Partial addition $p$},5.5/{Clipped addition $c$}}{
+\node[font=\sffamily\bfseries\small] at ({\x+2.20},4.32) {\title};
+\node[font=\scriptsize] at ({\x+0.50},3.78) {$a\backslash b$};
+\foreach \i/\v in {0/$-1$,1/$0$,2/$1$}{
+ \node[font=\small] at ({\x+1.72+\i*0.96},3.78) {\v};
+ \node[font=\small] at ({\x+0.60},{3.20-\i*0.77}) {\v};}
+\foreach \i in {0,1,2}{\foreach \j in {0,1,2}{
+ \draw[gray!65] ({\x+1.23+\j*0.96},{2.82-\i*0.77}) rectangle ++(0.96,0.77);
+}}
+}
+% partial rows -1, 0, 1; cols -1,0,1
+\node[font=\scriptsize] at (1.71,3.20) {$\bot$};
+\node at (2.67,3.20) {$-1$};\node at (3.63,3.20) {$0$};
+\node at (1.71,2.43) {$-1$};\node at (2.67,2.43) {$0$};\node at (3.63,2.43) {$1$};
+\node at (1.71,1.66) {$0$};\node at (2.67,1.66) {$1$};\node[font=\scriptsize] at (3.63,1.66) {$\bot$};
+% clipped rows
+\node at (7.21,3.20) {$-1$};\node at (8.17,3.20) {$-1$};\node at (9.13,3.20) {$0$};
+\node at (7.21,2.43) {$-1$};\node at (8.17,2.43) {$0$};\node at (9.13,2.43) {$1$};
+\node at (7.21,1.66) {$0$};\node at (8.17,1.66) {$1$};\node at (9.13,1.66) {$1$};
+\node[font=\scriptsize,align=center] at (2.65,0.80) {$\bot$: not admitted\\(not the value zero)};
+\node[font=\scriptsize,align=center] at (8.15,0.80) {all nine input pairs\\receive an output};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.12cm}
+\[
+\begin{aligned}
+p\bigl(p(1,1),-1\bigr)&\ \text{undefined}, &p\bigl(1,p(1,-1)\bigr)&=1,\\[-1pt]
+c\bigl(c(1,1),-1\bigr)&=0,&c\bigl(1,c(1,-1)\bigr)&=1.
+\end{aligned}
+\]
+\capline{Reading the figure}\par
+A failed intermediate admission is different from a defined output. Totality obtained by clipping does not restore associativity: both clipped bracketings exist but disagree. Similar notation therefore need not mean the same operation or license the same algebraic rearrangements.
+\scope{Chapter 112.2--112.6. Values are exact on the stipulated three-element carrier. $\bot$ is a display marker for undefined pairs, not a number in $S$ and not an execution policy for a device.}
+\xref{FIGURE 64: OPERATION ORDER CHANGES THE SAME TWO FREQUENCIES}
+\xref{FIGURE 4: THE SAME MATRIX CAN LOSE ITS INVERSE}
+\xref{FIGURE 19: A POSSIBLE STATE IS NOT YET A REACHABLE STATE}
+\end{document}

@@ -1,0 +1,239 @@
+kind	line	row	old	new
+explicit	8010	2	sections 7.1,7.10, and 7.14	sections 7.1, 7.10, and 7.14
+explicit	30576	3	records {sends-to,trusts} at that pair	records \(\{\text{sends-to},\text{trusts}\}\) at that pair
+explicit	34026	4	counterexamples. (speak,listen) is admitted	counterexamples. The profile \((\text{speak},\text{listen})\) is admitted
+explicit	34026	4	descriptions; (speak,speak) is excluded	descriptions; \((\text{speak},\text{speak})\) is excluded
+explicit	34026	4	slot. (idle,idle) is admitted	slot. The profile \((\text{idle},\text{idle})\) is admitted
+explicit	32060	5	and (2,1) witness,	and \((2,1)\) witness,
+explicit	32060	7	developed in Chapter 100.8.	developed in §100.8.
+explicit	33996	6	*Location:* Chapter 111.2–111.4 and 116.1–116.2;	*Location:* Chapters 111.2–111.4 and 116.1–116.2;
+explicit	32192	7	return to Chapter 28.12;	return to §28.12;
+explicit	34633	7	lexicon or mechanical measurement scheme. Chapter 86.1 distinguishes	lexicon or mechanical measurement scheme. Section 86.1 distinguishes
+explicit	1430	8	not-P for its classical denial	not-\(P\) for its classical denial
+explicit	1435	8	| \(P\) | not-P |	| \(P\) | not-\(P\) |
+explicit	1447	8	and not-P to hold	and not-\(P\) to hold
+explicit	8597	9	transfer at e3 involves	transfer at \(e_3\) involves
+explicit	8597	9	no reason to alter e1.	no reason to alter \(e_1\).
+explicit	8905	10	At \(0, q\circ p\) is admitted and \(p\circ q\) is not; at 1, the situation reverses.	At \(0\), \(q\circ p\) is admitted and \(p\circ q\) is not; at \(1\), the situation reverses.
+explicit	9252	11	Therefore \(I\) is an involution	Therefore \(\mathcal I\) is an involution
+explicit	9259	11	| Map inversion \(I\) |	| Map inversion \(\mathcal I\) |
+explicit	9265	11	a fixed point of \(I\) satisfies	a fixed point of \(\mathcal I\) satisfies
+explicit	9278	11	is a fixed point of \(I\) because	is a fixed point of \(\mathcal I\) because
+explicit	10594	12	that step fails in F2.	that step fails in \(\mathbb F_2\).
+explicit	10951	13	\(F(x)=Qx\) on \(R^d\), \(d\geq1\)	\(F(x)=Qx\) on \(\mathbb R^d\), \(d\geq1\)
+explicit	11189	14	may both belong to \(R\).	may both belong to \(\mathcal R\).
+explicit	11202	14	\(R_{k}=\{(u,v):(u,k,v)\in R\}\)	\(R_{k}=\{(u,v):(u,k,v)\in\mathcal R\}\)
+explicit	11179	15	\(\kappa:N\times N\to P(K)\)	\(\kappa:N\times N\to\mathcal P(K)\)
+explicit	17682	15	Thus the powerset \(P(X)\)	Thus the power set \(\mathcal P(X)\)
+explicit	17703	15	\(N_{X}:P(X)\to P(X)\)	\(N_{X}:\mathcal P(X)\to\mathcal P(X)\)
+explicit	11378	16	Action a enables \(b\)	Action \(a\) enables \(b\)
+explicit	11484	17	\(\min(\lambda,1)||(x,y)||^{2}\leq H\leq\max(\lambda,1)||(x,y)||^{2}\)	\(\min(\lambda,1)\|(x,y)\|^{2}\leq H\leq\max(\lambda,1)\|(x,y)\|^{2}\)
+explicit	19636	17	\(||U_{j} - V_{j}||\leq\varepsilon_{j}\)	\(\|U_{j}-V_{j}\|\leq\varepsilon_{j}\)
+explicit	12144	18	after disabling a concerns	after disabling \(a\) concerns
+explicit	12146	18	which violates a's bound two	which violates the bound of two on \(a\)
+explicit	12370	18	let a now denote a distance	let \(a\) now denote a distance
+explicit	12380	18	Doubling a reduces	Doubling \(a\) reduces
+explicit	16498	18	while keeping a fixed	while keeping \(a\) fixed
+explicit	16498	18	decreases of a down to 1.	decreases of \(a\) down to 1.
+explicit	16503	18	with a fixed at 3 |	with \(a\) fixed at 3 |
+explicit	17303	18	withdrawal from a supplies	withdrawal from \(a\) supplies
+explicit	28560	18	even when a still approaches zero	even when \(a\) still approaches zero
+explicit	33964	18	“addition at fixed a fails”	“addition at fixed \(a\) fails”
+explicit	13580	19	MIT6.441, Spring 2016	MIT 6.441, Spring 2016
+explicit	13528	20	\(Q=K\) mod 2 exactly	\(Q=K\bmod 2\) exactly
+explicit	19816	20	\(g(x)=2^x\) mod 15.	\(g(x)=2^x\bmod 15\).
+explicit	13773	21	next-h-label question	next-\(h\)-label question
+explicit	14146	22	multiplied by \(e^{\omega_0\tau}\)	multiplied by \(\exp(\omega_0\tau)\)
+explicit	14146	22	weighted by \(e^{\omega_0(\tau-s)}\)	weighted by \(\exp(\omega_0(\tau-s))\)
+explicit	14977	22	e_{n+1}=e^{-\lambda\Delta}e_n	e_{n+1}=\exp(-\lambda\Delta)\,e_n
+explicit	16841	22	e(t)=e^{\omega_0t}e(0)+	e(t)=\exp(\omega_0t)\,e(0)+
+explicit	16842	22	\int_0^t e^{\omega_0(t-s)}d(s)\,ds.	\int_0^t \exp(\omega_0(t-s))\,d(s)\,ds.
+explicit	11463	23	For \(\lambda\leq1,\) a	For \(\lambda\leq1\), a
+explicit	12283	23	For \(2\leq R<4,\) a	For \(2\leq R<4\), a
+explicit	12845	23	\(q:X\to V,\) a proposed	\(q:X\to V\), a proposed
+explicit	14038	23	\(q:X\to V,\) a nonempty	\(q:X\to V\), a nonempty
+explicit	14657	23	\(\varepsilon\geq0,\) a uniform	\(\varepsilon\geq0\), a uniform
+explicit	15078	23	At \(k=3,\) a start	At \(k=3\), a start
+explicit	15157	23	At \(k=0,\) a root	At \(k=0\), a root
+explicit	15985	23	For \(N\geq3,\) a population	For \(N\geq3\), a population
+explicit	16967	23	\(p_{0}=0,\) a nonzero	\(p_{0}=0\), a nonzero
+explicit	30754	23	For \(B\geq4,\) a cost-minimizing	For \(B\geq4\), a cost-minimizing
+explicit	34496	23	For \(f:X\to Y,\) a map	For \(f:X\to Y\), a map
+explicit	16149	23	region is \([-b,b], b>0\).	region is \([-b,b]\), with \(b>0\).
+explicit	23652	23	interval \([-b,b], b>0\).	interval \([-b,b]\), with \(b>0\).
+explicit	33682	23	region \([-b,b], b>0\).	region \([-b,b]\), with \(b>0\).
+explicit	23715	23	\([\hat{\xi}-\varepsilon,\hat{\xi}+\varepsilon], \varepsilon\geq0\),	\([\hat{\xi}-\varepsilon,\hat{\xi}+\varepsilon]\), with \(\varepsilon\geq0\),
+explicit	25228	23	For this particular \(x, B=(3,1)\) and	For this particular \(x\), \(B=(3,1)\) and
+explicit	32760	23	On \(\mathbb{R}^{2}, P(x,y)=(x,0)\) projects	On \(\mathbb{R}^{2}\), \(P(x,y)=(x,0)\) projects
+explicit	14675	24	Model A sets \(A=U\) and \(B=A\).	Model 1 sets \(A=U\) and \(B=A\).
+explicit	14676	24	Model B sets \(B=U\) and \(A=B\).	Model 2 sets \(B=U\) and \(A=B\).
+explicit	14680	24	unchanged. Model A then gives	unchanged. Model 1 then gives
+explicit	14680	24	certainty. Model B leaves	certainty. Model 2 leaves
+explicit	14746	25	| Bell preparation \(\rho_{B}\) | Mixture \(\rho_{M}\) |	| Bell preparation \(\rho_{\mathrm B}\) | Mixture \(\rho_{\mathrm M}\) |
+explicit	10892	26	h(e)=\operatorname{sgn}(e),	h(e)=\operatorname{sign}(e),
+explicit	15799	26	\nu_\Delta=\operatorname{sgn}(\delta)	\nu_\Delta=\operatorname{sign}(\delta)
+explicit	16042	27	\(|S|^{2}=3+2\Sigma_{i<j}\cos(\theta_{i} - \theta_{j})\)	\(|S|^{2}=3+2\sum_{i<j}\cos(\theta_{i} - \theta_{j})\)
+explicit	16101	27	is \(3\Sigma \eta_j^{2}\).	is \(3\sum_j\eta_j^{2}\).
+explicit	16266	28	\mathcal C=\left\{(x,v):	C=\left\{(x,v):
+explicit	24561	29	Here the candidate carrier \(K\) and	Here the candidate carrier \(\mathcal K\) and
+explicit	21928	30	The units of \(D[U]\) are	The units of \(\mathcal D[U]\) are
+explicit	21965	30	The dissipation is \(D[U]=(2/3)\times10^{-6}\)	The dissipation is \(\mathcal D[U]=(2/3)\times10^{-6}\)
+explicit	22005	30	The minimum value is \(D_{\min}=3\mu J^{2}/(2h^{3})\).	The minimum value is \(\mathcal D_{\min}=3\mu J^{2}/(2h^{3})\).
+explicit	22018	30	\(\langle U,\eta\rangle_D=0\)	\(\langle U,\eta\rangle_{\mathcal D}=0\)
+explicit	31307	30	where \(D[U]=\mu\int(U')^{2}\,dy\).	where \(\mathcal D[U]=\mu\int(U')^{2}\,dy\).
+explicit	31317	30	cost \(J[v]=\int_{0}^{T}\dot{v}^{2}\,dt\).	cost \(\mathcal J[v]=\int_{0}^{T}\dot{v}^{2}\,dt\).
+explicit	16950	32	history on \([-\tau_{a}\),0] is needed.	history on \([-\tau_{a},0]\) is needed.
+explicit	19577	32	on \(n=0\),1,… satisfies	on \(n=0,1,\ldots\) satisfies
+explicit	19607	32	readout {\(P_{y}\)} with	readout \(\{P_{y}\}\) with
+explicit	32561	32	basis {\(e_{j}\)},	basis \(\{e_{j}\}\),
+explicit	11340	33	\(P(X=0,Y=0)=1/2\), whereas \(P(X=0)P(Y=0)=1/4\)	\(\Pr(X=0,Y=0)=1/2\), whereas \(\Pr(X=0)\Pr(Y=0)=1/4\)
+explicit	18917	33	| \(P(+,+)\) | \(P(+,-)\) | \(P(-,+)\) | \(P(-,-)\) |	| \(\Pr(+,+)\) | \(\Pr(+,-)\) | \(\Pr(-,+)\) | \(\Pr(-,-)\) |
+explicit	18990	33	P(s,t\mid a,b)=\frac{1-st\,a\cdot b}{4},	\Pr(s,t\mid a,b)=\frac{1-st\,a\cdot b}{4},
+explicit	18992	33	E(a,b)=\sum_{s,t}stP(s,t\mid a,b)=-a\cdot b.	E(a,b)=\sum_{s,t}st\,\Pr(s,t\mid a,b)=-a\cdot b.
+explicit	19073	33	P(s,t\mid x,y)	\Pr(s,t\mid x,y)
+explicit	19075	33	P_A(s\mid x,\lambda)P_B(t\mid y,\lambda).	\Pr(s\mid x,\lambda)\,\Pr(t\mid y,\lambda).
+explicit	32614	33	| \(P\) | Predicate; probability notation; projector | An event, a truth-valued expression, and a linear operator require different arguments |	| \(P\) | Predicate; projector | A truth-valued expression and a linear operator require different arguments |
+explicit	18235	35	Pattern \(A\): \((0.2,0.2,0.8,0.8)\).	Pattern A: \((0.2,0.2,0.8,0.8)\).
+explicit	18237	35	Pattern \(B\): \((0.2,0.8,0.2,0.8)\).	Pattern B: \((0.2,0.8,0.2,0.8)\).
+explicit	18336	36	\(e^{i\gamma}\psi.[31]\)	\(e^{i\gamma}\psi\).[31]
+explicit	20591	36	\(U_{Q}=Q\varphi.[45]\)	\(U_{Q}=Q\varphi\).[45]
+explicit	18964	37	| \(\Phi^{-}\) | 1 | \(-1\) | 1 |	| \(\Phi^{-}\) | 1 | −1 | 1 |
+explicit	18966	37	| \(\Psi^{-}\) | \(-1\) | \(-1\) | \(-1\) |	| \(\Psi^{-}\) | −1 | −1 | −1 |
+explicit	21534	37	| Triplet \(t_{0}\) | \(-1\) | \(+1\) | \(+A/4\) |	| Triplet \(t_{0}\) | −1 | +1 | \(+A/4\) |
+explicit	19478	38	\(\langle g_{x}'|g_{x}\rangle\)	\(\langle g_{x'}|g_{x}\rangle\)
+explicit	20233	39	\(\{b\}\not\subset\varnothing\)	\(\{b\}\not\subseteq\varnothing\)
+explicit	16784	40	inequalities.[22][23]	inequalities.[22,23]
+explicit	17043	40	optimal control.[25][26]	optimal control.[25,26]
+explicit	22547	41	\(B=Eh_{p}^{3}/[12(1-\nu_{P}^{2})]\), with Young's modulus \(E\) and	\(B=E_{Y}h_{p}^{3}/[12(1-\nu_{P}^{2})]\), with Young's modulus \(E_{Y}\) and
+explicit	23307	42	\(y_{\pm} = gX_{\pm+}\delta_\pm\)	\(y_{\pm}=gX_{\pm}+\delta_{\pm}\)
+explicit	26401	43	\(\widehat A_H^{,i}\)	\(\widehat A_H^{\,i}\)
+explicit	26401	43	\(K_H^{,i}\)	\(K_H^{\,i}\)
+explicit	34907	G1	every two distinct rays span \(\mathcal H\). Hence \(B\vee C=\mathcal H\)	every two distinct rays span \(H\). Hence \(B\vee C=H\)
+explicit	26942	45	The source's practical aim of preventing excess can therefore be examined	A counterweight's practical aim of preventing excess can therefore be examined
+explicit	27138	45	The Codex's phrase “Firm in boundary. Soft in heart.” proposes	The phrase “Firm in boundary. Soft in heart.” proposes
+explicit	27669	45	The strategic caution, “Goodwill alone cannot make incompatible requirements fit,” is exact within this construction.	The caution that goodwill alone cannot make incompatible requirements fit is exact within this construction.
+explicit	27783	45	The Principle of Non-defeat directs attention	A principle of non-defeat directs attention
+explicit	27977	45	The practical sources distinguish releasing hatred from abandoning boundaries or forgetting what occurred.	Releasing hatred is distinct from abandoning boundaries or forgetting what occurred.
+explicit	28131	45	The source's spiral of seeing, accepting, and loving offers	The spiral of seeing, accepting, and loving offers
+explicit	26930	46	Consider a window example: opposed demands	Consider Mary Parker Follett's window example: opposed demands
+explicit	27092	46	No claim that every conflict admits a lossless solution is adopted.	No claim that every conflict admits a lossless solution is adopted. The window example is Mary Parker Follett's: “Constructive Conflict,” a paper presented at a Bureau of Personnel Administration conference, January 1925, in E. M. Fox and L. Urwick, eds., Dynamic Administration: The Collected Papers of Mary Parker Follett (London: Pitman, 1973), 1–20. The window passage was consulted in an excerpt from that edition; no full-paper audit is claimed.
+explicit	27393	47	differs from a understood limit	differs from an understood limit
+explicit	29227	48	on bits, changing a matters when	on bits, changing \(a\) matters when
+explicit	29236	48	| Rule | Depends on a? |	| Rule | Depends on \(a\)? |
+explicit	29293	48	Recovering a uses \(q(a,b)=a\);	Recovering \(a\) uses \(q(a,b)=a\);
+explicit	29353	48	One accounting rule changes a first	One accounting rule changes \(a\) first
+explicit	29775	48	approaches one as a approaches one.	approaches one as \(a\) approaches one.
+explicit	26454	49	with \(\omega_0>0\). Under the declared disturbance class,	with \(\omega_0>0\). Write the preserved half-width as \(r\) here, distinguishing it from the resource ceiling \(R\) of §101.5. Under the declared disturbance class,
+explicit	26459	49	R=b-\frac{D}{\omega_0}>0.	r=b-\frac{D}{\omega_0}>0.
+explicit	26462	49	\(p=(b/R)\xi\) preserves \(K=[-R,R]\).	\(p=(b/r)\xi\) preserves \(K=[-r,r]\).
+explicit	26464	49	At \(\xi=R\), demanding	At \(\xi=r\), demanding
+explicit	26467	49	\omega_0(R-p)+D\le0	\omega_0(r-p)+D\le0
+explicit	26482	49	|\hat\xi|+w(\tau)\le R.	|\hat\xi|+w(\tau)\le r.
+explicit	26487	49	Then \(R=0.8\ \mathrm{m}\).	Then \(r=0.8\ \mathrm{m}\).
+explicit	32610	49	| \(R\) | Relation; line reversal; resource bound; with a subscript, the reciprocal map \(R_K\) |	| \(R\) | Relation; line reversal; resource bound; support half-width (\(r\) in Chapters 101 and 107); with a subscript, the reciprocal map \(R_K\) |
+explicit	14401	50	including the project's neural-field and holographic proposals	including neural-field and holographic proposals
+explicit	30335	50	 Selected passages in the project's Method source inform the treatment of situated judgment, a repertoire that need not be compulsorily activated, and provisional completion.	
+explicit	30487	50	 Selected passages in the project's Method source inform the revisability of an initial question and the need to distinguish earlier conjecture from claims grounded in a subsequently read source.	
+explicit	31412	50	 Selected Pattern passages inform the demand to identify objects, transformations, and preserved compositions.	
+explicit	31923	50	[130] The shared-seed and branch-comparison protocol develops the project's recorded distinction between common input, separate composition, and constructive comparison. Selected Method and Pattern passages inform reciprocal challenge, exchange of functions, and continuity at a handoff.	[130] The shared-seed and branch-comparison protocol distinguishes common input, separate composition, and constructive comparison.
+explicit	31226	50	[126] EX19 is the constructed passage and complete membership specification in the documented construction, used in Chapter 31 and later representation cases.	[126] EX19 is the constructed passage and complete membership specification of Chapter 31, used there and in later representation cases.
+explicit	32060	50	 The retained correction record documents the stronger combined-adjustment restatement and its correction; this chapter reuses an already identified repair.	 This chapter reuses an already identified repair.
+explicit	33624	51	and \(q^{*}=\mu/g\), the exact	and \(q_{*}=\mu/g\), the exact
+explicit	32878	51	The candidate \(f^{*}(t)=t\) has cost one.	The candidate \(f_{*}(t)=t\) has cost one.
+explicit	32888	51	Thus \(f^{*}=t\) is the unique global minimizer	Thus \(f_{*}=t\) is the unique global minimizer
+explicit	32572	44	Shannon entropy uses \(\log_{2}\) when measured in bits; the logarithmic coordinates of Chapter 27 use the natural logarithm, also written ln.	Shannon entropy uses \(\log_{2}\) when measured in bits; elsewhere \(\log\) is the natural logarithm, as in the logarithmic coordinates of Chapters 18 and 27.
+explicit	13444	44	Expanding the entropy expressions gives	Expanding the entropy expressions with the natural logarithm gives
+rule	33734	31	\mathcal K=[-R,R],\qquad	K=[-R,R],\qquad
+rule	33738	31	The clipped law is globally Lipschitz and gives unique global forward solutions for the declared disturbances. Inside \(\mathcal K\), clipping is inactive. With \(\gamma=D/R\), the equation becomes \(\dot{\xi}=-\gamma\xi+d\). For \(D>0\),	The clipped law is globally Lipschitz and gives unique global forward solutions for the declared disturbances. Inside \(K\), clipping is inactive. With \(\gamma=D/R\), the equation becomes \(\dot{\xi}=-\gamma\xi+d\). For \(D>0\),
+rule	33746	31	This bound keeps the candidate solution inside the unclipped region and proves invariance under the globally specified feedback. For \(D=0\), \(d=0\) and \(p=\xi\) inside \(\mathcal K\) give \(\dot{\xi}=0\) directly.	This bound keeps the candidate solution inside the unclipped region and proves invariance under the globally specified feedback. For \(D=0\), \(d=0\) and \(p=\xi\) inside \(K\) give \(\dot{\xi}=0\) directly.
+rule	33750	31	For \(\xi_{0}>R\), the admitted disturbance \(d=D\) forces every admissible controller to satisfy \(\xi(t)\geq R+(\xi_{0}-R)\exp(\omega_{0}t)\). The reflected argument applies below \(-R\). Thus \(\mathcal K\) is exactly the scalar initial-state set from which boundedness can be guaranteed against this entire disturbance class.	For \(\xi_{0}>R\), the admitted disturbance \(d=D\) forces every admissible controller to satisfy \(\xi(t)\geq R+(\xi_{0}-R)\exp(\omega_{0}t)\). The reflected argument applies below \(-R\). Thus \(K\) is exactly the scalar initial-state set from which boundedness can be guaranteed against this entire disturbance class.
+rule	33761	31	I\subseteq\mathcal K	I\subseteq K
+rule	33767	31	Directly substituting the estimate can defeat invariance. For \(D>0\), take \(0<\varepsilon<R/2\), actual \(\xi=R\), and \(\hat{\xi}=R-\varepsilon\). The information interval \([R-2\varepsilon,R]\) lies inside \(\mathcal K\). Yet \(p=(b/R)\hat{\xi}\) with \(d=D\) gives \(\dot{\xi}=\omega_{0}(b/R)\varepsilon>0\) at the boundary.	Directly substituting the estimate can defeat invariance. For \(D>0\), take \(0<\varepsilon<R/2\), actual \(\xi=R\), and \(\hat{\xi}=R-\varepsilon\). The information interval \([R-2\varepsilon,R]\) lies inside \(K\). Yet \(p=(b/R)\hat{\xi}\) with \(d=D\) gives \(\dot{\xi}=\omega_{0}(b/R)\varepsilon>0\) at the boundary.
+rule	33786	31	All candidates remain in \(\mathcal K\) through the gap and enter the preserved regime at handover exactly when	All candidates remain in \(K\) through the gap and enter the preserved regime at handover exactly when
+rule	7693	44	\ln	\log
+rule	7703	44	\ln	\log
+rule	7711	44	\ln	\log
+rule	7768	44	\ln	\log
+rule	7779	44	\ln	\log
+rule	7785	44	\ln	\log
+rule	7798	44	\ln	\log
+rule	7820	44	\ln	\log
+rule	7821	44	\ln	\log
+rule	7825	44	\ln	\log
+rule	7850	44	\ln	\log
+rule	13447	44	\ln	\log
+rule	13448	44	\ln	\log
+rule	13452	44	\ln	\log
+rule	22227	44	\ln	\log
+rule	30817	44	\ln	\log
+rule	32594	44	\ln	\log
+rule	33138	44	\ln	\log
+rule	33141	44	\ln	\log
+rule	33144	44	\ln	\log
+explicit	7693	44	Let \(g(x)=\log x\) on the positive real numbers.	Let \(g(x)=\log x\), the natural logarithm, on the positive real numbers.
+rule	26543	34	The record states the modeled conditions of choice and identifies which conditions could be changed. It does not make the choice set a complete description of the person.	The record states the modeled conditions of choice and identifies which conditions could be changed. It does not make the choice set a complete description of the person.[101]
+rule	26732	34	A fitting relation between part and whole can involve mutual support without erasing difference. Its adequacy lies in what the arrangement enables, what it demands, and how those demands can be justified to the people affected.	A fitting relation between part and whole can involve mutual support without erasing difference. Its adequacy lies in what the arrangement enables, what it demands, and how those demands can be justified to the people affected.[102]
+rule	26891	34	Seeing and changing can support each other when the intervention remains answerable to what is discovered. Acceptance connects them by allowing an unwelcome or incomplete account to become part of the starting conditions, while leaving its evaluation and possible alteration open.	Seeing and changing can support each other when the intervention remains answerable to what is discovered. Acceptance connects them by allowing an unwelcome or incomplete account to become part of the starting conditions, while leaving its evaluation and possible alteration open.[103]
+rule	27086	34	This turns the counterweight from a general image of balance into an inspectable correction. Its adequacy lies in what it restores and preserves under the conditions of the particular undertaking.	This turns the counterweight from a general image of balance into an inspectable correction. Its adequacy lies in what it restores and preserves under the conditions of the particular undertaking.[104]
+rule	27252	34	Care, boundaries, and consent can thus support one another. Their coordination preserves a relationship between particular participants rather than treating particularity as an obstacle to harmony.	Care, boundaries, and consent can thus support one another. Their coordination preserves a relationship between particular participants rather than treating particularity as an obstacle to harmony.[105]
+rule	27421	34	This retains authority as a justified relation rather than a conclusion drawn from successful control. It also retains responsibility as an account of conduct and consequences rather than a search for one person on whom every loss can be placed.	This retains authority as a justified relation rather than a conclusion drawn from successful control. It also retains responsibility as an account of conduct and consequences rather than a search for one person on whom every loss can be placed.[106]
+rule	27613	34	This makes time part of the structure of fitting response. A present achievement can be assessed together with its duration, consequences, and continuation, without pretending that one horizon answers every question.	This makes time part of the structure of fitting response. A present achievement can be assessed together with its duration, consequences, and continuation, without pretending that one horizon answers every question.[107]
+rule	27799	34	This permits negotiated improvement without requiring a fiction of complete satisfaction. The account remains answerable both to what the response accomplishes and to what it leaves unresolved.	This permits negotiated improvement without requiring a fiction of complete satisfaction. The account remains answerable both to what the response accomplishes and to what it leaves unresolved.[108]
+rule	27995	34	This makes trust answerable to conduct without reducing a person to one performance. It makes cooperation available within a stated scope without requiring complete agreement. And it makes repair assessable through what changes, while preserving the losses and boundaries it cannot erase.	This makes trust answerable to conduct without reducing a person to one performance. It makes cooperation available within a stated scope without requiring complete agreement. And it makes repair assessable through what changes, while preserving the losses and boundaries it cannot erase.[109]
+rule	28189	34	This closes the Part on choice, value, and ethical life. Its practical commitments retain their stated grounds. They do not await a mathematical equation that would automatically decide what anyone should value or do.	This closes the Part on choice, value, and ethical life. Its practical commitments retain their stated grounds. They do not await a mathematical equation that would automatically decide what anyone should value or do.[110]
+rule	28329	34	The following chapters develop these questions through domains and boundary cases, limiting processes, reciprocal families, joint dependence, retained contribution, novelty, formation, and the tests needed for stronger claims.	The following chapters develop these questions through domains and boundary cases, limiting processes, reciprocal families, joint dependence, retained contribution, novelty, formation, and the tests needed for stronger claims.[111]
+rule	28535	34	This makes the operation available for reliable reuse. A reader can determine which expressions are admitted, which rearrangements are justified, and which changes would require a different construction.	This makes the operation available for reliable reuse. A reader can determine which expressions are admitted, which rearrangements are justified, and which changes would require a different construction.[112]
+rule	28767	34	The finite value is then accompanied by the information that determines it. That makes the result available for comparison, transfer, and correction without asking endpoint labels to carry more than they contain.	The finite value is then accompanied by the information that determines it. That makes the result available for comparison, transfer, and correction without asking endpoint labels to carry more than they contain.[113]
+rule	28994	34	The construction then supports several precise conclusions: reciprocal exchange is reversible; the equal positive pair is fixed; normalized families can share a form; and an added update can select the center. Each conclusion keeps the rule that establishes it.	The construction then supports several precise conclusions: reciprocal exchange is reversible; the equal positive pair is fixed; normalized families can share a form; and an added update can select the center. Each conclusion keeps the rule that establishes it.[114]
+rule	29194	34	Where an opposition constrains the contributors, add that relation to the admitted domain and state which variations preserve it. The type signature alone does not supply the opposition, the interaction law, or the task.	Where an opposition constrains the contributors, add that relation to the admitted domain and state which variations preserve it. The type signature alone does not supply the opposition, the interaction law, or the task.[115]
+rule	29398	34	These records make the contributors' roles assessable without assuming that one successful test establishes every form of contribution. They also prepare the next question: what has the arrangement made newly possible?	These records make the contributors' roles assessable without assuming that one successful test establishes every form of contribution. They also prepare the next question: what has the arrangement made newly possible?[116]
+rule	29600	34	The question of generation then becomes concrete: which difference has occurred, what has become possible, and through what process?	The question of generation then becomes concrete: which difference has occurred, what has become possible, and through what process?[117]
+rule	29815	34	These records allow strong results without making one achievement stand for another. A conserved product, a common normalized equation, an attracting orbit, and a disturbance bound can all be valid while answering different questions.	These records allow strong results without making one achievement stand for another. A conserved product, a common normalized equation, an attracting orbit, and a disturbance bound can all be valid while answering different questions.[118]
+rule	30010	34	A counterexample then contributes more than rejection. It identifies a boundary and helps determine what can be said accurately on either side of it.	A counterexample then contributes more than rejection. It identifies a boundary and helps determine what can be said accurately on either side of it.[119]
+rule	30160	34	Those questions remain open to the subject. A new context can require another representation, reveal an omitted constraint, or supply an interaction the initial model did not contain. The established results provide tools for that encounter and conditions against which proposed transfers can be checked.	Those questions remain open to the subject. A new context can require another representation, reveal an omitted constraint, or supply an interaction the initial model did not contain. The established results provide tools for that encounter and conditions against which proposed transfers can be checked.[120]
+rule	34895	52	The two panels preserve the states \(u,v\) and their shared report. Only the acceptability sets change. The left task permits the common policy action \emph{wait}; the right task does not permit any report-only policy guaranteed to succeed for both states.	The two panels preserve the states \(u,v\) and their shared report. Only the acceptability sets change. The left task permits the common policy action *wait*; the right task does not permit any report-only policy guaranteed to succeed for both states.
+rule	34959	52	The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were \emph{unreported} rather than stipulated negative, the new coverage flag would instead remain undetermined.	The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were *unreported* rather than stipulated negative, the new coverage flag would instead remain undetermined.
+rule	35002	52	The vertical dotted lines mark the core boundary \(s=1\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the \emph{same} pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone.	The vertical dotted lines mark the core boundary \(s=1\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the *same* pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone.
+rule	35042	52	The unrestricted map has two inputs for the output \(4\), so it has no inverse \emph{function} on those carriers. Restricting the input carrier changes the invertibility question.	The unrestricted map has two inputs for the output \(4\), so it has no inverse *function* on those carriers. Restricting the input carrier changes the invertibility question.
+rule	35046	52	Inversion on \(\operatorname{Bij}(X)\) is an involution. The map \(f\) on \(X\) is \emph{not} an involution. The input carriers differ: bijections in one claim, states in the other.	Inversion on \(\operatorname{Bij}(X)\) is an involution. The map \(f\) on \(X\) is *not* an involution. The input carriers differ: bijections in one claim, states in the other.
+rule	35050	52	The matching totals count \emph{classes}, not identical classes. Rotation fixes both uniform words; bit complementation, present in \(K\), exchanges them. Orbit length is information that the count alone omits.	The matching totals count *classes*, not identical classes. Rotation fixes both uniform words; bit complementation, present in \(K\), exchanges them. Orbit length is information that the count alone omits.
+rule	35073	52	The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available \emph{wait} action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching \(O\) from \(L\) at any horizon in this model.	The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available *wait* action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching \(O\) from \(L\) at any horizon in this model.
+rule	35117	52	The permitted \(G_4\) maps to the shaded quadrilateral in slack coordinates. \((2,2)\) retains more ratio slack than \((1,1)\) but less unused resource. \((1,1)\) exceeds \((2,1)\) in these \emph{two} slacks, yet this does not establish that it serves every goal better.	The permitted \(G_4\) maps to the shaded quadrilateral in slack coordinates. \((2,2)\) retains more ratio slack than \((1,1)\) but less unused resource. \((1,1)\) exceeds \((2,1)\) in these *two* slacks, yet this does not establish that it serves every goal better.
+rule	35259	52	The four labels in each panel refer to that panel's \emph{first} and \emph{second} tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: \(|+\rangle\) after \(P,Q\) versus \(|0\rangle\) after \(Q,P\).	The four labels in each panel refer to that panel's *first* and *second* tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: \(|+\rangle\) after \(P,Q\) versus \(|0\rangle\) after \(Q,P\).
+rule	35279	52	A reported 11:40 handover implies 12:10 completion \emph{under the specified thirty-minute integration rule}. The file's absence at 11:00 did not establish its author's motive. The future handover remains an estimate until observed.	A reported 11:40 handover implies 12:10 completion *under the specified thirty-minute integration rule*. The file's absence at 11:00 did not establish its author's motive. The future handover remains an estimate until observed.
+rule	35295	52	For the first statement, choose \(y=x\) separately for each row. For the second, a \emph{single} column would need to contain a true cell in every row; none does.	For the first statement, choose \(y=x\) separately for each row. For the second, a *single* column would need to contain a true cell in every row; none does.
+rule	35322	52	At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear \emph{component} changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow.	At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear *component* changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow.
+explicit	34973	7	Chapter 25.4, page 181.	Chapter 25, page 181.
+explicit	35167	7	Chapter 53.7, page 373.	Chapter 53, page 373.
+explicit	34890	53	Figure 4. 	Figure 5. 
+explicit	34977	53	Figure 5. 	Figure 4. 
+explicit	35238	53	Figure 14. 	Figure 15. 
+explicit	35242	53	Figure 15. 	Figure 14. 
+explicit	34981	53	Figure 33. 	Figure 34. 
+explicit	34985	53	Figure 34. 	Figure 33. 
+explicit	35238	53	Figure 15. Resonance is a response, not a guaranteed reception. Chapter 47, page 328.	Figure 14. A reference turns phase into a readable distinction. Chapter 47, page 325.
+explicit	35242	53	Figure 14. A reference turns phase into a readable distinction. Chapter 47, page 325.	Figure 15. Resonance is a response, not a guaranteed reception. Chapter 47, page 328.
+explicit	35239	53	The solid and dashed curves use the same axes and forcing scale, changing only damping. Their peak locations lie below \(\omega_0\); greater damping broadens the response and can eliminate a nonzero displacement peak entirely.	Opposite phases produce the same mean squared field, but opposite in-phase quadratures. A shared time origin and calibrated reference determine which sign is assigned to each message.
+explicit	35243	53	Opposite phases produce the same mean squared field, but opposite in-phase quadratures. A shared time origin and calibrated reference determine which sign is assigned to each message.	The solid and dashed curves use the same axes and forcing scale, changing only damping. Their peak locations lie below \(\omega_0\); greater damping broadens the response and can eliminate a nonzero displacement peak entirely.
+explicit	35240	53	Operations: Observation, Inference, and Deadlines.	Operations: Sampling and Reconstruction.
+explicit	35244	53	Operations: Sampling and Reconstruction.	Operations: Observation, Inference, and Deadlines.
+explicit	34981	53	Figure 34. The same relations yield different compositions. Chapter 65, page 465.	Figure 33. The negation stays fixed while the conjunction changes. Chapter 65, page 461.
+explicit	34985	53	Figure 33. The negation stays fixed while the conjunction changes. Chapter 65, page 461.	Figure 34. The same relations yield different compositions. Chapter 65, page 465.
+explicit	34982	53	The two highlighted paths above show how one output entry is computed. The three matrices below evaluate all four input/output pairs. No input edge weight changes between columns.	The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses \L{}ukasiewicz strong conjunction. Each is evaluated at \(v=1-u\); the coordinate and negation stay fixed.
+explicit	34986	53	The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses \L{}ukasiewicz strong conjunction. Each is evaluated at \(v=1-u\); the coordinate and negation stay fixed.	The two highlighted paths above show how one output entry is computed. The three matrices below evaluate all four input/output pairs. No input edge weight changes between columns.
+explicit	34983	53	Operations: Conjunction and Composition, Signal Routing and Noncommutation.	Operations: Conjunction and Composition, Signal Routing and Noncommutation.
+explicit	34987	53	Operations: Conjunction and Composition, Signal Routing and Noncommutation.	Operations: Conjunction and Composition, Signal Routing and Noncommutation.
+explicit	35381	53	Figures 4, 16, 38, 39, 40.	Figures 5, 16, 38, 39, 40.
+explicit	35383	53	Figures 5, 17, 42.	Figures 4, 17, 42.
+explicit	35393	53	Figures 10, 13, 15, 52.	Figures 10, 13, 14, 52.
+explicit	35423	53	Figures 13, 14, 27, 53, 74.	Figures 13, 15, 27, 53, 74.
+explicit	35441	53	Figures 5, 19, 64, 83.	Figures 4, 19, 64, 83.
+explicit	35473	53	Figures 2, 5, 85, 100.	Figures 2, 4, 85, 100.
+explicit	35491	53	Figures 2, 5, 104, 109.	Figures 2, 4, 104, 109.
+explicit	35514	53	| 4 | Opposition, orthogonality, independence | Distinguish | 205 |	| 4 | The same matrix can lose its inverse | Transform | 203 |
+explicit	35515	53	| 5 | The same matrix can lose its inverse | Transform | 203 |	| 5 | Opposition, orthogonality, independence | Distinguish | 205 |
+explicit	35524	53	| 14 | Resonance is a response, not a guaranteed reception | Observe | 328 |	| 14 | A reference turns phase into a readable distinction | Observe | 325 |
+explicit	35525	53	| 15 | A reference turns phase into a readable distinction | Observe | 325 |	| 15 | Resonance is a response, not a guaranteed reception | Observe | 328 |
+explicit	35543	53	| 33 | The same relations yield different compositions | Transform | 465 |	| 33 | The negation stays fixed while the conjunction changes | Transform | 461 |
+explicit	35544	53	| 34 | The negation stays fixed while the conjunction changes | Transform | 461 |	| 34 | The same relations yield different compositions | Transform | 465 |
+explicit	34982	52	\L{}ukasiewicz	Łukasiewicz

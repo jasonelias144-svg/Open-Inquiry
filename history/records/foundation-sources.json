@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "prepared_on": "2026-11-28",
+  "prepared_by": "ChatGPT (AI)",
+  "repository": "jasonelias144-svg/Open-Inquiry",
+  "authorization_record": "2026-11-28-portfolio-open-inquiry/messages/M021-user.md",
+  "handbook_sources": [
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "CONTRIBUTING.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/CONTRIBUTING.md",
+      "git_blob_sha": "f3d56124915ea84eddc259aeaad1f9ef980edb5e",
+      "handling": "copied_unchanged",
+      "destination": "CONTRIBUTING.md"
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "SECURITY.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/SECURITY.md",
+      "git_blob_sha": "3db3a5f8599f55b12dabe69c6c26c2a6ebeb5c67",
+      "handling": "copied_unchanged",
+      "destination": "SECURITY.md"
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/.github/PULL_REQUEST_TEMPLATE.md",
+      "git_blob_sha": "71f05353cdfc4fe828661d3959265378063e1420",
+      "handling": "copied_unchanged",
+      "destination": ".github/PULL_REQUEST_TEMPLATE.md"
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "templates/CLAUDE.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/templates/CLAUDE.md",
+      "git_blob_sha": "63f06f835538edbb79d2244cad2d39f5e94ab333",
+      "handling": "copied_unchanged",
+      "destination": "CLAUDE.md"
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "templates/AGENTS.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/templates/AGENTS.md",
+      "git_blob_sha": "0cb9d8cec2149d70ee7b6f0e6d520baa77ca4776",
+      "handling": "adapted",
+      "destination": "AGENTS.md"
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "AGENTS.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/AGENTS.md",
+      "git_blob_sha": "ab9918870074b106ebd7f4333ae2045fb507368d",
+      "handling": "consulted",
+      "destination": null
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "GOVERNANCE.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/GOVERNANCE.md",
+      "git_blob_sha": "0c63cde5b8ce9c2cbcd25787e4776aa0e66cc18b",
+      "handling": "consulted",
+      "destination": null
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "protocols/P1-sessions.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/protocols/P1-sessions.md",
+      "git_blob_sha": "4a3c9f145f732e00de81311ddd4355b27bc0b99b",
+      "handling": "consulted",
+      "destination": null
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "protocols/P3-changes.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/protocols/P3-changes.md",
+      "git_blob_sha": "3edb8bac2a8535430c17a9c6bf959fd8a461aab5",
+      "handling": "consulted",
+      "destination": null
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "protocols/P4-review.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/protocols/P4-review.md",
+      "git_blob_sha": "3406fda0b8a5ed994685d91afc77ed2599c9781d",
+      "handling": "consulted",
+      "destination": null
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "protocols/P9-repositories.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/protocols/P9-repositories.md",
+      "git_blob_sha": "4eacb2828cb5d373d06c1bba7be589c4068702d8",
+      "handling": "consulted",
+      "destination": null
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "standards/writing.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/standards/writing.md",
+      "git_blob_sha": "e755b0a93889ba48d9472bf9538c850912b0a803",
+      "handling": "consulted",
+      "destination": null
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "protocols/P8-access.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/protocols/P8-access.md",
+      "git_blob_sha": "090b55b6b4c22b48ca2aab762733abaa23428a52",
+      "handling": "consulted",
+      "destination": null
+    },
+    {
+      "repository": "jasonelias144-svg/policy-handbook",
+      "path": "decisions/0010-the-founders-information-is-public.md",
+      "source_url": "https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0010-the-founders-information-is-public.md",
+      "git_blob_sha": "fd1b6ae284496574606d350784930a162c98412d",
+      "handling": "consulted",
+      "destination": null
+    }
+  ],
+  "notes": [
+    "Git blob hashes identify exact file contents; they are not commit identifiers.",
+    "Copied handbook text retains upstream authorship; ChatGPT performed copying and repository-specific adaptation.",
+    "Original LICENSE retained unchanged; existing third-party rights are not overridden.",
+    "This metadata does not contain credentials, API payloads, or unrelated private source records."
+  ],
+  "edition_note": "Public reading copy. Private repository commit references omitted."
+}

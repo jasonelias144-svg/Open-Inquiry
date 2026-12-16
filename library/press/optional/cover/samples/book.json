@@ -1,0 +1,33 @@
+{
+  "id": "paper-boats",
+  "title": "Paper Boats",
+  "subtitle": "A pipeline test book",
+  "author": "[Author placeholder]",
+  "phase": "Phase 1",
+  "language": "en",
+  "pages": 1050,
+  "volumes": [
+    {
+      "n": 1,
+      "first_chapter": "ch-001",
+      "last_chapter": "ch-010",
+      "pages": 400
+    },
+    {
+      "n": 2,
+      "first_chapter": "ch-011",
+      "last_chapter": "ch-020",
+      "pages": 400
+    },
+    {
+      "n": 3,
+      "first_chapter": "ch-021",
+      "last_chapter": "ch-030",
+      "pages": 250
+    }
+  ],
+  "files": {
+    "epub": "out/paper-boats.epub"
+  },
+  "_note": "SAMPLE ONLY. author is a placeholder (source text states no author); pages/volume ranges are made up for testing."
+}

@@ -1,0 +1,17 @@
+# My run of build_from_source_20.sh all on an unchanged copy of their Source Package (TeX Live 2023, Pandoc 3.1.3).
+# Page counts of what it built, and the plates that fall on another page than in their PDF:
+Complete_Master.pdf 1123 pages
+Volume_I.pdf 343 pages
+Volume_II.pdf 411 pages
+Volume_III.pdf 383 pages
+plates found 116 116 | on a different page here (figure, theirs, mine): [(107, 1021, 1022), (108, 1030, 1031), (109, 1041, 1042), (110, 1047, 1048), (111, 1055, 1056), (112, 1066, 1067), (113, 1082, 1083), (114, 1083, 1084), (115, 1090, 1091), (116, 1093, 1094)]
+
+# My run of build_from_source_20.sh all on a copy of the source/ kept in the repository (files left
+# out, lines removed): logs/build_kept_source_TL2023.log. It runs the same steps as the run above
+# (the two logs differ only in folder names and in the order parallel steps finish) and stops at the
+# same check. What it built:
+Complete_Master.pdf 1123 pages
+Volume_I.pdf 343 pages
+Volume_II.pdf 411 pages
+Volume_III.pdf 383 pages
+plates on a different page here (figure, theirs, mine): the same ten, Figures 107 to 116, each one page later

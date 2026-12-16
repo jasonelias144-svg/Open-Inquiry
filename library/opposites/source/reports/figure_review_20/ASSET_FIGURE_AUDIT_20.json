@@ -1,0 +1,1057 @@
+{
+  "pass": true,
+  "master": "BUILD_ROOT/rev20/pkg/source/A_Mathematical_Theory_of_Opposites_Master_20.txt",
+  "master_sha256": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+  "figures": 116,
+  "source_and_generated_titles_match_appendix": true,
+  "source_and_generated_reference_identity_matches": true,
+  "generated_reference_mentions": 257,
+  "asset_plate_titles_verified": 116,
+  "asset_cross_reference_texts_verified": true,
+  "assets": [
+    {
+      "number": 1,
+      "stable_id": 1,
+      "title": "Four regions of a predicate pair",
+      "chapter": "12",
+      "reference_count": 1,
+      "asset": "TOO_pilot_figures_public_08.pdf",
+      "asset_page": 1
+    },
+    {
+      "number": 2,
+      "stable_id": 17,
+      "title": "Two-step return does not require exchange",
+      "chapter": "23",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 5
+    },
+    {
+      "number": 3,
+      "stable_id": 2,
+      "title": "Six-line rotation: one orbit of length six",
+      "chapter": "25",
+      "reference_count": 1,
+      "asset": "TOO_pilot_figures_public_08.pdf",
+      "asset_page": 2
+    },
+    {
+      "number": 4,
+      "stable_id": 25,
+      "title": "The same matrix can lose its inverse",
+      "chapter": "28",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 13
+    },
+    {
+      "number": 5,
+      "stable_id": 29,
+      "title": "Opposition, orthogonality, independence",
+      "chapter": "28",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 17
+    },
+    {
+      "number": 6,
+      "stable_id": 26,
+      "title": "Preservation is not always equivalence",
+      "chapter": "29",
+      "reference_count": 1,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 14
+    },
+    {
+      "number": 7,
+      "stable_id": 19,
+      "title": "A conserved product does not bound the state",
+      "chapter": "30",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 7
+    },
+    {
+      "number": 8,
+      "stable_id": 21,
+      "title": "Every pair can work while the whole cannot",
+      "chapter": "35",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 9
+    },
+    {
+      "number": 9,
+      "stable_id": 27,
+      "title": "The available repair depends on the boundary",
+      "chapter": "37",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 15
+    },
+    {
+      "number": 10,
+      "stable_id": 38,
+      "title": "Regular samples can conceal different motion",
+      "chapter": "42, 53",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 26
+    },
+    {
+      "number": 11,
+      "stable_id": 22,
+      "title": "One report can hide a relevant difference",
+      "chapter": "44",
+      "reference_count": 1,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 10
+    },
+    {
+      "number": 12,
+      "stable_id": 23,
+      "title": "Lost detail can coexist with exact prediction",
+      "chapter": "45",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 11
+    },
+    {
+      "number": 13,
+      "stable_id": 41,
+      "title": "The same position, two recoverable velocities",
+      "chapter": "46",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 29
+    },
+    {
+      "number": 14,
+      "stable_id": 42,
+      "title": "A reference turns phase into a readable distinction",
+      "chapter": "47",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 30
+    },
+    {
+      "number": 15,
+      "stable_id": 43,
+      "title": "Resonance is a response, not a guaranteed reception",
+      "chapter": "47",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 31
+    },
+    {
+      "number": 16,
+      "stable_id": 44,
+      "title": "Interference reveals phase only to the extent measured",
+      "chapter": "47",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 32
+    },
+    {
+      "number": 17,
+      "stable_id": 45,
+      "title": "A code does not carry its context for free",
+      "chapter": "48",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 33
+    },
+    {
+      "number": 18,
+      "stable_id": 46,
+      "title": "A report is sufficient only relative to its task",
+      "chapter": "49",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 34
+    },
+    {
+      "number": 19,
+      "stable_id": 47,
+      "title": "A possible state is not yet a reachable state",
+      "chapter": "50",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 35
+    },
+    {
+      "number": 20,
+      "stable_id": 48,
+      "title": "Reaching zero does not determine what happens next",
+      "chapter": "51",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 36
+    },
+    {
+      "number": 21,
+      "stable_id": 18,
+      "title": "Stability includes states that do not attract",
+      "chapter": "52",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 6
+    },
+    {
+      "number": 22,
+      "stable_id": 3,
+      "title": "Amplitude recovery with phase retention",
+      "chapter": "53",
+      "reference_count": 1,
+      "asset": "TOO_pilot_figures_public_08.pdf",
+      "asset_page": 3
+    },
+    {
+      "number": 23,
+      "stable_id": 13,
+      "title": "Locking is not the same as stability",
+      "chapter": "54",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 1
+    },
+    {
+      "number": 24,
+      "stable_id": 37,
+      "title": "A missing first harmonic is not missing order",
+      "chapter": "55",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 25
+    },
+    {
+      "number": 25,
+      "stable_id": 28,
+      "title": "Separate bounds do not give joint reachability",
+      "chapter": "57",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 16
+    },
+    {
+      "number": 26,
+      "stable_id": 49,
+      "title": "Disturbance and uncertainty consume different margins",
+      "chapter": "58",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 37
+    },
+    {
+      "number": 27,
+      "stable_id": 50,
+      "title": "One uncertainty growth, two different deadlines",
+      "chapter": "59",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 38
+    },
+    {
+      "number": 28,
+      "stable_id": 51,
+      "title": "A soft penalty is not a hard boundary",
+      "chapter": "60",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 39
+    },
+    {
+      "number": 29,
+      "stable_id": 52,
+      "title": "Waiting can preserve the state while closing its options",
+      "chapter": "61",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 40
+    },
+    {
+      "number": 30,
+      "stable_id": 30,
+      "title": "Inclusive OR and exclusive OR",
+      "chapter": "63",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 18
+    },
+    {
+      "number": 31,
+      "stable_id": 53,
+      "title": "One graded predicate, several crisp questions",
+      "chapter": "64",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 41
+    },
+    {
+      "number": 32,
+      "stable_id": 54,
+      "title": "The middle can be fully present",
+      "chapter": "64",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 42
+    },
+    {
+      "number": 33,
+      "stable_id": 55,
+      "title": "The negation stays fixed while the conjunction changes",
+      "chapter": "65",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 43
+    },
+    {
+      "number": 34,
+      "stable_id": 56,
+      "title": "The same relations yield different compositions",
+      "chapter": "65",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 44
+    },
+    {
+      "number": 35,
+      "stable_id": 57,
+      "title": "The same coordinates can describe a different change",
+      "chapter": "66",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 45
+    },
+    {
+      "number": 36,
+      "stable_id": 58,
+      "title": "Identical outcome counts can conceal different states",
+      "chapter": "66",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 46
+    },
+    {
+      "number": 37,
+      "stable_id": 31,
+      "title": "The join is a span, not a set union",
+      "chapter": "67",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 19
+    },
+    {
+      "number": 38,
+      "stable_id": 59,
+      "title": "Changing measurement order changes the branches",
+      "chapter": "67",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 47
+    },
+    {
+      "number": 39,
+      "stable_id": 32,
+      "title": "Equal local states, unequal joint correlations",
+      "chapter": "68",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 20
+    },
+    {
+      "number": 40,
+      "stable_id": 60,
+      "title": "Four locally identical states have four joint sign profiles",
+      "chapter": "68",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 48
+    },
+    {
+      "number": 41,
+      "stable_id": 33,
+      "title": "One answer, two retained histories",
+      "chapter": "69",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 21
+    },
+    {
+      "number": 42,
+      "stable_id": 34,
+      "title": "A reversible computation retains the distinction",
+      "chapter": "70",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 22
+    },
+    {
+      "number": 43,
+      "stable_id": 35,
+      "title": "Phase becomes an observable amplitude difference",
+      "chapter": "71",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 23
+    },
+    {
+      "number": 44,
+      "stable_id": 39,
+      "title": "The Fourier transform tests retained coherence",
+      "chapter": "71",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 27
+    },
+    {
+      "number": 45,
+      "stable_id": 36,
+      "title": "A query advantage is not a total-cost theorem",
+      "chapter": "72",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 24
+    },
+    {
+      "number": 46,
+      "stable_id": 61,
+      "title": "An exact Boolean context is not the whole quantum lattice",
+      "chapter": "73",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 49
+    },
+    {
+      "number": 47,
+      "stable_id": 20,
+      "title": "Opposed forces can preserve a net moment",
+      "chapter": "76",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 8
+    },
+    {
+      "number": 48,
+      "stable_id": 24,
+      "title": "Stationary action need not be least action",
+      "chapter": "77",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 12
+    },
+    {
+      "number": 49,
+      "stable_id": 62,
+      "title": "Attraction and localization together select a finite scale",
+      "chapter": "78",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 50
+    },
+    {
+      "number": 50,
+      "stable_id": 14,
+      "title": "One reflection, three different responses",
+      "chapter": "80",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 2
+    },
+    {
+      "number": 51,
+      "stable_id": 15,
+      "title": "Reversal changes signs, not every observable",
+      "chapter": "81",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 3
+    },
+    {
+      "number": 52,
+      "stable_id": 40,
+      "title": "The same initial shape can have opposed futures",
+      "chapter": "82",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 28
+    },
+    {
+      "number": 53,
+      "stable_id": 16,
+      "title": "A vanishing displacement is not a node",
+      "chapter": "82",
+      "reference_count": 0,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 4
+    },
+    {
+      "number": 54,
+      "stable_id": 63,
+      "title": "A narrower resonance retains a longer decay",
+      "chapter": "83",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 51
+    },
+    {
+      "number": 55,
+      "stable_id": 64,
+      "title": "Opposite rates can cancel while amplitudes remain",
+      "chapter": "84",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 52
+    },
+    {
+      "number": 56,
+      "stable_id": 65,
+      "title": "The anchor, not just the units, controls a ratio",
+      "chapter": "85",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 53
+    },
+    {
+      "number": 57,
+      "stable_id": 66,
+      "title": "Changing one relation while keeping another",
+      "chapter": "86",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 54
+    },
+    {
+      "number": 58,
+      "stable_id": 67,
+      "title": "Balance depends on motion, not only position",
+      "chapter": "87",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 55
+    },
+    {
+      "number": 59,
+      "stable_id": 68,
+      "title": "Equal net torque can conceal different opposing efforts",
+      "chapter": "88",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 56
+    },
+    {
+      "number": 60,
+      "stable_id": 69,
+      "title": "One transfer, several simultaneous questions",
+      "chapter": "89",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 57
+    },
+    {
+      "number": 61,
+      "stable_id": 70,
+      "title": "Equal vertical pitches can hide different voices",
+      "chapter": "90",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 58
+    },
+    {
+      "number": 62,
+      "stable_id": 71,
+      "title": "The carrier decides whether a reflection is exact",
+      "chapter": "91",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 59
+    },
+    {
+      "number": 63,
+      "stable_id": 72,
+      "title": "A locally dissonant event can serve a continuing line",
+      "chapter": "92",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 60
+    },
+    {
+      "number": 64,
+      "stable_id": 73,
+      "title": "Operation order changes the same two frequencies",
+      "chapter": "93",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 61
+    },
+    {
+      "number": 65,
+      "stable_id": 74,
+      "title": "A valid word need not be a permitted configuration",
+      "chapter": "94",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 62
+    },
+    {
+      "number": 66,
+      "stable_id": 75,
+      "title": "Two summaries together can still conceal an assignment",
+      "chapter": "95",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 63
+    },
+    {
+      "number": 67,
+      "stable_id": 76,
+      "title": "Useful absence depends on a present arrangement",
+      "chapter": "96",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 64
+    },
+    {
+      "number": 68,
+      "stable_id": 77,
+      "title": "Reciprocal dependence is not yet contradiction",
+      "chapter": "97",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 65
+    },
+    {
+      "number": 69,
+      "stable_id": 78,
+      "title": "A signed contrast can hide two different states",
+      "chapter": "98",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 66
+    },
+    {
+      "number": 70,
+      "stable_id": 79,
+      "title": "Contrary motion can preserve one projection",
+      "chapter": "99",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 67
+    },
+    {
+      "number": 71,
+      "stable_id": 80,
+      "title": "A target can exist without a permitted repair",
+      "chapter": "100",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 68
+    },
+    {
+      "number": 72,
+      "stable_id": 81,
+      "title": "A represented option may not be available",
+      "chapter": "101",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 69
+    },
+    {
+      "number": 73,
+      "stable_id": 82,
+      "title": "Future consequences can reverse an incentive",
+      "chapter": "102",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 70
+    },
+    {
+      "number": 74,
+      "stable_id": 83,
+      "title": "Acknowledging a fact does not settle its meaning",
+      "chapter": "103",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 71
+    },
+    {
+      "number": 75,
+      "stable_id": 84,
+      "title": "Two reserves are not one measure of success",
+      "chapter": "104",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 72
+    },
+    {
+      "number": 76,
+      "stable_id": 85,
+      "title": "Access does not extend an agreement",
+      "chapter": "105",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 73
+    },
+    {
+      "number": 77,
+      "stable_id": 86,
+      "title": "A rule can remove actions without changing payoffs",
+      "chapter": "106",
+      "reference_count": 2,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 74
+    },
+    {
+      "number": 78,
+      "stable_id": 87,
+      "title": "An earlier arrival need not leave a larger reserve",
+      "chapter": "107",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 75
+    },
+    {
+      "number": 79,
+      "stable_id": 88,
+      "title": "Equal total shortfall does not allocate the same loss",
+      "chapter": "108",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 76
+    },
+    {
+      "number": 80,
+      "stable_id": 89,
+      "title": "A completed repair need not erase an incurred loss",
+      "chapter": "109",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 77
+    },
+    {
+      "number": 81,
+      "stable_id": 90,
+      "title": "Three movements across three domains",
+      "chapter": "110",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 78
+    },
+    {
+      "number": 82,
+      "stable_id": 91,
+      "title": "Combining inputs does not determine what survives",
+      "chapter": "111",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 79
+    },
+    {
+      "number": 83,
+      "stable_id": 92,
+      "title": "A boundary rule changes the law of composition",
+      "chapter": "112",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 80
+    },
+    {
+      "number": 84,
+      "stable_id": 93,
+      "title": "A common boundary admits different limiting values",
+      "chapter": "113",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 81
+    },
+    {
+      "number": 85,
+      "stable_id": 94,
+      "title": "A fixed point need not attract repeated exchanges",
+      "chapter": "114",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 82
+    },
+    {
+      "number": 86,
+      "stable_id": 95,
+      "title": "A typed output can retain inputs while changing their roles",
+      "chapter": "115",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 83
+    },
+    {
+      "number": 87,
+      "stable_id": 96,
+      "title": "Joint dependence is not individual recoverability",
+      "chapter": "116",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 84
+    },
+    {
+      "number": 88,
+      "stable_id": 97,
+      "title": "Formation is not the same as operation",
+      "chapter": "117",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 85
+    },
+    {
+      "number": 89,
+      "stable_id": 98,
+      "title": "The attracting shape need not have one amplitude",
+      "chapter": "118",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 86
+    },
+    {
+      "number": 90,
+      "stable_id": 99,
+      "title": "Finite agreement does not identify an unrestricted rule",
+      "chapter": "119",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 87
+    },
+    {
+      "number": 91,
+      "stable_id": 100,
+      "title": "The minimum report depends on the questions asked",
+      "chapter": "120",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 88
+    },
+    {
+      "number": 92,
+      "stable_id": 101,
+      "title": "One activity record, two different receipt answers",
+      "chapter": "121",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 89
+    },
+    {
+      "number": 93,
+      "stable_id": 102,
+      "title": "A recorded absence is not an unfilled entry",
+      "chapter": "122",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 90
+    },
+    {
+      "number": 94,
+      "stable_id": 103,
+      "title": "A typed map can derive a sole-speaker answer",
+      "chapter": "123",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 91
+    },
+    {
+      "number": 95,
+      "stable_id": 104,
+      "title": "Two reported steps need not form one real path",
+      "chapter": "124",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 92
+    },
+    {
+      "number": 96,
+      "stable_id": 4,
+      "title": "Opposite charges: canceling scalar, reinforcing field",
+      "chapter": "125",
+      "reference_count": 1,
+      "asset": "TOO_pilot_figures_public_08.pdf",
+      "asset_page": 4
+    },
+    {
+      "number": 97,
+      "stable_id": 105,
+      "title": "One canceled charge total, four different field results",
+      "chapter": "125",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 93
+    },
+    {
+      "number": 98,
+      "stable_id": 106,
+      "title": "Four activity profiles from one pair of predicates",
+      "chapter": "126",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 94
+    },
+    {
+      "number": 99,
+      "stable_id": 107,
+      "title": "An exact transfer can fail under an added bound",
+      "chapter": "127",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 95
+    },
+    {
+      "number": 100,
+      "stable_id": 108,
+      "title": "A three-cycle cannot become an exact two-state flip",
+      "chapter": "128",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 96
+    },
+    {
+      "number": 101,
+      "stable_id": 109,
+      "title": "The same markings, four different classifications",
+      "chapter": "129",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 97
+    },
+    {
+      "number": 102,
+      "stable_id": 110,
+      "title": "Two self-undoing operations need not compose to one",
+      "chapter": "130",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 98
+    },
+    {
+      "number": 103,
+      "stable_id": 111,
+      "title": "A failed repair route is not a proof of necessity",
+      "chapter": "131",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 99
+    },
+    {
+      "number": 104,
+      "stable_id": 112,
+      "title": "An involution may exchange states or fix them",
+      "chapter": "132",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 100
+    },
+    {
+      "number": 105,
+      "stable_id": 113,
+      "title": "Opposed changes are not necessarily inverse actions",
+      "chapter": "A",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 101
+    },
+    {
+      "number": 106,
+      "stable_id": 114,
+      "title": "An inverse image is not an inverse function",
+      "chapter": "B",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 102
+    },
+    {
+      "number": 107,
+      "stable_id": 115,
+      "title": "Witnesses change when quantifier order changes",
+      "chapter": "C",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 103
+    },
+    {
+      "number": 108,
+      "stable_id": 116,
+      "title": "Inverting a map is not iterating its action",
+      "chapter": "D",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 104
+    },
+    {
+      "number": 109,
+      "stable_id": 117,
+      "title": "Equal orbit counts need not give equal partitions",
+      "chapter": "E",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 105
+    },
+    {
+      "number": 110,
+      "stable_id": 118,
+      "title": "One delayed observation changes the stability range",
+      "chapter": "F",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 106
+    },
+    {
+      "number": 111,
+      "stable_id": 119,
+      "title": "Every pairwise projection can miss a joint condition",
+      "chapter": "G",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 107
+    },
+    {
+      "number": 112,
+      "stable_id": 120,
+      "title": "A change of carrier is not a change of membership",
+      "chapter": "H",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 108
+    },
+    {
+      "number": 113,
+      "stable_id": 121,
+      "title": "One word can name four different operations",
+      "chapter": "I",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 109
+    },
+    {
+      "number": 114,
+      "stable_id": 122,
+      "title": "The question selects a path through the glossary",
+      "chapter": "I",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 110
+    },
+    {
+      "number": 115,
+      "stable_id": 123,
+      "title": "The source witness does not license every conclusion",
+      "chapter": "J",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 111
+    },
+    {
+      "number": 116,
+      "stable_id": 124,
+      "title": "An established identity is not a checked artifact",
+      "chapter": "J",
+      "reference_count": 3,
+      "asset": "TOO_numbered_figures_public_08.pdf",
+      "asset_page": 112
+    }
+  ]
+}

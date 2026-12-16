@@ -1,0 +1,19 @@
+{
+  "revision": 19,
+  "tex_file": "Complete_Master.tex",
+  "counts": {
+    "inline_diagram_introductions_kept": 4,
+    "short_tables_boxed": 301,
+    "witness_table_column_widths": 1,
+    "long_table_leadins_in_first_head": 17,
+    "table_leadins_kept": 190,
+    "display_leadins_joined": 1328,
+    "display_continuations_joined": 107,
+    "consecutive_display_groups_kept": 6,
+    "standalone_url_lines": 27,
+    "long_url_path_footnotesize": 6,
+    "long_url_path_scriptsize": 1
+  },
+  "input_sha256": "0102653b6ecf3012d4041f67130f1a5f0b96ca386def9b70f24f5547dd191b34",
+  "output_sha256": "c54c0d0b70ab859add5bf3b007a26121fa8edee4c738fc90d5eb656bd0bc128d"
+}

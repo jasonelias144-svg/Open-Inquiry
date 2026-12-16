@@ -1,0 +1,38 @@
+SPDX-License-Identifier: CC0-1.0
+label	occurrences	first_three_lines	examples
+Definition	290	188,394,453	Definitions and proved results in the chapters carry a label in bold, such as Definition 14.1.1 or Result 14.6.1. The number gives the section and the place wit || **Definition 1.2.1.** || answers need not vary independently. A definition can constrain the
+Result	585	188,514,539	Definitions and proved results in the chapters carry a label in bold, such as Definition 14.1.1 or Result 14.6.1. The number gives the section and the place wit || depend on a false belief, or reward a result at an unacceptable cost. || endpoint descriptions do not select a particular result.
+Example	342	351,356,411	This is a constructed example. Its conclusions follow from the stipulated || The example already gives us a useful habit: inspect the admitted cases || The charge example requires signed magnitudes and positions. In a
+Remark	0		
+Interpretation	318	57,119,221	Chapter 41 — Encoding, Decoding, and Interpretation || Chapter 95 — Hexagram Change and Plural Interpretation || Part V contains representational systems, encoding, decoding, interpretation, observables, aggregation, and recovery of information. Six-bit words, activity rec
+Statement and conditions:	22	33857,33865,33880	*Statement and conditions:* for classical \(A,B\subseteq X\) on a fixed nonempty carrier, the four regions \(A\setminus B\), \(B\setminus A\), \(A\cap B\), and  || *Statement and conditions:* for \(A,B\subseteq X\), || *Statement and conditions:* for \(A\subseteq X\) and \(U\subseteq X\),
+Location:	22	33861,33876,33888	*Location:* Chapters 12.1–12.3 and 14.1; Result 12.3.1. || *Location:* Chapter 14.6; Result 14.6.1. || *Location:* Chapter 3.6; R1; Result 3.6.1.
+EX-identifier	299	8348,8403,8423	EX05 provides a result with conditions worth preserving. Let \(X\) and \(Y\) be nonempty sets, let \(F:X\to X\) and \(h:X\to Y\) be total maps, and suppose \(h\ || Consider a separate finite EX05 construction: || EX18 distinguishes an established conditional limit from a proposed interpretation of endpoints. Let \(\varepsilon>0\) be dimensionless and tend to zero. Suppos
+R-identifier	31	8489,8501,32060	| Field | Entry R20.01 | || A companion entry R20.02 can record Result 20.7.1 as RES, retain positivity and the two asymptotic assumptions, give \(A^rB\) as the finite limit at \(r=\beta/\ || [131] EX06 and repair R4 supply the counterweight conditions, resource thresholds, and \((2,1)\) witness, developed in §100.8. This chapter reuses an already id
+G-status	47	8309,8311,8313	| DEF | Definition | The introduced meaning, declarations, and domain | || | RES | Proved conditional result | The statement, hypotheses, and argument establishing it | || | APP | Approximation | The approximated quantity, regime, and error statement or asymptotic order |
+Proof	91	4360,5103,5507	It is not a proof that these fields || The proof uses an arbitrary case, || Conversely, a proof that
+Proposition	20	759,5372,17589	Negating a number and denying a proposition are different operations. || assigned to one proposition. || Classical two-valued semantics says that each evaluated formula receives one of these two values under a fixed interpretation. It does not say that an investiga
+Lemma	3	24624,24626,24628	Consider a constructed proof-writing process. A draft for review may contain a marked lemma awaiting proof. Its provisional acceptance depends on the review tas || The useful correspondence is permission for a temporary condition under explicit requirements on continuation and completion. The open lemma is not a musical di || The analogy also preserves failure. If the lemma cannot be proved, the conclusion may need revision. A temporal framework should be able to record that outcome 
+Counterexample	81	488,791,966	operation preserves a specified feature. An explicit counterexample can || establish that it is declined. A pending application is a counterexample. || A counterexample can then refine the description. If a proposed pair
+Source note	56	631,2186,2616	SOURCE NOTE || SOURCE NOTE || SOURCE NOTE
+UNLABELED_RESULT_SAMPLE_BEGIN	20		Heuristic selection, not verified classifications
+UNLABELED_RESULT_SAMPLE	1	296	The guiding question of this book is therefore:
+UNLABELED_RESULT_SAMPLE	1	385	Zero total charge therefore coexists with a nonzero midpoint field. The
+UNLABELED_RESULT_SAMPLE	1	717	The act of selecting a contrast therefore creates a responsibility:
+UNLABELED_RESULT_SAMPLE	1	753	Thus a transformation that exchanges many counterparts can leave some
+UNLABELED_RESULT_SAMPLE	1	887	The first arrangement therefore does not establish that the two
+UNLABELED_RESULT_SAMPLE	1	1012	An account of opposition therefore needs more than the names of its
+UNLABELED_RESULT_SAMPLE	1	1132	Thus the same reflection about \(O\) is written
+UNLABELED_RESULT_SAMPLE	1	1213	A context record should therefore preserve the relevant time of the
+UNLABELED_RESULT_SAMPLE	1	1465	A precisely defined presence/absence distinction can therefore
+UNLABELED_RESULT_SAMPLE	1	1496	Contrariety thus expresses a definite incompatibility while
+UNLABELED_RESULT_SAMPLE	1	1551	The word polarity therefore needs its particular interpretation.
+UNLABELED_RESULT_SAMPLE	1	1580	Thus exact categorical division does not automatically supply
+UNLABELED_RESULT_SAMPLE	1	1749	A boundary or domain restriction should therefore travel
+UNLABELED_RESULT_SAMPLE	1	1838	Calling \(U\) and \(V\) opposed therefore needs a starting condition.
+UNLABELED_RESULT_SAMPLE	1	1880	Boundaries therefore do not automatically prevent inverse
+UNLABELED_RESULT_SAMPLE	1	1938	Symmetry is therefore a possible property of a relation,
+UNLABELED_RESULT_SAMPLE	1	2000	The test must therefore retain the bearers, starting state,
+UNLABELED_RESULT_SAMPLE	1	2027	\(V\) decreases by three when it follows \(U\), because its
+UNLABELED_RESULT_SAMPLE	1	2032	Opposed signs therefore do not establish commutation,
+UNLABELED_RESULT_SAMPLE	1	2106	Calling the left step an undoing therefore requires

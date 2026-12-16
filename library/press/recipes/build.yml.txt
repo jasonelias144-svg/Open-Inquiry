@@ -1,0 +1,26 @@
+name: build
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc calibre epubcheck default-jre fonts-dejavu
+          curl -fsSL https://github.com/typst/typst/releases/download/v0.13.1/typst-x86_64-unknown-linux-musl.tar.xz -o "$RUNNER_TEMP/typst.tar.xz"
+          echo "7d214bfeffc2e585dc422d1a09d2b144969421281e8c7f5d784b65fc69b5673f  $RUNNER_TEMP/typst.tar.xz" | sha256sum -c -
+          tar -xJf "$RUNNER_TEMP/typst.tar.xz"
+          sudo cp typst-*/typst /usr/local/bin/
+      - name: Unit tests
+        run: python3 tests/run.py
+      - name: Build (fails on epubcheck errors)
+        run: python3 pipeline/build.py tests/fixtures/paper-boats.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: out, path: out/ }

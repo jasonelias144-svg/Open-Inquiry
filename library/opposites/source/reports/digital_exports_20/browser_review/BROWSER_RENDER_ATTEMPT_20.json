@@ -1,0 +1,14 @@
+{
+  "attempt": "Playwright Chromium HTML render",
+  "executable": "/usr/bin/chromium",
+  "source_html_sha256": "9362ea01d62bafb17379a0751753d6a1f323bd5d8eeee5e802dc576d4bbf1bda",
+  "result": "Blocked at browser startup, before loading the HTML. No browser screenshots or browser layout validation were obtained.",
+  "exception": "playwright._impl._errors.TargetClosedError: BrowserType.launch: Target page, context or browser has been closed",
+  "observed_stderr": [
+    "/usr/bin/chromium: 9: [: 5225713664: unexpected operator",
+    "[18:18:1120/082919.845261:FATAL:chrome/browser/process_singleton_posix.cc:297] Check failed: . socket() failed: Operation not permitted (1)",
+    "[1120/082919.846067:ERROR:third_party/crashpad/crashpad/util/linux/scoped_ptrace_attach.cc:27] ptrace: Operation not permitted (1)"
+  ],
+  "receipt_scope": "Exact observed failure lines retained from the tool output; not a claim that the complete Playwright wrapper traceback is reproduced here.",
+  "followup": "No further Chromium attempts; selected actual SVG assets rendered with PyMuPDF."
+}

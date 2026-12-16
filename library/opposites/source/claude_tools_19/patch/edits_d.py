@@ -1,0 +1,75 @@
+# Explicit Master 19 edits, part D
+M6_OLD = ('M6 — Machine-checked proofs. The displayed proofs and finite checks have not been converted here into a proof-assistant development. '
+          'A first bounded task is to formalize the restriction identity for relative complement, including the empty-carrier case. '
+          'Record the theorem, types, assumptions, checker, and successful checked artifact. Expanding from that result to the fiber criterion would be a separate task. '
+          'Executing examples alone does not certify an unrestricted theorem.')
+M6_NEW = ('M6 — Machine-checked proofs. A Lean 4 companion, lean/ in the source package, checks 157 of the book’s 159 labeled results, 150 of them in full and 7 in part. '
+          'It includes the restriction identity for relative complement with the empty-carrier case (Result 3.6.1) and the fiber criterion (Results 20.5.3 and 45.2.1). '
+          'Its README and proof register record each theorem’s name, the checker and its version, and the axiom check. '
+          'The open task is the remainder: the seven results checked in part and the two checked by reading only. '
+          'Executing examples alone does not certify an unrestricted theorem.')
+E = [
+ (12737, 'keep the four choice profiles CC,CD,DC,DD. Its original payoffs are respectively (3,3),(0,5),(5,0),(1,1).',
+         r'keep the four choice profiles \(CC, CD, DC, DD\). Its original payoffs are respectively \((3,3)\), \((0,5)\), \((5,0)\), \((1,1)\).', 1, 100),
+ (26296, r'| Participant 1 \ Participant 2 |', r'| Participant 1 \(\backslash\) Participant 2 |', 1, 100),
+ (26602, r'| Participant 1 \ Participant 2 |', r'| Participant 1 \(\backslash\) Participant 2 |', 1, 100),
+ (27334, r'| Participant 1 \ Participant 2 |', r'| Participant 1 \(\backslash\) Participant 2 |', 1, 100),
+ (27702, '| First participant / second participant |', r'| Participant 1 \(\backslash\) Participant 2 |', 1, 100),
+ (27878, '| First participant / second participant | C | D |', r'| Participant 1 \(\backslash\) Participant 2 | \(C\) | \(D\) |', 1, 100),
+ (22061, r'uniquely minimizes \(F\).', r'uniquely minimizes \(\mathcal F\).', 1, 89),
+ (22067, r'| \(J\) and \(D\) multiply by 8 | \(G_{p}\) and \(D\) divide by 8 |', r'| \(J\) and \(\mathcal D\) multiply by 8 | \(G_{p}\) and \(\mathcal D\) divide by 8 |', 1, 89),
+ (22068, r'| \(J\) and \(D\) divide by 2 | \(G_{p}\) and \(D\) multiply by 2 |', r'| \(J\) and \(\mathcal D\) divide by 2 | \(G_{p}\) and \(\mathcal D\) multiply by 2 |', 1, 89),
+ (22070, r'In this table \(D\) is', r'In this table \(\mathcal D\) is', 1, 89),
+ (22102, '[Dellar lecture notes](https://people.maths.ox.ac.uk/dellar/MMP_NonNewt_HT23.pdf) .', 'Dellar lecture notes: https://people.maths.ox.ac.uk/dellar/MMP_NonNewt_HT23.pdf', 1, 90),
+ (22660, r'\(x_{s}(t)=Re[Xe^{i\Omega t}]\)', r'\(x_{s}(t)=\operatorname{Re}[Xe^{i\Omega t}]\)', 1, 91),
+ (22591, 'with every even-n fixed-end mode', 'with every even-numbered fixed-end mode', 1, 92),
+ (22613, 'Physics, VolumeII,', 'Physics, Volume II,', 1, 93),
+ (22864, '(7April2020)', '(7 April 2020)', 1, 94),
+ (23389, 'End of Part VIII.', '', 1, 95),
+ (23609, r'\(\mu_{iN_i}\)', r'\(\mu_{i}N_{i}\)', 1, 96),
+ (24309, 'head are(7,5,7,7), not', r'head are \((7,5,7,7)\), not', 1, 99),
+ (24339, 'The heads become(0,4,2,0) and(4,0,2,4).', r'The heads become \((0,4,2,0)\) and \((4,0,2,4)\).', 1, 99),
+ (9630, 'the word(1,0,0,0,0,0) visits', r'the word \((1,0,0,0,0,0)\) visits', 1, 99),
+ (12091, 'with (a,m,upstream) and (b,m,downstream).', r'with \((a,m,\text{upstream})\) and \((b,m,\text{downstream})\).', 1, 105),
+ (29359, '| Assigned to a |', r'| Assigned to \(a\) |', 1, 105),
+ (29362, r'| Change \(b\), then a |', r'| Change \(b\), then \(a\) |', 1, 105),
+ (29965, '| Report the sum together with a |', r'| Report the sum together with \(a\) |', 1, 105),
+ (30088, 'and first bit a |', r'and first bit \(a\) |', 1, 105),
+ (31660, '| Gain a |', r'| Gain \(a\) |', 1, 105),
+ (32160, r'\(H_{2}\)', r'\(\mathrm{H}_2\)', 1, 107),
+ (32192, r'\(H_{2}\)', r'\(\mathrm{H}_2\)', 1, 107),
+ (34809, r'\(H_{2}\)', r'\(\mathrm{H}_2\)', 1, 107),
+ (34685, 'contains 132 numbered notes and nine appendix notes, A1–I1.', 'contains numbered notes [1]–[132], in which the number 84 is not used, and nine appendix notes, A1–I1.', 1, 113),
+ (34789, M6_OLD, M6_NEW, 1, 114),
+ (34831, 'The deferred empirical evaluations, machine-checked proofs, and proposed mathematical or physical extensions remain unfinished.',
+         'The deferred empirical evaluations and proposed mathematical or physical extensions remain unfinished; the machine-checked proofs are recorded in the Lean companion described under M6.', 1, 114),
+ (35145, 'That mathematical fact does not imply that a proof assistant has verified the statement. The missing machine-checking record is a precise next task, not a defect in the displayed identity.',
+         'That mathematical fact does not by itself show that a proof assistant has verified the statement; the checked record is a separate artifact, lean/AMTO/Part1.lean, theorem result_3_6_1.', 1, 114),
+ (35505, 'from the proposed machine-checking record.', 'from its machine-checking record.', 1, 114),
+ (34883, 'L.2.1 — Distinguish', 'L.2.1 Distinguish', 1, 116),
+ (34966, 'L.2.2 — Transform', 'L.2.2 Transform', 1, 116),
+ (35057, 'L.2.3 — Bound', 'L.2.3 Bound', 1, 116),
+ (35148, 'L.2.4 — Preserve', 'L.2.4 Preserve', 1, 116),
+ (35227, 'L.2.5 — Observe', 'L.2.5 Observe', 1, 116),
+ (35302, 'L.2.6 — Respond', 'L.2.6 Respond', 1, 116),
+ (35510, '|---:|---|---|---:|', '|-------:|:-------------------------------------------------------------|:--------------|------:|', 1, 117),
+ # integrals: thin space before the differential (row 59)
+ (17098, 'p^{2}dt', r'p^{2}\,dt', 1, 59),
+ (17155, 'u(t)dt=L', r'u(t)\,dt=L', 1, 59),
+ (17158, r'\right)^2dt', r'\right)^2\,dt', 1, 59),
+ (21127, r'\right)dt.', r'\right)\,dt.', 1, 59),
+ (21180, r'\right)dt.', r'\right)\,dt.', 1, 59),
+ (21196, r'\dot\eta^2dt', r'\dot\eta^2\,dt', 1, 59),
+ (21197, r'\eta^2dt,', r'\eta^2\,dt,', 1, 59),
+ (21310, '(K-U)dt', r'(K-U)\,dt', 1, 59),
+ (21312, 'u(t)^{2}dt', r'u(t)^{2}\,dt', 1, 59),
+ (21400, r'e^{-\beta r}dr', r'e^{-\beta r}\,dr', 1, 59),
+ (21400, '|^{2}d^{3}r', r'|^{2}\,d^{3}r', 1, 59),
+ (22484, r'\right]dx.', r'\right]\,dx.', 1, 59),
+ (31307, "(U')^{2}dy", r"(U')^{2}\,dy", 1, 59),
+ (31317, r'\dot{v}^{2}dt', r'\dot{v}^{2}\,dt', 1, 59),
+ # unit products: middle dot (row 84)
+ (7941, r'\mathrm{N\,m^2/C^2}', r'\mathrm{N\cdot m^2/C^2}', 1, 84),
+ (7942, r'\mathrm{N\,m/C}', r'\mathrm{N\cdot m/C}', 1, 84),
+ (35330, r'\(5\) N\,m', r'\(5\,\mathrm{N\cdot m}\)', 2, 84),
+]

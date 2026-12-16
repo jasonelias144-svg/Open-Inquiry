@@ -1,0 +1,16 @@
+line	old	new	why
+8559	**Definition 21.2.1.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (converse; first: 15.4.1)
+8560	be a binary relation. Define its converse by	be a binary relation. Its converse, as in Definition 15.4.1, is	A: one definition per concept; the later one recalls the first
+13391	**Definition 43.2.1.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (entropy; first: 34.7.1)
+13392	For a finite variable, define Shannon entropy in bits by	For a finite variable, entropy in bits (Definition 34.7.1; also called Shannon entropy) is	A: one definition per concept; the later one recalls the first
+13613	**Definition 44.2.1.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (fiber; first: 20.5.1)
+13614	The fiber over \(y\) is	The fiber over \(y\) (Definition 20.5.1) is	A: one definition per concept; the later one recalls the first
+13622	**Definition 44.2.2.**	**Definition 44.2.1.**	A: renumbered after the recall
+13625	**Result 44.2.3.**	**Result 44.2.2.**	A: renumbered after the recall
+15250	**Definition 52.2.2.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (Lyapunov stability; first: 24.7.1)
+15251	An equilibrium \(p\) is Lyapunov stable when	Recall from Definition 24.7.1 that an equilibrium \(p\) is Lyapunov stable when	A: one definition per concept; the later one recalls the first
+15279	Call \(p\) locally attracting when its basin contains a neighborhood of \(p\). Call it asymptotically stable when it is both Lyapunov stable and locally attracting. With the stated forward-existence assumptions, global asymptotic stability additionally requires its basin to be all of \(X\).	As in Definition 24.7.2, \(p\) is locally attracting when its basin contains a neighborhood of \(p\), and asymptotically stable when it is both Lyapunov stable and locally attracting. With the stated forward-existence assumptions, call \(p\) globally asymptotically stable when, in addition, its basin is all of \(X\).	A: one definition per concept; the later one recalls the first (52.3.2 keeps its label for global asymptotic stability, the new notion)
+10152	**Definition 27.3.1.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (reciprocal map; first: 18.5.1)
+10153	For positive dimensionless \(a\) and \(b\), put \(K=ab\) and define	For positive dimensionless \(a\) and \(b\), put \(K=ab\). The reciprocal map of Definition 18.5.1 is	A: one definition per concept; the later one recalls the first
+10161	**Result 27.3.2.**	**Result 27.3.1.**	A: renumbered after the recall
+31636	Exclusion means that the restricted sets have no common member. Coverage means that their union equals the new carrier.	Exclusion (Definition 13.1.1) means that the restricted sets have no common member. Coverage (Definition 13.1.2) means that their union equals the new carrier.	A: one definition per concept; the later one recalls the first (129.3 applies 13.1.1-13.1.2)

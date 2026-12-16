@@ -1,0 +1,239 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.43}
+\definecolor{palegray}{gray}{0.85}
+\definecolor{softgray}{gray}{0.925}
+\definecolor{halfgray}{gray}{0.42}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.27em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% ------ Figure 37 ------------------------------------------------------------
+\figurehead{37}{55}{A missing first harmonic is not missing order}
+Hold the four labeled oscillators and their equal weights fixed. Change only their phase configuration. The same first-harmonic cancellation can hide different higher-harmonic structures.
+\[
+ Z_m=\frac14\sum_{j=1}^4 e^{im\theta_j},\qquad r_m=|Z_m|,\qquad m=1,2,4.
+\]
+\vspace{0.31cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\footnotesize}]
+ \foreach \base/\one/\two/\four in {0.10/1/1/1,5.03/0/1/1,9.96/0/0/1} {
+   \pgfmathsetmacro{\cx}{\base+2.17}
+   \node[font=\scriptsize\sffamily\bfseries] at (\cx,5.12) {\ifdim\base pt<2pt ALIGNMENT\else\ifdim\base pt<7pt TWO ANTIPHASE GROUPS\else FOUR EQUALLY SPACED\fi\fi};
+   \draw[palegray,line width=0.65pt] (\cx-1.01,3.62)--(\cx+1.01,3.62);
+   \draw[palegray,line width=0.65pt] (\cx,2.61)--(\cx,4.63);
+   \draw[line width=0.96pt] (\cx,3.62) circle (0.96cm);
+   \foreach \yy/\val/\id in {1.62/\one/1,1.13/\two/2,0.64/\four/4} {
+      \node[anchor=east,font=\scriptsize] at (\base+1.49,\yy) {$r_{\id}$};
+      \draw[line width=4.0pt,color=palegray] (\base+1.75,\yy)--(\base+3.15,\yy);
+      \pgfmathsetmacro{\barend}{\base+1.75+1.4*\val}
+      \fill[black] (\barend,\yy) circle (1.7pt);
+      \ifnum\val>0 \draw[line width=4.0pt] (\base+1.75,\yy)--(\barend,\yy);\fi
+      \node[font=\scriptsize,anchor=west] at (\base+3.24,\yy) {$\val$};
+   }
+ }
+ % filled phase markers, multiplicity separately named
+ \fill (3.23,3.62) circle (3.0pt);
+ \node[font=\scriptsize,anchor=west] at (3.35,3.82) {$\times4$};
+ \fill (8.16,3.62) circle (3.0pt);
+ \fill (6.24,3.62) circle (3.0pt);
+ \node[font=\scriptsize,anchor=west] at (8.28,3.83) {$\times2$};
+ \node[font=\scriptsize,anchor=east] at (6.10,3.83) {$\times2$};
+ \fill (13.09,3.62) circle (3.0pt);
+ \fill (11.17,3.62) circle (3.0pt);
+ \fill (12.13,4.58) circle (3.0pt);
+ \fill (12.13,2.66) circle (3.0pt);
+ \node[font=\scriptsize] at (2.27,2.19) {$(0,0,0,0)$};
+ \node[font=\scriptsize] at (7.20,2.19) {$(0,0,\pi,\pi)$};
+ \node[font=\scriptsize] at (12.13,2.19) {$(0,\frac\pi2,\pi,\frac{3\pi}2)$};
+ \draw[palegray,line width=0.8pt] (4.71,0.31)--(4.71,5.30);
+ \draw[palegray,line width=0.8pt] (9.65,0.31)--(9.65,5.30);
+\end{tikzpicture}
+\end{center}
+\vspace{0.27cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{The same zero can mean different configurations.} The middle and right configurations both have $r_1=0$; the second harmonic distinguishes them. Even $r_4=1$ does not identify which of these three states occurred.
+}}\end{center}
+\vspace{0.20cm}
+\capline{Reading the figure}\par
+All circles and all bars use the same scale. Overlapping phase markers display their multiplicities explicitly. The first harmonic measures a vector sum; it is not a complete report of how the four labeled phases are arranged.
+\scope{Exactly four equally weighted oscillators and the three constructed configurations of Chapter 55. Each $r_m$ is a magnitude, discarding its complex direction. Harmonic signatures here describe static configurations, not stability, coupling, or future evolution.}
+\xref{FIGURE 21: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\xref{FIGURE 22: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+
+\newpage
+% ------ Figure 38 ------------------------------------------------------------
+\figurehead{38}{42, 53}{Regular samples can conceal different motion}
+Keep the sample interval $\Delta$ and all sample values fixed while changing the continuous angular frequency. Even perfect samples of the full state may miss complete revolutions between observations.
+\[
+ z_{\omega}(t)=e^{i\omega t},\qquad \omega_1=\frac{2\pi}{\Delta},\quad \omega_2=\frac{4\pi}{\Delta},\qquad
+ z_{\omega_1}(n\Delta)=z_{\omega_2}(n\Delta)=1.
+\]
+\vspace{0.40cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\footnotesize}]
+ \foreach \yrow/\cycles/\lab in {4.0/1/{ONE REVOLUTION PER SAMPLE},1.48/2/{TWO REVOLUTIONS PER SAMPLE}} {
+    \node[anchor=west,font=\scriptsize\sffamily\bfseries] at (1.14,\yrow+1.16) {\lab};
+    \draw[palegray,dashed] (1.21,\yrow)--(13.61,\yrow);
+    \foreach \s in {0,1,2,3} {
+      \pgfmathsetmacro{\xx}{1.36+3.98*\s}
+      \draw[palegray,dashed] (\xx,\yrow-0.73)--(\xx,\yrow+0.72);
+      \fill[white,draw=black,line width=0.95pt] (\xx,\yrow+0.72) circle (2.8pt);
+    }
+    \begin{scope}[shift={(1.36,\yrow)},xscale=3.98,yscale=0.72]
+       \draw[line width=1.18pt,samples=240,domain=0:3,smooth] plot (\x,{cos(360*\cycles*\x)});
+    \end{scope}
+    \node[font=\scriptsize,anchor=east] at (1.03,\yrow+0.72) {$+1$};
+    \node[font=\scriptsize,anchor=east] at (1.03,\yrow-0.72) {$-1$};
+ }
+ \node[rotate=90,font=\footnotesize] at (0.26,2.91) {$\operatorname{Re}z(t)$};
+ \foreach \s in {0,1,2,3} {
+     \pgfmathsetmacro{\xx}{1.36+3.98*\s}
+     \node[font=\footnotesize] at (\xx,0.32) {$\s$};
+ }
+ \node at (7.34,-0.20) {Sample time $t/\Delta$; open circles are the observations};
+\end{tikzpicture}
+\end{center}
+\vspace{0.30cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Identical sampled states; different motion between them.} The plots show only $\operatorname{Re}z$, but the complete complex samples also agree. The frequencies are aliased by this observation schedule.
+}}\end{center}
+\vspace{0.18cm}
+\capline{Reading the figure}\par
+The continuous traces complete different numbers of cycles between the same observation times. Here every observed state equals $1$; a constant sampled record therefore cannot establish continuous rest or distinguish the two positive frequencies.
+\scope{Exact uniform sampling at $t_n=n\Delta$ of the stipulated unit-circle model, with phase zero at $t=0$. The curves display real parts; the equality of full complex sampled states follows separately from the equation. Other sampling schedules or prior frequency bounds can remove this particular ambiguity.}
+\xref{FIGURE 16: A VANISHING DISPLACEMENT IS NOT A NODE}
+\xref{FIGURE 23: LOST DETAIL CAN COEXIST WITH EXACT PREDICTION}
+
+\newpage
+% ------ Figure 39 ------------------------------------------------------------
+\figurehead{39}{71}{The Fourier transform tests retained coherence}
+The same four address probabilities lead to different frequency distributions depending on whether the residue-class amplitudes retain their relative phases.
+\[
+ |C_1\rangle=\frac12\bigl(|1\rangle+|5\rangle+|9\rangle+|13\rangle\bigr),\quad
+ F_{16}|x\rangle=\frac14\sum_{y=0}^{15}e^{2\pi ixy/16}|y\rangle.
+\]
+\vspace{0.35cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\footnotesize}]
+ \node[anchor=west,font=\scriptsize\sffamily\bfseries] at (1.22,5.73) {COHERENT RESIDUE CLASS $|C_1\rangle$ AFTER $F_{16}$};
+ \node[font=\scriptsize,anchor=west,color=midgray] at (1.20,5.34) {Only four equally spaced Fourier outputs remain};
+ \node[anchor=west,font=\scriptsize\sffamily\bfseries] at (1.22,2.66) {INCOHERENT MIXTURE OF THE SAME FOUR ADDRESSES AFTER $F_{16}$};
+ \node[font=\scriptsize,anchor=west,color=midgray] at (1.20,2.25) {All sixteen output probabilities are equal};
+ \foreach \base in {3.23,1.05} {
+   \draw[line width=0.78pt] (1.21,\base)--(13.43,\base);
+   \foreach \i in {0,...,15} {
+      \pgfmathsetmacro{\xx}{1.60+0.74*\i}
+      \draw[palegray,line width=0.5pt] (\xx,\base)--(\xx,\base+0.13);
+   }
+   \foreach \i in {0,4,8,12,15} {
+      \pgfmathsetmacro{\xx}{1.60+0.74*\i}
+      \node[font=\scriptsize,anchor=north] at (\xx,\base-0.06) {$\i$};
+   }
+ }
+ % Four coherent Fourier probabilities P(y)=1/4
+ \foreach \i in {0,4,8,12} {
+   \pgfmathsetmacro{\xx}{1.60+0.74*\i}
+   \draw[line width=5.0pt] (\xx,3.23)--(\xx,5.03);
+ }
+ % Incoherent dephased mixture has P(y)=1/16 for every outcome
+ \foreach \i in {0,...,15} {
+   \pgfmathsetmacro{\xx}{1.60+0.74*\i}
+   \draw[line width=5.0pt,color=halfgray] (\xx,1.05)--(\xx,1.50);
+ }
+ \node[anchor=west,font=\scriptsize] at (13.43,5.01) {$1/4$};
+ \node[anchor=west,font=\scriptsize] at (13.43,1.49) {$1/16$};
+ \node[font=\footnotesize] at (7.45,0.12) {Fourier outcome $y\in\{0,1,\dots,15\}$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.25cm}
+\[
+\begin{aligned}
+ P_{\mathrm{coh}}(y)&=\begin{cases}\tfrac14,& y\in\{0,4,8,12\},\\0,&\text{otherwise},\end{cases}
+ & P_{\mathrm{mix}}(y)&=\tfrac1{16}\quad (0\le y<16).
+\end{aligned}
+\]
+\vspace{0.04cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Identical input probabilities do not imply identical transformed probabilities.} The relative phase terms make the coherent Fourier sum vanish at twelve outputs; discarding coherence removes those cancellations.
+}}\end{center}
+\vspace{0.15cm}
+\capline{Reading the figure}\par
+Each plotted height is a probability on a shared vertical scale. A four-periodic residue class in a 16-address register produces support at frequencies $0,4,8,12$. An equally weighted classical mixture of those addresses instead produces a flat distribution after the same unitary transform.
+\scope{The exact $Q=16$, period-four constructed example of Chapter 71, with this book's positive-exponent Fourier convention. The classical mixture is $\rho=\tfrac14\sum_{k=0}^{3}|1+4k\rangle\langle1+4k|$. Samples constrain the period; an individual outcome need not determine it.}
+\xref{FIGURE 32: EQUAL LOCAL STATES, UNEQUAL JOINT CORRELATIONS}
+\xref{FIGURE 35: PHASE BECOMES AN OBSERVABLE AMPLITUDE DIFFERENCE}
+
+\newpage
+% ------ Figure 40 ------------------------------------------------------------
+\figurehead{40}{82}{The same initial shape can have opposed futures}
+The sine modes selected by fixed endpoints admit independent displacement and velocity coefficients. Two motions can share the entire initial string shape while having different future configurations.
+\[
+\Phi_1(x)=\sin\!\left(\frac{\pi x}{L_s}\right),\quad
+ y_\pm(x,t)=\left[\frac12\cos(\omega_1t)\pm\frac14\sin(\omega_1t)\right]\Phi_1(x),
+ \quad T=\frac{2\pi}{\omega_1}.
+\]
+\vspace{0.43cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\footnotesize}]
+ \foreach \base/\title in {0.15/{$t=0$},4.98/{$t=T/8$},9.81/{$t=T/4$}} {
+   \node[font=\scriptsize\sffamily\bfseries] at (\base+1.96,5.13) {\title};
+   \draw[palegray,dashed] (\base+0.15,3.20)--(\base+4.09,3.20);
+   \draw[line width=0.88pt] (\base+0.26,2.21)--(\base+0.26,4.16);
+   \draw[line width=0.88pt] (\base+0.26,3.20)--(\base+3.90,3.20);
+   \node[font=\scriptsize,anchor=north east] at (\base+0.11,3.15) {$0$};
+   \node[font=\scriptsize,anchor=north] at (\base+3.90,3.15) {$L_s$};
+   \draw[palegray] (\base+0.26,4.05)--(\base+3.90,4.05);
+   \draw[palegray] (\base+0.26,2.35)--(\base+3.90,2.35);
+ }
+ % t=0: both coincide at amplitude 1/2
+ \begin{scope}[shift={(0.41,3.20)},xscale=3.64,yscale=1.68]
+   \draw[line width=1.35pt,domain=0:1,samples=90,smooth] plot (\x,{0.5*sin(180*\x)});
+ \end{scope}
+ \node[font=\scriptsize] at (2.06,1.76) {$y_+=y_-$};
+ % t=T/8: two distinct positive amplitudes
+ \begin{scope}[shift={(5.24,3.20)},xscale=3.64,yscale=1.68]
+   \draw[line width=1.35pt,domain=0:1,samples=90,smooth] plot (\x,{0.5303300859*sin(180*\x)});
+   \draw[line width=1.35pt,densely dashed,color=halfgray,domain=0:1,samples=90,smooth] plot (\x,{0.1767766953*sin(180*\x)});
+ \end{scope}
+ % t=T/4: opposite displacements
+ \begin{scope}[shift={(10.07,3.20)},xscale=3.64,yscale=1.68]
+   \draw[line width=1.35pt,domain=0:1,samples=90,smooth] plot (\x,{0.25*sin(180*\x)});
+   \draw[line width=1.35pt,densely dashed,color=halfgray,domain=0:1,samples=90,smooth] plot (\x,{-0.25*sin(180*\x)});
+ \end{scope}
+ \draw[line width=1.4pt] (4.20,1.44)--(5.01,1.44);
+ \node[anchor=west,font=\scriptsize] at (5.13,1.44) {$y_+$};
+ \draw[line width=1.4pt,densely dashed,color=halfgray] (6.90,1.44)--(7.71,1.44);
+ \node[anchor=west,font=\scriptsize] at (7.83,1.44) {$y_-$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.25cm}
+\[
+ y_+(x,0)=y_-(x,0)=\tfrac12\Phi_1(x),\qquad
+ \partial_t y_\pm(x,0)=\pm\tfrac{\omega_1}{4}\Phi_1(x).
+\]
+\vspace{0.10cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{A position-only record is not complete initial data.} Both motions share the same spatial displacement at $t=0$; their opposite initial velocities produce different subsequent waves.
+}}\end{center}
+\vspace{0.16cm}
+\capline{Reading the figure}\par
+All three panels retain the same spatial and vertical scales. Solid and dashed curves denote two exact solutions of the same ideal wave equation. At one-quarter period the two displacements are opposites, despite their identical initial shape.
+\scope{A constructed pair of first-mode solutions for the undamped small-slope string with fixed ends, $\omega_1=\pi c_w/L_s$. Coefficients are stipulated and dimensionless after choosing a displacement unit. The model needs both initial displacement and initial velocity to determine the motion.}
+\xref{FIGURE 16: A VANISHING DISPLACEMENT IS NOT A NODE}
+\xref{FIGURE 38: REGULAR SAMPLES CAN CONCEAL DIFFERENT MOTION}
+\end{document}

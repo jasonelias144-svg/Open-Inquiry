@@ -1,0 +1,65 @@
+/* ebook-press book.css v0 — single stylesheet for EPUB (pandoc --css) and per-chapter HTML.
+   Black/white/grey; one quiet accent (--accent). No fixed widths, no viewport units. */
+:root { --ink:#111; --grey:#555; --rule:#ccc; --accent:#6b6b6b; }
+html { font-size: 100%; }
+body {
+  font-family: "EB Garamond", "Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, "Times New Roman", serif;
+  color: var(--ink); background: #fff;
+  line-height: 1.5; max-width: 33em; margin: 0 auto; padding: 0 1em;
+  hyphens: auto; -webkit-hyphens: auto; text-rendering: optimizeLegibility;
+}
+p { margin: 0; text-indent: 1.4em; text-align: left; orphans: 2; widows: 2; }
+h1 + p, h2 + p, h3 + p, h4 + p, hr + p, blockquote + p, ul + p, ol + p { text-indent: 0; }
+h1, h2, h3, h4 { font-weight: normal; line-height: 1.25; page-break-after: avoid; break-after: avoid; }
+h1 { font-size: 1.6em; margin: 2.5em 0 1.2em; text-align: left; page-break-before: always; break-before: page; }
+h2 { font-size: 1.25em; margin: 2em 0 .6em; }
+h3 { font-size: 1.05em; font-style: italic; margin: 1.5em 0 .4em; }
+h4 { font-size: 1em; font-variant: small-caps; letter-spacing: .04em; margin: 1.2em 0 .3em; }
+.part, h1.part { text-align: center; font-variant: small-caps; letter-spacing: .08em; }
+a { color: inherit; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: .15em; }
+a:hover { text-decoration-color: var(--accent); }
+hr { border: 0; text-align: center; margin: 1.5em 0; }
+hr::after { content: "⁂"; color: var(--grey); }
+blockquote { margin: 1em 1.5em; font-style: italic; color: #333; }
+ul, ol { margin: .6em 0 .6em 1.5em; padding: 0; }
+li { margin: .15em 0; }
+code, pre { font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: .85em; }
+pre { white-space: pre-wrap; border-left: 2px solid var(--rule); padding-left: .8em; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; margin: 1em 0; }
+th, td { border-bottom: 1px solid var(--rule); padding: .2em .5em; text-align: left; }
+.small-caps, .smallcaps { font-variant: small-caps; }
+/* Title page (pandoc) */
+header#title-block-header, section.titlepage { text-align: center; margin: 3em 0; }
+.title { font-size: 2em; font-weight: normal; margin-bottom: .3em; page-break-before: avoid; break-before: auto; }
+.subtitle { font-style: italic; color: var(--grey); font-size: 1.1em; }
+.author, .date { color: var(--grey); font-variant: small-caps; letter-spacing: .05em; }
+/* TOC: pandoc HTML nav#TOC, EPUB nav[epub|type~=toc] */
+nav#TOC, nav#toc, nav[role="doc-toc"] { margin: 2em 0; }
+nav#TOC ul, nav#toc ol, nav[role="doc-toc"] ol { list-style: none; margin: 0; padding: 0; }
+nav#TOC ul ul, nav#toc ol ol, nav[role="doc-toc"] ol ol { margin-left: 1.2em; font-size: .95em; color: var(--grey); }
+nav#TOC li, nav#toc li { margin: .3em 0; }
+nav#TOC a, nav#toc a { text-decoration: none; }
+/* Back-of-book index: wrap in <div class="index"> (pandoc: ::: index) */
+.index { font-size: .9em; line-height: 1.35; }
+.index ul { list-style: none; margin: 0; padding: 0; }
+.index li { margin: 0; padding-left: 1.5em; text-indent: -1.5em; }
+.index li ul li { padding-left: 2.5em; }
+.index .letter, .index h2 { font-size: 1em; font-variant: small-caps; letter-spacing: .08em; margin: 1.2em 0 .3em; color: var(--accent); }
+.index a { text-decoration: none; color: var(--grey); }
+/* Companion: wrap in ::: companion */
+.companion p { text-indent: 0; margin: 0 0 .7em; }
+.companion h2 { border-top: 1px solid var(--rule); padding-top: .6em; }
+.companion .key-terms, .companion .terms { font-size: .92em; color: var(--grey); }
+.companion .summary { margin: .4em 0 1em; }
+/* Per-chapter HTML navigation */
+nav.chapter-nav { display: flex; justify-content: space-between; margin: 3em 0 2em; border-top: 1px solid var(--rule); padding-top: .8em; font-size: .9em; color: var(--grey); }
+nav.chapter-nav a { text-decoration: none; }
+@media (prefers-color-scheme: dark) { /* HTML only; e-readers ignore */
+  :root { --ink:#e8e8e8; --grey:#aaa; --rule:#444; --accent:#999; }
+  body { background:#111; }
+}
+
+/* PART label (F1): <p class="part-label"> right before the chapter h1 */
+.part-label { font-size: .72em; letter-spacing: .12em; text-transform: uppercase; color: #6e6e6e; text-indent: 0; margin: 2.5em 0 .4em; page-break-before: always; break-before: page; page-break-after: avoid; break-after: avoid; }
+.part-label + h1 { margin-top: 0; page-break-before: avoid; break-before: avoid; }

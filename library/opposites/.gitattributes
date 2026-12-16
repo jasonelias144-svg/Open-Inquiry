@@ -1,0 +1,4 @@
+wiki/** linguist-generated=true
+wiki/images/*.svg -diff
+# Preserve the explicit trailing TeX spaces carried over from the accepted equations.
+wiki/text/*.md whitespace=-blank-at-eol

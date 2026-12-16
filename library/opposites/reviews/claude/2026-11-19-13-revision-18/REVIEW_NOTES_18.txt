@@ -1,0 +1,98 @@
+REVISION 18: VECTORS IN THE TEXT, AND FAULTS THAT DID NOT PRINT. Claude's review notes.
+Base: Master 17 (SHA-256 be929bd50e9d857b28a192388916007fcf8e748eed73c1b33555ba4abe165df3).
+Result: Master 18 (SHA-256 5b98112deb48458d89375e034e98ee1caedf0e0d674cad7666e34bb592123c43).
+272 edits on 168 lines of Master 17. No line added or removed: line numbers are the
+same in both masters. Every edit, with its line, chapter and reason, is in CHANGES_18.tsv.
+
+V. VECTORS AND TENSORS IN SENTENCES AND TABLES (237 edits)
+The book never states its convention, so here it is, as its own displays use it.
+In the chapters whose displays set physical vectors and tensors in bold (Chapters 31,
+37, 47, 74 to 81, 87, 88, 121 and 125, and Appendices B, C and H), a sentence or table
+now sets the same quantity the same way:
+- Latin vectors bold (\mathbf r, \mathbf F, \mathbf E, \mathbf u, \mathbf n); Greek
+  vectors bold (\boldsymbol\omega, \boldsymbol\tau, \boldsymbol\sigma); the
+  rate-of-strain tensor sans-serif (\mathsf D), as in the displays.
+- Unit vectors bold (\mathbf e_x); a hatted unit vector as in the display
+  (\widehat{\mathbf d}, \widehat{\mathbf r}).
+- The zero vector and the origin bold, as the displays write them (\mathbf0).
+- An accent over a bold letter takes braces (\dot{\mathbf r}).
+Plain italic stays, because each is a scalar or not a vector at all: magnitudes (F as
+a magnitude, E_*, g = 9.81), distances and radii (r = |d|), components (u_x, omega_z,
+tau_xy, D_ij), coordinates (x, y; X(t) where it names a coordinate), matrices (R, J_c),
+the material derivative D/Dt, the dissipation D[U], maps and kernels (an encoding e, an
+update map F, the kernel K), events named e, the elementary charge e, the exponential e,
+pressure p, lengths L, functions f, g in an inner product, and the volume element d^3r.
+Abstract vectors in linear algebra (Chapters 21 and 28, the primer in Appendix C) and
+vectors in Hilbert space (the quantum chapters) stay italic: those chapters never use
+bold and are consistent within themselves. The field argument x in Chapters 79 to 81 also
+stays italic, as the displays there write it.
+How it was found: a tool proposed, for every formula of those chapters, the bold form of
+each letter that the chapter sets in bold somewhere (414 formulas). Claude read each one
+in its sentence: 157 accepted as proposed, 70 changed by hand, 187 kept plain (scalars as
+above, and 13 places where the tool misread an environment name). A second sweep, cued
+by words such as "velocity", "normal" and "unit vector", found vectors that no display
+of their chapter sets in bold: the shift b (76), the wall velocity U_w, the body-force
+density f_b (79), the unit tangent t (80), the second field w (Appendix C), the
+probability current j (78) and the translation d (125). Ten edits.
+Two examples: Chapter 79's no-slip condition (u-U_w).n=0 now reads with bold u, U_w and
+n; Chapter 75's Coulomb kernel K(v)=v/|v|^3 now has bold u and v throughout.
+
+N. ONE NOTATION FOR THE RECIPROCAL MAP (13 edits)
+Revision 17 made R_K (Definition 18.5.1, K = ab) the one notation, but Claude's check
+looked for R_{a,b} and missed R_{ab}, which Sections 21.6, 23.6 and 24.5 still used.
+Section 21.6 also named the K = 1 case R(x) = 1/x, in a chapter where R names relations,
+and Section 27.2 did the same. Now: R_K with K = ab, and R_1 for K = 1. Chapter 112's
+total map R (with R(0) = 0) is a different map and keeps its name.
+
+B. SET BRACES THAT DID NOT PRINT (9 edits, 10 sets; the 74.3 set is fixed with V)
+Braces written { } in a formula group without printing. The PDFs showed, for example,
+"chi_A: X -> 0, 1" (Appendix B.2), "B_1 in ±1" (68.12), "Gamma = z: |z| = r*" (52.7,
+53.5 and 118.6); the others are in 57.8, 64.7 (two) and 73.5. They are now \{ \}.
+My Revision 15 checks missed this form, and the next one.
+
+S. SCRIPTS WRITTEN WITH PARENTHESES (13 edits)
+x^(...) raises only "(", so "2^(-n)" printed as 2 with a raised parenthesis. Twelve
+superscripts on eight lines (Chapters 49, 79, 84, 113 and 118) and one subscript,
+c_(i+1) in 62.4, now use braces.
+
+F. FIGURES (FIGURES_18.diff, not in the master)
+Revision 17's terms had not reached the figures' own text:
+- Figure 2 (Chapter 23): "No fixed words" -> "No fixed points".
+- Figure 24 (Chapter 55): "different arrangements" -> "different configurations" (the
+  caption's next sentence and the chapter call them configurations).
+- Figure 108 (Appendix D): "the fixed inputs of Inv" -> "the fixed points of Inv", in the
+  figure and in atlas/source_figures_15.json.
+- Atlas data: operation 5 "Coarse-graining and Thresholding" -> "Aggregation and
+  Thresholding" in figure_mapping_15.json and Atlas_of_Figures_17.json, matching the
+  book's list of 70 operations.
+Each changed figure group compiles (pdflatex, TeX Live 2023) and differs from Revision 17
+in that one word only, on one page. The figures' own mathematics was scanned the same
+way as the text: their vectors are already bold, and they have no brace or script fault.
+
+L. LEAN COMPANION
+Comments only: R_{a,b} -> R_K and "fixed value/inputs/words" -> "fixed point(s)" in
+Ch18.lean, Ch23b.lean and Ch25b.lean. PROOF_REGISTER.tsv: the column is now
+line_master18 (the same lines), and six rows' opening words follow Master 18 (one,
+Result 23.9.1, still quoted Master 16). Build: "Build completed successfully"; axiom
+check: "checked 690 AMTO declarations; non-standard axioms: 0".
+
+HOW IT WAS MADE AND CHECKED
+- apply18.py applies the edit lists (claude_tools_18/) to Master 17; each edit names a
+  line and a text that occurs once on it; overlapping edits fail.
+- check18.py, written separately, passed all six checks: (1) nothing changed outside the
+  edits, each edited line rebuilt with difflib; (2) every vector edit changes typography
+  only: with the bold, sans-serif and hat markup removed, old and new are the same text;
+  (3) pandoc reads all 468 formulas on the edited lines without a warning; (4) no accent
+  stands before a bold command without braces; (5) no set braces without backslash, no
+  script with ( ), no R_{ab}, no R(x)=1/x outside Chapter 112; (6) line count unchanged.
+- Planted faults, each caught: a change outside the edits (check 1); \dot \mathbf r
+  (checks 1, 3, 4); a set brace without backslash (1, 5); an unbalanced formula (1, 3);
+  an edit list whose vector edit also changed a letter (2).
+- PATCH_18.diff replays Master 17 to Master 18 byte for byte (verify_patch_18.sh).
+
+WHAT I DID NOT CHECK
+- Vectors in chapters that never use bold were not changed, by the rule above. If the
+  book should set all physical vectors bold everywhere (the quantum chapters' Bloch
+  vectors, for instance), that is a further, larger round.
+- Prose braces such as "on {0,1}" outside formulas print correctly and were left.
+- I read every proposal in its sentence, not every page of the PDF.

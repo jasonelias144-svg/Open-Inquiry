@@ -1,0 +1,18 @@
+{
+  "kiln-shelf": {
+    "question": "Does this bowl qualify for the passed shelf now?",
+    "yes_case": "kiln-shelf-finish"
+  },
+  "night-watch": {
+    "question": "Does tonight’s account support saying that someone saw Lumen?",
+    "yes_case": "night-watch-observation"
+  },
+  "spool-desk": {
+    "question": "Does this account establish that the whole reel played successfully after the splice?",
+    "yes_case": "spool-desk-full"
+  },
+  "pinboard": {
+    "question": "Did the maker invite a question about the drawing right now?",
+    "yes_case": "pinboard-invite"
+  }
+}

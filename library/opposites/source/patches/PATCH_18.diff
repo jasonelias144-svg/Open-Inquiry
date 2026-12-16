@@ -1,0 +1,1194 @@
+--- a/source/A_Mathematical_Theory_of_Opposites_Master_17.txt	2026-11-19 20:58:58.165131942 +0000
++++ b/source/A_Mathematical_Theory_of_Opposites_Master_18.txt	2026-11-19 20:58:58.167866557 +0000
+@@ -8673,14 +8673,14 @@
+ 
+ For \(f:\mathbb{R}\to \mathbb{R}\) defined by \(f(x)=2x\), the inverse is \(f^{-1}(y)=y/2\). The expression \(1/f(y)=1/(2y)\) gives a different rule and is undefined at 0, where \(f^{-1}\) is defined.
+ 
+-EX04 supplies a case in which a numerical reciprocal is itself a map with an inverse. On positive dimensionless numbers, define \(R(x)=1/x\). Then \(R(R(x))=x\), so \(R^{-1}=R\). This map happens to undo itself; invertibility in general does not require that equality.
++EX04 supplies a case in which a numerical reciprocal is itself a map with an inverse. On positive dimensionless numbers, define \(R_{1}(x)=1/x\). Then \(R_{1}(R_{1}(x))=x\), so \(R_{1}^{-1}=R_{1}\). This map happens to undo itself; invertibility in general does not require that equality.
+ 
+-More generally, for positive dimensionless \(a\) and \(b\),
++More generally, for positive dimensionless \(a\) and \(b\), with \(K=ab\) as in Definition 18.5.1,
+ 
+ \[
+-R_{ab}(x)=\frac{ab}{x},
++R_K(x)=\frac{K}{x},
+ \qquad
+-R_{ab}(R_{ab}(x))=x
++R_K(R_K(x))=x
+ \qquad(x>0).
+ \]
+ 
+@@ -8689,7 +8689,7 @@
+ Writing \(y=\log x\) gives
+ 
+ \[
+-\log(R_{ab}(x))
++\log(R_K(x))
+ =
+ \log a+\log b-y
+ =
+@@ -8700,7 +8700,7 @@
+ 
+ The reciprocal map becomes reflection about \(c\) in logarithmic coordinates. For \(a=2\) and \(b=8\), the positive fixed point is 4 and the logarithmic center is \(\log 4\). The arithmetic midpoint 5 belongs to a different construction.
+ 
+-The positive domain matters. On nonzero real numbers, \(R_{ab}\) also fixes \(-\sqrt{ab}\), while the real logarithmic description above applies only to positive inputs. A domain change changes which claims remain available.
++The positive domain matters. On nonzero real numbers, \(R_K\) also fixes \(-\sqrt{ab}\), while the real logarithmic description above applies only to positive inputs. A domain change changes which claims remain available.
+ 
+ 21.7 Information Required for Recovery
+ 
+@@ -9197,12 +9197,12 @@
+ 
+ Removing just one member of an exchanged pair breaks closure. For \(C\), the singleton containing only the all-zero word is not closed: its image is the omitted all-one word. The rule still maps that retained word into \(H\), but it is no longer a self-map of the chosen singleton.
+ 
+-EX04 gives another useful restriction. For positive dimensionless \(a,b\) and \(x>0\),
++EX04 gives another useful restriction. For positive dimensionless \(a,b\), \(K=ab\) and \(x>0\),
+ 
+ \[
+-R_{ab}(x)=\frac{ab}{x},
++R_K(x)=\frac{K}{x},
+ \qquad
+-R_{ab}^2=\operatorname{id}_{(0,\infty)}.
++R_K^2=\operatorname{id}_{(0,\infty)}.
+ \]
+ 
+ Its unique positive fixed point is \(\sqrt{ab}\), obtained from \(x^{2}=ab\). At \(a=2,b=8\), it exchanges 2 and 8 and fixes 4.
+@@ -9379,10 +9379,10 @@
+ 
+ 24.5 A Reciprocal Fixed Value and Its Geometry
+ 
+-For positive dimensionless \(a,b\), the map \(R_{ab}(x)=ab/x\) fixes \(q=\sqrt{ab}\). In logarithmic coordinates its rule is
++For positive dimensionless \(a,b\), the map \(R_K(x)=K/x\) with \(K=ab\) fixes \(q=\sqrt{ab}\). In logarithmic coordinates its rule is
+ 
+ \[
+-\log R_{ab}(x)-c
++\log R_K(x)-c
+ =
+ -(\log x-c),
+ \qquad
+@@ -10125,7 +10125,7 @@
+ 
+ 27.2 Reciprocal Inversion Becomes Reflection
+ 
+-Let \(R(x)=1/x\) on the positive domain. Since \(x(1/x)=1\),
++Let \(R_{1}(x)=1/x\) on the positive domain. Since \(x(1/x)=1\),
+ 
+ \[
+ 0=\log 1=\log x+\log(1/x),
+@@ -10136,7 +10136,7 @@
+ Thus, in the coordinate \(y=L(x)\), the represented transformation is
+ 
+ \[
+-(L\circ R\circ L^{-1})(y)
++(L\circ R_{1}\circ L^{-1})(y)
+ =\log(1/e^y)=-y.
+ \]
+ 
+@@ -11053,7 +11053,7 @@
+ 
+ 31.3 A Charge Configuration
+ 
+-Use EX13's ideal electrostatic model. In vacuum, put a point charge \(+q\) at \(+a e_{x}\) and \(-q\) at \(-a e_{x}\), with \(q,a>0\). Hold their positions fixed by ideal external constraints, with no additional electric sources included. Let \(k_{e}=1/(4\pi \varepsilon_{0})\), exclude the source points, and choose potential zero at infinity. The field and potential follow the point-charge and superposition laws.[1,7]
++Use EX13's ideal electrostatic model. In vacuum, put a point charge \(+q\) at \(+a \mathbf e_{x}\) and \(-q\) at \(-a \mathbf e_{x}\), with \(q,a>0\). Hold their positions fixed by ideal external constraints, with no additional electric sources included. Let \(k_{e}=1/(4\pi \varepsilon_{0})\), exclude the source points, and choose potential zero at infinity. The field and potential follow the point-charge and superposition laws.[1,7]
+ 
+ At the midpoint, the positive source's field points away from its location and the negative source's field points toward its location. Both contributions therefore point in the negative \(x\)-direction. Substitution gives
+ 
+@@ -11077,7 +11077,7 @@
+ 
+ 31.4 The Same Charge Pair in Different Configurations
+ 
+-Compare a second fixed configuration with the same charges at \(\pm2a e_{x}\). The midpoint field has one quarter of its former magnitude. Exchanging which sign occupies each original position reverses the midpoint field direction. In both comparisons, the source charges remain \(+q\) and \(-q\) and their sum remains zero.
++Compare a second fixed configuration with the same charges at \(\pm2a \mathbf e_{x}\). The midpoint field has one quarter of its former magnitude. Exchanging which sign occupies each original position reverses the midpoint field direction. In both comparisons, the source charges remain \(+q\) and \(-q\) and their sum remains zero.
+ 
+ The support conditions matter as well. The electrostatic attraction between the original two sources has magnitude
+ 
+@@ -12367,7 +12367,7 @@
+ 
+ 37.10 EX13: A Physical Connection Has Its Own Conditions
+ 
+-In the separate electrostatic case, let a now denote a distance. Place \(+q\) at \(+a e_{x}\) and \(-q\) at \(-a e_{x}\), with \(q,a>0\), in vacuum. Exclude source points, retain fixed external supports, assume no other electric-field sources, and choose potential zero at infinity.
++In the separate electrostatic case, let a now denote a distance. Place \(+q\) at \(+a \mathbf e_{x}\) and \(-q\) at \(-a \mathbf e_{x}\), with \(q,a>0\), in vacuum. Exclude source points, retain fixed external supports, assume no other electric-field sources, and choose potential zero at infinity.
+ 
+ Applying the point-charge superposition laws gives at the origin
+ 
+@@ -14238,9 +14238,9 @@
+ 
+ 47.2 Field States and Admissible Signals
+ 
+-A classical electromagnetic field is represented by vector fields \(E(r,t)\) and \(B(r,t)\). A field configuration at one time differs from its history over an interval. Its admissibility depends on the field equations and the specified sources, medium, initial data, and boundaries.
++A classical electromagnetic field is represented by vector fields \(\mathbf E(\mathbf r,t)\) and \(\mathbf B(\mathbf r,t)\). A field configuration at one time differs from its history over an interval. Its admissibility depends on the field equations and the specified sources, medium, initial data, and boundaries.
+ 
+-For a monochromatic plane wave traveling in the positive \(z\) direction in vacuum, choose a transverse unit vector \(e_{j}\). An illustrative family is
++For a monochromatic plane wave traveling in the positive \(z\) direction in vacuum, choose a transverse unit vector \(\mathbf e_{j}\). An illustrative family is
+ 
+ \[
+ \mathbf E_j(z,t)=A_j\mathbf e_j\cos(\kappa z-\omega t+\varphi_j),\qquad
+@@ -14262,7 +14262,7 @@
+ | --- | --- | --- | --- |
+ | Amplitude | \(A_{0}=A\) | \(A_{1}=2A\) | Two positive amplitudes, \(A>0\) |
+ | Phase | \(\varphi_{0}=0\) | \(\varphi_{1}=\pi\) | Opposite phases relative to a reference |
+-| Linear polarization | \(e_{0} = e_{x}\) | \(e_{1} = e_{y}\) | Two perpendicular transverse axes |
++| Linear polarization | \(\mathbf e_{0} = \mathbf e_{x}\) | \(\mathbf e_{1} = \mathbf e_{y}\) | Two perpendicular transverse axes |
+ 
+ These parameters identify how the code differs. They do not yet specify a detector, observation interval, calibration, or decision rule.
+ 
+@@ -14280,7 +14280,7 @@
+ 
+ The phase code's two messages therefore give the same result. The encoder is injective on the chosen wave histories, but this readout is constant on its two outputs. No decoder operating only on that reading can recover the message.
+ 
+-Now place an ideal linear polarizer before an intensity detector. For linearly polarized input making angle \(\theta\) with its transmission axis, Malus's law gives \(I_{\mathrm{out}}=I_{\mathrm{in}}\cos^{2}\theta\).[11] A polarizer aligned with \(e_{x}\) separates the table's \(e_{x}\) and \(e_{y}\) messages into transmitted and blocked outputs under these ideal conditions. At 45 degrees to both axes, it transmits half the incident intensity for either message and loses their distinction.
++Now place an ideal linear polarizer before an intensity detector. For linearly polarized input making angle \(\theta\) with its transmission axis, Malus's law gives \(I_{\mathrm{out}}=I_{\mathrm{in}}\cos^{2}\theta\).[11] A polarizer aligned with \(\mathbf e_{x}\) separates the table's \(\mathbf e_{x}\) and \(\mathbf e_{y}\) messages into transmitted and blocked outputs under these ideal conditions. At 45 degrees to both axes, it transmits half the incident intensity for either message and loses their distinction.
+ 
+ The same input alternatives can consequently be distinguishable by one receiver and indistinguishable by another. Neither equal output nor zero output alone identifies the incoming field without the encoding and receiver assumptions.
+ 
+@@ -14752,7 +14752,7 @@
+ 
+ This measurement supplies different statistical predictions. A single +1 outcome remains compatible with either preparation. \(A -1\) outcome rules out the ideal Bell candidate under the stated assumptions, but it need not occur for the mixture in one trial.
+ 
+-If independently prepared mixture pairs are measured \(n\) times, the probability of seeing only +1 outcomes is \(2^(-n)\). Repetition improves this particular statistical test under its independence and preparation assumptions; it does not turn a finite string of +1 outcomes into a logically certain identification.
++If independently prepared mixture pairs are measured \(n\) times, the probability of seeing only +1 outcomes is \(2^{-n}\). Repetition improves this particular statistical test under its independence and preparation assumptions; it does not turn a finite string of +1 outcomes into a logically certain identification.
+ 
+ A different candidate set changes the identification task. The two pure Bell states \(|\Phi^{+}\rangle\) and \(|\Phi^{-}\rangle=(|00\rangle-|11\rangle)/\sqrt{2}\) have deterministic \(\sigma_{x}\otimes\sigma_{x}\) outcomes \(+1\) and \(-1\) respectively. This observable separates those two ideal candidates in one trial. It does not separate all possible joint states.
+ 
+@@ -15335,7 +15335,7 @@
+ 
+ The origin is unstable. Fix \(\varepsilon=r_{*}/2\). However small \(\delta>0\) is chosen, an initial radius \(0<r_{0}<\min(\delta,r_{*}/4)\) eventually passes \(\varepsilon\) on its way toward \(r_{*}\). Yet every trajectory of this model is bounded. This supplies a smooth example of why bounded trajectories do not establish stability of the origin.
+ 
+-Now take the circle \(\Gamma={z:|z|=r_{*}}\). Its distance formula is
++Now take the circle \(\Gamma=\{z:|z|=r_{*}\}\). Its distance formula is
+ 
+ \[
+ d(z,\Gamma)=\bigl||z|-r_*\bigr|.
+@@ -15504,7 +15504,7 @@
+ 
+ 53.5 The Periodic Attracting Circle
+ 
+-On \(\Gamma={z:|z|=r_{*}}\), the exact trajectory is
++On \(\Gamma=\{z:|z|=r_{*}\}\), the exact trajectory is
+ 
+ \[
+ z(t)=r_*e^{i(\omega t+\theta_0)},\qquad
+@@ -16511,7 +16511,7 @@
+ 
+ 57.8 EX09: The Constraint Set Determines the Viability Question
+ 
+-Retain Chapter 56's nominal support law and exact capture strip \(C={|x+v/\omega_{0}|\leq b}\). Capture somewhere on the support is possible exactly from \(C\) under those controls.
++Retain Chapter 56's nominal support law and exact capture strip \(C=\{|x+v/\omega_{0}|\leq b\}\). Capture somewhere on the support is possible exactly from \(C\) under those controls.
+ 
+ If \(K\) is \(C\), choosing \(p=\xi_{0}\) for each initial state in \(C\) keeps \(\xi\) constant and yields capture. Thus every point in \(C\) is viable relative to \(C\). The strip is nevertheless not preserved by every admitted pressure history, as Chapter 56's departing control example showed.
+ 
+@@ -17444,7 +17444,7 @@
+ 62.4 Why Carry Preserves the Sum
+ 
+ **Result 62.4.1.**
+-Each column satisfies \(q_{i} = s_{i}+2c_(i+1)\). Multiplying by its positional weight gives
++Each column satisfies \(q_{i} = s_{i}+2c_{i+1}\). Multiplying by its positional weight gives
+ 
+ \[
+ (a_i+b_i+c_i)2^i=s_i2^i+c_{i+1}2^{i+1}.
+@@ -17920,7 +17920,7 @@
+ 
+ Thus thresholds 0.3,0.5,0.7 yield tonal boundaries 0.4,0.5,0.6 respectively. Equality is included. Increasing \(\alpha\) makes acceptance more demanding: if \(0<\alpha\leq \beta\leq1\), then \(F_{\beta}\subseteq F_{\alpha}\), since every grade meeting \(\beta\) also meets \(\alpha\).
+ 
+-The zero-level convention requires care. If the same weak inequality is used at \(\alpha=0\), the cut is all of \(X\), including zero-grade cases. The support \({g:\mu_{F}(g)>0}\) is instead (0.25,1]. The core \({g:\mu_{F}(g)=1}\) is [0.75,1]. Neither should be substituted for the zero cut without saying so.
++The zero-level convention requires care. If the same weak inequality is used at \(\alpha=0\), the cut is all of \(X\), including zero-grade cases. The support \(\{g:\mu_{F}(g)>0\}\) is instead (0.25,1]. The core \(\{g:\mu_{F}(g)=1\}\) is [0.75,1]. Neither should be substituted for the zero cut without saying so.
+ 
+ A threshold defines the crisp question being answered. It can be specified by an external requirement, selected for a purpose, or estimated from data; its justification remains part of the application. The membership function alone does not select it.
+ 
+@@ -19078,7 +19078,7 @@
+ **Definition 68.12.1.**
+ The same \(p(\lambda)\) is assumed independent of the chosen settings. Define the correlation \(E_{xy}\) and \(S=E_{00} + E_{01} + E_{10} - E_{11}\).
+ 
+-For deterministic responses \(A_{0}\),\(A_{1}\),\(B_{0}\),\(B_{1}\in{\pm1}\), the expression \(A_{0}(B_{0} + B_{1})+A_{1}(B_{0} - B_{1})\) equals ±2: exactly one parenthesis vanishes. Stochastic responses are convex mixtures of deterministic ones, so \(|S|\leq2\). This is the CHSH bound under the stated factorization and setting-independence assumptions.[34]
++For deterministic responses \(A_{0}\),\(A_{1}\),\(B_{0}\),\(B_{1}\in\{\pm1\}\), the expression \(A_{0}(B_{0} + B_{1})+A_{1}(B_{0} - B_{1})\) equals ±2: exactly one parenthesis vanishes. Stochastic responses are convex mixtures of deterministic ones, so \(|S|\leq2\). This is the CHSH bound under the stated factorization and setting-independence assumptions.[34]
+ 
+ For the singlet choose \(A_{0}=Z\), \(A_{1}=X\), \(B_{0}=(Z+X)/\sqrt{2}, B_{1}=(Z-X)/\sqrt{2}\). The correlation formula gives
+ 
+@@ -20288,7 +20288,7 @@
+ 73.5 A Boolean Context Inside Hilbert Space
+ 
+ **Result 73.5.1.**
+-Now take \(H=C^X\) with orthonormal basis \({e_{x}:x\in X}\). Map a subset \(A\) to its coordinate subspace
++Now take \(H=C^X\) with orthonormal basis \(\{e_{x}:x\in X\}\). Map a subset \(A\) to its coordinate subspace
+ 
+ \[
+ J(A)=\operatorname{span}\{e_x:x\in A\}.
+@@ -20432,7 +20432,7 @@
+ 
+ Use an inertial Cartesian frame in otherwise empty vacuum. Let \(\varepsilon_{0}\) denote vacuum permittivity and set \(k_{e}=1/(4\pi \varepsilon_{0})\). Source charges are prescribed point charges at rest, with fixed positions. We neglect additional fields and take any supports to have negligible or compensated electrical effects.
+ 
+-For a finite collection of distinct source positions, record the labelled configuration \(C={(q_{i},r_{i})}\). The observation point \(r\) is an independent argument. The domain is
++For a finite collection of distinct source positions, record the labelled configuration \(C=\{(q_{i},\mathbf r_{i})\}\). The observation point \(\mathbf r\) is an independent argument. The domain is
+ 
+ \[
+ \Omega=\mathbb R^3\setminus\{\mathbf r_1,\ldots,\mathbf r_N\}.
+@@ -20444,7 +20444,7 @@
+ 
+ 74.2 A Source, a Location, and a Probe
+ 
+-A field can be evaluated at \(r\) without placing a charge there. If a probe of charge \(Q\) is placed there, its electric force in the prescribed field is
++A field can be evaluated at \(\mathbf r\) without placing a charge there. If a probe of charge \(Q\) is placed there, its electric force in the prescribed field is
+ 
+ \[
+ \mathbf F_Q(\mathbf r)=Q\mathbf E(\mathbf r).
+@@ -20459,9 +20459,9 @@
+ | Quantity | Symbol | Unit |
+ | --- | --- | --- |
+ | Charge | \(q_{i}\), \(Q\) | Coulomb, C |
+-| Position or separation | \(r_{i}\), \(r\), a | Metre, m |
+-| Electric force | \(F\) | Newton, N |
+-| Electric field | \(E\) | N/C, equivalently V/m |
++| Position or separation | \(\mathbf r_{i}\), \(\mathbf r\), a | Metre, m |
++| Electric force | \(\mathbf F\) | Newton, N |
++| Electric field | \(\mathbf E\) | N/C, equivalently V/m |
+ | Electric potential | \(\varphi\) | Volt, V = J/C |
+ | Coulomb constant | \(k_{e}\) | N m²/C² |
+ 
+@@ -20469,7 +20469,7 @@
+ 
+ 74.3 The Field of a Configuration
+ 
+-For each source, form the displacement from source to observation point, \(d_{i}=r-r_{i}\). Its length is positive on \(\Omega\). Coulomb's law and vector superposition give
++For each source, form the displacement from source to observation point, \(\mathbf d_{i}=\mathbf r-\mathbf r_{i}\). Its length is positive on \(\Omega\). Coulomb's law and vector superposition give
+ 
+ \[
+ \mathbf E_C(\mathbf r)
+@@ -20509,9 +20509,9 @@
+ 
+ 74.5 Specify the Two Sources
+ 
+-Let \(q,a>0\) and place \(+q\) at \(+a e_{x}\) and \(-q\) at \(-a e_{x}\), where \(e_{x}\) is the unit vector along the \(x\)-axis. Their separation is \(2a\). The total source charge is zero, but the two source positions remain distinct.
++Let \(q,a>0\) and place \(+q\) at \(+a \mathbf e_{x}\) and \(-q\) at \(-a \mathbf e_{x}\), where \(\mathbf e_{x}\) is the unit vector along the \(x\)-axis. Their separation is \(2a\). The total source charge is zero, but the two source positions remain distinct.
+ 
+-For \(r=(x,y,z)\), define
++For \(\mathbf r=(x,y,z)\), define
+ 
+ \[
+ d_+=\sqrt{(x-a)^2+y^2+z^2},
+@@ -20519,7 +20519,7 @@
+ d_-=\sqrt{(x+a)^2+y^2+z^2}.
+ \]
+ 
+-On \(\Omega=\mathbb{R}^{3}\setminus\{+a e_{x},-a e_{x}\}\), the exact point-source potential and field are
++On \(\Omega=\mathbb{R}^{3}\setminus\{+a \mathbf e_{x},-a \mathbf e_{x}\}\), the exact point-source potential and field are
+ 
+ \[
+ \varphi(\mathbf r)=k_eq\left(\frac1{d_+}-\frac1{d_-}\right),
+@@ -20557,20 +20557,20 @@
+ 
+ The following dimensionless values provide further checks. Potential is divided by \(k_{e}q/a\) and field by \(k_{e}q/a^{2}\).
+ 
+-| \(r/a\) | \(a\varphi/(k_{e}q)\) | \(a^{2}E/(k_{e}q)\) |
++| \(\mathbf r/a\) | \(a\varphi/(k_{e}q)\) | \(a^{2}\mathbf E/(k_{e}q)\) |
+ | --- | --- | --- |
+ | (0,0,0) | 0 | (−2,0,0) |
+ | (0,1,0) | 0 | (−1/√2,0,0) |
+ | (2,0,0) | 2/3 | (8/9,0,0) |
+ | (−2,0,0) | −2/3 | (8/9,0,0) |
+ 
+-For instance, at \(r=2a e_{x}\) the distances are \(a\) and \(3a\). The potential is proportional to \(1-1/3\), while the \(x\)-field is proportional to \(1-1/9\). Retaining scalar versus vector structure makes their different values reproducible.
++For instance, at \(\mathbf r=2a \mathbf e_{x}\) the distances are \(a\) and \(3a\). The potential is proportional to \(1-1/3\), while the \(x\)-field is proportional to \(1-1/9\). Retaining scalar versus vector structure makes their different values reproducible.
+ 
+ 74.7 Mutual Forces and Supporting Constraints
+ 
+ The displayed total field is undefined at the source positions. To calculate the mutual force on one source, use the field of the other source at its location.
+ 
+-At \(+a e_{x}\), the negative source is \(2a\) away and its field points toward negative \(x\). Multiplying by \(+q\) gives \(F_{+}=-k_{e}q^{2}e_{x}/(4a^{2})\). At \(-a e_{x}\), the positive source's field points toward negative \(x\), but multiplication by \(-q\) reverses the force:
++At \(+a \mathbf e_{x}\), the negative source is \(2a\) away and its field points toward negative \(x\). Multiplying by \(+q\) gives \(\mathbf F_{+}=-k_{e}q^{2}\mathbf e_{x}/(4a^{2})\). At \(-a \mathbf e_{x}\), the positive source's field points toward negative \(x\), but multiplication by \(-q\) reverses the force:
+ 
+ \[
+ \mathbf F_+=-\frac{k_eq^2}{4a^2}\mathbf e_x,
+@@ -20586,7 +20586,7 @@
+ 
+ 74.8 Reference, Energy, and Boundary Conditions
+ 
+-The chosen Coulomb sum tends to zero as \(|r|\) tends to infinity. It describes the specified sources without added external fields or conducting boundaries. Changing such physical conditions can change the field; adding a constant to \(\varphi\) cannot, because its gradient vanishes.
++The chosen Coulomb sum tends to zero as \(|\mathbf r|\) tends to infinity. It describes the specified sources without added external fields or conducting boundaries. Changing such physical conditions can change the field; adding a constant to \(\varphi\) cannot, because its gradient vanishes.
+ 
+ For a probe \(Q\) and the same fixed sources, the interaction energy is \(U_{Q}=Q\varphi.[45]\) Between permitted points \(A\) and \(B\),
+ 
+@@ -20596,7 +20596,7 @@
+ W_{\mathrm{field},A\to B}=-\Delta U_Q.
+ \]
+ 
+-The work identity follows by integrating \(Q E=-Q\nabla\varphi\) along a path avoiding the source points. Potential differences and this interaction-energy change are unchanged by a constant potential shift.
++The work identity follows by integrating \(Q \mathbf E=-Q\nabla\varphi\) along a path avoiding the source points. Potential differences and this interaction-energy change are unchanged by a constant potential shift.
+ 
+ This energy concerns the probe's interaction with the prescribed sources. The point-source potential is not evaluated at its own singular source to assign a finite self-energy. A fuller energy account must state which objects, fields, supports, and transfers it includes.
+ 
+@@ -20604,7 +20604,7 @@
+ 
+ 74.9 Transform the Charged Configuration Explicitly
+ 
+-A rigid repositioning can be described by an orthogonal matrix \(R\) and translation \(b\), with \(r_{i}'=R r_{i}+b\). Keep each charge value attached to its source. Since \(R\) preserves lengths, the formulas imply
++A rigid repositioning can be described by an orthogonal matrix \(R\) and translation \(\mathbf b\), with \(\mathbf r_{i}'=R \mathbf r_{i}+\mathbf b\). Keep each charge value attached to its source. Since \(R\) preserves lengths, the formulas imply
+ 
+ \[
+ \varphi_{C'}(R\mathbf r+\mathbf b)=\varphi_C(\mathbf r),
+@@ -20639,7 +20639,7 @@
+ 
+ 75.1 A Signed Product Specifies Attraction or Repulsion
+ 
+-Let \(d=r_{1}-r_{2}\) point from source 2 to source 1, with \(r=|d|>0\) and \(\hat{d}=d/r\). The force on 1 due to 2 is
++Let \(\mathbf d=\mathbf r_{1}-\mathbf r_{2}\) point from source 2 to source 1, with \(r=|\mathbf d|>0\) and \(\widehat{\mathbf d}=\mathbf d/r\). The force on 1 due to 2 is
+ 
+ \[
+ \mathbf F_{1\leftarrow2}
+@@ -20650,14 +20650,14 @@
+ 
+ For nonzero charges, \(q_{1}q_{2}>0\) gives repulsion: each force points away from the other source. A negative product gives attraction: each force points toward the other source.[45]
+ 
+-| \(q_{1}\) | \(q_{2}\) | Product sign | Force on 1 relative to \(\hat{d}\) |
++| \(q_{1}\) | \(q_{2}\) | Product sign | Force on 1 relative to \(\widehat{\mathbf d}\) |
+ | --- | --- | --- | --- |
+-| Positive | Positive | Positive | Along \(\hat{d}\): repulsive |
+-| Negative | Negative | Positive | Along \(\hat{d}\): repulsive |
+-| Positive | Negative | Negative | Opposite \(\hat{d}\): attractive |
+-| Negative | Positive | Negative | Opposite \(\hat{d}\): attractive |
++| Positive | Positive | Positive | Along \(\widehat{\mathbf d}\): repulsive |
++| Negative | Negative | Positive | Along \(\widehat{\mathbf d}\): repulsive |
++| Positive | Negative | Negative | Opposite \(\widehat{\mathbf d}\): attractive |
++| Negative | Positive | Negative | Opposite \(\widehat{\mathbf d}\): attractive |
+ 
+-The radial scalar \(F_{\parallel}=F_{1\leftarrow2}\cdot\hat{d}=k_{e}q_{1}q_{2}/r^{2}\) has units of force. Its sign describes this relational direction. A Cartesian component instead satisfies \(F_{x}=F_{\parallel}(\hat{d})_{x}\); its sign also depends on the geometry and coordinate orientation.
++The radial scalar \(F_{\parallel}=\mathbf F_{1\leftarrow2}\cdot\widehat{\mathbf d}=k_{e}q_{1}q_{2}/r^{2}\) has units of force. Its sign describes this relational direction. A Cartesian component instead satisfies \(F_{x}=F_{\parallel}(\widehat{\mathbf d})_{x}\); its sign also depends on the geometry and coordinate orientation.
+ 
+ Thus an attractive force can have a positive \(x\)-component when it points toward a source lying to the right. Reversing the coordinate axis changes that component's sign without changing attraction into repulsion. If the charge product is zero, the mutual Coulomb force vanishes, supplying a boundary case rather than either nonzero interaction type.
+ 
+@@ -20690,24 +20690,24 @@
+ | Condition | Criterion | What it describes |
+ | --- | --- | --- |
+ | Electrical neutrality | \(\sum_i q_i=0\) | Aggregate source charge |
+-| Zero potential | \(\varphi(r)=0\) | Scalar value at a point under a chosen reference |
+-| Zero field | \(E(r)=0\) | Vector cancellation at a point |
+-| Point-particle force balance | \(F_{i}^{\mathrm{total}}=0\) for each relevant \(i\) | Balance of all forces on each particle |
++| Zero potential | \(\varphi(\mathbf r)=0\) | Scalar value at a point under a chosen reference |
++| Zero field | \(\mathbf E(\mathbf r)=\mathbf0\) | Vector cancellation at a point |
++| Point-particle force balance | \(\mathbf F_{i}^{\mathrm{total}}=\mathbf0\) for each relevant \(i\) | Balance of all forces on each particle |
+ 
+ Their units already prevent identifying their zeros as one physical observable: charge is measured in C, potential in V, field in N/C, and force in N.
+ 
+-A potential shift \(\varphi\mapsto \varphi+C\) changes where the numerical value zero occurs while retaining \(E=-\nabla\varphi\). Neutrality does not depend on that shift. Neither does the force on a fixed probe.
++A potential shift \(\varphi\mapsto \varphi+C\) changes where the numerical value zero occurs while retaining \(\mathbf E=-\nabla\varphi\). Neutrality does not depend on that shift. Neither does the force on a fixed probe.
+ 
+ For a nonzero prescribed probe \(Q\), zero field at its location is equivalent to zero electric force on that probe. It does not establish zero force on the sources, account for other forces, or specify the probe's velocity.
+ 
+ 75.4 Compare an Opposite Pair with a Like Pair
+ 
+-Keep sources at \(\pm a e_{x}\), with \(q,a>0\). Compare \((+q,-q)\) with \((+q,+q)\), and evaluate both at their midpoint. Let \(F_{0}=k_{e} q^{2}/(4a^{2})\).
++Keep sources at \(\pm a \mathbf e_{x}\), with \(q,a>0\). Compare \((+q,-q)\) with \((+q,+q)\), and evaluate both at their midpoint. Let \(F_{0}=k_{e} q^{2}/(4a^{2})\).
+ 
+-| Charges at \((+a,-a)\) | Total charge | \(\varphi(0)\) | \(E(0)\) | Mutual force on source at \(+a\) |
++| Charges at \((+a,-a)\) | Total charge | \(\varphi(0)\) | \(\mathbf E(\mathbf0)\) | Mutual force on source at \(+a\) |
+ | --- | --- | --- | --- | --- |
+-| \((+q,-q)\) | 0 | 0 | \(-2k_e q e_{x}/a^{2}\) | \(-F_{0} e_{x}\) |
+-| \((+q,+q)\) | \(2q\) | \(2k_e q/a\) | 0 | \(+F_{0} e_{x}\) |
++| \((+q,-q)\) | 0 | 0 | \(-2k_e q \mathbf e_{x}/a^{2}\) | \(-F_{0} \mathbf e_{x}\) |
++| \((+q,+q)\) | \(2q\) | \(2k_e q/a\) | 0 | \(+F_{0} \mathbf e_{x}\) |
+ 
+ For the opposite pair, the two scalar potentials cancel at the midpoint while both fields point toward negative \(x\). For the like pair, the fields there oppose and cancel while both potentials are positive.
+ 
+@@ -20718,7 +20718,7 @@
+ 75.5 Local Cancellation and the Wider Field
+ 
+ **Result 75.5.1.**
+-The opposite pair has no finite field-zero point outside its sources. Define the Coulomb vector kernel \(K(v)=v/|v|^{3}\) for \(v\ne0\). It is injective: equality \(K(u)=K(v)\) first gives \(|u|=|v|\) from the norms, then \(u=v\) by multiplying by the common cubed length.
++The opposite pair has no finite field-zero point outside its sources. Define the Coulomb vector kernel \(K(\mathbf v)=\mathbf v/|\mathbf v|^{3}\) for \(\mathbf v\ne\mathbf0\). It is injective: equality \(K(\mathbf u)=K(\mathbf v)\) first gives \(|\mathbf u|=|\mathbf v|\) from the norms, then \(\mathbf u=\mathbf v\) by multiplying by the common cubed length.
+ 
+ For the opposite pair, zero field would require
+ 
+@@ -20727,9 +20727,9 @@
+ =K(\mathbf r+a\mathbf e_x).
+ \]
+ 
+-Injectivity would give \(r-a e_{x}=r+a e_{x}\), contradicting \(a>0\). The field can approach zero at large distances without vanishing at a finite observation point.
++Injectivity would give \(\mathbf r-a \mathbf e_{x}=\mathbf r+a \mathbf e_{x}\), contradicting \(a>0\). The field can approach zero at large distances without vanishing at a finite observation point.
+ 
+-The like pair does have zero field at its midpoint. Since \(K(-v)=-K(v)\), the same injectivity argument shows that its field can vanish only when \(r-a e_{x}=-(r+a e_{x})\), hence \(r=0\). This cancellation is local. On the perpendicular \(y\)-axis its field is
++The like pair does have zero field at its midpoint. Since \(K(-\mathbf v)=-K(\mathbf v)\), the same injectivity argument shows that its field can vanish only when \(\mathbf r-a \mathbf e_{x}=-(\mathbf r+a \mathbf e_{x})\), hence \(\mathbf r=\mathbf0\). This cancellation is local. On the perpendicular \(y\)-axis its field is
+ 
+ \[
+ \mathbf E_{++}(0,y,0)
+@@ -20770,7 +20770,7 @@
+ \quad\mathbf F'_{1\leftarrow2}=\mathbf F_{1\leftarrow2}.
+ \]
+ 
+-A fixed external probe \(Q\) would experience the reversed force \(Q E'\). If its sign were reversed too, its force would instead be retained. State which charges the operation changes.
++A fixed external probe \(Q\) would experience the reversed force \(Q \mathbf E'\). If its sign were reversed too, its force would instead be retained. State which charges the operation changes.
+ 
+ Reversing only one source charge changes \(q_{1}q_{2}\) to \(-q_{1}q_{2}\). It exchanges the attractive and repulsive members of this family at the same geometry. It does not preserve the mutual force of one fixed charge assignment.
+ 
+@@ -20782,7 +20782,7 @@
+ \mathbf E(S\mathbf r)=-S\mathbf E(\mathbf r).
+ \]
+ 
+-The potential is odd under this reflection. The \(x\)-component of \(E\) is even, while the y- and \(z\)-components are odd. Calling the field antisymmetric without its vector transformation would obscure these component relations.
++The potential is odd under this reflection. The \(x\)-component of \(\mathbf E\) is even, while the y- and \(z\)-components are odd. Calling the field antisymmetric without its vector transformation would obscure these component relations.
+ 
+ Reflecting source positions alone reverses the charged arrangement; adding charge-sign reversal restores the pair data up to indexing. Renaming the source indices cannot change which sign occupies a location. These are formal transformations with specified effects, not automatic physical operations on real particles.
+ 
+@@ -20832,7 +20832,7 @@
+ 
+ 76.1 A Material System and Its Equations
+ 
+-Choose a fixed set of \(N\) material particles with constant positive masses \(m_{i}\). No particles enter or leave this set. In an inertial Cartesian frame, let \(r_{i}\) be position, \(v_{i}\) velocity, and \(p_{i}=m_{i}v_{i}\) mechanical momentum. Write \(F_{i\leftarrow j}\) for the force on \(i\) from \(j\), and \(F_{i}^{\mathrm{ext}}\) for the sum of forces on \(i\) from outside the set. Then
++Choose a fixed set of \(N\) material particles with constant positive masses \(m_{i}\). No particles enter or leave this set. In an inertial Cartesian frame, let \(\mathbf r_{i}\) be position, \(\mathbf v_{i}\) velocity, and \(\mathbf p_{i}=m_{i}\mathbf v_{i}\) mechanical momentum. Write \(\mathbf F_{i\leftarrow j}\) for the force on \(i\) from \(j\), and \(\mathbf F_{i}^{\mathrm{ext}}\) for the sum of forces on \(i\) from outside the set. Then
+ 
+ \[
+ \dot{\mathbf r}_i=\mathbf v_i,
+@@ -20844,14 +20844,14 @@
+ 
+ The velocity and momentum formulas define quantities; Newton's equation supplies the dynamical law.[47] Positions and velocities at an initial time are additional data. The force law alone does not select one trajectory from all its possible initial states.
+ 
+-For one free particle with zero force, the equation gives \(v(t)=v_{0}\) and \(r(t)=r_{0}+v_{0}t\). Its velocity can be nonzero. Force determines the change of momentum; continuing uniform motion requires no continuing resultant force.
++For one free particle with zero force, the equation gives \(\mathbf v(t)=\mathbf v_{0}\) and \(\mathbf r(t)=\mathbf r_{0}+\mathbf v_{0}t\). Its velocity can be nonzero. Force determines the change of momentum; continuing uniform motion requires no continuing resultant force.
+ 
+ The system choice determines which interactions count as external. A support acts externally on the supported body when the support is excluded. Including the support makes their mutual interaction internal, while interactions with whatever anchors the support still need accounting. Changing the description's vocabulary does not itself change the included material.
+ 
+ 76.2 Internal Exchange and Total Momentum
+ 
+ **Definition 76.2.1.**
+-Define total mechanical momentum \(P=\sum_i p_i\). Summing the particle equations and grouping each internal pair gives
++Define total mechanical momentum \(\mathbf P=\sum_i \mathbf p_i\). Summing the particle equations and grouping each internal pair gives
+ 
+ \[
+ \dot{\mathbf P}
+@@ -20861,7 +20861,7 @@
+ \]
+ 
+ **Result 76.2.2.**
+-Now assume the instantaneous Newtonian pair rule \(F_{i\leftarrow j}=-F_{j\leftarrow i}\). Each parenthesis vanishes, leaving \(dP/dt=F_{\mathrm{net}}^{\mathrm{ext}}\). Consequently, a vanishing external resultant throughout an interval makes \(P\) constant throughout that interval.[47]
++Now assume the instantaneous Newtonian pair rule \(\mathbf F_{i\leftarrow j}=-\mathbf F_{j\leftarrow i}\). Each parenthesis vanishes, leaving \(d\mathbf P/dt=\mathbf F_{\mathrm{net}}^{\mathrm{ext}}\). Consequently, a vanishing external resultant throughout an interval makes \(\mathbf P\) constant throughout that interval.[47]
+ 
+ The forces within a pair act on different particles. They remain in the separate particle equations and can change both momenta. Their cancellation occurs in the derivative of the combined momentum. External forces can also sum to zero; external does not mean necessarily unbalanced.
+ 
+@@ -20869,7 +20869,7 @@
+ 
+ 76.3 What the Conserved Total Leaves Free
+ 
+-For \(M=\sum_i m_i\) and center of mass \(R=(\sum_i m_i r_i)/M\), differentiation gives
++For \(M=\sum_i m_i\) and center of mass \(\mathbf R=(\sum_i m_i \mathbf r_i)/M\), differentiation gives
+ 
+ \[
+ \mathbf P=M\dot{\mathbf R},
+@@ -20879,7 +20879,7 @@
+ 
+ Thus zero external resultant preserves center-of-mass velocity. It does not freeze the configuration.
+ 
+-For example, two equal masses \(m\) with velocities \(+v e_{x}\) and \(-v e_{x}\) have \(P=0\) while their total kinetic energy is \(mv^{2}>0\) for \(v\ne0\). Their center of mass is at rest even though both constituents move. An internal interaction can change their equal and opposite momenta while retaining the zero total.
++For example, two equal masses \(m\) with velocities \(+v\mathbf e_{x}\) and \(-v\mathbf e_{x}\) have \(\mathbf P=\mathbf0\) while their total kinetic energy is \(mv^{2}>0\) for \(v\ne0\). Their center of mass is at rest even though both constituents move. An internal interaction can change their equal and opposite momenta while retaining the zero total.
+ 
+ This also explains why total momentum alone cannot reconstruct the individual motions. The summation discards information about their distribution. Conservation constrains subsequent states without specifying every degree of freedom.
+ 
+@@ -20910,7 +20910,7 @@
+ \boldsymbol\tau_O=\sum_i\mathbf r_i\times\mathbf F_i.
+ \]
+ 
+-Here \(r_{i}\) is measured from \(O\) and \(F_{i}\) is the total force on particle \(i\). Differentiation gives \(dL_{O}/dt=\tau_{O}\), because each term \(v_{i}\times m_{i} v_{i}\) vanishes.[47]
++Here \(\mathbf r_{i}\) is measured from \(O\) and \(\mathbf F_{i}\) is the total force on particle \(i\). Differentiation gives \(d\mathbf L_{O}/dt=\boldsymbol\tau_{O}\), because each term \(\mathbf v_{i}\times m_{i} \mathbf v_{i}\) vanishes.[47]
+ 
+ Equal and opposite internal forces need a further geometric condition to cancel their moments. A pair contributes
+ 
+@@ -20921,7 +20921,7 @@
+ \]
+ 
+ **Result 76.5.2.**
+-For central forces, whose line is along \(r_{i} - r_{j}\), this is zero. Under this central-pair model, \(dL_O/dt=\tau_O^{\mathrm{ext}}\). A vanishing external torque then preserves angular momentum about \(O\). Equal and opposite vectors alone establish linear-momentum cancellation; centrality additionally establishes the pair's moment cancellation in this particle model.
++For central forces, whose line is along \(\mathbf r_{i} - \mathbf r_{j}\), this is zero. Under this central-pair model, \(d\mathbf L_O/dt=\boldsymbol\tau_O^{\mathrm{ext}}\). A vanishing external torque then preserves angular momentum about \(O\). Equal and opposite vectors alone establish linear-momentum cancellation; centrality additionally establishes the pair's moment cancellation in this particle model.
+ 
+ 76.6 A Force Couple: Cancellation and a Retained Moment
+ 
+@@ -20936,34 +20936,34 @@
+ \qquad a,F>0.
+ \]
+ 
+-Assume these are the only external loads. With \(e_{y}\times e_{x}=-e_{z}\), their contributions are:
++Assume these are the only external loads. With \(\mathbf e_{y}\times \mathbf e_{x}=-\mathbf e_{z}\), their contributions are:
+ 
+ | Applied loads | Resultant force | Torque about \(C\) |
+ | --- | --- | --- |
+-| \(F_{+}\) alone | \(F e_{x}\) | \(-aF e_{z}\) |
+-| \(F_{-}\) alone | \(-F e_{x}\) | \(-aF e_{z}\) |
+-| Both together | 0 | \(-2aF e_{z}\) |
++| \(\mathbf F_{+}\) alone | \(F\mathbf e_{x}\) | \(-aF\mathbf e_{z}\) |
++| \(\mathbf F_{-}\) alone | \(-F\mathbf e_{x}\) | \(-aF\mathbf e_{z}\) |
++| Both together | 0 | \(-2aF\mathbf e_{z}\) |
+ 
+ This is a force couple. Its resultant vanishes while its moment does not. The center of mass continues with constant velocity, while the body's angular momentum changes. The specified positions and force directions describe the stated instant; their subsequent values depend on the body's motion and actuator arrangement.
+ 
+ The two applied forces are not an internal central action–reaction pair. Each actuator receives its own reaction, outside the chosen body. Including the actuators would require their momentum and torque accounts too.
+ 
+ **Result 76.6.1.**
+-For a shift of origin by \(b\), the moment changes according to \(\tau_{\mathrm{new}} = \tau_{\mathrm{old}}-b\times F_{\mathrm{net}}\). Therefore the couple's moment is origin independent. Opposite forces applied at the same point give zero moment; more generally, opposite forces with a common line of action do so. Their perpendicular separation supplies the retained couple.
++For a shift of origin by \(\mathbf b\), the moment changes according to \(\boldsymbol\tau_{\mathrm{new}} = \boldsymbol\tau_{\mathrm{old}}-\mathbf b\times \mathbf F_{\mathrm{net}}\). Therefore the couple's moment is origin independent. Opposite forces applied at the same point give zero moment; more generally, opposite forces with a common line of action do so. Their perpendicular separation supplies the retained couple.
+ 
+ The generative capability can now be stated exactly: with this two-force repertoire and no additional actuator, produce zero resultant force together with nonzero moment. Neither force alone meets that joint target; their configured combination does. Each force alone already produces a moment. The added capability lies in satisfying both conditions together, through ordinary mechanics.
+ 
+ 76.7 Kinetic, Potential, and Transferred Energy
+ 
+-For the particles, \(K=\sum_i m_i|v_i|^2/2\). Taking the scalar product of each equation of motion with its velocity gives
++For the particles, \(K=\sum_i m_i|\mathbf v_i|^2/2\). Taking the scalar product of each equation of motion with its velocity gives
+ 
+ \[
+ \dot K=\sum_i\mathbf F_i\cdot\mathbf v_i.
+ \]
+ 
+-Even if two internal forces sum to zero, their powers generally do not: \(F_{1\leftarrow2}\cdot v_{1}+F_{2\leftarrow1}\cdot v_{2}=F_{1\leftarrow2}\cdot(v_{1}-v_{2})\). The separate application-point velocities matter.
++Even if two internal forces sum to zero, their powers generally do not: \(\mathbf F_{1\leftarrow2}\cdot \mathbf v_{1}+\mathbf F_{2\leftarrow1}\cdot \mathbf v_{2}=\mathbf F_{1\leftarrow2}\cdot(\mathbf v_{1}-\mathbf v_{2})\). The separate application-point velocities matter.
+ 
+-Suppose selected forces are conservative and represented by a time-independent potential \(U(r_{1},\ldots,r_{N})\), with \(F_{i}^{\mathrm{cons}}=-\nabla_{i}U\). Put all remaining forces in \(F_{i}^{\mathrm{other}}\). Then the chain rule gives
++Suppose selected forces are conservative and represented by a time-independent potential \(U(\mathbf r_{1},\ldots,\mathbf r_{N})\), with \(\mathbf F_{i}^{\mathrm{cons}}=-\nabla_{i}U\). Put all remaining forces in \(\mathbf F_{i}^{\mathrm{other}}\). Then the chain rule gives
+ 
+ \[
+ \frac{d}{dt}(K+U)
+@@ -20988,7 +20988,7 @@
+ 
+ 76.8 A Couple Can Transfer Energy
+ 
+-For rigid-body motion, the velocity at a load point is \(v_{\pm} = V_{C}+\omega\times r_{\pm}\). Substitution into the two force powers gives
++For rigid-body motion, the velocity at a load point is \(\mathbf v_{\pm} = \mathbf V_{C}+\boldsymbol\omega\times \mathbf r_{\pm}\). Substitution into the two force powers gives
+ 
+ \[
+ \mathcal P
+@@ -21005,9 +21005,9 @@
+ 
+ 76.9 The Charge Pair's Energy Account
+ 
+-Release the two charges from their supports and use an explicitly limited Coulomb–Newton model: positive constant inertial masses, instantaneous central forces, no external forces, and no radiation or retardation. For separation \(r=|r_{1}-r_{2}|>0\), put \(\kappa=k_{e} q_{1}q_{2}\). Their interaction potential is \(U=\kappa/r\), with zero reference at infinite separation.[45]
++Release the two charges from their supports and use an explicitly limited Coulomb–Newton model: positive constant inertial masses, instantaneous central forces, no external forces, and no radiation or retardation. For separation \(r=|\mathbf r_{1}-\mathbf r_{2}|>0\), put \(\kappa=k_{e} q_{1}q_{2}\). Their interaction potential is \(U=\kappa/r\), with zero reference at infinite separation.[45]
+ 
+-Since \(\dot{r} = \hat{d}\cdot(v_{1}-v_{2})\), their combined force power is
++Since \(\dot{r} = \widehat{\mathbf d}\cdot(\mathbf v_{1}-\mathbf v_{2})\), their combined force power is
+ 
+ \[
+ \dot K=\frac{\kappa}{r^2}\dot r,
+@@ -21027,7 +21027,7 @@
+ 
+ A spatial region through which matter passes is a different system choice from the fixed particle set. Its momentum balance includes momentum carried through its boundary. A time-independent inventory can coexist with continuing transport.
+ 
+-Take the channel case: an incompressible Newtonian liquid with constant density and dynamic viscosity \(\mu>0\) between stationary plates \(y=\pm h\). Use a steady, fully developed velocity \(u=(U(y),0,0)\), no streamwise gravity, and pressure gradient \(\partial p/\partial x=-G_{p}\) with \(G_{p}>0\). The streamwise momentum equation and no-slip conditions give
++Take the channel case: an incompressible Newtonian liquid with constant density and dynamic viscosity \(\mu>0\) between stationary plates \(y=\pm h\). Use a steady, fully developed velocity \(\mathbf u=(U(y),0,0)\), no streamwise gravity, and pressure gradient \(\partial p/\partial x=-G_{p}\) with \(G_{p}>0\). The streamwise momentum equation and no-slip conditions give
+ 
+ \[
+ 0=G_p+\mu U''(y),
+@@ -21087,7 +21087,7 @@
+ 
+ Let \(q=(q_{1},\ldots,q_{n})\) be independent generalized coordinates in a local region of configuration space. They specify an allowed arrangement; velocities \(\dot{q}\) are additional state data. A coordinate may be a distance or an angle, so its units must be retained.
+ 
+-For particle positions \(r_{i}(q,t)\), the chain rule gives
++For particle positions \(\mathbf r_{i}(q,t)\), the chain rule gives
+ 
+ \[
+ \dot{\mathbf r}_i
+@@ -21095,7 +21095,7 @@
+ +\frac{\partial\mathbf r_i}{\partial t}.
+ \]
+ 
+-The kinetic energy \(K=\sum_i m_i|\dot r_i|^2/2\) can consequently depend on \(q\), \(\dot{q}\), and \(t\). For the conservative mechanical class considered here, with ideal constraints represented by the coordinates, choose \(L(q,\dot{q},t)=K-U\). The Lagrangian has units of energy. This form does not exhaust all possible Lagrangians.[50,53]
++The kinetic energy \(K=\sum_i m_i|\dot{\mathbf r}_i|^2/2\) can consequently depend on \(q\), \(\dot{q}\), and \(t\). For the conservative mechanical class considered here, with ideal constraints represented by the coordinates, choose \(L(q,\dot{q},t)=K-U\). The Lagrangian has units of energy. This form does not exhaust all possible Lagrangians.[50,53]
+ 
+ The coordinates organize the calculation without deciding which arrangement is desirable. A configuration also differs from a complete trajectory: the latter specifies how the coordinates change through time.
+ 
+@@ -21148,7 +21148,7 @@
+ \]
+ 
+ **Result 77.3.1.**
+-These are the Euler–Lagrange equations.[50,51] For Cartesian particles with constant masses and position-dependent \(U\), they give \(m_i\ddot r_i=-\nabla_i U\). The path comparison and local force equation are equivalent under these assumptions. A trajectory-level formulation can therefore produce local differential equations.
++These are the Euler–Lagrange equations.[50,51] For Cartesian particles with constant masses and position-dependent \(U\), they give \(m_i\ddot{\mathbf r}_i=-\nabla_i U\). The path comparison and local force equation are equivalent under these assumptions. A trajectory-level formulation can therefore produce local differential equations.
+ 
+ The resulting equations can instead be solved from initial position and velocity. Fixed-endpoint and initial-value problems impose different data; a specified pair of endpoints need not determine exactly one solution.
+ 
+@@ -21355,7 +21355,7 @@
+ 78.2 Separate Translation from Internal Motion
+ 
+ **Definition 78.2.1.**
+-Define \(M=m_{e} + m_{p}\), the center of mass \(R\), relative position \(r\), and reduced mass \(\mu\) by
++Define \(M=m_{e} + m_{p}\), the center of mass \(\mathbf R\), relative position \(\mathbf r\), and reduced mass \(\mu\) by
+ 
+ \[
+ \mathbf R=\frac{m_e\mathbf r_e+m_p\mathbf r_p}{M},
+@@ -21365,13 +21365,13 @@
+ \mu=\frac{m_em_p}{m_e+m_p}.
+ \]
+ 
+-With \(r=|r|\), the quantum Hamiltonian separates:
++With \(r=|\mathbf r|\), the quantum Hamiltonian separates:
+ 
+ \[
+ H_{\mathrm{total}}
+ =-\frac{\hbar^2}{2M}\nabla_R^2+H,
+ \qquad
+-H=-\frac{\hbar^2}{2\mu}\nabla_r^2-\frac{\kappa}{r}.
++H=-\frac{\hbar^2}{2\mu}\nabla_{\mathbf r}^2-\frac{\kappa}{r}.
+ \]
+ 
+ **Result 78.2.2.**
+@@ -21383,7 +21383,7 @@
+ 
+ The spatial pure state is a normalized wavefunction \(\psi\) in \(L^{2}(\mathbb{R}^{3})\), with \(\int|\psi|^{2}d^{3}r=1\). Its units are \(\mathrm{m}^{-3/2}\). Use the standard self-adjoint Coulomb Hamiltonian and its finite-energy quadratic-form domain; the singular potential is handled within this operator problem. No finite point-charge self-energy is assigned.
+ 
+-The state evolves according to \(i\hbar\partial_t\psi=H\psi\). An energy eigenfunction \(\varphi\) with \(H\varphi=E\varphi\) gives \(\psi(r,t)=\exp(-iEt/\hbar)\varphi(r)\), so its probability density is time independent. Such a state is stationary in this sense; it does not specify a classical particle trajectory.[31,55]
++The state evolves according to \(i\hbar\partial_t\psi=H\psi\). An energy eigenfunction \(\varphi\) with \(H\varphi=E\varphi\) gives \(\psi(\mathbf r,t)=\exp(-iEt/\hbar)\varphi(\mathbf r)\), so its probability density is time independent. Such a state is stationary in this sense; it does not specify a classical particle trajectory.[31,55]
+ 
+ Choose zero internal energy at the threshold of an infinitely separated electron and proton at rest relative to each other. Normalizable eigenstates below this threshold are bound. The Coulomb operator has discrete negative levels and a scattering continuum beginning at zero.
+ 
+@@ -21438,10 +21438,10 @@
+ \left|\nabla\psi+\frac{\widehat{\mathbf r}}{a_H}\psi\right|^2d^3r.
+ \]
+ 
+-The cross term uses \(\operatorname{div}(\hat{r})=2/r\) for \(r>0\). Integration by parts turns it into \(-(2/a_{H})\langle1/r\rangle\). The boundary contributions vanish with the appropriate origin limit and decay at infinity; the identity extends to the usual Coulomb form domain. Using \(\kappa=\hbar^{2}/(\mu a_H)\), the expanded expression is exactly the kinetic-plus-potential expectation.
++The cross term uses \(\operatorname{div}(\widehat{\mathbf r})=2/r\) for \(r>0\). Integration by parts turns it into \(-(2/a_{H})\langle1/r\rangle\). The boundary contributions vanish with the appropriate origin limit and decay at infinity; the identity extends to the usual Coulomb form domain. Using \(\kappa=\hbar^{2}/(\mu a_H)\), the expanded expression is exactly the kinetic-plus-potential expectation.
+ 
+ **Result 78.5.1.**
+-The square is nonnegative, proving \(\langle H\rangle\geq E_{1}\) throughout that domain. Equality requires \(\nabla\psi=-\hat{r} \psi/a_{H}\), whose normalized spatial solution is \(\psi_{a_H}\) up to an overall phase. This proves the ground-state lower bound across the model's state space.
++The square is nonnegative, proving \(\langle H\rangle\geq E_{1}\) throughout that domain. Equality requires \(\nabla\psi=-\widehat{\mathbf r}\psi/a_{H}\), whose normalized spatial solution is \(\psi_{a_H}\) up to an overall phase. This proves the ground-state lower bound across the model's state space.
+ 
+ The eigenvalue equation can also be checked directly: for \(r>0\), \(\nabla^{2}e^{-r/a}=(a^{-2}-2/(ar))e^{-r/a}\). At \(a=a_{H}\) the remaining \(1/r\) coefficient cancels, leaving \(H\psi_{a_H}=E_{1}\psi_{a_H}\).
+ 
+@@ -21461,7 +21461,7 @@
+ 
+ The density per volume is largest at \(r=0\). The shell density \(P(r)\), whose units are m⁻¹, includes the spherical-volume factor and is largest at \(r=a_{H}\). Its mean separation is \(3a_H/2\). A single point has zero probability under this continuous distribution, and the atom has no hard boundary at \(a_{H}\).
+ 
+-The real 1s spatial wavefunction has zero probability current \(j=(\hbar/\mu)\operatorname{Im}(\psi^{*}\nabla\psi)\) and zero orbital angular momentum. Nevertheless,
++The real 1s spatial wavefunction has zero probability current \(\mathbf j=(\hbar/\mu)\operatorname{Im}(\psi^{*}\nabla\psi)\) and zero orbital angular momentum. Nevertheless,
+ 
+ \[
+ \langle\mathbf p\rangle=0,
+@@ -21497,7 +21497,7 @@
+ \qquad A>0.
+ \]
+ 
+-Here \(A\) has energy units. This is an additional effective interaction, not a derivation of \(A\) from proton structure. Put \(F=S_{e} + S_{p}\). Since \(S_{e}^{2}=S_{p}^{2}=3\hbar^{2}/4\), the identity \(S_{e}\cdot S_{p}=(F^{2}-S_{e}^{2}-S_{p}^{2})/2\) gives a singlet with total-spin quantum number \(F=0\) and shift \(-3A/4\), and a three-dimensional triplet sector with \(F=1\) and shift \(+A/4\).
++Here \(A\) has energy units. This is an additional effective interaction, not a derivation of \(A\) from proton structure. Put \(\mathbf F=\mathbf S_{e} + \mathbf S_{p}\). Since \(\mathbf S_{e}^{2}=\mathbf S_{p}^{2}=3\hbar^{2}/4\), the identity \(\mathbf S_{e}\cdot \mathbf S_{p}=(\mathbf F^{2}-\mathbf S_{e}^{2}-\mathbf S_{p}^{2})/2\) gives a singlet with total-spin quantum number \(F=0\) and shift \(-3A/4\), and a three-dimensional triplet sector with \(F=1\) and shift \(+A/4\).
+ 
+ Their separation is \(A\). The transition between these 1s hyperfine levels produces the approximately 21-centimetre hydrogen line.[56] It concerns a much smaller splitting within the electronic level, rather than its approximately 13.6 eV ionization energy. The coefficient \(A\) and precise transition frequency require further physical input.
+ 
+@@ -21601,23 +21601,23 @@
+ 
+ Treat ordinary liquid water as an approximately incompressible Newtonian continuum in a regime where constant density and viscosity are adequate. The chosen spatial and temporal scales must support that approximation. Compressibility, temperature variation, and phase changes would require an enlarged model.
+ 
+-In a spatial domain \(\Omega\), let \(u(x,t)\) be velocity and \(p(x,t)\) pressure. Use constant density \(\rho>0\), dynamic viscosity \(\mu>0\), and kinematic viscosity \(\nu=\mu/\rho\). Here \(\mu\) denotes viscosity. A body force acts throughout a volume; gravity supplies force density \(f_{b}=\rho g\).
++In a spatial domain \(\Omega\), let \(\mathbf u(x,t)\) be velocity and \(p(x,t)\) pressure. Use constant density \(\rho>0\), dynamic viscosity \(\mu>0\), and kinematic viscosity \(\nu=\mu/\rho\). Here \(\mu\) denotes viscosity. A body force acts throughout a volume; gravity supplies force density \(\mathbf f_{b}=\rho \mathbf g\).
+ 
+ | Quantity | Meaning | SI unit |
+ | --- | --- | --- |
+-| \(u\) | Velocity | m/s |
++| \(\mathbf u\) | Velocity | m/s |
+ | \(p\) | Pressure | Pa=N/m² |
+ | \(\rho\) | Mass density | kg/m³ |
+ | \(\mu\) | Dynamic viscosity | Pa·s=kg/(m·s) |
+ | \(\nu\) | Kinematic viscosity | m²/s |
+-| \(g\) | Gravitational acceleration | m/s² |
+-| \(f_{b}\) | Body-force density | N/m³ |
++| \(\mathbf g\) | Gravitational acceleration | m/s² |
++| \(\mathbf f_{b}\) | Body-force density | N/m³ |
+ 
+ A field assigns a quantity to each position and time. The velocity field describes the collective motion; it does not list every molecular trajectory. A selected continuum model also needs a constitutive relation specifying the material's stress response.[60,61]
+ 
+ 79.2 Follow a Parcel Through a Field
+ 
+-Let \(X(t)\) be the trajectory of a material parcel. It satisfies
++Let \(\mathbf X(t)\) be the trajectory of a material parcel. It satisfies
+ 
+ \[
+ \dot{\mathbf X}(t)=\mathbf u(\mathbf X(t),t),
+@@ -21625,9 +21625,9 @@
+ \frac{Df}{Dt}=\frac{\partial f}{\partial t}+\mathbf u\cdot\nabla f.
+ \]
+ 
+-The second identity follows by applying the chain rule to any scalar field \(f(X(t),t)\). Its partial derivative measures change at a fixed location. The additional advective term measures change caused by the parcel passing through spatial variation.[60]
++The second identity follows by applying the chain rule to any scalar field \(f(\mathbf X(t),t)\). Its partial derivative measures change at a fixed location. The additional advective term measures change caused by the parcel passing through spatial variation.[60]
+ 
+-Applying the identity component by component to velocity gives material acceleration \(Du/Dt=\partial_t u+(u\cdot\nabla)u\). Both terms have units m/s². The derivatives coincide when the advective contribution vanishes; they need not coincide in a general flow.
++Applying the identity component by component to velocity gives material acceleration \(D\mathbf u/Dt=\partial_t \mathbf u+(\mathbf u\cdot\nabla)\mathbf u\). Both terms have units m/s². The derivatives coincide when the advective contribution vanishes; they need not coincide in a general flow.
+ 
+ In fluid mechanics, Lagrangian description means following material parcels. That use of Lagrangian does not by itself assert a stationary-action principle. Here it identifies how the motion is observed and labelled.
+ 
+@@ -21644,7 +21644,7 @@
+ \qquad \alpha>0.
+ \]
+ 
+-The constant \(\alpha\) has units s⁻¹. Although \(\partial_t u=0\), the material acceleration is generally nonzero. Parcel coordinates satisfy \(X(t)=X_{0}e^(\alpha(t-t_{0}))\) and \(Y(t)=Y_{0}e^(-\alpha(t-t_{0}))\), so their velocities change as they traverse the fixed pattern.
++The constant \(\alpha\) has units s⁻¹. Although \(\partial_t \mathbf u=\mathbf0\), the material acceleration is generally nonzero. Parcel coordinates satisfy \(X(t)=X_{0}e^{\alpha(t-t_{0})}\) and \(Y(t)=Y_{0}e^{-\alpha(t-t_{0})}\), so their velocities change as they traverse the fixed pattern.
+ 
+ This is also a local solution of the constant-property momentum equation with no body force: its velocity Laplacian is zero, and pressure \(p=p_{0}-\rho\alpha^{2}(x^{2}+y^{2})/2\) supplies the required acceleration. The boundary data must maintain this straining flow. It is not a solution for a sealed box with stationary no-slip walls.
+ 
+@@ -21662,7 +21662,7 @@
+ 
+ The integral version states that the mass in a fixed region changes by the negative of the outward mass flux through its boundary. It describes transport rather than requiring the inventory in every spatial region to remain constant.[60]
+ 
+-For the present uniform constant-density model, the equation reduces to \(\operatorname{div} u=0\). More generally, preserving each parcel's density gives the same divergence constraint through the material form. Uniform spatial density is an additional simplification.
++For the present uniform constant-density model, the equation reduces to \(\operatorname{div} \mathbf u=0\). More generally, preserving each parcel's density gives the same divergence constraint through the material form. Uniform spatial density is an additional simplification.
+ 
+ Divergence-free motion can still contain shear, rotation, transport, and spatially varying pressure. It imposes local volume preservation, rather than zero velocity or a frozen arrangement.
+ 
+@@ -21676,9 +21676,9 @@
+ \mathsf D=\frac12\left(\nabla\mathbf u+(\nabla\mathbf u)^T\right).
+ \]
+ 
+-The symmetric rate-of-strain tensor \(D\) has units s⁻¹. Multiplication by \(\mu\) produces a stress. Pressure supplies the isotropic part, while the viscous part depends on velocity gradients.[48,61]
++The symmetric rate-of-strain tensor \(\mathsf D\) has units s⁻¹. Multiplication by \(\mu\) produces a stress. Pressure supplies the isotropic part, while the viscous part depends on velocity gradients.[48,61]
+ 
+-Momentum balance is \(\rho Du/Dt=\operatorname{div} \sigma+f_{b}\). For constant \(\mu\) and \(\operatorname{div} u=0\), differentiating the stress gives \(\operatorname{div} \sigma=-\nabla p+\mu\Delta u\). With gravity as the only body force, the equations become
++Momentum balance is \(\rho D\mathbf u/Dt=\operatorname{div} \boldsymbol\sigma+\mathbf f_{b}\). For constant \(\mu\) and \(\operatorname{div} \mathbf u=0\), differentiating the stress gives \(\operatorname{div} \boldsymbol\sigma=-\nabla p+\mu\Delta \mathbf u\). With gravity as the only body force, the equations become
+ 
+ \[
+ \rho\left[\frac{\partial\mathbf u}{\partial t}
+@@ -21696,7 +21696,7 @@
+ 
+ Constant density does not require constant pressure. In this incompressible model, pressure helps maintain a divergence-free velocity field.
+ 
+-For a smooth solution with constant \(\rho\), \(\mu\), and spatially uniform \(g\), take the divergence of the momentum equation. The time derivative and viscous divergence terms vanish by incompressibility, leaving
++For a smooth solution with constant \(\rho\), \(\mu\), and spatially uniform \(\mathbf g\), take the divergence of the momentum equation. The time derivative and viscous divergence terms vanish by incompressibility, leaving
+ 
+ \[
+ \nabla^2p
+@@ -21711,9 +21711,9 @@
+ 
+ 79.7 Supply Compatible Initial and Boundary Data
+ 
+-A time-dependent problem needs an initial velocity \(u(x,t_{0})=u_{0}(x)\). It must satisfy \(\operatorname{div} u_{0}=0\) and the relevant boundary compatibility. Those requirements restrict which initial and boundary prescriptions can be used together.
++A time-dependent problem needs an initial velocity \(\mathbf u(x,t_{0})=\mathbf u_{0}(x)\). It must satisfy \(\operatorname{div} \mathbf u_{0}=0\) and the relevant boundary compatibility. Those requirements restrict which initial and boundary prescriptions can be used together.
+ 
+-At an impermeable moving wall with velocity \(U_{w}\), no penetration requires \((u-U_{w})\cdot n=0\). The no-slip condition additionally matches tangential velocity, giving \(u=U_{w}\). For a stationary wall this becomes \(u=0\). No slip is supplied as a boundary condition; it is not inferred from the bulk equation alone.[48]
++At an impermeable moving wall with velocity \(\mathbf U_{w}\), no penetration requires \((\mathbf u-\mathbf U_{w})\cdot \mathbf n=0\). The no-slip condition additionally matches tangential velocity, giving \(\mathbf u=\mathbf U_{w}\). For a stationary wall this becomes \(\mathbf u=\mathbf0\). No slip is supplied as a boundary condition; it is not inferred from the bulk equation alone.[48]
+ 
+ **Result 79.7.1.**
+ For a fixed domain with velocity prescribed over its whole boundary, the divergence theorem requires
+@@ -21744,7 +21744,7 @@
+ 
+ 79.9 Integrate the Reduced Equation
+ 
+-The ansatz automatically satisfies \(\operatorname{div} u=\partial_{x}U(y)=0\). It is steady, and its advective acceleration also vanishes: \((u\cdot\nabla)u=U(y)\partial_x u=0\). This cancellation follows from the chosen geometry, without discarding the nonlinear term as a general approximation.
++The ansatz automatically satisfies \(\operatorname{div} \mathbf u=\partial_{x}U(y)=0\). It is steady, and its advective acceleration also vanishes: \((\mathbf u\cdot\nabla)\mathbf u=U(y)\partial_x \mathbf u=\mathbf0\). This cancellation follows from the chosen geometry, without discarding the nonlinear term as a general approximation.
+ 
+ The streamwise momentum equation reduces to
+ 
+@@ -21833,27 +21833,27 @@
+ \mathsf D=\frac{\nabla\mathbf u+(\nabla\mathbf u)^T}{2}.
+ \]
+ 
+-Here \(\sigma\) is total stress, \(\tau\) is viscous stress, and the symmetric tensor \(D\) is the rate of strain. Stress has units Pa; \(D\) has units s⁻¹. The constitutive law relates viscous stress to deformation rate.[48]
++Here \(\boldsymbol\sigma\) is total stress, \(\boldsymbol\tau\) is viscous stress, and the symmetric tensor \(\mathsf D\) is the rate of strain. Stress has units Pa; \(\mathsf D\) has units s⁻¹. The constitutive law relates viscous stress to deformation rate.[48]
+ 
+-For a direct comparison, rigid rotation about the \(z\) axis has \(u=(-\Omega y,\Omega x,0)\), with constant angular speed \(\Omega\). Its velocity gradient is nonzero but antisymmetric, so \(D=0\). This ideal motion has no bulk viscous dissipation despite spatially varying velocity. How such rotation is established, or maintained against a differently moving boundary, is an additional problem.
++For a direct comparison, rigid rotation about the \(z\) axis has \(\mathbf u=(-\Omega y,\Omega x,0)\), with constant angular speed \(\Omega\). Its velocity gradient is nonzero but antisymmetric, so \(\mathsf D=0\). This ideal motion has no bulk viscous dissipation despite spatially varying velocity. How such rotation is established, or maintained against a differently moving boundary, is an additional problem.
+ 
+-Consequently, the general local dissipation cannot be identified with \(\mu\) times the squared full velocity gradient. The symmetric part matters. Nor is viscosity a local force proportional to \(-u\): in the present model its force density is \(\mu\nabla^{2}u\), which redistributes momentum according to spatial variation.
++Consequently, the general local dissipation cannot be identified with \(\mu\) times the squared full velocity gradient. The symmetric part matters. Nor is viscosity a local force proportional to \(-\mathbf u\): in the present model its force density is \(\mu\nabla^{2}\mathbf u\), which redistributes momentum according to spatial variation.
+ 
+ 80.2 Boundary Conditions Select Different Problems
+ 
+-Let \(n\) be the outward unit normal of the fluid domain and \(u_{B}\) the velocity of an impermeable wall. No penetration requires \((u-u_{B})\cdot n=0\). Adding no slip fixes the tangential relative velocity as well, giving \(u=u_{B}\). Zero fluid velocity follows only when that wall is stationary.[48]
++Let \(\mathbf n\) be the outward unit normal of the fluid domain and \(\mathbf u_{B}\) the velocity of an impermeable wall. No penetration requires \((\mathbf u-\mathbf u_{B})\cdot \mathbf n=0\). Adding no slip fixes the tangential relative velocity as well, giving \(\mathbf u=\mathbf u_{B}\). Zero fluid velocity follows only when that wall is stationary.[48]
+ 
+-For comparison, an ideal free-slip condition at a fixed impermeable boundary specifies zero tangential traction. With \(t\) any unit tangent, its conditions are \(u\cdot n=0\) and \(t\cdot\sigma n=0\). Normal pressure traction can remain nonzero.
++For comparison, an ideal free-slip condition at a fixed impermeable boundary specifies zero tangential traction. With \(\mathbf t\) any unit tangent, its conditions are \(\mathbf u\cdot \mathbf n=0\) and \(\mathbf t\cdot\boldsymbol\sigma \mathbf n=0\). Normal pressure traction can remain nonzero.
+ 
+ | Boundary choice | Prescribed condition | What can remain nonzero |
+ | --- | --- | --- |
+-| Stationary impermeable no-slip wall | \(u=0\) | Tangential traction and velocity gradient |
+-| Moving impermeable no-slip wall | \(u=u_{B}\) | Fluid velocity and boundary power |
+-| Fixed impermeable free-slip boundary | \(u\cdot n=0\); \(t\cdot\sigma n=0\) for every tangent \(t\) | Tangential velocity and normal traction |
++| Stationary impermeable no-slip wall | \(\mathbf u=\mathbf0\) | Tangential traction and velocity gradient |
++| Moving impermeable no-slip wall | \(\mathbf u=\mathbf u_{B}\) | Fluid velocity and boundary power |
++| Fixed impermeable free-slip boundary | \(\mathbf u\cdot \mathbf n=0\); \(\mathbf t\cdot\boldsymbol\sigma \mathbf n=0\) for every tangent \(\mathbf t\) | Tangential velocity and normal traction |
+ 
+-A free surface is a moving interface. Without phase transfer its defining function \(F(x,t)=0\) satisfies \(\partial_{t}F+u\cdot\nabla F=0\). Normal velocity need not vanish in the laboratory frame. Its dynamic conditions account for the adjacent fluid's traction and, when relevant, surface tension. A shear-free approximation needs negligible applied tangential traction; “free surface” alone does not prescribe zero total stress.[65]
++A free surface is a moving interface. Without phase transfer its defining function \(F(x,t)=0\) satisfies \(\partial_{t}F+\mathbf u\cdot\nabla F=0\). Normal velocity need not vanish in the laboratory frame. Its dynamic conditions account for the adjacent fluid's traction and, when relevant, surface tension. A shear-free approximation needs negligible applied tangential traction; “free surface” alone does not prescribe zero total stress.[65]
+ 
+-The boundary distinction can be tested without solving a new complex flow. In the channel ansatz \(u=(U(y),0,0)\), ideal free slip at both fixed plates would require \(U'(-h)=U'(h)=0\). Integrating the steady equation \(\mu U''=-G_{p}\) across the gap gives \(\mu[U'(h)-U'(-h)]=-2hG_p\). For \(G_{p}\ne0\) the two free-slip requirements contradict this equation. The previous steady pressure-driven parabola cannot simply be relabeled as a solution with two shear-free walls. A changed forcing, time dependence, or another momentum-transfer mechanism would be needed.
++The boundary distinction can be tested without solving a new complex flow. In the channel ansatz \(\mathbf u=(U(y),0,0)\), ideal free slip at both fixed plates would require \(U'(-h)=U'(h)=0\). Integrating the steady equation \(\mu U''=-G_{p}\) across the gap gives \(\mu[U'(h)-U'(-h)]=-2hG_p\). For \(G_{p}\ne0\) the two free-slip requirements contradict this equation. The previous steady pressure-driven parabola cannot simply be relabeled as a solution with two shear-free walls. A changed forcing, time dependence, or another momentum-transfer mechanism would be needed.
+ 
+ 80.3 From the Velocity Profile to Throughput
+ 
+@@ -21891,7 +21891,7 @@
+ 
+ Differentiating the profile gives \(U'=-G_{p}y/\mu\). The shear component is therefore \(\tau_{xy}=\mu U'=-G_{p}y\). It vanishes at the center and has opposite signs at the two walls.
+ 
+-The traction acting on the fluid is \(\sigma n\). At the upper wall \(n=+e_{y}\), so its streamwise component is \(\tau_{xy}(h)=-G_{p}h\). At the lower wall \(n=-e_{y}\), it is \(-\tau_{xy}(-h)=-G_{p}h\). Both wall forces oppose the positive flow, although the corresponding shear components have opposite signs.
++The traction acting on the fluid is \(\boldsymbol\sigma \mathbf n\). At the upper wall \(\mathbf n=+\mathbf e_{y}\), so its streamwise component is \(\tau_{xy}(h)=-G_{p}h\). At the lower wall \(\mathbf n=-\mathbf e_{y}\), it is \(-\tau_{xy}(-h)=-G_{p}h\). Both wall forces oppose the positive flow, although the corresponding shear components have opposite signs.
+ 
+ Each plate contributes force \(-G_p h L W\) in the streamwise direction. Together they balance the inlet-to-outlet pressure force \(\Delta p(2hW)=2G_p h L W\). Forces exerted by the fluid on the plates have the opposite signs by action and reaction.
+ 
+@@ -21929,7 +21929,7 @@
+ 
+ 80.6 Account for the Supplied Energy
+ 
+-The mechanical budget follows directly from momentum balance. Set \(k=\rho|u|^{2}/2\), the kinetic energy per volume, and \(K=\int_{V}k\,dV\) in a fixed control volume. Taking the scalar product of momentum balance with \(u\) and integrating by parts gives
++The mechanical budget follows directly from momentum balance. Set \(k=\rho|\mathbf u|^{2}/2\), the kinetic energy per volume, and \(K=\int_{V}k\,dV\) in a fixed control volume. Taking the scalar product of momentum balance with \(\mathbf u\) and integrating by parts gives
+ 
+ \[
+ \frac{dK}{dt}
+@@ -21939,9 +21939,9 @@
+ -\int_V\varphi\,dV.
+ \]
+ 
+-The terms describe kinetic energy carried out, stress power supplied at the boundary, body-force power, and conversion from mechanical to internal energy. The identity uses constant density, incompressibility, and the stress law. In particular, \(u\cdot(\nabla\cdot\sigma)=\nabla\cdot(\sigma u)-\sigma:\nabla u\); pressure contributes no local strain work because \(\nabla\cdot u=0\).[48]
++The terms describe kinetic energy carried out, stress power supplied at the boundary, body-force power, and conversion from mechanical to internal energy. The identity uses constant density, incompressibility, and the stress law. In particular, \(\mathbf u\cdot(\nabla\cdot\boldsymbol\sigma)=\nabla\cdot(\boldsymbol\sigma \mathbf u)-\boldsymbol\sigma:\nabla \mathbf u\); pressure contributes no local strain work because \(\nabla\cdot \mathbf u=0\).[48]
+ 
+-For the developed channel, \(K\) is constant. The inlet and outlet have matching profiles, so their kinetic-energy fluxes cancel. Transverse gravity does no work on the streamwise motion. Stationary no-slip walls have \(u=0\), hence zero wall power despite nonzero traction. At the end sections viscous traction does no work on this velocity; the remaining stress power is the pressure contribution \(\Delta pQ\).
++For the developed channel, \(K\) is constant. The inlet and outlet have matching profiles, so their kinetic-energy fluxes cancel. Transverse gravity does no work on the streamwise motion. Stationary no-slip walls have \(\mathbf u=\mathbf0\), hence zero wall power despite nonzero traction. At the end sections viscous traction does no work on this velocity; the remaining stress power is the pressure contribution \(\Delta pQ\).
+ 
+ Consequently,
+ 
+@@ -22117,7 +22117,7 @@
+ 81.1 Define the Local and Integral Quantities
+ 
+ **Definition 81.1.1.**
+-For a sufficiently smooth velocity field \(u\), define vorticity and circulation by
++For a sufficiently smooth velocity field \(\mathbf u\), define vorticity and circulation by
+ 
+ \[
+ \boldsymbol\omega=\nabla\times\mathbf u,
+@@ -22127,7 +22127,7 @@
+ 
+ Vorticity has units s⁻¹. Circulation has units m²/s and belongs to a specified oriented closed curve \(C\). Reversing the curve's orientation reverses the reported circulation without changing the fluid state.
+ 
+-Where an oriented spanning surface \(S\) lies within the regular fluid domain, Stokes's theorem gives \(\Gamma_{C}=\int_{S}\omega\cdot n\,dA\). The surface, regularity, and domain conditions matter. An exterior annulus can have zero local vorticity and nonzero circulation around its excluded core; that loop does not bound a spanning surface entirely within the annulus.
++Where an oriented spanning surface \(S\) lies within the regular fluid domain, Stokes's theorem gives \(\Gamma_{C}=\int_{S}\boldsymbol\omega\cdot\mathbf n\,dA\). The surface, regularity, and domain conditions matter. An exterior annulus can have zero local vorticity and nonzero circulation around its excluded core; that loop does not bound a spanning surface entirely within the annulus.
+ 
+ The word vortex commonly identifies concentrated rotational structure. A quantitative account still needs the selected region, observable, and criterion. Local curl, circulation around a contour, and the visual impression of swirling are different descriptions.[60]
+ 
+@@ -22135,19 +22135,19 @@
+ 
+ | Curve | Defining rule | Time interpretation |
+ | --- | --- | --- |
+-| Streamline | Tangent to \(u\) at a fixed time | Snapshot of the velocity field |
+-| Parcel trajectory | \(dX/dt=u(X(t),t)\) | History of one material parcel |
+-| Vortex line | Tangent to \(\omega\) at a fixed time | Snapshot of the vorticity field |
++| Streamline | Tangent to \(\mathbf u\) at a fixed time | Snapshot of the velocity field |
++| Parcel trajectory | \(d\mathbf X/dt=\mathbf u(\mathbf X(t),t)\) | History of one material parcel |
++| Vortex line | Tangent to \(\boldsymbol\omega\) at a fixed time | Snapshot of the vorticity field |
+ 
+ In a steady flow, parcel trajectories follow streamlines. In an unsteady flow they generally differ. At a zero of the relevant vector field, a nonzero tangent direction is not supplied by that field.
+ 
+-Streamlines and vortex lines need not be perpendicular. As a direct kinematic example, let \(u=V(\sin kz,\cos kz,0)\), with constants \(V\) and \(k>0\). Then \(\operatorname{div} u=0\) and \(\omega=ku\), so their tangent directions coincide wherever \(V\ne0\). This example establishes the geometric possibility; no steady unforced viscous solution is asserted for that time-independent field.
++Streamlines and vortex lines need not be perpendicular. As a direct kinematic example, let \(\mathbf u=V(\sin kz,\cos kz,0)\), with constants \(V\) and \(k>0\). Then \(\operatorname{div} \mathbf u=0\) and \(\boldsymbol\omega=k\mathbf u\), so their tangent directions coincide wherever \(V\ne0\). This example establishes the geometric possibility; no steady unforced viscous solution is asserted for that time-independent field.
+ 
+ For the purely circular finite-core model below, streamlines are circles, while nonzero vortex lines inside its core run parallel to the axis. Outside that core the vorticity vanishes, so the exterior circular streamlines are not themselves vortex lines. A picture of one family of curves does not establish the topology of another.
+ 
+ 81.3 Circular Motion Has Inward Material Acceleration
+ 
+-Use cylindrical coordinates \((r,\theta,z)\), constant density \(\rho>0\), and a steady axisymmetric velocity \(u=v_{\theta}(r)e_{\theta}\). There is no radial or axial velocity. A parcel keeps its radius but continually changes its velocity direction. Since \(de_{\theta}/dt=-(v_{\theta}/r)e_{r}\),
++Use cylindrical coordinates \((r,\theta,z)\), constant density \(\rho>0\), and a steady axisymmetric velocity \(\mathbf u=v_{\theta}(r)\mathbf e_{\theta}\). There is no radial or axial velocity. A parcel keeps its radius but continually changes its velocity direction. Since \(d\mathbf e_{\theta}/dt=-(v_{\theta}/r)\mathbf e_{r}\),
+ 
+ \[
+ \frac{D\mathbf u}{Dt}=-\frac{v_\theta^2}{r}\mathbf e_r,
+@@ -22231,7 +22231,7 @@
+ 
+ 81.7 Derive the Scoped Vorticity Equation
+ 
+-Return to smooth incompressible Newtonian flow with constant \(\rho>0\) and \(\nu=\mu/\rho>0\), under conservative body forces. Taking the curl of momentum balance eliminates the pressure gradient and conservative force. Using \(\operatorname{div} u=\operatorname{div} \omega=0\) gives
++Return to smooth incompressible Newtonian flow with constant \(\rho>0\) and \(\nu=\mu/\rho>0\), under conservative body forces. Taking the curl of momentum balance eliminates the pressure gradient and conservative force. Using \(\operatorname{div} \mathbf u=\operatorname{div} \boldsymbol\omega=0\) gives
+ 
+ \[
+ \partial_t\boldsymbol\omega
+@@ -22245,7 +22245,7 @@
+ 
+ The material derivative contains advection. The velocity-gradient term stretches and turns vorticity, while the Laplacian diffuses it. Density variation, compressibility, nonconservative forcing, or variable constitutive properties can add terms.[66]
+ 
+-For a planar velocity \((u_{x}(x,y,t),u_{y}(x,y,t),0)\), vorticity is axial and the stretching term vanishes because \(\partial_z u=0\). In three dimensions, stretching can amplify vorticity. Diffusion can lower a peak while increasing values farther away; it is not a pointwise instruction that every value decrease.
++For a planar velocity \((u_{x}(x,y,t),u_{y}(x,y,t),0)\), vorticity is axial and the stretching term vanishes because \(\partial_z \mathbf u=\mathbf0\). In three dimensions, stretching can amplify vorticity. Diffusion can lower a peak while increasing values farther away; it is not a pointwise instruction that every value decrease.
+ 
+ For a smooth material loop \(C(t)\), the same assumptions yield
+ 
+@@ -22294,7 +22294,7 @@
+ a^2=\frac{4\nu}{\alpha}.
+ \]
+ 
+-Its radial contraction and axial extension give \(\operatorname{div} u=-\alpha/2-\alpha/2+\alpha=0\). The Burgers vortex has
++Its radial contraction and axial extension give \(\operatorname{div} \mathbf u=-\alpha/2-\alpha/2+\alpha=0\). The Burgers vortex has
+ 
+ \[
+ \omega_z(r)=\frac{\Gamma_\infty}{\pi a^2}e^{-r^2/a^2},
+@@ -22997,7 +22997,7 @@
+ \mathcal R(q)=\frac{1}{c_0q^2+2a_0\varepsilon}.
+ \]
+ 
+-Here \(q\) is the wave-number magnitude. In the Gaussian thermal ensemble the connected fluctuation spectrum is proportional to \(k_{B} T\) times this response, with Fourier normalization fixed consistently. Its spatial decay scale is obtained by factoring the denominator as \(c_{0}(q^{2}+\xi_-^(-2))\). Therefore
++Here \(q\) is the wave-number magnitude. In the Gaussian thermal ensemble the connected fluctuation spectrum is proportional to \(k_{B} T\) times this response, with Fourier normalization fixed consistently. Its spatial decay scale is obtained by factoring the denominator as \(c_{0}(q^{2}+\xi_-^{-2})\). Therefore
+ 
+ \[
+ \xi_-^2=\frac{c_0}{2a_0\varepsilon},\qquad
+@@ -23027,7 +23027,7 @@
+ 
+ If the same leading forms hold only asymptotically, with vanishing relative corrections, their product approaches the displayed amplitude combination. Finite corrections at accessible temperatures need not cancel.
+ 
+-A simple rescaling of the approach coordinate does not change this product. If \(\varepsilon'=\lambda\varepsilon\) with \(\lambda>0\), the amplitudes become \(B'=B\lambda^{-\beta}\) and \(\xi_{0}'^-=\xi_{0}^-\lambda^{\nu}\). Hence \(B'(\xi_{0}'^-)^(\beta/\nu)=B(\xi_{0}^-)^(\beta/\nu)\). Dependence on coefficients must be examined under an identified change; it cannot be inferred merely because amplitudes appear.
++A simple rescaling of the approach coordinate does not change this product. If \(\varepsilon'=\lambda\varepsilon\) with \(\lambda>0\), the amplitudes become \(B'=B\lambda^{-\beta}\) and \(\xi_{0}'^-=\xi_{0}^-\lambda^{\nu}\). Hence \(B'(\xi_{0}'^-)^{\beta/\nu}=B(\xi_{0}^-)^{\beta/\nu}\). Dependence on coefficients must be examined under an identified change; it cannot be inferred merely because amplitudes appear.
+ 
+ 84.8 Change a Coefficient and Keep the Powers
+ 
+@@ -23054,7 +23054,7 @@
+ 
+ The scalar mean-field calculation also has a restricted physical reach. For short-range Ising-type criticality below the upper critical dimension four, fluctuations can invalidate its asymptotic predictions near the transition; the marginal four-dimensional case requires attention to logarithmic corrections. Representative three-dimensional Ising values \(\beta\approx0.326\) and \(\nu\approx0.630\) illustrate the difference from 1/2.[76]
+ 
+-With those representative values, \(\beta/\nu\approx0.517\). Under the corresponding assumed power laws, \(m\xi_-\) itself scales approximately as \(\varepsilon^{-0.304}\); the rate-cancelling combination instead uses \(\xi_-^(\beta/\nu)\). A mean-field exponent equality must not be carried unchanged into another regime.
++With those representative values, \(\beta/\nu\approx0.517\). Under the corresponding assumed power laws, \(m\xi_-\) itself scales approximately as \(\varepsilon^{-0.304}\); the rate-cancelling combination instead uses \(\xi_-^{\beta/\nu}\). A mean-field exponent equality must not be carried unchanged into another regime.
+ 
+ Likewise, positive curvature identifies a local free-energy minimum. It does not by itself supply a kinetic law, a relaxation rate, or stability under every driving and perturbation protocol. Those questions need dynamics and boundary conditions.
+ 
+@@ -23580,7 +23580,7 @@
+ 87.2 Locate the Mechanical Center
+ 
+ **Definition 87.2.1.**
+-For a segment model with masses \(m_{i}\) and segment centers \(r_{i}\), define
++For a segment model with masses \(m_{i}\) and segment centers \(\mathbf r_{i}\), define
+ 
+ \[
+ M=\sum_i m_i,\qquad
+@@ -23812,7 +23812,7 @@
+ 
+ 88.5 Distinguish Redirection from Dissipation
+ 
+-For a specified point-mass coordinate with velocity \(v\), a force perpendicular to that velocity has zero instantaneous power. A viscous damping model instead has
++For a specified point-mass coordinate with velocity \(\mathbf v\), a force perpendicular to that velocity has zero instantaneous power. A viscous damping model instead has
+ 
+ \[
+ \mathbf F_\perp\cdot\mathbf v=0,\qquad
+@@ -23869,7 +23869,7 @@
+ 
+ This expresses a force/velocity relation and its power identity.[54] It does not describe a substance of force flowing through a passive pipe.
+ 
+-At an ideal stationary foot contact, \(v_{c}=0\) and that contact's mechanical power is zero even when the ground reaction is nonzero. The reaction still contributes to the body's momentum balance. Work by actuators, changes in kinetic energy and elastic storage must enter the energy account where applicable. Ground reaction alone does not identify the source or amount of mechanical work delivered elsewhere.
++At an ideal stationary foot contact, \(\mathbf v_{c}=\mathbf0\) and that contact's mechanical power is zero even when the ground reaction is nonzero. The reaction still contributes to the body's momentum balance. Work by actuators, changes in kinetic energy and elastic storage must enter the energy account where applicable. Ground reaction alone does not identify the source or amount of mechanical work delivered elsewhere.
+ 
+ 88.8 Specify What Continuity Preserves
+ 
+@@ -28607,7 +28607,7 @@
+ 
+ For \(r\alpha-\beta>0\) the limit is zero; for \(r\alpha-\beta<0\) it diverges positively. These conclusions hold under the stated asymptotic forms. They are the conditional power-balance result developed earlier in the book.
+ 
+-For example, \(a(t)=2t^{2}\) and \(b(t)=3t^(-3)\) require \(r=3/2\). The resulting product \(a(t)^(3/2)b(t)\) is exactly \(3\cdot2^(3/2)\). The exponents select the compensating power; they do not remove the amplitudes.
++For example, \(a(t)=2t^{2}\) and \(b(t)=3t^{-3}\) require \(r=3/2\). The resulting product \(a(t)^{3/2}b(t)\) is exactly \(3\cdot2^{3/2}\). The exponents select the compensating power; they do not remove the amplitudes.
+ 
+ 113.4 Retain the Magnitude and Its Units
+ 
+@@ -28640,7 +28640,7 @@
+ 
+ This gives a quantitative approximation where the bounds are valid. It can support a tolerance at a specified \(t\), rather than only a statement about what happens eventually.
+ 
+-The bound need not be sharp. Let \(a=2t(1+t)\) and \(b=3t^(-1)(1-t)\), with \(0<t<1\). Both factors are positive, and
++The bound need not be sharp. Let \(a=2t(1+t)\) and \(b=3t^{-1}(1-t)\), with \(0<t<1\). Both factors are positive, and
+ 
+ \[
+ ab=6(1-t^2).
+@@ -29713,7 +29713,7 @@
+ \qquad\mu,g,\omega>0.
+ \]
+ 
+-For positive radius \(r=|z|\), its equations are \(\dot{r}=r(\mu-gr^{2})\) and \(\dot{\theta}=\omega\). Put \(r_{*}=\sqrt{\mu/g}\) and \(\Gamma={z:|z|=r_{*}}\).
++For positive radius \(r=|z|\), its equations are \(\dot{r}=r(\mu-gr^{2})\) and \(\dot{\theta}=\omega\). Put \(r_{*}=\sqrt{\mu/g}\) and \(\Gamma=\{z:|z|=r_{*}\}\).
+ 
+ Below \(r_{*}\), radius increases; above it, radius decreases. Uniqueness prevents crossing the constant-radius solution, so \(r\) stays between its initial value and \(r_{*}\). The exact solution in §50.7 supplies forward existence and convergence \(r\to r_{*}\) for every positive initial radius.
+ 
+@@ -29788,7 +29788,7 @@
+ 
+ The bound holds for every disturbance sequence satisfying the assumption. Its limiting allowance is \(\varepsilon/(1-\rho)\). Continuing bounded disturbances can therefore support a small-error guarantee without guaranteeing return to exactly zero.
+ 
+-For a constant positive disturbance \(\eta_{n}=\varepsilon\), the fixed error is \(\varepsilon/(1+a)\). The margin dependence of the general bound can also be attained: with \(e_{0}=0\) and \(\eta_{n}=(-1)^(n+1)\varepsilon\), the magnitude is \(\varepsilon(1-a^{n})/(1-a)\).
++For a constant positive disturbance \(\eta_{n}=\varepsilon\), the fixed error is \(\varepsilon/(1+a)\). The margin dependence of the general bound can also be attained: with \(e_{0}=0\) and \(\eta_{n}=(-1)^{n+1}\varepsilon\), the magnitude is \(\varepsilon(1-a^{n})/(1-a)\).
+ 
+ These are results for declared additive disturbances. Changing a parameter, delaying an action, or perturbing a phase defines another problem. A robustness claim states which changes are covered and which performance bound survives them.
+ 
+@@ -30277,7 +30277,7 @@
+ 
+ EX13, the charge configuration introduced in Chapter 1 and developed in Chapter 31, selects a different route through the method. Its question can be sharply bounded: does zero total source charge imply a zero electric field at the midpoint?
+ 
+-The identified model places \(+q\) at \(+a e_{x}\) and \(-q\) at \(-a e_{x}\), with \(q,a>0\), in vacuum. The sources are held fixed, no additional electric sources are included, and the observation point is the origin. Using the point-charge field law and superposition gives the established comparison:[1,7]
++The identified model places \(+q\) at \(+a \mathbf e_{x}\) and \(-q\) at \(-a \mathbf e_{x}\), with \(q,a>0\), in vacuum. The sources are held fixed, no additional electric sources are included, and the observation point is the origin. Using the point-charge field law and superposition gives the established comparison:[1,7]
+ 
+ \[
+ Q_{\mathrm{total}}=0,\qquad
+@@ -30863,7 +30863,7 @@
+ 
+ 125.1 Fix the Configuration and the Question
+ 
+-Place a point source with charge \(+q\) at \(+a e_{x}\) and a point source with charge \(-q\) at \(-a e_{x}\), with \(q,a>0\). Here \(e_{x}\) is a unit vector along a fixed Cartesian axis. The separation is \(2a\); the origin is their midpoint.
++Place a point source with charge \(+q\) at \(+a \mathbf e_{x}\) and a point source with charge \(-q\) at \(-a \mathbf e_{x}\), with \(q,a>0\). Here \(\mathbf e_{x}\) is a unit vector along a fixed Cartesian axis. The separation is \(2a\); the origin is their midpoint.
+ 
+ Work in vacuum with \(k_{e}=1/(4\pi \varepsilon_{0})\). Hold both sources fixed by ideal external constraints. Include no additional electric sources. Evaluate the field and potential away from the two source points, and choose potential zero at infinity.
+ 
+@@ -30878,7 +30878,7 @@
+ | Objects compared | Relation in this model | Relevant qualification |
+ | --- | --- | --- |
+ | Source values \(+q\) and \(-q\) | Additive inverses | Charge values share one unit and sum to zero |
+-| Position vectors \(+a e_{x}\) and \(-a e_{x}\) | Opposite vectors | The stated origin supplies their reference |
++| Position vectors \(+a \mathbf e_{x}\) and \(-a \mathbf e_{x}\) | Opposite vectors | The stated origin supplies their reference |
+ | Two midpoint field contributions | Equal vectors in the same direction | Their sum is nonzero |
+ | Mutual forces on the two sources | Equal and opposite vectors | The forces act on different sources |
+ 
+@@ -30888,7 +30888,7 @@
+ 
+ 125.3 Calculate the Vector Field
+ 
+-For a point charge \(q_{i}\) at position \(r_{i}\), the electric-field contribution at \(r\) is \(k_{e} q_{i}(r-r_{i})/|r-r_{i}|^{3}\). Superposition adds these vector contributions.[1] Applying that law to the two fixed sources gives
++For a point charge \(q_{i}\) at position \(\mathbf r_{i}\), the electric-field contribution at \(\mathbf r\) is \(k_{e} q_{i}(\mathbf r-\mathbf r_{i})/|\mathbf r-\mathbf r_{i}|^{3}\). Superposition adds these vector contributions.[1] Applying that law to the two fixed sources gives
+ 
+ \[
+ \mathbf E(\mathbf r)=k_eq\left[
+@@ -30899,7 +30899,7 @@
+ 
+ This expression retains the signed charges and each displacement from source to observation point. At the origin, both source distances are \(a\).
+ 
+-The positive source's contribution points away from \(+a e_{x}\), toward the negative \(x\)-direction. The negative source's contribution points toward \(-a e_{x}\), also in the negative \(x\)-direction. Hence
++The positive source's contribution points away from \(+a \mathbf e_{x}\), toward the negative \(x\)-direction. The negative source's contribution points toward \(-a \mathbf e_{x}\), also in the negative \(x\)-direction. Hence
+ 
+ \[
+ \mathbf E_+(0)=-\frac{k_eq}{a^2}\mathbf e_x,\qquad
+@@ -30913,7 +30913,7 @@
+ 
+ 125.4 Calculate the Potential and Check Its Spatial Change
+ 
+-With the chosen reference, a point charge contributes \(k_{e} q_{i}/|r-r_{i}|\) to the scalar potential. Potentials add as scalars; the field is related to their spatial variation by \(E=-\nabla\varphi\).[7] Here,
++With the chosen reference, a point charge contributes \(k_{e} q_{i}/|\mathbf r-\mathbf r_{i}|\) to the scalar potential. Potentials add as scalars; the field is related to their spatial variation by \(\mathbf E=-\nabla\varphi\).[7] Here,
+ 
+ \[
+ \varphi(\mathbf r)=k_eq\left[
+@@ -30964,10 +30964,10 @@
+ 
+ | Transformation | Observation point after transformation | Field there |
+ | --- | --- | --- |
+-| Move the same signed sources from \(\pm a e_{x}\) to \(\pm2a e_{x}\) | Origin | \(-(E_{*}/4)e_{x}\) |
+-| Exchange which signed source occupies each original position | Origin | \(+E_{*} e_{x}\) |
+-| Rotate the entire pair by 90° so \(e_{x}\) maps to \(e_{y}\) | Origin | \(-E_{*} e_{y}\) |
+-| Translate both sources and the observation point by the same vector \(d\) | \(d\) | \(-E_{*} e_{x}\) |
++| Move the same signed sources from \(\pm a \mathbf e_{x}\) to \(\pm2a \mathbf e_{x}\) | Origin | \(-(E_{*}/4)\mathbf e_{x}\) |
++| Exchange which signed source occupies each original position | Origin | \(+E_{*}\mathbf e_{x}\) |
++| Rotate the entire pair by 90° so \(\mathbf e_{x}\) maps to \(\mathbf e_{y}\) | Origin | \(-E_{*}\mathbf e_{y}\) |
++| Translate both sources and the observation point by the same vector \(\mathbf d\) | \(\mathbf d\) | \(-E_{*}\mathbf e_{x}\) |
+ 
+ Every row retains zero total charge and zero potential at the stated midpoint under the same reference convention. Their field results differ according to the transformation.
+ 
+@@ -30977,7 +30977,7 @@
+ 
+ Reflecting both source positions through the origin while carrying each signed charge with it gives the second row. Merely changing the sources' names leaves the original field unchanged.
+ 
+-A further comparison keeps the sources fixed and evaluates the original functions at opposite observation points. Substitution gives \(\varphi(-r)=-\varphi(r)\) and \(E(-r)=E(r)\), with vector components compared in the fixed axes. These identities concern the original spatial fields. They do not describe the different field obtained by actively reflecting the source arrangement.
++A further comparison keeps the sources fixed and evaluates the original functions at opposite observation points. Substitution gives \(\varphi(-\mathbf r)=-\varphi(\mathbf r)\) and \(\mathbf E(-\mathbf r)=\mathbf E(\mathbf r)\), with vector components compared in the fixed axes. These identities concern the original spatial fields. They do not describe the different field obtained by actively reflecting the source arrangement.
+ 
+ The source positions remain externally fixed in each static comparison. A transformation between descriptions or prescribed configurations does not itself supply a process for physically moving the sources.
+ 
+@@ -30995,7 +30995,7 @@
+ 
+ 125.8 Extract a Precise Mathematical Pattern
+ 
+-A useful abstraction retains the signed source values and a specified linear readout. Order the sources so \(q_{1}=q\) at \(+a e_{x}\) and \(q_{2}=-q\) at \(-a e_{x}\). For scalar weights \(w_{1}\),\(w_{2}\),
++A useful abstraction retains the signed source values and a specified linear readout. Order the sources so \(q_{1}=q\) at \(+a \mathbf e_{x}\) and \(q_{2}=-q\) at \(-a \mathbf e_{x}\). For scalar weights \(w_{1}\),\(w_{2}\),
+ 
+ \[
+ L_w=w_1q_1+w_2q_2=q(w_1-w_2).
+@@ -31039,7 +31039,7 @@
+ 
+ SOURCE NOTE
+ 
+-[125] The physical laws are those identified in notes [1] and [7]: OpenStax, University Physics Volume 2, sections 5.3–5.4 and 7.3–7.4. The official sections were rechecked for Coulomb force, vector superposition, point-charge potential, the potential reference, and \(E=-\nabla\varphi\). EX13 fixes the configuration; the axis derivative, transformation comparisons, and weighted-readout comparison are deductions under it. The ideal signal mixer is a separate declared mathematical construction. No apparatus experiment, physical support design, moving-source solution, or empirical cross-domain mechanism is claimed.
++[125] The physical laws are those identified in notes [1] and [7]: OpenStax, University Physics Volume 2, sections 5.3–5.4 and 7.3–7.4. The official sections were rechecked for Coulomb force, vector superposition, point-charge potential, the potential reference, and \(\mathbf E=-\nabla\varphi\). EX13 fixes the configuration; the axis derivative, transformation comparisons, and weighted-readout comparison are deductions under it. The ideal signal mixer is a separate declared mathematical construction. No apparatus experiment, physical support design, moving-source solution, or empirical cross-domain mechanism is claimed.
+ 
+ 
+ 
+@@ -32438,7 +32438,7 @@
+ | \(A\subseteq B\); \(A\subsetneq B\) | Inclusion; proper inclusion | Equality is allowed only in the first |
+ | \(\lvert A\rvert\) | Cardinality of \(A\) | This is a number, not \(A\) itself |
+ | \((x,y)\); \(X\times Y\) | Ordered pair; Cartesian product | Order and argument sorts matter |
+-| \(\chi_{A}:X\to{0,1}\) | Characteristic function of subset \(A\) | Value 1 means membership; value 0 means nonmembership |
++| \(\chi_{A}:X\to\{0,1\}\) | Characteristic function of subset \(A\) | Value 1 means membership; value 0 means nonmembership |
+ | \(\neg\varphi\); \(\varphi\wedge\psi\); \(\varphi\vee\psi\) | Classical negation, conjunction, inclusive disjunction | These act on claims under the stated classical semantics |
+ | \(\varphi\Rightarrow\psi\); \(\varphi\Leftrightarrow\psi\) | Implication; equivalence | Neither symbol alone asserts a causal process |
+ | \(\forall x\in X\); \(\exists x\in X\) | For every admitted \(x\); for some admitted \(x\) | The carrier and scope of the following formula must remain visible |
+@@ -32532,11 +32532,11 @@
+ | \(y=h(x)\) | Observation or report of state \(x\) | Its output carrier and information retained or lost |
+ | \(\Delta q\) | A specified finite change | State whether it means next minus current, a perturbation, or another difference |
+ | \(\partial_{t}f\); \(\dot{f}\) | Partial time derivative; time derivative along the declared time-dependent argument | These need not describe the same variation |
+-| \(\nabla f\); \(\nabla\cdot u\); \(\nabla\times u\) | Gradient; divergence; three-dimensional curl in the stated spatial setting | Coordinates, differentiability, and the relevant metric/orientation |
++| \(\nabla f\); \(\nabla\cdot \mathbf u\); \(\nabla\times \mathbf u\) | Gradient; divergence; three-dimensional curl in the stated spatial setting | Coordinates, differentiability, and the relevant metric/orientation |
+ 
+ A dot normally denotes differentiation with respect to the declared time, and a double dot the second derivative. Subscripts can indicate time, coordinates, components, or parameters; their role must be read locally.
+ 
+-For a scalar field carried along a trajectory with velocity \(u\),
++For a scalar field carried along a trajectory with velocity \(\mathbf u\),
+ 
+ \[
+ \frac{Df}{Dt}=\frac{\partial f}{\partial t}+\mathbf u\cdot\nabla f.
+@@ -32581,7 +32581,7 @@
+ 
+ | Symbol | Quantity | SI unit |
+ | --- | --- | --- |
+-| \(u\) | Velocity field | m/s |
++| \(\mathbf u\) | Velocity field | m/s |
+ | \(\rho\) | Mass density | kg/m³ |
+ | \(\mu\) | Dynamic viscosity | Pa·s=kg/(m·s) |
+ | \(\nu=\mu/\rho\) | Kinematic viscosity | m²/s |
+@@ -32800,7 +32800,7 @@
+ \nabla q=(\partial_xq,\partial_yq,\partial_zq).
+ \]
+ 
+-The divergence of a vector field \(u=(u_{x},u_{y},u_{z})\) is the scalar
++The divergence of a vector field \(\mathbf u=(u_{x},u_{y},u_{z})\) is the scalar
+ 
+ \[
+ \nabla\cdot\mathbf u
+@@ -32820,7 +32820,7 @@
+ 
+ These definitions retain the coordinate and orientation convention. Their physical interpretation requires the field's declared meaning.
+ 
+-For dimensionless polynomial examples, take \(q=x^{2}+y^{2}, u=(x,-y,0)\), and \(w=(-y,x,0)\). Direct differentiation gives \(\nabla q=(2x,2y,0)\), \(\operatorname{div} u=0\), and \(\operatorname{curl} u=0\). But \(\operatorname{div} w=0\) while \(\operatorname{curl} w=(0,0,2)\). Zero divergence therefore does not establish zero field or zero curl.
++For dimensionless polynomial examples, take \(q=x^{2}+y^{2}, \mathbf u=(x,-y,0)\), and \(\mathbf w=(-y,x,0)\). Direct differentiation gives \(\nabla q=(2x,2y,0)\), \(\operatorname{div} \mathbf u=0\), and \(\operatorname{curl} \mathbf u=\mathbf0\). But \(\operatorname{div} \mathbf w=0\) while \(\operatorname{curl} \mathbf w=(0,0,2)\). Zero divergence therefore does not establish zero field or zero curl.
+ 
+ The scalar Laplacian is \(\nabla^{2}q=\nabla\cdot(\nabla q)\); here it equals 4. On vector fields in these coordinates, the Laplacian acts componentwise.
+ 
+@@ -32830,7 +32830,7 @@
+ 
+ C.9 Following a moving argument: the material derivative
+ 
+-Let a trajectory satisfy \(\dot{x}(t)=u(x(t),t)\). Applying the chain rule to a scalar field \(f\) gives
++Let a trajectory satisfy \(\dot{\mathbf x}(t)=\mathbf u(\mathbf x(t),t)\). Applying the chain rule to a scalar field \(f\) gives
+ 
+ \[
+ \frac{d}{dt}f(\mathbf x(t),t)
+@@ -32842,7 +32842,7 @@
+ 
+ For a dimensionless one-dimensional example, let \(f(x,t)=x^{2}+t\) and \(x(t)=2+3t\). The composite is \(4+13t+9t^{2}\), so its derivative is \(13+18t\). The partial time derivative is only 1. The advective contribution supplies the difference: \(3\cdot2x=12+18t\) along the trajectory.
+ 
+-For the steady field \(u=(x,-y,0)\), the partial time derivative of \(u\) vanishes, while \((u\cdot\nabla)u=(x,y,0)\). Applying the chain rule to velocity components therefore gives nonzero material acceleration away from the axis \(x=y=0\).
++For the steady field \(\mathbf u=(x,-y,0)\), the partial time derivative of \(\mathbf u\) vanishes, while \((\mathbf u\cdot\nabla)\mathbf u=(x,y,0)\). Applying the chain rule to velocity components therefore gives nonzero material acceleration away from the axis \(x=y=0\).
+ 
+ Use Chapter 79.2–79.3 and Chapter 81.
+ 
+@@ -34182,7 +34182,7 @@
+ 
+ Question: does zero total source charge make this configuration's field vanish, and what does zero midpoint potential establish?
+ 
+-Specification: place \(+q\) at \(+a e_{x}\) and \(-q\) at \(-a e_{x}\), with \(q,a>0\). Work in vacuum, set \(k_{e}=1/(4\pi \varepsilon_{0})\), hold both point sources fixed by ideal external constraints, and include no additional electric sources. Choose potential zero at infinity.
++Specification: place \(+q\) at \(+a \mathbf e_{x}\) and \(-q\) at \(-a \mathbf e_{x}\), with \(q,a>0\). Work in vacuum, set \(k_{e}=1/(4\pi \varepsilon_{0})\), hold both point sources fixed by ideal external constraints, and include no additional electric sources. Choose potential zero at infinity.
+ 
+ Typed inventory: the two source identities, their signed charge values, their position vectors, and the observation point are distinct entries. The observation domain is
+ 
+@@ -34190,7 +34190,7 @@
+ D=\mathbb R^3\setminus\{a\mathbf e_x,-a\mathbf e_x\}.
+ \]
+ 
+-The origin is an observation location, not another source. Potential \(\varphi:D\to \mathbb{R}\) is scalar; field \(E:D\to \mathbb{R}^{3}\) is vector-valued.
++The origin is an observation location, not another source. Potential \(\varphi:D\to \mathbb{R}\) is scalar; field \(\mathbf E:D\to \mathbb{R}^{3}\) is vector-valued.
+ 
+ Rule and calculation: the declared electrostatic superposition laws give
+ 
+@@ -34217,7 +34217,7 @@
+ 
+ Each midpoint field contribution points in the negative \(x\)-direction. Opposite source values therefore reinforce this particular vector observation. Along the intervening axis, \(\varphi(x,0,0)=2k_e q x/(a^2-x^2)\); its derivative at zero checks \(E_{x}(0)=-2k_{e}q/a^{2}\).
+ 
+-The charge total, a potential value, and a potential gradient are different reports. The full potential function retains the gradient through \(E=-\nabla\varphi\); the single number \(\varphi(0)\) does not.
++The charge total, a potential value, and a potential gradient are different reports. The full potential function retains the gradient through \(\mathbf E=-\nabla\varphi\); the single number \(\varphi(0)\) does not.
+ 
+ Constraints: each source feels the other's nonzero attractive force:
+ 
+@@ -34228,7 +34228,7 @@
+ 
+ These forces have different recipients. Their zero sum does not keep each source fixed. The stipulated supports supply the corresponding opposing forces.
+ 
+-Units: \(q\) is measured in coulombs and \(a\) in metres; \(k_{e}\) has units N·m²/C². \(E\) has units N/C, \(\varphi\) has units J/C, and each force has units N.
++Units: \(q\) is measured in coulombs and \(a\) in metres; \(k_{e}\) has units N·m²/C². \(\mathbf E\) has units N/C, \(\varphi\) has units J/C, and each force has units N.
+ 
+ Status and completed answer: the configuration and supports are model premises; the displayed values follow by substitution in the stated laws. Neutral total charge and zero midpoint potential coexist with a nonzero field. This settles the bounded calculation.
+ 

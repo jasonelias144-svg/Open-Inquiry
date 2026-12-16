@@ -1,0 +1,46 @@
+## my package, carried back: input/2026-11-20-1-revision-19.zip
+sent    bcdb20bd6c3182f1cbe50079fe113ece56cc8b52863e9ed36ff55d3f629462d7
+carried bcdb20bd6c3182f1cbe50079fe113ece56cc8b52863e9ed36ff55d3f629462d7
+## files of my package also at the package root or in tools/: same bytes?
+found 55 of 60, differing 0
+## Master 19: theirs against mine
+0c539eae3052ee44ea653a42a5fee99e454c2c96c8cfcf0b15af96123da8b53c
+0c539eae3052ee44ea653a42a5fee99e454c2c96c8cfcf0b15af96123da8b53c
+## Master 19 final: lines that differ from Master 19
+lines 35649 35649 | differing 198
+## tools/atlas_writeback.py --verify (my tool, from the Revision 19 package)
+Traceback (most recent call last):
+  File "<work>/for-founder/2026-11-20-1-revision-19/tools/atlas_writeback.py", line 68, in <module>
+    src, pdf, dst = sys.argv[1:4]
+    ^^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 3, got 1)
+## python3 -I tools/atlas_writeback.py --verify Master_19 Master_19_final reports/FIGURE_PAGE_LOCATORS_19.json
+verified: 198 lines differ, all Appendix L page numbers; 116 figures x 2 equal the locator file
+exit 0
+## the pages Appendix L prints in their complete edition (L.4 register) against the plate pages
+figures read from L.4 116 | differ from plate pages 0
+## check19.py on Master 19 (against Master 18)
+Usage: python3 -I check19.py MASTER18 MASTER19 PATCH_19.tsv READ_LOG.tsv [FIGURE_PAGE_LOCATORS.json]
+## python3 -I tools/check19.py Master_18 Master_19 CHANGES_19.tsv READ_LOG_19.tsv reports/FIGURE_PAGE_LOCATORS_18.json (my copy of the tool; their copies of the inputs)
+PASS C1 line count and patch list (1118 lines changed)
+PASS C2 every changed line names a read_log row (rows 2-121)
+PASS C3 formula delimiters and braces on changed lines
+PASS C4 no formula split or run together by the patch
+PASS C5 no plain-text sets, intervals, tuples or number lists in prose
+PASS C6 names of people in formulas
+PASS C7 American spelling outside references and quoted titles
+PASS C8 Appendix L page numbers (L.2 = L.4 = locator file)
+PASS C9 web addresses
+PASS C10 small rules (BWV, yin/yang, appendix locators, units, register, glossary)
+PASS C11 game letters in Chapters 36, 39, 109
+PASS C12 emphasis markers pair up on changed lines
+RESULT: all checks pass
+exit 0
+## lean/: their copy against the repository's lean/ (the Master 18 companion; Revision 19 sent no lean/)
+files 49
+identical, apart from the repository's own lean/.gitignore
+## tools/anchorsections.py on ChatGPT's complete edition
+section headings found 1583 | chapter openings 145
+figures checked 116 of 116 | plates found 116
+mismatches 0
+plate minus anchor page: {1: 110, 2: 4, 3: 2}

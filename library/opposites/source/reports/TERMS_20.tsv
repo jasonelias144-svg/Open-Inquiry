@@ -1,0 +1,152 @@
+SPDX-License-Identifier: CC0-1.0
+glossary_term	candidate_alternative	count_exact_phrase	first_three_lines	glossary_line	evidence_type	caution
+Absence	Absence	55	1465,1466,1738	34370	headword	
+Action	Action	519	99,242,253	34372	headword	
+Admissible	Admissible	85	7287,7352,8299	34374	headword	
+Agency	Agency	38	127,258,504	34376	headword	
+Aggregation	Aggregation	31	60,221,3760	34378	headword	
+Aggregation	coarse-graining	1	34378	34378	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Aggregation	coarsening	0		34378	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Alternative	Alternative	68	147,158,235	34380	headword	
+Amplitude	Amplitude	143	10329,10331,10357	34382	headword	
+Assertion	Assertion	57	489,967,978	34384	headword	
+Attraction	Attraction	79	70,97,228	34386	headword	
+Attraction	approach to a set	0		34386	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Attraction	attracting orbit	3	29613,29744,29815	34386	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Basin	Basin	23	15264,15267,15274	34388	headword	
+Bearer	Bearer	19	1030,1041,1330	34390	headword	
+Bounded	Bounded	142	274,1970,3485	34392	headword	
+Capability	Capability	47	145,265,267	34394	headword	
+Care	Care	58	131,251,260	34396	headword	
+Carrier	Carrier	466	973,2656,3114	34398	headword	
+Carrier	admitted collection	0		34398	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Carrier	universe of discourse	0		34398	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Carrier	active collection	1	34398	34398	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Characteristic function	Characteristic function	5	17667,17682,32441	34400	headword	
+Complement	Complement	172	342,348,406	34402	headword	
+Complement	set complement	9	2655,10572,17703	34402	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Complement	orthocomplement	18	18569,18584,18597	34402	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Complementary contribution	Complementary contribution	1	34404	34404	headword	
+Complexity	Complexity	13	92,237,19397	34406	headword	
+Composition	Composition	127	34,83,138	34408	headword	
+Computability	Computability	10	92,237,19947	34410	headword	
+Configuration	Configuration	180	96,195,359	34412	headword	
+Configuration	arrangement	216	386,395,486	34412	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Configuration	system configuration	0		34412	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Conjugacy	Conjugacy	4	10774,10806,33195	34414	headword	
+Consent	Consent	19	131,260,25870	34416	headword	
+Constraint	Constraint	108	387,434,918	34418	headword	
+Constraint	admissibility condition	1	12340	34418	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Constraint	restriction	56	1252,1389,1400	34418	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Context	Context	139	223,447,454	34420	headword	
+Converse	Converse	74	33,207,1930	34422	headword	
+Converse	relational converse	7	207,2161,8557	34422	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Converse	reversed relation	0		34422	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Cooperation	Cooperation	44	135,260,429	34424	headword	
+Counterexample	Counterexample	81	488,791,966	34426	headword	
+Counterweight	Counterweight	30	2842,2844,2876	34428	headword	
+Coverage	Coverage	139	23,200,810	34430	headword	
+Criterion	Criterion	124	513,1157,1315	34432	headword	
+Decision	Decision	62	501,801,802	34436	headword	
+Denial	Denial	30	291,769,783	34438	headword	
+Dependence	Dependence	160	47,59,144	34440	headword	
+Dissipation	Dissipation	39	102,244,20420	34442	headword	
+Domain	Domain	206	272,1606,1723	34444	headword	
+Effect	Effect	54	916,1616,1794	34446	headword	
+Enablement	Enablement	9	214,11322,11325	34448	headword	
+Entanglement	Entanglement	34	88,237,18799	34450	headword	
+Entropy	Entropy	54	223,11653,11668	34452	headword	
+Entropy	Shannon entropy	4	13389,32572,32912	34452	explicit glossary alias	Meaning equivalence must be checked against definition, sort, and scope
+Equilibrium	Equilibrium	93	70,228,7953	34454	headword	
+Evidence status	Evidence status	2	34456,34662	34456	headword	
+Exclusion	Exclusion	106	23,200,724	34458	headword	
+Extension	Extension	95	783,1280,1711	34460	headword	
+Feasibility	Feasibility	60	258,1997,2920	34462	headword	
+Fiber	Fiber	67	8351,8354,8370	34464	headword	
+Field	Field	333	8,190,223	34466	headword	
+Finite	Finite	410	141,202,209	34468	headword	
+Fitting set	Fitting set	6	25014,26231,27640	34470	headword	
+Fixed point	Fixed point	99	7797,7799,7816	34472	headword	
+Fixed point	fixed state	2	9327,34472	34472	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Fixed point	fixed value	2	9380,34472	34472	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Force	Force	258	95,239,242	34474	headword	
+Function	Function	223	694,1952,2384	34476	headword	
+Golden Rule	Golden Rule	7	260,509,27850	34478	headword	
+Grade	Grade	80	2459,2475,2487	34480	headword	
+Harmony	Harmony	44	116,136,260	34482	headword	
+Identity	Identity	217	34,207,758	34484	headword	
+Image	Image	79	736,1574,8621	34486	headword	
+Independence	Independence	52	3218,6566,6570	34488	headword	
+Information	Information	396	55,59,195	34490	headword	
+Interaction	Interaction	107	139,265,267	34492	headword	
+Invariant	Invariant	83	209,9189,9327	34494	headword	
+Inverse	Inverse	219	33,207,407	34496	headword	
+Inverse	inverse map	1	35485	34496	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Inverse	inverse function	20	8634,8672,8739	34496	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Inverse	reciprocal	120	39,142,209	34496	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Involution	Involution	87	3251,3411,3509	34498	headword	
+Involution	self-undoing operation	0		34498	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Involution	involutive map	0		34498	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Isomorphism	Isomorphism	18	41,10654,10658	34500	headword	
+Lattice	Lattice	26	18027,18281,18561	34504	headword	
+Limit	Limit	142	71,501,1327	34506	headword	
+Meaning	Meaning	86	107,223,389	34508	headword	
+Metric	Metric	34	2242,9312,9374	34510	headword	
+Mixture	Mixture	33	1543,2238,14705	34512	headword	
+Negation	Negation	65	83,745,760	34514	headword	
+Normalization	Normalization	63	107,209,244	34516	headword	
+Novelty	Novelty	12	145,267,12156	34518	headword	
+Observable	Observable	115	202,267,1147	34520	headword	
+Opposed effects	Opposed effects	7	13,1791,2006	34522	headword	
+Opposition	Opposition	121	8,10,15	34524	headword	
+Opposition	opposed relation	0		34524	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Opposition	contrast	78	10,193,302	34524	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Orbit	Orbit	130	8395,8495,8520	34526	headword	
+Order	Order	229	73,202,228	34528	headword	
+Orthocomplement	Orthocomplement	18	18569,18584,18597	34530	headword	
+Orthogonal	Orthogonal	72	10489,10493,10500	34532	headword	
+Partial map	Partial map	2	28350,34534	34534	headword	
+Phase	Phase	313	72,221,223	34536	headword	
+Policy	Policy	114	8129,12762,14148	34538	headword	
+Potential	Potential	103	7908,7910,7926	34540	headword	
+Predicate	Predicate	174	22,24,200	34542	headword	
+Preference	Preference	35	3113,7570,11760	34544	headword	
+Preservation	Preservation	96	41,209,6521	34546	headword	
+Probability	Probability	190	2429,2537,2539	34548	headword	
+Profile	Profile	100	1505,1507,1555	34550	headword	
+Projection	Projection	82	209,237,6821	34552	headword	
+Property	Property	81	1576,1938,3255	34554	headword	
+Purpose	Purpose	138	126,455,471	34556	headword	
+Reciprocal	Reciprocal	120	39,142,209	34558	headword	
+Recovery	Recovery	183	75,221,223	34560	headword	
+Reference	Reference	238	28,164,170	34562	headword	
+Reflection	Reflection	100	41,209,835	34564	headword	
+Relation	Relation	462	446,602,654	34566	headword	
+Representation	Representation	141	55,218,589	34568	headword	
+Representation	report	333	221,1214,1278	34568	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Representation	encoding	71	57,221,6993	34568	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Resonance	Resonance	28	95,105,239	34570	headword	
+Responsibility	Responsibility	35	132,260,504	34572	headword	
+Restriction	Restriction	56	1252,1389,1400	34574	headword	
+Reversal	Reversal	87	33,207,209	34576	headword	
+Role	Role	125	764,767,1042	34578	headword	
+Selection	Selection	37	272,694,704	34582	headword	
+Semiconjugacy	Semiconjugacy	5	10766,10768,10831	34584	headword	
+Signature	Signature	19	4811,4837,6661	34586	headword	
+Sort	Sort	39	4004,4135,4168	34588	headword	
+Stability	Stability	157	70,146,170	34590	headword	
+Stability	Lyapunov stability	6	15462,15778,29667	34590	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Stability	stable equilibrium	1	25024	34590	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+State	State	1028	62,88,223	34592	headword	
+Sufficiency	Sufficiency	41	7251,8378,10750	34594	headword	
+Superposition	Superposition	46	86,97,237	34596	headword	
+Symmetry	Symmetry	74	36,507,1581	34598	headword	
+Threshold	Threshold	61	1170,1292,1582	34600	headword	
+Transition rule	Transition rule	6	7377,7408,7627	34602	headword	
+Uncertainty	Uncertainty	117	59,76,230	34604	headword	
+Universal	Universal	138	991,3038,3870	34606	headword	
+Valuation	Valuation	15	8229,9312,9378	34608	headword	
+Well-formedness and typing	Well-formedness and typing	1	34610	34610	headword	
+Witness	Witness	201	974,1490,2287	34612	headword	
+Witness	counterexample	81	488,791,966	34612	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope
+Witness	realization	23	2151,6304,6320	34612	editorial candidate; not verified synonym	Meaning equivalence must be checked against definition, sort, and scope

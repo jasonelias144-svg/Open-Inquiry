@@ -1,0 +1,44 @@
+line	old	new	why
+8563	R^{\mathrm{op}}	R^{\smile}	B1 converse: R^\smile, the notation of Definition 15.4.1
+8573	)\in(R^{\mathrm{op}})^{\ma	)\in(R^{\smile})^{\ma	B1 converse: R^\smile, the notation of Definition 15.4.1
+8573	{op}})^{\mathrm{op}}	{op}})^{\smile}	B1 converse: R^\smile, the notation of Definition 15.4.1
+8575	)\in R^{\mathrm{op}}	)\in R^{\smile}	B1 converse: R^\smile, the notation of Definition 15.4.1
+8580	s \((R^{\mathrm{op}})^{\ma	s \((R^{\smile})^{\ma	B1 converse: R^\smile, the notation of Definition 15.4.1
+8580	{op}})^{\mathrm{op}}=R\). 	{op}})^{\smile}=R\). 	B1 converse: R^\smile, the notation of Definition 15.4.1
+8582	c, \(R^{\mathrm{op}}=R\). 	c, \(R^{\smile}=R\). 	B1 converse: R^\smile, the notation of Definition 15.4.1
+8767	| \((R^{\mathrm{op}})^{\ma	| \((R^{\smile})^{\ma	B1 converse: R^\smile, the notation of Definition 15.4.1
+8767	{op}})^{\mathrm{op}}=R\) |	{op}})^{\smile}=R\) |	B1 converse: R^\smile, the notation of Definition 15.4.1
+32329	); \(R^{\mathrm{op}}(y,x)\	); \(R^{\smile}(y,x)\	B1 converse: R^\smile, the notation of Definition 15.4.1
+32334	s \((R^{\mathrm{op}})^{\ma	s \((R^{\smile})^{\ma	B1 converse: R^\smile, the notation of Definition 15.4.1
+32334	{op}})^{\mathrm{op}}=R\), 	{op}})^{\smile}=R\), 	B1 converse: R^\smile, the notation of Definition 15.4.1
+33002	 | \(R^{\mathrm{op}}(y,x)\	 | \(R^{\smile}(y,x)\	B1 converse: R^\smile, the notation of Definition 15.4.1
+7803	for positive dimensionless \(a,b\), define	for positive dimensionless \(a,b\), put \(K=ab\) and define	B2 reciprocal map: R_K, K=ab
+7806	R_{a,b}(x)=\frac{ab}{x}.	R_K(x)=\frac{K}{x}.	B2
+7813	R_{a,b}(R_{a,b}(x))=\frac{ab}{ab/x}=x.	R_K(R_K(x))=\frac{K}{K/x}=x.	B2
+33001	\(\rho_{K}(x)=K/x\)	\(R_K(x)=K/x\)	B2: the appendix used rho_K for the same family
+33139	define \(\rho_{K}(x)=K/x\). Then \(\rho_{K}^{2}=\mathrm{id}\)	define \(R_K(x)=K/x\). Then \(R_K^{2}=\mathrm{id}\)	B2
+33144	(L\circ\rho_K\circ L^{-1})(y)	(L\circ R_K\circ L^{-1})(y)	B2
+33152	(\rho_K\circ\rho_J)(x)	(R_K\circ R_J)(x)	B2
+33154	(\rho_J\circ\rho_K)(x)	(R_J\circ R_K)(x)	B2
+9496	h \(r^{*}\) m	h \(r_{*}\) m	B6 stationary radius: r_{*}, the first and most used form
+9498	s \(r^{*}/2\)	s \(r_{*}/2\)	B6 stationary radius: r_{*}, the first and most used form
+9500	|z|=r^{*}\}\)	|z|=r_{*}\}\)	B6 stationary radius: r_{*}, the first and most used form
+9510	|z|-r^{*}|\).	|z|-r_{*}|\).	B6 stationary radius: r_{*}, the first and most used form
+9510	lon,r^{*}/2)\	lon,r_{*}/2)\	B6 stationary radius: r_{*}, the first and most used form
+9512	s \(r^{*}\), 	s \(r_{*}\), 	B6 stationary radius: r_{*}, the first and most used form
+9516	, \(r^{*}\) i	, \(r_{*}\) i	B6 stationary radius: r_{*}, the first and most used form
+9538	s \(r^{*}\) |	s \(r_{*}\) |	B6 stationary radius: r_{*}, the first and most used form
+10978	s \(r^{*}=\sq	s \(r_{*}=\sq	B6 stationary radius: r_{*}, the first and most used form
+11500	(f'(r^{*})=-2	(f'(r_{*})=-2	B6 stationary radius: r_{*}, the first and most used form
+33635	s \(r^{*}\). 	s \(r_{*}\). 	B6 stationary radius: r_{*}, the first and most used form
+33635	|z|=r^{*}\}\)	|z|=r_{*}\}\)	B6 stationary radius: r_{*}, the first and most used form
+33635	|z|-r^{*}|\).	|z|-r_{*}|\).	B6 stationary radius: r_{*}, the first and most used form
+33637	(t)=r^{*}\exp	(t)=r_{*}\exp	B6 stationary radius: r_{*}, the first and most used form
+34080	t \(r^{*}=\sq	t \(r_{*}=\sq	B6 stationary radius: r_{*}, the first and most used form
+34080	u=r/r^{*}\), 	u=r/r_{*}\), 	B6 stationary radius: r_{*}, the first and most used form
+11500	r<r*\)	r<r_{*}\)	B6
+11500	r>r*\)	r>r_{*}\)	B6
+21679	\boldsymbol\sigma=-pI+2\mu D,	\boldsymbol\sigma=-p\mathbf I+2\mu\mathsf D,	B4 stress law: as written in 80.1 (D also names the material derivative here)
+21681	D=\frac12\left(	\mathsf D=\frac12\left(	B4
+12868	Define exclusion \(E\) and coverage Cov by	Define exclusion \(E\) and coverage \(\mathrm{Cov}\) by (Definitions 13.1.1 and 13.1.2, applied to these indicators; in this chapter \(C\) names the complement)	C1 and A: Cov written as math, the reason it is not C stated, and the definitions it applies named
+12953	retains only (E,Cov).	retains only \((E,\mathrm{Cov})\).	C1

@@ -1,0 +1,154 @@
+[
+  {
+    "opening_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "return_order": [
+      "Glass Bell",
+      "Night Ferry",
+      "Red Window",
+      "Tin Atlas"
+    ],
+    "requests": {
+      "Reader A": "Night Ferry",
+      "Reader B": "Tin Atlas",
+      "Reader C": "Glass Bell"
+    }
+  },
+  {
+    "opening_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "return_order": [
+      "Night Ferry",
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell"
+    ],
+    "requests": {
+      "Reader A": "Night Ferry",
+      "Reader B": "Tin Atlas",
+      "Reader C": "Glass Bell"
+    }
+  },
+  {
+    "opening_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "return_order": [
+      "Night Ferry",
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell"
+    ],
+    "requests": {
+      "Reader A": "Glass Bell",
+      "Reader B": "Red Window",
+      "Reader C": "Tin Atlas"
+    }
+  },
+  {
+    "opening_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "return_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "requests": {
+      "Reader A": "Glass Bell",
+      "Reader B": "Red Window",
+      "Reader C": "Tin Atlas"
+    }
+  },
+  {
+    "opening_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "return_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "requests": {
+      "Reader A": "Tin Atlas",
+      "Reader B": "Night Ferry",
+      "Reader C": "Red Window"
+    }
+  },
+  {
+    "opening_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "return_order": [
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry",
+      "Red Window"
+    ],
+    "requests": {
+      "Reader A": "Tin Atlas",
+      "Reader B": "Night Ferry",
+      "Reader C": "Red Window"
+    }
+  },
+  {
+    "opening_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "return_order": [
+      "Glass Bell",
+      "Night Ferry",
+      "Red Window",
+      "Tin Atlas"
+    ],
+    "requests": {
+      "Reader A": "Red Window",
+      "Reader B": "Glass Bell",
+      "Reader C": "Night Ferry"
+    }
+  },
+  {
+    "opening_order": [
+      "Red Window",
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry"
+    ],
+    "return_order": [
+      "Tin Atlas",
+      "Glass Bell",
+      "Night Ferry",
+      "Red Window"
+    ],
+    "requests": {
+      "Reader A": "Red Window",
+      "Reader B": "Glass Bell",
+      "Reader C": "Night Ferry"
+    }
+  }
+]

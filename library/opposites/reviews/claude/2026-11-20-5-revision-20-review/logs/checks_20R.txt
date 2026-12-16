@@ -1,0 +1,138 @@
+# Revision 20 return: Claude's checks, 2026-11-20, made by tools/checks_20R.sh.
+# <return> = the four archives as received, extracted; <r19> = ChatGPT's Revision 19 return; <sent> = the Master 20 Claude sent; <repo> = this repository.
+
+## Their SHA256SUMS_REVISION_20.txt against every file in the four archives as received
+file copies checked: 825 | hash mismatches: 0 | files not listed: 0
+
+## K1 masters
+
+$ sha256sum <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20.txt <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt <sent>/Master_20.txt
+04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8  <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt
+afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce  <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20.txt
+66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37  <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt
+afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce  <sent>/Master_20.txt
+
+$ cmp <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20.txt <sent>/Master_20.txt
+identical
+Master 20 -> 20 final: lines 35648 35648 | changed 148 | all Appendix L page fields: True | lines 34914 to 35626
+
+## K2/K5 plates, cross-references, registers, Appendix L, anchors
+
+$ py tools/plates2.py <r19>/pdf/AMTO_Revision_19_Complete.pdf <return>/pdf/pdf/AMTO_Revision_20_Complete.pdf
+plates 116 116
+plates whose text differs beyond the renumbering and folio: []
+cross-references 256 naming a plate with another title: []
+xobject sets differ: 20 [(4, 5), (5, 4), (6, 6), (14, 15), (15, 14), (16, 16), (30, 30), (32, 32), (33, 34), (34, 33), (35, 35), (36, 36), (37, 37), (42, 42), (54, 54), (62, 62), (64, 64), (83, 83), (100, 100), (109, 109)]
+  old 4 p205 -> new 5 p205: rendered bytes differing 51 of 947070
+  old 5 p203 -> new 4 p203: rendered bytes differing 27 of 947070
+  old 6 p212 -> new 6 p212: rendered bytes differing 24 of 947070
+  old 14 p328 -> new 15 p328: rendered bytes differing 36 of 947070
+  old 15 p325 -> new 14 p325: rendered bytes differing 18 of 947070
+  old 16 p330 -> new 16 p330: rendered bytes differing 18 of 947070
+  old 30 p446 -> new 30 p446: rendered bytes differing 24 of 947070
+  old 32 p456 -> new 32 p456: rendered bytes differing 15 of 947070
+  old 33 p465 -> new 34 p465: rendered bytes differing 33 of 947070
+  old 34 p461 -> new 33 p461: rendered bytes differing 15 of 947070
+  old 35 p472 -> new 35 p472: rendered bytes differing 24 of 947070
+  old 36 p474 -> new 36 p474: rendered bytes differing 18 of 947070
+  old 37 p478 -> new 37 p478: rendered bytes differing 24 of 947070
+  old 42 p504 -> new 42 p504: rendered bytes differing 24 of 947070
+  old 54 p614 -> new 54 p612: rendered bytes differing 81 of 947070
+  old 62 p677 -> new 62 p675: rendered bytes differing 63 of 947070
+  old 64 p694 -> new 64 p692: rendered bytes differing 96 of 947070
+  old 83 p852 -> new 83 p850: rendered bytes differing 75 of 947070
+  old 100 p973 -> new 100 p971: rendered bytes differing 87 of 947070
+  old 109 p1043 -> new 109 p1041: rendered bytes differing 84 of 947070
+plates 116 | numbers rise with the page: True | registers 116 116 | entries equal to the printed page: 116
+
+$ py tools/lops.py <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt
+figures 116 operations 70
+pairings in only one list: 0 []
+
+$ py tools/anchorsections.py <return>/pdf/pdf/AMTO_Revision_20_Complete.pdf <return>/source/FIGURE_SECTIONS_20.tsv <return>/source/build/ANCHOR_GAP_CHECK_20.json
+section headings found 1583 | chapter openings 145
+figures checked 116 of 116 | plates found 116
+mismatches 0
+plate minus anchor page: {1: 110, 2: 4, 3: 2}
+public atlas chapters: {3: '25', 10: '42, 53', 22: '53'}
+Figure 37 reading, page 1100 : bspace; every two distinct rays span 𝐻. Hence 𝐵∨𝐶= 𝐻even though neithe
+
+## K3 web addresses and note indents
+
+$ py tools/urlocc2.py <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt <return>/pdf/pdf/AMTO_Revision_20_Complete.pdf
+master: 156 occurrences, 146 distinct
+printed whole (no overlap): 157; with whitespace removed: 157; so printed with gaps: 0
+distinct printed whole 146 ; never printed []
+addresses printed a different number of times than the master has them: {'https://creativecommons.org/publicdomain/zero/1.0/': 1}
+
+$ py tools/noteindent2.py <r19>/pdf/AMTO_Revision_19_Complete.pdf <return>/pdf/pdf/AMTO_Revision_20_Complete.pdf
+notes compared 119; indented A 50, B 50; changed 0: []
+
+$ py tools/urlocc2.py <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt <return>/pdf/pdf/AMTO_Revision_20_Volume_I.pdf
+master: 156 occurrences, 146 distinct
+printed whole (no overlap): 23; with whitespace removed: 23; so printed with gaps: 0
+
+$ py tools/noteindent2.py <r19>/pdf/AMTO_Revision_19_Volume_I.pdf <return>/pdf/pdf/AMTO_Revision_20_Volume_I.pdf
+notes compared 15; indented A 7, B 7; changed 0: []
+
+$ py tools/urlocc2.py <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt <return>/pdf/pdf/AMTO_Revision_20_Volume_II.pdf
+master: 156 occurrences, 146 distinct
+printed whole (no overlap): 130; with whitespace removed: 130; so printed with gaps: 0
+
+$ py tools/noteindent2.py <r19>/pdf/AMTO_Revision_19_Volume_II.pdf <return>/pdf/pdf/AMTO_Revision_20_Volume_II.pdf
+notes compared 72; indented A 43, B 43; changed 0: []
+
+$ py tools/urlocc2.py <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt <return>/pdf/pdf/AMTO_Revision_20_Volume_III.pdf
+master: 156 occurrences, 146 distinct
+printed whole (no overlap): 8; with whitespace removed: 8; so printed with gaps: 0
+
+$ py tools/noteindent2.py <r19>/pdf/AMTO_Revision_19_Volume_III.pdf <return>/pdf/pdf/AMTO_Revision_20_Volume_III.pdf
+notes compared 32; indented A 0, B 0; changed 0: []
+
+$ py tools/urlocc2.py <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt <r19>/pdf/AMTO_Revision_19_Complete.pdf
+master: 156 occurrences, 146 distinct
+printed whole (no overlap): 120; with whitespace removed: 157; so printed with gaps: 37
+distinct printed whole 115 ; never printed []
+addresses printed a different number of times than the master has them: {'https://openstax.org/books/university-physics-volume-2/pages/7-3-calculations-of-electric-potential': -1, 'https://openstax.org/books/university-physics-volume-2/pages/7-4-determining-field-from-potential': -1, 'https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusIV/contrapunctusIV-a4.pdf': -1, 'https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-a4.pdf': -1, 'https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field': -1, 'https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law': -1, 'https://creativecommons.org/publicdomain/zero/1.0/': 1}
+Revision 20 underfull lines 29 | badness of 5000 or more: [5578, 6944, 7558, 10000] | overfull 0 | missing characters 0
+Revision 19 underfull lines 118 | badness of 5000 or more: [5091, 5274, 5578, 5592, 5741, 5924, 6016, 6284, 7558, 7631, 7777, 8019, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000, 10000] | overfull 0 | missing characters 0
+
+$ py tools/underfull.py <r19>/logs/Complete_Master_xelatex.log <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt
+underfull lines 118 | in a paragraph that prints a web address: 67 | not placed: 24
+
+$ py tools/underfull.py <return>/source/logs/Complete_Master_xelatex.log <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt
+underfull lines 29 | in a paragraph that prints a web address: 3 | not placed: 0
+
+## K4 figure records and the text export
+
+$ py tools/exportcheck.py <return>/source/text/A_Mathematical_Theory_of_Opposites_20.md <return>/source/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt
+figure blocks 116 | each of 1..116 once: True | ends match begins: True
+recovered sha256 66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37
+master    sha256 66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37
+identical: True
+raw \emph{ or \L{} in the export: 0
+... in the figure records: 0
+91:        'AMTO_MASTER', 'source/A_Mathematical_Theory_of_Opposites_Master_20.txt')).resolve()
+public atlas operation lists 70 | disagreeing with the stable identities: 0 | changed since Revision 19: 7
+
+## PDFs, digital editions, lean/
+AMTO_Revision_20_Complete.pdf 1123 pages {(612, 792): 1123} author='' unembedded fonts 0
+AMTO_Revision_20_Complete_Front_Cover.pdf 1 pages {(612, 792): 1} author='' unembedded fonts 0
+AMTO_Revision_20_Volume_I.pdf 343 pages {(612, 792): 343} author='' unembedded fonts 0
+AMTO_Revision_20_Volume_II.pdf 411 pages {(612, 792): 411} author='' unembedded fonts 0
+AMTO_Revision_20_Volume_III.pdf 383 pages {(612, 792): 383} author='' unembedded fonts 0
+AMTO_Revision_20_Volume_III_Front_Cover.pdf 1 pages {(612, 792): 1} author='' unembedded fonts 0
+AMTO_Revision_20_Volume_II_Front_Cover.pdf 1 pages {(612, 792): 1} author='' unembedded fonts 0
+AMTO_Revision_20_Volume_I_Front_Cover.pdf 1 pages {(612, 792): 1} author='' unembedded fonts 0
+
+$ py tools/inset.py <return>/pdf/pdf/AMTO_Revision_20_Complete.pdf <return>/pdf/pdf/AMTO_Revision_20_Volume_I.pdf <return>/pdf/pdf/AMTO_Revision_20_Volume_II.pdf <return>/pdf/pdf/AMTO_Revision_20_Volume_III.pdf
+AMTO_Revision_20_Complete.pdf min inset 37.828 pt on page 4 ('A')
+AMTO_Revision_20_Volume_I.pdf min inset 37.828 pt on page 4 ('A')
+AMTO_Revision_20_Volume_II.pdf min inset 37.828 pt on page 4 ('A')
+AMTO_Revision_20_Volume_III.pdf min inset 37.828 pt on page 4 ('A')
+EPUB: first entry mimetype | mimetype application/epub+zip | zip test None
+EPUB | formulas 13904 | images 121 | raw TeX in text 0 | figures 116
+HTML | formulas 13904 | images 121 | raw TeX in text 0 | figures 116
+
+$ diff -r -q -x .gitignore <return>/source/lean <repo>/lean
+lean/ identical

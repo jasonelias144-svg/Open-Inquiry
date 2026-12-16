@@ -1,0 +1,14 @@
+% Source: Master 19, section 36.2, immediate component arrows.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[TOO diagram node] (w) at (0,0) {Assembly \(w\)};
+\node[TOO diagram node] (m) at (-1.65,-1.35) {Module \(m\)};
+\node[TOO diagram node] (c) at (2.15,-1.35) {Component \(c\)};
+\node[TOO diagram node] (a) at (-3.2,-2.7) {Component \(a\)};
+\node[TOO diagram node] (b) at (-.1,-2.7) {Component \(b\)};
+\draw[TOO diagram arrow] (w) -- (m);
+\draw[TOO diagram arrow] (w) -- (c);
+\draw[TOO diagram arrow] (m) -- (a);
+\draw[TOO diagram arrow] (m) -- (b);
+\end{tikzpicture}
+\end{center}

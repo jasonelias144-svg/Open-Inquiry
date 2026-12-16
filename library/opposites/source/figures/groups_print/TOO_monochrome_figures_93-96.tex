@@ -1,0 +1,182 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.8}
+\definecolor{softgray}{gray}{0.95}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.47em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{18pt}{\sffamily\bfseries\Large #3}\par\vspace{7pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% --- FIGURE 84 ---
+\figurehead{84}{113}{A common boundary admits different limiting values}
+Two parameters can both approach zero without selecting one limiting value. The relative rate of approach matters, even when the expression has an elementary closed form.
+\[
+P_\eta(t)=\frac{t}{t+\eta},\qquad t>0,\quad\eta\geq0;\qquad P_{kt}(t)=\frac{1}{1+k}.
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth]
+  \node[font=\sffamily\bfseries\small] at (2.57,5.55) {Approaches to the same corner};
+  \draw[->,line width=0.9pt] (0.53,0.55)--(5.10,0.55) node[below] {$t$};
+  \draw[->,line width=0.9pt] (0.53,0.55)--(0.53,5.14) node[left] {$\eta$};
+  \fill[gray!20] (0.53,0.55) circle (2.3pt);
+  \node[font=\scriptsize,anchor=north east] at (0.45,0.44) {$(0,0)$ excluded};
+  \draw[black,line width=1.15pt,-{Stealth[length=3mm]}] (4.65,0.55)--(1.10,0.55);
+  \draw[gray!45!black,line width=1.1pt,-{Stealth[length=3mm]}] (4.12,4.14)--(1.09,1.11);
+  \draw[gray!55,line width=1.15pt,densely dashed,-{Stealth[length=3mm]}] (1.84,4.48)--(0.80,1.36);
+  \node[font=\small,fill=white,inner sep=1pt] at (3.3,1.02) {$\eta=0$};
+  \node[font=\small,fill=white,inner sep=1pt] at (3.05,3.66) {$\eta=t$};
+  \node[font=\small,fill=white,inner sep=1pt] at (1.77,4.71) {$\eta=3t$};
+  \begin{scope}[shift={(6.22,0.7)}]
+    \node[font=\sffamily\bfseries\small] at (2.0,4.85) {Retained values};
+    \foreach \y/\lab/\val in {3.80/{$\eta=0$}/{$1$},2.65/{$\eta=t$}/{$1/2$},1.50/{$\eta=3t$}/{$1/4$}}{
+      \draw[gray!50] (0.1,\y-0.43)--(3.98,\y-0.43);
+      \node[anchor=west,font=\small] at (0.15,\y) {\lab};
+      \node[anchor=east,font=\large] at (3.88,\y) {\val};
+    }
+    \node[font=\footnotesize,align=center] at (2.0,0.42) {The path ratio $\eta/t$\\selects the retained value.};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\[
+\lim_{\eta\downarrow0}\lim_{t\downarrow0}P_\eta(t)=0,
+\qquad
+\lim_{t\downarrow0}\lim_{\eta\downarrow0}P_\eta(t)=1.
+\]
+\capline{Reading the figure}\par
+Each approach uses admitted positive $t$ and nonnegative $\eta$. Along $\eta=kt$, the exact value is $1/(1+k)$: a common boundary description does not determine a unique limit. The two iterated limits also disagree.
+\scope{Chapter 113.9--113.10. Parameter approach is a mathematical family, not necessarily elapsed time. The formula is undefined at $(0,0)$; none of the displayed paths makes that corner an admitted input.}
+\xref{FIGURE 55: OPPOSITE RATES CAN CANCEL WHILE AMPLITUDES REMAIN}
+\xref{FIGURE 10: REGULAR SAMPLES CAN CONCEAL DIFFERENT MOTION}
+\xref{FIGURE 83: A BOUNDARY RULE CHANGES THE LAW OF COMPOSITION}
+\newpage
+% --- FIGURE 85 ---
+\figurehead{85}{114}{A fixed point need not attract repeated exchanges}
+The positive reciprocal involution fixes the midpoint but alternates every other starting value. A distinct, explicitly weighted update instead contracts logarithmic distance to that same point.
+\[
+R(x)=\frac{16}{x},\quad m=4,\quad d=\log(x/4),\qquad R:\ d\mapsto-d.
+\]
+\begin{center}
+\begin{tikzpicture}
+  \begin{scope}[xshift=0cm]
+    \node[font=\sffamily\bfseries\small] at (2.34,4.60) {Reciprocal exchange};
+    \draw[->] (0.36,0.55)--(4.65,0.55) node[right,font=\small] {$n$};
+    \draw[->] (0.36,0.48)--(0.36,4.10) node[left,font=\small] {$d_n$};
+    \draw[gray!55,dashed] (0.36,2.28)--(4.63,2.28);
+    \node[anchor=east,font=\scriptsize] at (0.29,3.58) {$\log2$};
+    \node[anchor=east,font=\scriptsize] at (0.29,2.28) {$0$};
+    \node[anchor=east,font=\scriptsize] at (0.29,0.98) {$-\log2$};
+    \draw[black,line width=1.15pt] plot coordinates {(0.56,3.58)(1.21,0.98)(1.86,3.58)(2.51,0.98)(3.16,3.58)(3.81,0.98)(4.46,3.58)};
+    \foreach \j in {0,...,6}{\pgfmathsetmacro{\xx}{0.56+0.65*\j}\pgfmathsetmacro{\yy}{ifthenelse(mod(\j,2)==0,3.58,0.98)}\fill (\xx,\yy) circle (2.1pt);\ifodd\j\else\node[font=\scriptsize,below] at (\xx,0.40) {\j};\fi}
+  \end{scope}
+  \begin{scope}[xshift=5.76cm]
+    \node[font=\sffamily\bfseries\small] at (2.34,4.60) {Weighted update, $\lambda=1/4$};
+    \draw[->] (0.36,0.55)--(4.65,0.55) node[right,font=\small] {$n$};
+    \draw[->] (0.36,0.48)--(0.36,4.10) node[left,font=\small] {$d_n$};
+    \draw[gray!55,dashed] (0.36,2.28)--(4.63,2.28);
+    \node[anchor=east,font=\scriptsize] at (0.29,3.58) {$\log2$};
+    \node[anchor=east,font=\scriptsize] at (0.29,2.28) {$0$};
+    \node[anchor=east,font=\scriptsize] at (0.29,0.98) {$-\log2$};
+    \draw[black,line width=1.15pt] plot coordinates {(0.56,3.58)(1.21,2.93)(1.86,2.605)(2.51,2.4425)(3.16,2.36125)(3.81,2.320625)(4.46,2.3003125)};
+    \foreach \j in {0,...,6}{\pgfmathsetmacro{\xx}{0.56+0.65*\j}\pgfmathsetmacro{\yy}{2.28+1.3*pow(0.5,\j)}\fill (\xx,\yy) circle (2.1pt);\ifodd\j\else\node[font=\scriptsize,below] at (\xx,0.40) {\j};\fi}
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\[
+ x_{n+1}=x_n^{1-\lambda}\Bigl(\frac{16}{x_n}\Bigr)^{\lambda},
+\qquad 0<\lambda<1,\qquad d_{n+1}=(1-2\lambda)d_n.
+\]
+\capline{Reading the figure}\par
+Both panels begin at $x_0=8$ (so $d_0=\log2$). Exchange alone produces $8,2,8,2,\ldots$; the weighted rule approaches $x=4$. An unchanged point is not automatically an attracting point.
+\scope{Chapter 114.1 and 114.10. The contraction belongs to the added update, not the reciprocal law itself. These are exact deterministic mathematical iterations, not an inferred physical relaxation mechanism.}
+\xref{FIGURE 2: TWO-STEP RETURN DOES NOT REQUIRE EXCHANGE}
+\xref{FIGURE 21: STABILITY INCLUDES STATES THAT DO NOT ATTRACT}
+\xref{FIGURE 54: A NARROWER RESONANCE RETAINS A LONGER DECAY}
+\newpage
+% --- FIGURE 86 ---
+\figurehead{86}{115}{A typed output can retain inputs while changing their roles}
+Stock and request carry different tags even when they use the same numerical readings. An allocation rule reorganizes their amounts into an outcome with distinct fields, and an explicit readout supplies the next step.
+\[
+\begin{gathered}
+F:\mathrm{Stock}\times\mathrm{Request}\to\mathrm{Outcome},\\
+F(s,r)=(u,\ell,w),\qquad u=\min(s,r),\quad \ell=s-u,\quad w=r-u.
+\end{gathered}
+\]
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+  \tikzset{field/.style={draw=gray!65,fill=gray!5,minimum width=2.15cm,minimum height=0.87cm,align=center,font=\small},long/.style={draw=black,fill=gray!8,minimum width=3.15cm,minimum height=1.13cm,align=center,font=\small}}
+  \node[font=\sffamily\bfseries\small] at (2.35,4.38) {First allocation};
+  \node[font=\sffamily\bfseries\small] at (8.00,4.38) {Second allocation};
+  \node[field] (s1) at (1.08,3.43) {\textrm{stock}(5)};
+  \node[field] (r1) at (3.58,3.43) {\textrm{request}(3)};
+  \node[long] (o1) at (2.33,1.96) {$\operatorname{out}(3,2,0)$\\\scriptsize $(u,\ell,w)$};
+  \draw[->] (s1.south)--([xshift=-0.56cm]o1.north);
+  \draw[->] (r1.south)--([xshift=0.56cm]o1.north);
+  \node[font=\footnotesize] at (2.33,0.72) {$s=3+2=5,\quad r=3+0=3$};
+  \node[field] (s2) at (6.78,3.43) {\textrm{stock}(2)};
+  \node[field] (r2) at (9.25,3.43) {\textrm{request}(4)};
+  \node[long] (o2) at (8.02,1.96) {$\operatorname{out}(2,0,2)$\\\scriptsize $(u,\ell,w)$};
+  \draw[->] (s2.south)--([xshift=-0.56cm]o2.north);
+  \draw[->] (r2.south)--([xshift=0.56cm]o2.north);
+  \node[font=\footnotesize] at (8.02,0.72) {$s=2+0=2,\quad r=2+2=4$};
+  \draw[->,line width=1.05pt] (o1.east) to[out=16,in=199] (s2.west);
+  \node[font=\scriptsize,align=center] at (5.0,4.95) {$L(\operatorname{out}(u,\ell,w))=\operatorname{stock}(\ell)$};
+\end{tikzpicture}
+\end{center}
+\[
+ u+\ell=s,\qquad u+w=r,\qquad\min(\ell,w)=0.
+\]
+\capline{Reading the figure}\par
+The full outcome reconstructs both input amounts, but the allocation field $u$ alone generally cannot. The readout $L$ deliberately retains only remaining stock for the next typed operation; no rule allows an entire \textrm{Outcome} record to serve automatically as \textrm{Stock}.
+\scope{Chapter 115.6--115.9. These are planned allocations on tagged nonnegative integers. The equations do not establish that real goods moved or that an actual request was fulfilled.}
+\xref{FIGURE 82: COMBINING INPUTS DOES NOT DETERMINE WHAT SURVIVES}
+\xref{FIGURE 77: A RULE CAN REMOVE ACTIONS WITHOUT CHANGING PAYOFFS}
+\xref{FIGURE 19: A POSSIBLE STATE IS NOT YET A REACHABLE STATE}
+\newpage
+% --- FIGURE 87 ---
+\figurehead{87}{116}{Joint dependence is not individual recoverability}
+Exclusive OR changes when either bit changes while the other is held fixed. Nevertheless, its output alone does not reveal which input pair produced it, and under one specified sampling law it is independent of either input separately.
+\[
+ F(A,B)=A\oplus B,\quad Z=F(A,B),\quad (A,B)\in\{0,1\}^2.
+\]
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[font=\sffamily\bfseries\small] at (2.49,4.78) {Full truth table};
+\foreach \x/\name in {1.05/{$A$},2.35/{$B$},3.75/{$Z=A\oplus B$}}{\node at (\x,4.10) {\name};}
+\foreach \j/\a/\b/\z in {0/0/0/0,1/0/1/1,2/1/0/1,3/1/1/0}{
+\fill[gray!7] (0.50,{3.22-0.71*\j}) rectangle (4.65,{3.85-0.71*\j});
+\draw[gray!60] (0.50,{3.22-0.71*\j}) rectangle (4.65,{3.85-0.71*\j});
+\node at (1.05,{3.54-0.71*\j}) {$\a$};\node at (2.35,{3.54-0.71*\j}) {$\b$};
+\node[font=\bfseries] at (3.75,{3.54-0.71*\j}) {$\z$};}
+\node[font=\sffamily\bfseries\small] at (7.87,4.78) {Two different tests};
+\node[anchor=west,font=\small] at (5.40,3.94) {Held-$B$ comparison:};
+\node[anchor=west,font=\normalsize] at (5.40,3.38) {$(0,0)\to(1,0)$};
+\node[anchor=west,font=\normalsize] at (5.40,2.91) {$Z: 0\to1$};
+\draw[gray!65] (5.37,2.60)--(10.50,2.60);
+\node[anchor=west,font=\small] at (5.40,2.37) {Equal-output fiber:};
+\node[anchor=west,font=\normalsize] at (5.40,1.82) {$F(0,0)=F(1,1)=0$};
+\node[anchor=west,font=\footnotesize] at (5.40,1.16) {Distinct inputs, same report.};
+\end{tikzpicture}
+\end{center}
+\[
+\Pr(Z=z\mid A=a)=\Pr(Z=z\mid B=b)=\tfrac12
+\quad\text{for uniform independent input bits.}
+\]
+\capline{Reading the figure}\par
+One held-fixed witness proves sensitivity to $A$; the symmetric witness proves sensitivity to $B$. Yet the output has two-element fibers. A decoder of the full input pair cannot exist from $Z$ alone. Statistical independence of either input separately is an additional result requiring the declared probability law.
+\scope{Chapter 116.2, 116.4, and 116.6. Functional dependence, information recovery, and statistical association are different tests. No causal mechanism or unique attribution of a joint effect follows from the truth table alone.}
+\xref{FIGURE 42: A REVERSIBLE COMPUTATION RETAINS THE DISTINCTION}
+\xref{FIGURE 82: COMBINING INPUTS DOES NOT DETERMINE WHAT SURVIVES}
+\xref{FIGURE 36: IDENTICAL OUTCOME COUNTS CAN CONCEAL DIFFERENT STATES}
+\end{document}

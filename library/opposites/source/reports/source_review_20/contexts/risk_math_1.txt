@@ -1,0 +1,247 @@
+SOURCE Master20 lines 15990-16055
+15990: 
+15991: For \(N=2\), choose lifts with mean \(\varphi\) and difference \(\Delta\). Factoring the two complex terms gives \(Z_{m}=\exp(im\varphi)\cos(m\Delta/2)\), hence \(r_{m}=|\cos(m\Delta/2)|\). In particular,
+15992: 
+15993: \[
+15994: r_2=|2r_1^2-1|.
+15995: \]
+15996: 
+15997: The second magnitude is exactly determined by the first in this two-oscillator case. Recording both does not supply two independent coordinates.
+15998: 
+15999: For \(N=4\), the table's two configurations with \(r_{1}=0\) and different \(r_{2}\) disprove that same functional dependence. The relation depends on the population and admitted configurations.
+16000: 
+16001: Additional harmonics can distinguish configurations merged by an earlier report, but their number alone does not establish independent information or complete reconstruction. Labels, common rotation, and other identifications must still be tracked.
+16002: 
+16003: 55.6 A Collective Report Need Not Predict Itself
+16004: 
+16005: Return to Chapter 54's symmetric two-phase law with unequal natural frequencies, so \(\delta\ne0\). Choose \(0<\alpha<\pi\) and compare differences \(\Delta=\alpha\) and \(\Delta=-\alpha\) at the same mean lift \(\varphi\). Both give the same \(Z_{1}=\exp(i\varphi)\cos(\alpha/2)\).
+16006: 
+16007: Near these states, \(r_{1}=\cos(\Delta/2)\). Differentiating it and substituting \(\dot{\Delta}=\delta-2K \sin\Delta\) yields
+16008: 
+16009: \[
+16010: \left.\dot r_1\right|_{\Delta=\alpha}
+16011: -\left.\dot r_1\right|_{\Delta=-\alpha}
+16012: =-\delta\sin(\alpha/2)\ne0.
+16013: \]
+16014: 
+16015: Thus the same current collective report has different immediate futures under the same fixed dynamics. The phases have exchanged labels, while the different natural frequencies remain assigned to their original oscillators.
+16016: 
+16017: An observable is therefore not automatically an exactly closed reduced state. Here a rule for \(r_{1}\) alone cannot recover both futures. Adding variables or restricting the admitted configurations would require another closure test.
+16018: 
+16019: 55.7 Competing Pair Preferences
+16020: 
+16021: Represent an antiphase preference on an undirected edge \(\{i,j\}\) by the target \(\theta_{i} - \theta_{j}=\pi\) modulo \(2\pi\). These edges record phase targets under stated conditions; their joint feasibility is a separate question.
+16022: 
+16023: For a triangle, satisfying the first two edges would give \(\theta_{1} - \theta_{2}=\pi\) and \(\theta_{2} - \theta_{3}=\pi\). Adding gives \(\theta_{1} - \theta_{3}=0\) modulo \(2\pi\), conflicting with the third antiphase target.
+16024: 
+16025: A square with only its four side edges behaves differently. Assign phases \((0,\pi,0,\pi)\) around it. Every side reaches antiphase. A cycle does not imply frustration merely by being a cycle.
+16026: 
+16027: **Result 55.7.1.**
+16028: More generally, all antiphase targets on a graph can be met exactly when the graph is bipartite. A bipartition assigns one phase to one part and its antipode to the other. Conversely, satisfying the edges in a connected component forces every successive vertex to alternate between those two directions, supplying such a partition. An odd cycle would demand both directions at the same vertex and is impossible.
+16029: 
+16030: Connections, their target meanings, and their arrangement matter. A four-cycle and four nodes with all six pair connections are different constraint systems.
+16031: 
+16032: 55.8 The Three-Phase Objective
+16033: 
+16034: Quantify the three equal repulsive preferences by
+16035: 
+16036: \[
+16037: Q(\theta)=\sum_{i<j}[1+\cos(\theta_i-\theta_j)].
+16038: \]
+16039: 
+16040: Each term is nonnegative and reaches its own minimum zero at antiphase. The triangle prevents simultaneous attainment of all three individual minima.
+16041: 
+16042: Let \(S=\exp(i\theta_1)+\exp(i\theta_2)+\exp(i\theta_3)\). Expanding its squared magnitude gives \(|S|^{2}=3+2\sum_{i<j}\cos(\theta_{i} - \theta_{j})\), and therefore
+16043: 
+16044: \[
+16045: Q=\frac{3+|S|^2}{2}\ge\frac32.
+16046: \]
+16047: 
+16048: Phases \((0,2\pi/3,4\pi/3)\) have \(S=0\) and attain the bound. Each pair contributes \(1/2\), so none individually reaches its preferred zero penalty.
+16049: 
+16050: The minimizing shape is equally spaced, up to common rotation and label permutation. If three unit vectors sum to zero, the sum of any two has magnitude one. Thus \(2+2\cos(\theta_{i} - \theta_{j})=1\) for every pair, giving pairwise cosine −1/2 and the equilateral arrangement.
+16051: 
+16052: For comparison, full alignment gives \(Q=6\). The two-group configuration \((0,0,\pi)\) gives \(Q=2\). Equal spacing gives \(Q=3/2\). Maximizing first alignment would therefore move away from the optimum of this specified repulsive objective.
+16053: 
+16054: 55.9 An Objective Selects Its Own Comparison
+16055: 
+SOURCE Master20 lines 16077-16117
+16077: 
+16078: Here \(a\) has units of inverse time because \(Q_{N}\) is dimensionless. Since \(\partial Q_N/\partial\theta_j=-\sum_{k\ne j}\sin(\theta_j-\theta_k)\), this is an explicitly specified repulsive sine interaction without population normalization.
+16079: 
+16080: The sum of the derivatives of \(Q_{N}\) is zero, as pair terms cancel. Common rotation leaves \(Q_{N}\) unchanged. Consequently
+16081: 
+16082: \[
+16083: \frac{dQ_N}{dt}
+16084: =-a\sum_j\left(\frac{\partial Q_N}{\partial\theta_j}\right)^2\le0.
+16085: \]
+16086: 
+16087: In coordinates rotating at \(\omega\), the law is gradient descent. Reversing the sign before the gradient gives gradient ascent and reverses the inequality while leaving the static objective and its minimizers unchanged. Prescribing only common rotation instead leaves every relative configuration unchanged.
+16088: 
+16089: Even under descent, decrease alone is not a proof of convergence to a global minimum. For example, exact full alignment has zero gradient and remains an admitted rotating trajectory despite maximizing this objective. Initial conditions, other stationary configurations, and the geometry near the target still require analysis.
+16090: 
+16091: 55.11 A Stability Result for the Three-Phase Shape
+16092: 
+16093: **Result 55.11.1.**
+16094: At the equally spaced three-phase configuration, the gradient vanishes. Let \(H\) be the Hessian, the matrix of second derivatives of \(Q\). For a small perturbation vector \(\eta\), its quadratic form is
+16095: 
+16096: \[
+16097: \eta^{\mathsf T}H\eta
+16098: =\frac12\sum_{i<j}(\eta_i-\eta_j)^2.
+16099: \]
+16100: 
+16101: The common-shift direction has zero quadratic cost. On centered perturbations satisfying \(\sum_j\eta_j=0\), the sum of pairwise squared differences is \(3\sum_j\eta_j^{2}\). Hence \(H\) acts there as 3/2 times the identity.
+16102: 
+16103: For the prescribed descent law, the linearized centered perturbations therefore have rate \(-3a/2\). The positive transverse Hessian also supplies a local nonlinear estimate: by continuity, \(\eta\cdot\nabla Q(\theta^{*}+\eta)\geq c\|\eta\|^{2}\) for some \(c>0\) in a sufficiently small centered neighborhood. With \(V=\|\eta\|^{2}/2\), descent gives \(\dot{V}\leq-2acV\). The decreasing estimate retains that neighborhood and proves local exponential recovery of the relative shape.
+16104: 
+16105: The mean phase remains free because the gradient sums to zero. This is stability transverse to common rotation in the phase model, not recovery of a prescribed common timing or of omitted amplitude variables.
+16106: 
+16107: Under the reversed gradient law, the same estimate makes \(V\) increase locally, so the minimizing shape is unstable. Under common rotation alone, nearby shapes remain nearby without recovering. The static optimum is identical across these laws; its dynamical status changes with the law.
+16108: 
+16109: 55.12 An Optimal Family Can Retain Hidden Shape
+16110: 
+16111: For \(N=4\), consider the continuous family
+16112: 
+16113: \[
+16114: \theta(\alpha)=(0,\pi,\alpha,\alpha+\pi),\qquad
+16115: r_1=0,\quad r_2=|\cos\alpha|,\quad Q_4=4.
+16116: \]
+16117: 
+SOURCE Master20 lines 19448-19506
+19448: U_f|x,y\rangle=|x,y\mathbin{\oplus}f(x)\rangle.
+19449: \]
+19450: 
+19451: The XOR is componentwise. This is a permutation, and \(U_{f}^{2}=I\), even when \(f\) is many-to-one. Initialization \(y=0\) makes the output register contain \(f(x)\); an unknown initial \(y\) instead gives its XOR with \(f(x)\).
+19452: 
+19453: Defining this map does not provide an efficient circuit for an arbitrary \(f\). Its construction remains a resource question.
+19454: 
+19455: 70.3 Compute, Retain the Output, Then Uncompute
+19456: 
+19457: A reversible implementation can accumulate workspace information instead of overwriting it. Suppose a reversible circuit \(V\) satisfies
+19458: 
+19459: \[
+19460: V|x,0^w,0^m\rangle=|x,g_x,f(x)\rangle.
+19461: \]
+19462: 
+19463: Append an \(m\)-bit target \(z\). Apply \(V\), XOR the computed output into \(z\), and apply \(V^{\dagger}\) to the first three registers:
+19464: 
+19465: \[
+19466: \begin{aligned}
+19467: |x,0^w,0^m,z\rangle
+19468: &\longmapsto |x,g_x,f(x),z\rangle\\
+19469: &\longmapsto |x,g_x,f(x),z\mathbin{\oplus}f(x)\rangle\\
+19470: &\longmapsto |x,0^w,0^m,z\mathbin{\oplus}f(x)\rangle.
+19471: \end{aligned}
+19472: \]
+19473: 
+19474: The desired result survives while the work registers return to their prepared state. This is the compute–copy–uncompute strategy developed by Bennett.[37]
+19475: 
+19476: The copying operation here copies computational-basis values by controlled XOR. On a coherent superposition it acts linearly; it does not clone an arbitrary unknown quantum state. For example, copying the computational label of \(\lvert+\rangle\) into \(\lvert0\rangle\) produces the Bell state \((\lvert00\rangle+\lvert11\rangle)/\sqrt{2}\), rather than \(\lvert+\rangle\lvert+\rangle\).
+19477: 
+19478: Unwanted workspace records can obstruct later interference. In a state \(\sum_x\alpha_x|x\rangle|g_x\rangle\), tracing out the workspace multiplies an \(x,x'\) off-diagonal term by \(\langle g_{x'}|g_{x}\rangle\). Orthogonal records remove that coherence from the retained subsystem. Proper uncomputation restores a common work state. Discarding the workspace alone does not guarantee that restoration.
+19479: 
+19480: 70.4 Logical and Physical Reversibility
+19481: 
+19482: Logical reversibility describes the retained information map. Thermodynamic reversibility describes an ideal physical process with no entropy production. A logical permutation does not specify such a physical process.
+19483: 
+19484: A physical gate also has controls, energy exchange, noise, preparation, and timing. A Toffoli truth table supplies no energy-per-operation estimate, and a mathematically invertible circuit may have a dissipative implementation.
+19485: 
+19486: Conversely, globally reversible dynamics can appear many-to-one after environmental records are ignored. That is reversibility of a larger description together with loss in a reduced description; it does not establish record-free erasure.
+19487: 
+19488: Bennett's construction restores correlated intermediate records by reversing the operations that created them. It does not make arbitrary unknown data disappear while leaving every other degree of freedom unchanged.
+19489: 
+19490: Thus logical invertibility, thermodynamic reversibility, unitary evolution of an isolated model, and engineering efficiency require their own descriptions.
+19491: 
+19492: 70.5 Permutations Extend to Quantum Gates
+19493: 
+19494: A permutation of an orthonormal computational basis extends linearly to a unitary operator. Its matrix has one 1 in every row and column, so its adjoint is its inverse.
+19495: 
+19496: **Result 70.5.1.**
+19497: Consequently, Toffoli and the reversible map \(U_{f}\) act consistently on superpositions:
+19498: 
+19499: \[
+19500: U_f\!\left(\sum_x\alpha_x|x\rangle|0^m\rangle\right)
+19501: =\sum_x\alpha_x|x\rangle|f(x)\rangle.
+19502: \]
+19503: 
+19504: This coherent evaluation does not expose a readable list of all values \(f(x)\). A computational-basis measurement samples an outcome according to the Born rule.
+19505: 
+19506: For an \(L\)-gate circuit,
+SOURCE Master20 lines 23284-23335
+23284: \qquad g_\alpha>0.
+23285: \]
+23286: 
+23287: The \(g_{\alpha}\) are independently variable dimensionless scale factors in the stated amplitude model. The remaining coefficients \(\bar{A}_i\) are independent of them. Let the columns of \(D\) record each quantity's dimensions in a fixed basis of physical units.
+23288: 
+23289: For fixed real weights \(w_{i}\), form \(P=\prod Q_{i}^{w_i}\). Three separate tests are
+23290: 
+23291: \[
+23292: \begin{aligned}
+23293: p\cdot w&=0 &&\text{(power-rate cancellation)},\\
+23294: Dw&=0 &&\text{(dimensionless product)},\\
+23295: Mw&=0 &&\text{(declared scale-factor cancellation)}.
+23296: \end{aligned}
+23297: \]
+23298: 
+23299: When these hold, the limit is \(\prod\bar{A}_{i}^{w_{i}}\), independent of the specified \(g_{\alpha}\). Additional singular scales require the additional rate conditions developed in the previous chapter.
+23300: 
+23301: This is a practical search for candidate invariants. It establishes independence only from the factors included in the model. A physical universality claim still needs justification that the relevant nonuniversal factors, observable definitions, and limiting conditions have been handled.
+23302: 
+23303: 85.8 A Measured Ratio Retains Its Measurement Conditions
+23304: 
+23305: A common multiplicative gain can cancel. If two ideal positive signals \(X_{\pm}\) produce readings \(y_{\pm} = gX_{\pm}\) with the same nonzero gain \(g\), then \(y_{+}/y_{-}=X_{+}/X_{-}\).
+23306: 
+23307: Offsets generally survive. With \(y_{\pm}=gX_{\pm}+\delta_{\pm}\), the quotient is
+23308: 
+23309: \[
+23310: \frac{y_+}{y_-}=\frac{gX_++\delta_+}{gX_-+\delta_-}.
+23311: \]
+23312: 
+23313: Even a shared offset need not cancel. Assigned values \(X_{+}=2\), \(X_{-}=1\), \(g=3\), and \(\delta_{+}=\delta_{-}=1\) give \(7/4\) instead of 2. Different gains, backgrounds, preparation conditions, or approach distances likewise need explicit treatment.
+23314: 
+23315: For small errors about nonzero positive readings, linearization gives \(\delta R/R\approx\delta y_{+}/y_{+}-\delta y_{-}/y_{-}\). The corresponding variance estimate is
+23316: 
+23317: \[
+23318: \frac{\operatorname{Var}(R)}{R^2}\approx
+23319: \frac{\operatorname{Var}(y_+)}{y_+^2}
+23320: +\frac{\operatorname{Var}(y_-)}{y_-^2}
+23321: -\frac{2\operatorname{Cov}(y_+,y_-)}{y_+y_-}.
+23322: \]
+23323: 
+23324: Shared uncertainty can be correlated. Treating the two errors as independent can therefore misstate the ratio's uncertainty. This approximation also becomes unreliable when denominator fluctuations are large enough to approach zero.
+23325: 
+23326: A theoretical amplitude ratio requires estimating the appropriate asymptotic amplitudes; a quotient of two finite-temperature readings need not already equal it. The calculation, calibration, and extrapolation are separate parts of the evidence.
+23327: 
+23328: 85.9 Keep the Reciprocal Identity in Its Proper Role
+23329: 
+23330: For every finite positive \(\xi\),
+23331: 
+23332: \[
+23333: \left(\frac1\xi\right)\xi=1.
+23334: \]
+23335: 
+SOURCE Master20 lines 22530-22553
+22530: \]
+22531: 
+22532: This interpretation assumes a suitable narrow-band packet and dispersion regime. Group velocity is not automatically the speed of every signal feature or every energy transfer.[68]
+22533: 
+22534: For the ideal string's right-moving branch \(\omega=c_{w}k\), both velocities equal \(c_{w}\). For a bending-wave branch \(\omega=\beta k^{2}\) with \(\beta>0\) and \(k>0\), phase velocity is \(\beta k\) and group velocity is \(2\beta k\). Different spatial frequencies then propagate differently. The plate model below supplies a physical setting for that branch.
+22535: 
+22536: 82.9 Keep the Governing Operators Distinct
+22537: 
+22538: Several systems admit waves, but their dependent quantities and constitutive laws differ:
+22539: 
+22540: | System and regime | Representative equation | Physical quantity |
+22541: | --- | --- | --- |
+22542: | Uniform tension-dominated membrane, small motion | \(\Sigma w_{tt} = T_{m}\nabla^{2}w\) | Transverse displacement \(w\); areal mass \(\Sigma\) and tension per length \(T_{m}\) |
+22543: | Homogeneous isotropic thin bending plate, small deflection | \(\rho_p h_p w_{tt}+B\nabla^4w=q\) | Transverse displacement; bending rigidity \(B\) and load per area \(q\) |
+22544: | Small adiabatic sound perturbations about a uniform resting fluid, neglecting loss | \(p^{\prime}_{tt}=c_s^2\nabla^2p^{\prime}\) | Pressure perturbation, with \(c_{s}^{2}=(\partial p/\partial \rho)_s\) |
+22545: | Source-free electromagnetic field in vacuum | \(E_{tt}=c_{0}^{2}\nabla^{2}E\), together with Maxwell's constraints | Vector electric field coupled to magnetic field |
+22546: 
+22547: Here \(\nabla^{4}\) means applying the Laplacian twice. For the plate, \(h_{p}\) is full thickness, \(\rho_{p}\) volume density, and \(B=E_{Y}h_{p}^{3}/[12(1-\nu_{P}^{2})]\), with Young's modulus \(E_{Y}\) and Poisson ratio \(\nu_{P}\). \(B\) has units N·m. This fourth-order bending operator requires appropriate edge conditions, beyond a scalar displacement prescription alone.[69] The sound and electromagnetic equations retain their own assumptions and fields.[65,71]
+22548: 
+22549: For an unbounded unforced plate, substituting a plane wave gives \(\omega^2=\frac{B}{\rho_p h_p}k^4\), so \(\beta=\sqrt{B/(\rho_p h_p)}\). This is the dispersive bending branch used above.
+22550: 
+22551: For a simply supported square of side \(L_{p}\), one exact family is
+22552: 
+22553: \[

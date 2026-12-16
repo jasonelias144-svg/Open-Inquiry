@@ -1,0 +1,372 @@
+{
+  "figures": 116,
+  "master_unchanged_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "fields_refreshed_from_current_sources": [
+    "title",
+    "chapter",
+    "key_point",
+    "opening",
+    "reading",
+    "scope"
+  ],
+  "selected_master": "source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+  "comparison_snapshot": "atlas/source_figures_19_snapshot.json",
+  "snapshot_join_key": "stable_id",
+  "changes": [
+    {
+      "figure": 3,
+      "stable_id": 2,
+      "field": "chapter",
+      "old": "25.4",
+      "new": "25"
+    },
+    {
+      "figure": 22,
+      "stable_id": 3,
+      "field": "chapter",
+      "old": "53.7",
+      "new": "53"
+    },
+    {
+      "figure": 50,
+      "stable_id": 14,
+      "field": "key_point",
+      "old": "At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear \\emph{component} changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow.",
+      "new": "At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear *component* changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow."
+    },
+    {
+      "figure": 50,
+      "stable_id": 14,
+      "field": "reading",
+      "old": "At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear \\emph{component} changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow.",
+      "new": "At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear *component* changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow."
+    },
+    {
+      "figure": 51,
+      "stable_id": 15,
+      "field": "key_point",
+      "old": "The vertical dotted lines mark the core boundary \\(s=1\\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the \\emph{same} pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone.",
+      "new": "The vertical dotted lines mark the core boundary \\(s=1\\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the *same* pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone."
+    },
+    {
+      "figure": 51,
+      "stable_id": 15,
+      "field": "reading",
+      "old": "The vertical dotted lines mark the core boundary \\(s=1\\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the \\emph{same} pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone.",
+      "new": "The vertical dotted lines mark the core boundary \\(s=1\\). Solid and dashed velocity curves are opposite in sign; both rotation senses have the *same* pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone."
+    },
+    {
+      "figure": 7,
+      "stable_id": 19,
+      "field": "scope",
+      "old": "The continuous curve is a \\emph{level set}, not the continuous-time trajectory of \\(F_2\\). The display shows the first four forward iterates; the orbit extends without an upper bound in \\(x\\).",
+      "new": "The continuous curve is a *level set*, not the continuous-time trajectory of \\(F_2\\). The display shows the first four forward iterates; the orbit extends without an upper bound in \\(x\\)."
+    },
+    {
+      "figure": 9,
+      "stable_id": 27,
+      "field": "opening",
+      "old": "Retain the Chapter 37 counterweight model. The \\emph{budget} defines admission; the \\emph{target ratio} defines success: \\[ B_R=\\{(a,b):a\\ge1,\\ b\\ge1,\\ a+b\\le R\\},\\qquad F_R=\\{(a,b)\\in B_R:a\\le2b\\}. \\]",
+      "new": "Retain the Chapter 37 counterweight model. The *budget* defines admission; the *target ratio* defines success: \\[ B_R=\\{(a,b):a\\ge1,\\ b\\ge1,\\ a+b\\le R\\},\\qquad F_R=\\{(a,b)\\in B_R:a\\le2b\\}. \\]"
+    },
+    {
+      "figure": 18,
+      "stable_id": 46,
+      "field": "key_point",
+      "old": "The two panels preserve the states \\(u,v\\) and their shared report. Only the acceptability sets change. The left task permits the common policy action \\emph{wait}; the right task does not permit any report-only policy guaranteed to succeed for both states.",
+      "new": "The two panels preserve the states \\(u,v\\) and their shared report. Only the acceptability sets change. The left task permits the common policy action *wait*; the right task does not permit any report-only policy guaranteed to succeed for both states."
+    },
+    {
+      "figure": 18,
+      "stable_id": 46,
+      "field": "reading",
+      "old": "The two panels preserve the states \\(u,v\\) and their shared report. Only the acceptability sets change. The left task permits the common policy action \\emph{wait}; the right task does not permit any report-only policy guaranteed to succeed for both states.",
+      "new": "The two panels preserve the states \\(u,v\\) and their shared report. Only the acceptability sets change. The left task permits the common policy action *wait*; the right task does not permit any report-only policy guaranteed to succeed for both states."
+    },
+    {
+      "figure": 19,
+      "stable_id": 47,
+      "field": "key_point",
+      "old": "The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available \\emph{wait} action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching \\(O\\) from \\(L\\) at any horizon in this model.",
+      "new": "The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available *wait* action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching \\(O\\) from \\(L\\) at any horizon in this model."
+    },
+    {
+      "figure": 19,
+      "stable_id": 47,
+      "field": "reading",
+      "old": "The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available \\emph{wait} action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching \\(O\\) from \\(L\\) at any horizon in this model.",
+      "new": "The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available *wait* action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching \\(O\\) from \\(L\\) at any horizon in this model."
+    },
+    {
+      "figure": 33,
+      "stable_id": 55,
+      "field": "key_point",
+      "old": "The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses \\L{}ukasiewicz strong conjunction. Each is evaluated at \\(v=1-u\\); the coordinate and negation stay fixed.",
+      "new": "The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses Łukasiewicz strong conjunction. Each is evaluated at \\(v=1-u\\); the coordinate and negation stay fixed."
+    },
+    {
+      "figure": 33,
+      "stable_id": 55,
+      "field": "reading",
+      "old": "The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses \\L{}ukasiewicz strong conjunction. Each is evaluated at \\(v=1-u\\); the coordinate and negation stay fixed.",
+      "new": "The solid triangular curve uses minimum, the dashed parabola uses product, and the dotted baseline uses Łukasiewicz strong conjunction. Each is evaluated at \\(v=1-u\\); the coordinate and negation stay fixed."
+    },
+    {
+      "figure": 34,
+      "stable_id": 56,
+      "field": "scope",
+      "old": "Chapter 65.7: two finite ordered intermediate cases, maximum aggregation, and respectively minimum, product, or \\L{}ukasiewicz strong conjunction. These are declared fuzzy relation-composition rules; their grades do not automatically measure observed causal effects or independent-event probabilities.",
+      "new": "Chapter 65.7: two finite ordered intermediate cases, maximum aggregation, and respectively minimum, product, or Łukasiewicz strong conjunction. These are declared fuzzy relation-composition rules; their grades do not automatically measure observed causal effects or independent-event probabilities."
+    },
+    {
+      "figure": 38,
+      "stable_id": 59,
+      "field": "key_point",
+      "old": "The four labels in each panel refer to that panel's \\emph{first} and \\emph{second} tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: \\(|+\\rangle\\) after \\(P,Q\\) versus \\(|0\\rangle\\) after \\(Q,P\\).",
+      "new": "The four labels in each panel refer to that panel's *first* and *second* tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: \\(|+\\rangle\\) after \\(P,Q\\) versus \\(|0\\rangle\\) after \\(Q,P\\)."
+    },
+    {
+      "figure": 38,
+      "stable_id": 59,
+      "field": "reading",
+      "old": "The four labels in each panel refer to that panel's \\emph{first} and \\emph{second} tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: \\(|+\\rangle\\) after \\(P,Q\\) versus \\(|0\\rangle\\) after \\(Q,P\\).",
+      "new": "The four labels in each panel refer to that panel's *first* and *second* tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: \\(|+\\rangle\\) after \\(P,Q\\) versus \\(|0\\rangle\\) after \\(Q,P\\)."
+    },
+    {
+      "figure": 57,
+      "stable_id": 66,
+      "field": "scope",
+      "old": "Chapter 86.3--86.4. The two binary questions are an \\emph{analytical aid}, not a translation, exhaustive taxonomy, empirical assessment, or claim of competence in a named Tai Chi form. Which contact matters depends on the exercise.",
+      "new": "Chapter 86.3--86.4. The two binary questions are an *analytical aid*, not a translation, exhaustive taxonomy, empirical assessment, or claim of competence in a named Tai Chi form. Which contact matters depends on the exercise."
+    },
+    {
+      "figure": 61,
+      "stable_id": 70,
+      "field": "scope",
+      "old": "Chapter 90.8. This is this book's \\emph{constructed control}, not a quotation from Bach's score. Two times alone specify discrete pitch associations; they do not fix intervening sound, articulations, ties or performance. Labels and note-event histories must be retained to reconstruct counterpoint.",
+      "new": "Chapter 90.8. This is this book's *constructed control*, not a quotation from Bach's score. Two times alone specify discrete pitch associations; they do not fix intervening sound, articulations, ties or performance. Labels and note-event histories must be retained to reconstruct counterpoint."
+    },
+    {
+      "figure": 62,
+      "stable_id": 71,
+      "field": "opening",
+      "old": "An inversion may be exact in one coordinate system but not another. The opening heads of Bach's \\emph{Contrapunctus} I and IV provide a four-note test with three distinct mathematical answers. \\[ S=(D4,A4,F4,D4),\\qquad A_{\\mathrm{IV}}=(A4,D4,F4,A4). \\]",
+      "new": "An inversion may be exact in one coordinate system but not another. The opening heads of Bach's *Contrapunctus* I and IV provide a four-note test with three distinct mathematical answers. \\[ S=(D4,A4,F4,D4),\\qquad A_{\\mathrm{IV}}=(A4,D4,F4,A4). \\]"
+    },
+    {
+      "figure": 63,
+      "stable_id": 72,
+      "field": "opening",
+      "old": "At measure 6 of \\emph{Contrapunctus} I, a half-quarter B3 passes between A3 and C4 beneath a held C5. Removing that dissonance reduces one diagnostic but destroys the particular stepwise passage. \\[ J_D(P)=\\int_0^4 D(P,u)\\,du=\\tfrac12,\\qquad J_D(P_{\\mathrm{edit}})=0\\quad\\text{for the stated interval classification.} \\]",
+      "new": "At measure 6 of *Contrapunctus* I, a half-quarter B3 passes between A3 and C4 beneath a held C5. Removing that dissonance reduces one diagnostic but destroys the particular stepwise passage. \\[ J_D(P)=\\int_0^4 D(P,u)\\,du=\\tfrac12,\\qquad J_D(P_{\\mathrm{edit}})=0\\quad\\text{for the stated interval classification.} \\]"
+    },
+    {
+      "figure": 68,
+      "stable_id": 77,
+      "field": "opening",
+      "old": "Two roles can depend on each other consistently. A conflict arises in this constructed model only after adding the stronger condition that one role is wholly independent of every distinct role under the \\emph{same} relation. \\[ U=\\{p,n\\},\\quad p\\ne n,\\qquad D=\\{(p,n),(n,p)\\},\\qquad I(p)\\Rightarrow\\neg D(p,n). \\]",
+      "new": "Two roles can depend on each other consistently. A conflict arises in this constructed model only after adding the stronger condition that one role is wholly independent of every distinct role under the *same* relation. \\[ U=\\{p,n\\},\\quad p\\ne n,\\qquad D=\\{(p,n),(n,p)\\},\\qquad I(p)\\Rightarrow\\neg D(p,n). \\]"
+    },
+    {
+      "figure": 68,
+      "stable_id": 77,
+      "field": "scope",
+      "old": "Chapter 97.5--97.7. The independence predicate is this inquiry's explicit reconstruction, \\emph{not} a formal definition attributed to Hegel. The diagram tests one classical inference; it does not formalize or settle Hegel's entire dialectic.",
+      "new": "Chapter 97.5--97.7. The independence predicate is this inquiry's explicit reconstruction, *not* a formal definition attributed to Hegel. The diagram tests one classical inference; it does not formalize or settle Hegel's entire dialectic."
+    },
+    {
+      "figure": 69,
+      "stable_id": 78,
+      "field": "opening",
+      "old": "For two stipulated coordinates \\(c,h\\in[0,1]\\), changing to contrast \\(d=c-h\\) and total \\(s=c+h\\) is invertible \\emph{when both coordinates are kept}. Reporting only \\(d\\) loses the total. \\[ (d,s)=(c-h,c+h),\\qquad c=\\tfrac{s+d}{2},\\quad h=\\tfrac{s-d}{2},\\qquad |d|\\leq s\\leq 2-|d|. \\]",
+      "new": "For two stipulated coordinates \\(c,h\\in[0,1]\\), changing to contrast \\(d=c-h\\) and total \\(s=c+h\\) is invertible *when both coordinates are kept*. Reporting only \\(d\\) loses the total. \\[ (d,s)=(c-h,c+h),\\qquad c=\\tfrac{s+d}{2},\\quad h=\\tfrac{s-d}{2},\\qquad |d|\\leq s\\leq 2-|d|. \\]"
+    },
+    {
+      "figure": 70,
+      "stable_id": 79,
+      "field": "opening",
+      "old": "At the identified bar-line transition in Bach's \\emph{Contrapunctus I}, one voice falls by two semitones while another rises by two. Both voices remain distinct, and their difference changes. \\[ (p_S,p_A): (74,67)\\longrightarrow(72,69),\\qquad \\Delta p_S=-2,\\quad \\Delta p_A=+2. \\]",
+      "new": "At the identified bar-line transition in Bach's *Contrapunctus I*, one voice falls by two semitones while another rises by two. Both voices remain distinct, and their difference changes. \\[ (p_S,p_A): (74,67)\\longrightarrow(72,69),\\qquad \\Delta p_S=-2,\\quad \\Delta p_A=+2. \\]"
+    },
+    {
+      "figure": 72,
+      "stable_id": 81,
+      "field": "opening",
+      "old": "An observer's represented option set and the modeled feasible set can disagree in both directions. Four regions arise only \\emph{after} naming the same universe of possible plan descriptions. \\[ U=\\{r_1,r_2,r_3,r_4,r_5,r_6\\},\\quad \\widehat A=\\{r_1,r_2,r_3\\},\\quad K=\\{r_2,r_3,r_4\\}. \\]",
+      "new": "An observer's represented option set and the modeled feasible set can disagree in both directions. Four regions arise only *after* naming the same universe of possible plan descriptions. \\[ U=\\{r_1,r_2,r_3,r_4,r_5,r_6\\},\\quad \\widehat A=\\{r_1,r_2,r_3\\},\\quad K=\\{r_2,r_3,r_4\\}. \\]"
+    },
+    {
+      "figure": 74,
+      "stable_id": 83,
+      "field": "key_point",
+      "old": "A reported 11:40 handover implies 12:10 completion \\emph{under the specified thirty-minute integration rule}. The file's absence at 11:00 did not establish its author's motive. The future handover remains an estimate until observed.",
+      "new": "A reported 11:40 handover implies 12:10 completion *under the specified thirty-minute integration rule*. The file's absence at 11:00 did not establish its author's motive. The future handover remains an estimate until observed."
+    },
+    {
+      "figure": 74,
+      "stable_id": 83,
+      "field": "opening",
+      "old": "At 11:00, a section is not visible in the agreed workspace. Its author's progress and motive are \\emph{unknown}. A report at 11:10 supplies an estimated handover time; the thirty-minute integration requirement then exposes a scheduling conflict. \\[ t_{\\mathrm{finish}}=t_{\\mathrm{handover}}+30\\ \\mathrm{min},\\qquad t_{\\mathrm{handover}}\\le 11{:}30\\ \\text{to meet noon}. \\]",
+      "new": "At 11:00, a section is not visible in the agreed workspace. Its author's progress and motive are *unknown*. A report at 11:10 supplies an estimated handover time; the thirty-minute integration requirement then exposes a scheduling conflict. \\[ t_{\\mathrm{finish}}=t_{\\mathrm{handover}}+30\\ \\mathrm{min},\\qquad t_{\\mathrm{handover}}\\le 11{:}30\\ \\text{to meet noon}. \\]"
+    },
+    {
+      "figure": 74,
+      "stable_id": 83,
+      "field": "reading",
+      "old": "A reported 11:40 handover implies 12:10 completion \\emph{under the specified thirty-minute integration rule}. The file's absence at 11:00 did not establish its author's motive. The future handover remains an estimate until observed.",
+      "new": "A reported 11:40 handover implies 12:10 completion *under the specified thirty-minute integration rule*. The file's absence at 11:00 did not establish its author's motive. The future handover remains an estimate until observed."
+    },
+    {
+      "figure": 75,
+      "stable_id": 84,
+      "field": "key_point",
+      "old": "The permitted \\(G_4\\) maps to the shaded quadrilateral in slack coordinates. \\((2,2)\\) retains more ratio slack than \\((1,1)\\) but less unused resource. \\((1,1)\\) exceeds \\((2,1)\\) in these \\emph{two} slacks, yet this does not establish that it serves every goal better.",
+      "new": "The permitted \\(G_4\\) maps to the shaded quadrilateral in slack coordinates. \\((2,2)\\) retains more ratio slack than \\((1,1)\\) but less unused resource. \\((1,1)\\) exceeds \\((2,1)\\) in these *two* slacks, yet this does not establish that it serves every goal better."
+    },
+    {
+      "figure": 75,
+      "stable_id": 84,
+      "field": "reading",
+      "old": "The permitted \\(G_4\\) maps to the shaded quadrilateral in slack coordinates. \\((2,2)\\) retains more ratio slack than \\((1,1)\\) but less unused resource. \\((1,1)\\) exceeds \\((2,1)\\) in these \\emph{two} slacks, yet this does not establish that it serves every goal better.",
+      "new": "The permitted \\(G_4\\) maps to the shaded quadrilateral in slack coordinates. \\((2,2)\\) retains more ratio slack than \\((1,1)\\) but less unused resource. \\((1,1)\\) exceeds \\((2,1)\\) in these *two* slacks, yet this does not establish that it serves every goal better."
+    },
+    {
+      "figure": 76,
+      "stable_id": 85,
+      "field": "opening",
+      "old": "In the constructed Lina--Oren review, Oren can technically reach the requested excerpt \\emph{and} wider notes. But the authorization covers comments on the excerpt only, within thirty minutes and without disclosure. \\[ T=\\{E,N\\},\\qquad S=\\{E\\}\\subsetneq T. \\]",
+      "new": "In the constructed Lina--Oren review, Oren can technically reach the requested excerpt *and* wider notes. But the authorization covers comments on the excerpt only, within thirty minutes and without disclosure. \\[ T=\\{E,N\\},\\qquad S=\\{E\\}\\subsetneq T. \\]"
+    },
+    {
+      "figure": 79,
+      "stable_id": 88,
+      "field": "opening",
+      "old": "Under the original requirements \\(a,b\\ge1\\), any arrangement has \\(a+b\\ge2\\). At \\(R=3/2\\) no such arrangement exists. If the lower bounds are instead treated as \\emph{unmet targets}, the revised partial-allocation problem admits several equal-sum shortfalls. \\[ d_a=\\max(0,1-a),\\quad d_b=\\max(0,1-b),\\quad d_a+d_b\\ge2-(a+b)\\ge\\tfrac12. \\]",
+      "new": "Under the original requirements \\(a,b\\ge1\\), any arrangement has \\(a+b\\ge2\\). At \\(R=3/2\\) no such arrangement exists. If the lower bounds are instead treated as *unmet targets*, the revised partial-allocation problem admits several equal-sum shortfalls. \\[ d_a=\\max(0,1-a),\\quad d_b=\\max(0,1-b),\\quad d_a+d_b\\ge2-(a+b)\\ge\\tfrac12. \\]"
+    },
+    {
+      "figure": 94,
+      "stable_id": 103,
+      "field": "opening",
+      "old": "A person-by-cue relation preserves identities and simultaneous membership. The \\emph{sole-speaker} relation is calculated from the stipulated speaking table, not added as an observation. \\[ \\begin{gathered} P=\\{\\text{Mira},\\text{Sol}\\},\\qquad C=\\{1,2,3,4\\},\\\\ \\mathrm{Sole}(p,c)\\iff \\mathrm{Sp}(p,c)\\ \\wedge\\ \\bigl(\\forall q\\in P:\\ \\mathrm{Sp}(q,c)\\Rightarrow q=p\\bigr). \\end{gathered} \\]",
+      "new": "A person-by-cue relation preserves identities and simultaneous membership. The *sole-speaker* relation is calculated from the stipulated speaking table, not added as an observation. \\[ \\begin{gathered} P=\\{\\text{Mira},\\text{Sol}\\},\\qquad C=\\{1,2,3,4\\},\\\\ \\mathrm{Sole}(p,c)\\iff \\mathrm{Sp}(p,c)\\ \\wedge\\ \\bigl(\\forall q\\in P:\\ \\mathrm{Sp}(q,c)\\Rightarrow q=p\\bigr). \\end{gathered} \\]"
+    },
+    {
+      "figure": 95,
+      "stable_id": 104,
+      "field": "scope",
+      "old": "Chapter 124.3, separate constructed EX05 fine-state system. The dashed connector denotes equal reports, \\emph{not} an admissible transition. A valid coarse sequence requires compatible fine witnesses or stronger closure conditions.",
+      "new": "Chapter 124.3, separate constructed EX05 fine-state system. The dashed connector denotes equal reports, *not* an admissible transition. A valid coarse sequence requires compatible fine witnesses or stronger closure conditions."
+    },
+    {
+      "figure": 99,
+      "stable_id": 107,
+      "field": "opening",
+      "old": "A fixed-flux quadratic minimum maps bijectively to a declared control problem. The transferred control is globally optimal \\emph{before} the receiving problem adds an amplitude ceiling. \\[ v_*(t)=6t(1-t),\\qquad \\int_0^1 v_*(t)\\,dt=1,\\qquad \\max v_*=\\frac32. \\]",
+      "new": "A fixed-flux quadratic minimum maps bijectively to a declared control problem. The transferred control is globally optimal *before* the receiving problem adds an amplitude ceiling. \\[ v_*(t)=6t(1-t),\\qquad \\int_0^1 v_*(t)\\,dt=1,\\qquad \\max v_*=\\frac32. \\]"
+    },
+    {
+      "figure": 102,
+      "stable_id": 110,
+      "field": "opening",
+      "old": "The collaboration example distinguishes \\emph{reversible} from \\emph{self-inverse}. Both component operations undo themselves; their composition need not. \\[ f^2=g^2=\\mathrm{id}_X,\\qquad h=g\\circ f,\\qquad h^{-1}=f\\circ g. \\]",
+      "new": "The collaboration example distinguishes *reversible* from *self-inverse*. Both component operations undo themselves; their composition need not. \\[ f^2=g^2=\\mathrm{id}_X,\\qquad h=g\\circ f,\\qquad h^{-1}=f\\circ g. \\]"
+    },
+    {
+      "figure": 106,
+      "stable_id": 114,
+      "field": "key_point",
+      "old": "The unrestricted map has two inputs for the output \\(4\\), so it has no inverse \\emph{function} on those carriers. Restricting the input carrier changes the invertibility question.",
+      "new": "The unrestricted map has two inputs for the output \\(4\\), so it has no inverse *function* on those carriers. Restricting the input carrier changes the invertibility question."
+    },
+    {
+      "figure": 106,
+      "stable_id": 114,
+      "field": "opening",
+      "old": "The notation \\(f^{-1}\\) can identify a \\emph{set of preimages} without supplying a single-valued inverse map. The source and target types decide the question. \\[ f:\\mathbb{R}\\to[0,\\infty),\\quad f(x)=x^2, \\qquad f^{-1}[\\{4\\}]=\\{-2,2\\}. \\]",
+      "new": "The notation \\(f^{-1}\\) can identify a *set of preimages* without supplying a single-valued inverse map. The source and target types decide the question. \\[ f:\\mathbb{R}\\to[0,\\infty),\\quad f(x)=x^2, \\qquad f^{-1}[\\{4\\}]=\\{-2,2\\}. \\]"
+    },
+    {
+      "figure": 106,
+      "stable_id": 114,
+      "field": "reading",
+      "old": "The unrestricted map has two inputs for the output \\(4\\), so it has no inverse \\emph{function} on those carriers. Restricting the input carrier changes the invertibility question.",
+      "new": "The unrestricted map has two inputs for the output \\(4\\), so it has no inverse *function* on those carriers. Restricting the input carrier changes the invertibility question."
+    },
+    {
+      "figure": 107,
+      "stable_id": 115,
+      "field": "key_point",
+      "old": "For the first statement, choose \\(y=x\\) separately for each row. For the second, a \\emph{single} column would need to contain a true cell in every row; none does.",
+      "new": "For the first statement, choose \\(y=x\\) separately for each row. For the second, a *single* column would need to contain a true cell in every row; none does."
+    },
+    {
+      "figure": 107,
+      "stable_id": 115,
+      "field": "reading",
+      "old": "For the first statement, choose \\(y=x\\) separately for each row. For the second, a \\emph{single} column would need to contain a true cell in every row; none does.",
+      "new": "For the first statement, choose \\(y=x\\) separately for each row. For the second, a *single* column would need to contain a true cell in every row; none does."
+    },
+    {
+      "figure": 108,
+      "stable_id": 116,
+      "field": "key_point",
+      "old": "Inversion on \\(\\operatorname{Bij}(X)\\) is an involution. The map \\(f\\) on \\(X\\) is \\emph{not} an involution. The input carriers differ: bijections in one claim, states in the other.",
+      "new": "Inversion on \\(\\operatorname{Bij}(X)\\) is an involution. The map \\(f\\) on \\(X\\) is *not* an involution. The input carriers differ: bijections in one claim, states in the other."
+    },
+    {
+      "figure": 108,
+      "stable_id": 116,
+      "field": "opening",
+      "old": "An inversion operator acts on \\emph{bijections}. It returns a transformation's inverse, not the effect of applying that same transformation twice to a state. \\[ X=\\{0,1,2\\},\\quad f(x)=x+1\\pmod3,\\quad f^{-1}(x)=x-1\\pmod3. \\]",
+      "new": "An inversion operator acts on *bijections*. It returns a transformation's inverse, not the effect of applying that same transformation twice to a state. \\[ X=\\{0,1,2\\},\\quad f(x)=x+1\\pmod3,\\quad f^{-1}(x)=x-1\\pmod3. \\]"
+    },
+    {
+      "figure": 108,
+      "stable_id": 116,
+      "field": "reading",
+      "old": "Inversion on \\(\\operatorname{Bij}(X)\\) is an involution. The map \\(f\\) on \\(X\\) is \\emph{not} an involution. The input carriers differ: bijections in one claim, states in the other.",
+      "new": "Inversion on \\(\\operatorname{Bij}(X)\\) is an involution. The map \\(f\\) on \\(X\\) is *not* an involution. The input carriers differ: bijections in one claim, states in the other."
+    },
+    {
+      "figure": 109,
+      "stable_id": 117,
+      "field": "key_point",
+      "old": "The matching totals count \\emph{classes}, not identical classes. Rotation fixes both uniform words; bit complementation, present in \\(K\\), exchanges them. Orbit length is information that the count alone omits.",
+      "new": "The matching totals count *classes*, not identical classes. Rotation fixes both uniform words; bit complementation, present in \\(K\\), exchanges them. Orbit length is information that the count alone omits."
+    },
+    {
+      "figure": 109,
+      "stable_id": 117,
+      "field": "reading",
+      "old": "The matching totals count \\emph{classes}, not identical classes. Rotation fixes both uniform words; bit complementation, present in \\(K\\), exchanges them. Orbit length is information that the count alone omits.",
+      "new": "The matching totals count *classes*, not identical classes. Rotation fixes both uniform words; bit complementation, present in \\(K\\), exchanges them. Orbit length is information that the count alone omits."
+    },
+    {
+      "figure": 112,
+      "stable_id": 120,
+      "field": "key_point",
+      "old": "The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were \\emph{unreported} rather than stipulated negative, the new coverage flag would instead remain undetermined.",
+      "new": "The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were *unreported* rather than stipulated negative, the new coverage flag would instead remain undetermined."
+    },
+    {
+      "figure": 112,
+      "stable_id": 120,
+      "field": "reading",
+      "old": "The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were \\emph{unreported} rather than stipulated negative, the new coverage flag would instead remain undetermined.",
+      "new": "The original positive and negative assignments have not been corrected or contradicted. The comparison asks a new question on a larger universe. If Rao's memberships were *unreported* rather than stipulated negative, the new coverage flag would instead remain undetermined."
+    },
+    {
+      "figure": 113,
+      "stable_id": 121,
+      "field": "opening",
+      "old": "Appendix I warns that \\emph{inverse}, \\emph{inverse image}, \\emph{converse}, and \\emph{reciprocal} answer different questions. The operation, carrier, and input type must be retained.",
+      "new": "Appendix I warns that *inverse*, *inverse image*, *converse*, and *reciprocal* answer different questions. The operation, carrier, and input type must be retained."
+    }
+  ],
+  "public_atlas_metadata_refreshed": true,
+  "public_atlas_pages_preserved": true,
+  "public_atlas_changes_this_run": [],
+  "public_operation_index_changes_this_run": [],
+  "operation_indexes_verified_from_stable_ids": 70
+}

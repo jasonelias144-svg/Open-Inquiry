@@ -1,0 +1,14 @@
+line	old	new	why
+14755	2^(-n)	2^{-n}	S: a script written with ( ) raised or lowered only the parenthesis
+21647	e^(\alpha(t-t_{0}))	e^{\alpha(t-t_{0})}	S: a script written with ( ) raised or lowered only the parenthesis
+21647	e^(-\alpha(t-t_{0}))	e^{-\alpha(t-t_{0})}	S: a script written with ( ) raised or lowered only the parenthesis
+23000	\xi_-^(-2)	\xi_-^{-2}	S: a script written with ( ) raised or lowered only the parenthesis
+23030	B'(\xi_{0}'^-)^(\beta/\nu)	B'(\xi_{0}'^-)^{\beta/\nu}	S: a script written with ( ) raised or lowered only the parenthesis
+23030	=B(\xi_{0}^-)^(\beta/\nu)	=B(\xi_{0}^-)^{\beta/\nu}	S: a script written with ( ) raised or lowered only the parenthesis
+23057	\xi_-^(\beta/\nu)	\xi_-^{\beta/\nu}	S: a script written with ( ) raised or lowered only the parenthesis
+28610	3t^(-3)	3t^{-3}	S: a script written with ( ) raised or lowered only the parenthesis
+28610	a(t)^(3/2)b(t)	a(t)^{3/2}b(t)	S: a script written with ( ) raised or lowered only the parenthesis
+28610	3\cdot2^(3/2)	3\cdot2^{3/2}	S: a script written with ( ) raised or lowered only the parenthesis
+28643	3t^(-1)(1-t)	3t^{-1}(1-t)	S: a script written with ( ) raised or lowered only the parenthesis
+29791	(-1)^(n+1)	(-1)^{n+1}	S: a script written with ( ) raised or lowered only the parenthesis
+17447	2c_(i+1)	2c_{i+1}	S: a script written with ( ) raised or lowered only the parenthesis

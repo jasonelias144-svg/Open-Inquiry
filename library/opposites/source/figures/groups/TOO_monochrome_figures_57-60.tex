@@ -1,0 +1,183 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.83}
+\definecolor{softgray}{gray}{0.94}
+\definecolor{halfgray}{gray}{0.55}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.52em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{19pt}{\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.47em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.24em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% 57
+\figurehead{57}{66}{The same coordinates can describe a different change}
+A coordinate conversion describes one unchanged state in a new basis. An active unitary can produce the same numerical column in the old basis, but now describes a different state.
+\[
+ |0\rangle=\begin{pmatrix}1\\0\end{pmatrix}_{Z}
+       =\frac1{\sqrt2}\begin{pmatrix}1\\1\end{pmatrix}_{X},
+ \qquad H_d|0\rangle=|+\rangle=\frac1{\sqrt2}\begin{pmatrix}1\\1\end{pmatrix}_{Z},
+ \quad H_d=\frac1{\sqrt2}\begin{pmatrix}1&1\\1&-1\end{pmatrix}.
+\]
+\vspace{0.12cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth, every node/.style={font=\small}]
+ \fill[softgray] (0.05,0.45) rectangle (6.12,5.45);
+ \draw[halfgray,line width=0.7pt] (0.05,0.45) rectangle (6.12,5.45);
+ \fill[softgray] (6.46,0.45) rectangle (12.53,5.45);
+ \draw[halfgray,line width=0.7pt] (6.46,0.45) rectangle (12.53,5.45);
+ \node[font=\scriptsize\sffamily\bfseries,align=center,text width=5.6cm] at (3.08,5.06) {PASSIVE: CHANGE\\THE COORDINATE BASIS};
+ \node[font=\scriptsize\sffamily\bfseries,align=center,text width=5.6cm] at (9.50,5.06) {ACTIVE: CHANGE\\THE PREPARATION};
+ \node[draw,fill=white,minimum width=4.9cm,minimum height=1.05cm,align=center] (a) at (3.08,3.91) {$|0\rangle$ in $Z$ basis\\ $\left(1,0\right)^T$};
+ \node[draw,fill=white,minimum width=4.9cm,minimum height=1.05cm,align=center] (b) at (3.08,1.79) {$|0\rangle$ in $X$ basis\\ $2^{-1/2}(1,1)^T$};
+ \draw[->,line width=1pt] (a)--node[right,fill=softgray,inner sep=3pt,font=\scriptsize] {re-express} (b);
+ \node[draw,fill=white,minimum width=4.9cm,minimum height=1.05cm,align=center] (c) at (9.50,3.91) {$|0\rangle$ in $Z$ basis\\ $\left(1,0\right)^T$};
+ \node[draw,fill=white,minimum width=4.9cm,minimum height=1.05cm,align=center] (d) at (9.50,1.79) {$|+\rangle$ in $Z$ basis\\ $2^{-1/2}(1,1)^T$};
+ \draw[->,line width=1pt] (c)--node[right,fill=softgray,inner sep=3pt,font=\scriptsize] {$H_d$ acts} (d);
+ \node[font=\scriptsize,align=center] at (3.08,0.82) {same ray \quad $p_Z(0)=1$};
+ \node[font=\scriptsize,align=center] at (9.50,0.82) {changed ray \quad $p_Z(0)=\tfrac12$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.12cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{The column does not identify the state without its basis.} Two identical numerical columns may encode different physical preparations.}}\end{center}
+\capline{Reading the figure}\par
+The left route changes labels used to describe $|0\rangle$, leaving its computational-zero test certain. The right route keeps the computational test fixed but actively applies $H_d$, reducing that test probability to $1/2$.
+\scope{Chapter 66.8: $Z$ denotes the computational basis and $X$ the ordered $|+\rangle,|-\rangle$ basis. The passive coordinate conversion and active unitary use the same matrix for this chosen convention, but their physical meanings differ.}
+\xref{FIGURE 25: THE SAME MATRIX CAN LOSE ITS INVERSE}
+\xref{FIGURE 32: EQUAL LOCAL STATES, UNEQUAL JOINT CORRELATIONS}
+\newpage
+% 58
+\figurehead{58}{66}{Identical outcome counts can conceal different states}
+The computational test yields the same balanced probabilities for three preparations. A complementary test and a basis-independent purity calculation expose the distinctions that the first test omits.
+\[
+\rho_{+}=\tfrac12\begin{pmatrix}1&1\\1&1\end{pmatrix},\quad
+\rho_{-}=\tfrac12\begin{pmatrix}1&-1\\-1&1\end{pmatrix},\quad
+\rho_{\mathrm{mix}}=\tfrac12\begin{pmatrix}1&0\\0&1\end{pmatrix}.
+\]
+\vspace{0.08cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\scriptsize},>=Stealth]
+\node[font=\scriptsize\sffamily\bfseries,anchor=west] at (0,6.1) {ONE COMPUTATIONAL REPORT \hspace{0.5cm} THREE UNDERLYING DENSITY OPERATORS};
+\draw[black] (0,5.68)--(12.4,5.68);
+\node[anchor=west, font=\scriptsize\sffamily\bfseries] at (0,5.35) {PREPARATION};
+\node[font=\scriptsize\sffamily\bfseries] at (5.3,5.35) {$p_Z(0)$};
+\node[font=\scriptsize\sffamily\bfseries] at (8.0,5.35) {$p_X(+)$};
+\node[font=\scriptsize\sffamily\bfseries] at (10.9,5.35) {$\operatorname{tr}\rho^2$};
+\foreach \yy/\label/\za/\xa/\pa in {4.38/{$|+\rangle$ pure}/0.5/1/1,2.95/{$|-\rangle$ pure}/0.5/0/1,1.52/{equal mixture}/0.5/0.5/0.5} {
+ \fill[softgray] (0,\yy-0.58) rectangle (12.4,\yy+0.60);
+ \node[anchor=west] at (0.15,\yy) {\label};
+ \draw[palegray,line width=2.6pt] (4.30,\yy)--(6.00,\yy);
+ \draw[black,line width=2.6pt] (4.30,\yy)--({4.30+1.70*\za},\yy);
+ \node[anchor=west] at (6.15,\yy) {$\za$};
+ \draw[palegray,line width=2.6pt] (6.98,\yy)--(9.03,\yy);
+ \draw[black,line width=2.6pt] (6.98,\yy)--({6.98+2.05*\xa},\yy);
+ \node[anchor=west] at (9.17,\yy) {$\xa$};
+ \draw[palegray,line width=2.6pt] (10.17,\yy)--(11.75,\yy);
+ \draw[black,line width=2.6pt] (10.17,\yy)--({10.17+1.58*\pa},\yy);
+ \node[anchor=west] at (11.91,\yy) {$\pa$};
+}
+\node[font=\scriptsize,anchor=west,color=midgray] at (0.05,0.53) {Line lengths use the common numerical range $[0,1]$ within each reported column.};
+\end{tikzpicture}
+\end{center}
+\vspace{0.15cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{Equal probabilities for one test do not imply equal states.} Complementary tests separate $|+\rangle$ from $|-\rangle$; purity separates either from the mixed state.}}\end{center}
+\capline{Reading the figure}\par
+All three rows have $p_Z(0)=1/2$. In the $X$ basis, the plus-outcome probabilities are $1$, $0$, and $1/2$; the purities are $1$, $1$, and $1/2$. The same visible balance therefore supports different underlying descriptions.
+\scope{Chapter 66.9: ideal single-qubit states and projective measurements. A mixture combines density operators probabilistically; it is not an amplitude superposition. $\operatorname{tr}(\rho^2)$ is a mathematical purity diagnostic, not an additional single-shot measurement probability.}
+\xref{FIGURE 32: EQUAL LOCAL STATES, UNEQUAL JOINT CORRELATIONS}
+\xref{FIGURE 42: A REFERENCE TURNS PHASE INTO A READABLE DISTINCTION}
+\newpage
+% 59
+\figurehead{59}{67}{Changing measurement order changes the branches}
+Use the same initial qubit preparation and the same two sharp questions in both experiments. Merely reversing the order of ideal selected projections changes the joint frequencies.
+\[
+\rho=|0\rangle\!\langle0|,\quad P=|0\rangle\!\langle0|,\quad
+Q=|+\rangle\!\langle+|,\qquad PQ\ne QP,\quad
+\operatorname{ran}(P)\cap\operatorname{ran}(Q)=\{0_H\}.
+\]
+\vspace{0.17cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\scriptsize},>=Stealth]
+\node[font=\scriptsize\sffamily\bfseries] at (3.05,5.90) {$P$ THEN $Q$};
+\node[font=\scriptsize\sffamily\bfseries] at (9.35,5.90) {$Q$ THEN $P$};
+\node[font=\scriptsize] at (3.05,5.54) {first-test result, second-test result};
+\node[font=\scriptsize] at (9.35,5.54) {first-test result, second-test result};
+\foreach \xx in {0,6.30} {
+  \fill[softgray] (\xx+0.08,1.08) rectangle (\xx+6.07,5.24);
+  \draw[halfgray,line width=0.7pt] (\xx+0.08,1.08) rectangle (\xx+6.07,5.24);
+  \foreach \k/\lab in {0/{Y,Y},1/{Y,N},2/{N,Y},3/{N,N}} {
+   \pgfmathsetmacro{\yy}{4.60-\k*0.94}
+   \node[anchor=west] at (\xx+0.36,\yy) {$\lab$};
+   \draw[palegray,line width=8.5pt] (\xx+1.86,\yy)--(\xx+5.05,\yy);
+  }
+}
+\foreach \k/\v/\val in {0/0.5/{1/2},1/0.5/{1/2},2/0/0,3/0/0} {
+ \pgfmathsetmacro{\yy}{4.60-\k*0.94}
+ \draw[black,line width=8.5pt] (1.86,\yy)--({1.86+6.38*\v},\yy);
+ \node[anchor=west] at (5.25,\yy) {$\val$};
+}
+\foreach \k in {0,1,2,3} {
+ \pgfmathsetmacro{\yy}{4.60-\k*0.94}
+ \draw[black,line width=8.5pt] (8.16,\yy)--(9.755,\yy);
+ \node[anchor=west] at (11.55,\yy) {$1/4$};
+}
+\node[anchor=west,color=midgray] at (0.1,0.57) {Dark bar length: joint probability on the shared $0$--$\tfrac12$ scale in both panels.};
+\end{tikzpicture}
+\end{center}
+\vspace{0.08cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{Sequential acceptance is not the probability of the lattice meet.} Here the meet is zero in both orders, while the yes--yes branches have probabilities $1/2$ and $1/4$.}}\end{center}
+\capline{Reading the figure}\par
+The four labels in each panel refer to that panel's \emph{first} and \emph{second} tests. Reversing the order changes both the joint distribution and the selected yes--yes final state: $|+\rangle$ after $P,Q$ versus $|0\rangle$ after $Q,P$.
+\scope{Chapter 67.9: ideal selective L\"uders projection with a fresh identically prepared qubit per trial. These results are not predicted by the lattice meet alone, and different measurement instruments require separate analysis.}
+\xref{FIGURE 31: THE JOIN IS A SPAN, NOT A SET UNION}
+\xref{FIGURE 44: INTERFERENCE REVEALS PHASE ONLY TO THE EXTENT MEASURED}
+\newpage
+% 60
+\figurehead{60}{68}{Four locally identical states have four joint sign profiles}
+All four Bell preparations have the same two local density operators. Two commuting joint parity tests nevertheless identify four distinct patterns, whose remaining $Y$ parity is determined by the first two signs.
+\[
+|\Phi^\pm\rangle=\frac{|00\rangle\pm|11\rangle}{\sqrt2},\quad
+|\Psi^\pm\rangle=\frac{|01\rangle\pm|10\rangle}{\sqrt2},\qquad
+\rho_A=\rho_B=\tfrac12I_2.
+\]
+\vspace{0.12cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\scriptsize},>=Stealth]
+\node[font=\scriptsize\sffamily\bfseries] at (6.2,6.65) {TWO INDEPENDENT JOINT SIGNS; ONE DERIVED SIGN};
+\draw[->,line width=0.8pt] (0.45,3.26)--(12.18,3.26) node[anchor=west] {$\langle XX\rangle$};
+\draw[->,line width=0.8pt] (6.23,0.40)--(6.23,5.83) node[anchor=south west,xshift=5pt,yshift=3pt] {$\langle ZZ\rangle$};
+\draw[halfgray,line width=0.7pt] (0.66,0.57) rectangle (11.82,5.64);
+\draw[halfgray,line width=0.8pt] (6.23,0.57)--(6.23,5.64);
+\draw[halfgray,line width=0.8pt] (0.66,3.26)--(11.82,3.26);
+\node[font=\scriptsize,color=midgray] at (3.42,3.0) {$XX=-1$};
+\node[font=\scriptsize,color=midgray] at (9.03,3.0) {$XX=+1$};
+\node[font=\scriptsize,color=midgray,anchor=east] at (6.07,4.98) {$ZZ=+1$};
+\node[font=\scriptsize,color=midgray,anchor=east] at (6.07,1.05) {$ZZ=-1$};
+\foreach \xx/\yy/\name/\yyval in {3.41/4.45/{\Phi^-}/{+1},9.02/4.45/{\Phi^+}/{-1},3.41/1.90/{\Psi^-}/{-1},9.02/1.90/{\Psi^+}/{+1}} {
+ \node[font=\Large] at (\xx,\yy) {$|\name\rangle$};
+ \node[font=\scriptsize] at (\xx,\yy-0.54) {$\langle YY\rangle=\yyval$};
+}
+\end{tikzpicture}
+\end{center}
+\vspace{0.10cm}
+\[
+(X\otimes X)(Z\otimes Z)=-Y\otimes Y,
+\qquad \langle YY\rangle=-\langle XX\rangle\langle ZZ\rangle
+\quad\text{for each Bell state.}
+\]
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering\textbf{Identical local information does not determine the joint signs.} Two commuting global parity questions form a complete label for this four-state Bell basis.}}\end{center}
+\capline{Reading the figure}\par
+Each quadrant represents one Bell state with definite $XX$ and $ZZ$ eigenvalues. The four states differ only in joint sign profiles here; every local single-qubit state is $I_2/2$. The $YY$ sign follows from the operator identity.
+\scope{Chapter 68.7: ideal two-qubit Bell states and Pauli parity observables. Joint parity compatibility does not mean local $X$ and $Z$ commute; the figure is not a claim that the two local measurements reveal both joint parities without disturbance.}
+\xref{FIGURE 32: EQUAL LOCAL STATES, UNEQUAL JOINT CORRELATIONS}
+\xref{FIGURE 30: INCLUSIVE OR AND EXCLUSIVE OR}
+\end{document}

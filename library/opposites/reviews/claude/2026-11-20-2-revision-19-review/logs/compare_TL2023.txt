@@ -1,0 +1,59 @@
+# my as-shipped TeX Live 2023 build (A) against ChatGPT's complete edition (B)
+# A sha256 d7f967c99bc22d0afec961386e52090331f05409fb8a45f015e08d426aa2edf7
+# B sha256 ec322cbc686dd8bc7b9bcd084e20a0613fa18cd4a97557ce7c91cf30c4dbd1df
+## tools/pagediff.py A B
+pages 1125 1125 | pages whose body text differs: 121
+runs: 9, 71-73, 84-88, 187-188, 356-358, 360-361, 555, 557, 1020-1122
+## tools/plates.py A B
+plates found 116 116
+plate pages that differ 10 [(107, 1024, 1023), (108, 1033, 1032), (109, 1044, 1043), (110, 1050, 1049), (111, 1058, 1057), (112, 1069, 1068), (113, 1085, 1084), (114, 1086, 1085), (115, 1093, 1092), (116, 1096, 1095)]
+## tools/bodywords.py A B
+words 336078 336078
+insert | −2. Eventual decay and A MATHEMATICAL THEORY OF || −2. Eventual decay and a one-step improvement are separate properties. Real roots alone do not guarantee a monotone recorded error. A MATHEMATICAL THEORY OF
+delete | THAT DO NOT ATTRACT a one-step improvement are separate properties. Real roots alone do not guarantee a monotone recorded error. 51.9 A Period-Six Delayed || THAT DO NOT ATTRACT 51.9 A Period-Six Delayed
+insert | energy J=N·m Power W=J/s A MATHEMATICAL THEORY OF || energy J=N·m Power W=J/s Torque and energy have matching physical dimensions but different mathematical roles: torque is a moment vector, while work is a scalar accumulated through A MATHEMATICAL THEO
+delete | actuator geometry, or constraints. Torque and energy have matching physical dimensions but different mathematical roles: torque is a moment vector, while work is a scalar accumulated through displacem || actuator geometry, or constraints. displacement. Dissipation can reduce
+insert | = ∑ 𝑖=1 |𝑥𝑖−𝑦𝑖|. A MATHEMATICAL THEORY OF || = ∑ 𝑖=1 |𝑥𝑖−𝑦𝑖|. Position permutations rearrange these summands. Complementing both words preserves each summand. Every element of 𝐺therefore preserves this distance, although it can move both states.
+delete | STATES OR FIX THEM Position permutations rearrange these summands. Complementing both words preserves each summand. Every element of 𝐺therefore preserves this distance, although it can move both state || STATES OR FIX THEM If 𝐻is instead read
+differences 6
+## generated TeX (their build/Complete_Master_layout_tex_19.json against mine)
+pandoc output sha256: mine 50eca2d158b36582f28cad0636473e4570dcc67c40e326dbfa7f91c60fdcba82 theirs 0102653b6ecf3012d4041f67130f1a5f0b96ca386def9b70f24f5547dd191b34
+after layout step:    mine 4cc495140877abb375d25839a87373f7d48a5b1f18b9e946e620d3f1ff762cd8 theirs c54c0d0b70ab859add5bf3b007a26121fa8edee4c738fc90d5eb656bd0bc128d
+layout counts equal: True
+pandoc here: pandoc 3.1.3; theirs: pandoc 3.1.11.1 (reports/BUILD_ENVIRONMENT_19.json)
+xetex here: XeTeX 3.141592653-2.6-0.999995 (TeX Live 2023/Debian)
+## fonts used (pdffonts, subset prefix removed): A 41, B 41, same set: yes
+## ChatGPT's PDFs: tools/inset.py
+AMTO_Revision_19_Complete.pdf min inset 37.828 pt on page 4 ('A')
+AMTO_Revision_19_Volume_I.pdf min inset 37.828 pt on page 4 ('A')
+AMTO_Revision_19_Volume_II.pdf min inset 37.828 pt on page 4 ('A')
+AMTO_Revision_19_Volume_III.pdf min inset 37.828 pt on page 4 ('A')
+## ChatGPT's PDFs: pages, page size, fonts not embedded
+AMTO_Revision_19_Complete.pdf 1125 pages, 612x792 pt, not embedded: 0
+AMTO_Revision_19_Complete_Front_Cover.pdf 1 pages, 612x792 pt, not embedded: 0
+AMTO_Revision_19_Volume_I.pdf 343 pages, 612x792 pt, not embedded: 0
+AMTO_Revision_19_Volume_II.pdf 413 pages, 612x792 pt, not embedded: 0
+AMTO_Revision_19_Volume_III.pdf 383 pages, 612x792 pt, not embedded: 0
+AMTO_Revision_19_Volume_III_Front_Cover.pdf 1 pages, 612x792 pt, not embedded: 0
+AMTO_Revision_19_Volume_II_Front_Cover.pdf 1 pages, 612x792 pt, not embedded: 0
+AMTO_Revision_19_Volume_I_Front_Cover.pdf 1 pages, 612x792 pt, not embedded: 0
+## Volume I: tools/pagediff.py and tools/plates.py, mine against theirs
+pages 343 343 | pages whose body text differs: 10
+runs: 67-69, 80-84, 183-184
+plates found 18 18
+plate pages that differ 0 []
+## Volume II: tools/pagediff.py and tools/plates.py, mine against theirs
+pages 413 413 | pages whose body text differs: 7
+runs: 18-20, 22-23, 217, 219
+plates found 52 52
+plate pages that differ 0 []
+## Volume III: tools/pagediff.py and tools/plates.py, mine against theirs
+pages 383 383 | pages whose body text differs: 105
+runs: 4-5, 278-380
+plates found 46 46
+plate pages that differ 10 [(107, 282, 281), (108, 291, 290), (109, 302, 301), (110, 308, 307), (111, 316, 315), (112, 327, 326), (113, 343, 342), (114, 344, 343), (115, 351, 350), (116, 354, 353)]
+## tools/exportcheck.py text/A_Mathematical_Theory_of_Opposites_19.md source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt
+figure blocks 116 | each of 1..116 once: True | ends match begins: True
+recovered sha256 04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8
+master    sha256 04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8
+identical: True

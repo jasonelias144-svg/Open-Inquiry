@@ -1,0 +1,1435 @@
+{
+  "version": 13,
+  "assignment_basis": "Revision 11 concordance plus Claude old Atlas of Relations and reviewed direct title assignments",
+  "families": {
+    "Distinguish": [
+      30,
+      46,
+      54,
+      60,
+      66,
+      76,
+      77,
+      81,
+      85,
+      90,
+      102,
+      106,
+      112,
+      113,
+      120,
+      122
+    ],
+    "Transform": [
+      71,
+      17,
+      34,
+      55,
+      56,
+      57,
+      61,
+      65,
+      73,
+      79,
+      94,
+      105,
+      108,
+      110,
+      114,
+      116,
+      117,
+      121
+    ],
+    "Bound": [
+      72,
+      74,
+      80,
+      47,
+      49,
+      51,
+      62,
+      67,
+      84,
+      86,
+      92,
+      93,
+      97,
+      104,
+      107,
+      124
+    ],
+    "Preserve": [
+      70,
+      75,
+      78,
+      22,
+      53,
+      45,
+      32,
+      58,
+      64,
+      88,
+      91,
+      96,
+      100,
+      103,
+      119
+    ],
+    "Observe": [
+      44,
+      50,
+      59,
+      83,
+      99,
+      101,
+      109,
+      115,
+      123
+    ],
+    "Respond": [
+      69,
+      13,
+      48,
+      52,
+      68,
+      63,
+      82,
+      87,
+      89,
+      95,
+      98,
+      111,
+      118
+    ]
+  },
+  "new_family_assignments": {
+    "1": {
+      "family": "Distinguish",
+      "title": "Four regions of a predicate pair",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "2": {
+      "family": "Transform",
+      "title": "Six-line rotation: one orbit of length six",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "3": {
+      "family": "Preserve",
+      "title": "Amplitude recovery with phase retention",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "4": {
+      "family": "Distinguish",
+      "title": "Opposite charges: canceling scalar, reinforcing field",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "14": {
+      "family": "Respond",
+      "title": "One reflection, three different responses",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "15": {
+      "family": "Transform",
+      "title": "Reversal changes signs, not every observable",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "16": {
+      "family": "Observe",
+      "title": "A vanishing displacement is not a node",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "18": {
+      "family": "Respond",
+      "title": "Stability includes states that do not attract",
+      "reason": "Feedback stability and attraction are behavior under iterated update, best indexed under Respond."
+    },
+    "19": {
+      "family": "Bound",
+      "title": "A conserved product does not bound the state",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "20": {
+      "family": "Preserve",
+      "title": "Opposed forces can preserve a net moment",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "21": {
+      "family": "Bound",
+      "title": "Every pair can work while the whole cannot",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "23": {
+      "family": "Preserve",
+      "title": "Lost detail can coexist with exact prediction",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "24": {
+      "family": "Bound",
+      "title": "Stationary action need not be least action",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "25": {
+      "family": "Transform",
+      "title": "The same matrix can lose its inverse",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "26": {
+      "family": "Preserve",
+      "title": "Preservation is not always equivalence",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "27": {
+      "family": "Bound",
+      "title": "The available repair depends on the boundary",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "28": {
+      "family": "Bound",
+      "title": "Separate bounds do not give joint reachability",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "29": {
+      "family": "Distinguish",
+      "title": "Opposition, orthogonality, independence",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "31": {
+      "family": "Distinguish",
+      "title": "The join is a span, not a set union",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "33": {
+      "family": "Observe",
+      "title": "One answer, two retained histories",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "35": {
+      "family": "Observe",
+      "title": "Phase becomes an observable amplitude difference",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "36": {
+      "family": "Bound",
+      "title": "A query advantage is not a total-cost theorem",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "37": {
+      "family": "Observe",
+      "title": "A missing first harmonic is not missing order",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "38": {
+      "family": "Observe",
+      "title": "Regular samples can conceal different motion",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "39": {
+      "family": "Observe",
+      "title": "The Fourier transform tests retained coherence",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "40": {
+      "family": "Transform",
+      "title": "The same initial shape can have opposed futures",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "41": {
+      "family": "Observe",
+      "title": "The same position, two recoverable velocities",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "42": {
+      "family": "Observe",
+      "title": "A reference turns phase into a readable distinction",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    },
+    "43": {
+      "family": "Observe",
+      "title": "Resonance is a response, not a guaranteed reception",
+      "reason": "Assigned by figure title and illustrated operation; excluded from old Atlas family table"
+    }
+  },
+  "duplicate_resolution": {
+    "stable_22": "Preserve: figure addresses detail lost under summary, a preservation-of-information question"
+  },
+  "removed_operations": {
+    "stable_9": "No source with stable ID 9 survives in current 116 figures"
+  },
+  "new_operation_assignments": {
+    "2": [
+      2
+    ],
+    "29": [
+      8
+    ],
+    "19": [
+      25
+    ],
+    "43": [
+      29
+    ],
+    "3": [
+      44
+    ],
+    "33": [
+      12
+    ],
+    "36": [
+      6
+    ],
+    "16": [
+      29
+    ]
+  },
+  "operations": [
+    {
+      "id": 1,
+      "name": "Affine Change of Coordinates",
+      "description": "Distinguish a relabeling from a change in the represented state.",
+      "stable_ids": [
+        57,
+        65
+      ],
+      "figure_numbers": [
+        35,
+        56
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Involution and Sign Reversal",
+      "description": "Identify what exchanges, what fixes, and which observables reverse.",
+      "stable_ids": [
+        14,
+        15,
+        17,
+        2
+      ],
+      "figure_numbers": [
+        2,
+        3,
+        50,
+        51
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Meet, Join, and Embedding",
+      "description": "Test whether set and subspace operations preserve the same laws.",
+      "stable_ids": [
+        31,
+        61
+      ],
+      "figure_numbers": [
+        37,
+        46
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Conjunction and Composition",
+      "description": "Hold arguments fixed while changing a rule for combining them.",
+      "stable_ids": [
+        30,
+        55,
+        56
+      ],
+      "figure_numbers": [
+        30,
+        33,
+        34
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Aggregation and Thresholding",
+      "description": "Specify the distinctions removed by a selected report.",
+      "stable_ids": [
+        22,
+        53,
+        58
+      ],
+      "figure_numbers": [
+        11,
+        31,
+        36
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Constrained Optimization",
+      "description": "Separate stationarity, admissibility, and minimum value.",
+      "stable_ids": [
+        24,
+        51,
+        62,
+        36
+      ],
+      "figure_numbers": [
+        28,
+        45,
+        48,
+        49
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Phase and Fourier Transformation",
+      "description": "Compare phases, harmonics, and the retained interference pattern.",
+      "stable_ids": [
+        35,
+        37,
+        39
+      ],
+      "figure_numbers": [
+        24,
+        43,
+        44
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Measurement and Projection",
+      "description": "Name the observable and test what it can distinguish.",
+      "stable_ids": [
+        32,
+        44,
+        59,
+        60,
+        29
+      ],
+      "figure_numbers": [
+        5,
+        16,
+        38,
+        39,
+        40
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Inversion and Information Retention",
+      "description": "Decide when inputs can be reconstructed from outputs.",
+      "stable_ids": [
+        25,
+        34,
+        45
+      ],
+      "figure_numbers": [
+        4,
+        17,
+        42
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Reachability and Capture",
+      "description": "Include allowed actions, present motion, and future support.",
+      "stable_ids": [
+        27,
+        28,
+        47,
+        67
+      ],
+      "figure_numbers": [
+        9,
+        19,
+        25,
+        58
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Cancellation and Balance",
+      "description": "Distinguish vanishing net results from contributing quantities.",
+      "stable_ids": [
+        20,
+        64,
+        68
+      ],
+      "figure_numbers": [
+        47,
+        55,
+        59
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Feedback and Memory",
+      "description": "Test how past states influence the next available continuation.",
+      "stable_ids": [
+        13,
+        48,
+        52,
+        33
+      ],
+      "figure_numbers": [
+        20,
+        23,
+        29,
+        41
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Ratio and Normalization",
+      "description": "Check dimensions, reference choices, and residual parameters.",
+      "stable_ids": [
+        62,
+        64,
+        65
+      ],
+      "figure_numbers": [
+        49,
+        55,
+        56
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Sampling and Reconstruction",
+      "description": "Determine which missing data the observation can recover.",
+      "stable_ids": [
+        38,
+        40,
+        41,
+        42
+      ],
+      "figure_numbers": [
+        10,
+        13,
+        14,
+        52
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Load Transfer and Parallel Modes",
+      "description": "Separate support-force bookkeeping from concurrent lines of inquiry.",
+      "stable_ids": [
+        66,
+        67,
+        69
+      ],
+      "figure_numbers": [
+        57,
+        58,
+        60
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Voice Identity across Time",
+      "description": "Recover the lines that are lost in instantaneous pitch multisets.",
+      "stable_ids": [
+        22,
+        70
+      ],
+      "figure_numbers": [
+        11,
+        61
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Letter and Chromatic Reflection",
+      "description": "Choose the pitch carrier before claiming an exact inversion.",
+      "stable_ids": [
+        17,
+        65,
+        71
+      ],
+      "figure_numbers": [
+        2,
+        56,
+        62
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Temporal Constraints and Penalties",
+      "description": "Check whether optimizing one score retains an admissible process.",
+      "stable_ids": [
+        24,
+        51,
+        72
+      ],
+      "figure_numbers": [
+        28,
+        48,
+        63
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Signal Routing and Noncommutation",
+      "description": "Test which stage creates, changes, or filters each output component.",
+      "stable_ids": [
+        55,
+        56,
+        73
+      ],
+      "figure_numbers": [
+        33,
+        34,
+        64
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Syntax and Prerequisite Filters",
+      "description": "Separate all describable words from the subset admitted by rules.",
+      "stable_ids": [
+        21,
+        47,
+        74
+      ],
+      "figure_numbers": [
+        8,
+        19,
+        65
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Row and Column Summaries",
+      "description": "Test whether marginals determine the original labeled cells.",
+      "stable_ids": [
+        22,
+        70,
+        75
+      ],
+      "figure_numbers": [
+        11,
+        61,
+        66
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Material, Interior, and Use",
+      "description": "Test whether form and open space jointly enable a specified task.",
+      "stable_ids": [
+        46,
+        54,
+        76
+      ],
+      "figure_numbers": [
+        18,
+        32,
+        67
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Reciprocal Dependence and Consistency",
+      "description": "Test whether paired relations require contradictory assignments.",
+      "stable_ids": [
+        21,
+        26,
+        77
+      ],
+      "figure_numbers": [
+        6,
+        8,
+        68
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Contrast, Total, and Projection",
+      "description": "Compare what the difference retains with what the sum adds.",
+      "stable_ids": [
+        22,
+        53,
+        75,
+        78
+      ],
+      "figure_numbers": [
+        11,
+        31,
+        66,
+        69
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Contrary Motion and Sum Invariants",
+      "description": "Track individual changes behind a preserved aggregate.",
+      "stable_ids": [
+        20,
+        70,
+        79,
+        19
+      ],
+      "figure_numbers": [
+        7,
+        47,
+        61,
+        70
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Fitting Sets and Permitted Repair",
+      "description": "Distinguish available targets from actions actually permitted.",
+      "stable_ids": [
+        27,
+        47,
+        51,
+        74,
+        80
+      ],
+      "figure_numbers": [
+        9,
+        19,
+        28,
+        65,
+        71
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Represented and Feasible Options",
+      "description": "Compare an observer's plan list with modeled opportunities.",
+      "stable_ids": [
+        47,
+        80,
+        81
+      ],
+      "figure_numbers": [
+        19,
+        71,
+        72
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Repeated Incentives and Discounting",
+      "description": "Include continuation rules when comparing present incentives.",
+      "stable_ids": [
+        48,
+        82
+      ],
+      "figure_numbers": [
+        20,
+        73
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Observation, Inference, and Deadlines",
+      "description": "Track when a statement becomes evidence for a timing claim.",
+      "stable_ids": [
+        41,
+        50,
+        83,
+        43,
+        16
+      ],
+      "figure_numbers": [
+        13,
+        15,
+        27,
+        53,
+        74
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Slack Coordinates and Reserve",
+      "description": "Compare margins of different declared constraints.",
+      "stable_ids": [
+        27,
+        49,
+        84
+      ],
+      "figure_numbers": [
+        9,
+        26,
+        75
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Access, Agreement and Scope",
+      "description": "Distinguish technical access from what a participant has agreed to.",
+      "stable_ids": [
+        47,
+        81,
+        85
+      ],
+      "figure_numbers": [
+        19,
+        72,
+        76
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Rule-setting and Action Filters",
+      "description": "Examine how imposed restrictions alter the modeled joint profiles.",
+      "stable_ids": [
+        74,
+        82,
+        86
+      ],
+      "figure_numbers": [
+        65,
+        73,
+        77
+      ]
+    },
+    {
+      "id": 33,
+      "name": "Arrival Time and Resource Tradeoffs",
+      "description": "Compare permitted transitions under declared rates and deadlines.",
+      "stable_ids": [
+        27,
+        50,
+        84,
+        87
+      ],
+      "figure_numbers": [
+        9,
+        27,
+        75,
+        78
+      ]
+    },
+    {
+      "id": 34,
+      "name": "Aggregate Loss and Distribution",
+      "description": "Compare whose shortfalls are concealed by one total.",
+      "stable_ids": [
+        75,
+        78,
+        84,
+        88
+      ],
+      "figure_numbers": [
+        66,
+        69,
+        75,
+        79
+      ]
+    },
+    {
+      "id": 35,
+      "name": "Repair and Unrecovered Cost",
+      "description": "Distinguish a restored condition from expenditures and closed opportunities that remain.",
+      "stable_ids": [
+        52,
+        87,
+        88,
+        89
+      ],
+      "figure_numbers": [
+        29,
+        78,
+        79,
+        80
+      ]
+    },
+    {
+      "id": 36,
+      "name": "Domain-by-movement Question Grids",
+      "description": "Use a Cartesian list of questions without mistaking it for a measured sequential procedure.",
+      "stable_ids": [
+        69,
+        84,
+        90
+      ],
+      "figure_numbers": [
+        60,
+        75,
+        81
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Constant, Sum, and Pair Readouts",
+      "description": "Compare which distinctions survive three different input-output maps.",
+      "stable_ids": [
+        22,
+        34,
+        75,
+        91
+      ],
+      "figure_numbers": [
+        11,
+        42,
+        66,
+        82
+      ]
+    },
+    {
+      "id": 38,
+      "name": "Partial Operations and Boundary Completion",
+      "description": "Test the admitted domain and whether changed operations inherit familiar algebraic laws.",
+      "stable_ids": [
+        25,
+        47,
+        73,
+        92
+      ],
+      "figure_numbers": [
+        4,
+        19,
+        64,
+        83
+      ]
+    },
+    {
+      "id": 39,
+      "name": "Noncommuting Limits and Approach Paths",
+      "description": "Keep path and parameter-order information when investigating a boundary.",
+      "stable_ids": [
+        64,
+        92,
+        93
+      ],
+      "figure_numbers": [
+        55,
+        83,
+        84
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Reciprocal Involution and Contractive Update",
+      "description": "Separate fixed points and two-cycles from convergence under an added rule.",
+      "stable_ids": [
+        17,
+        18,
+        63,
+        94
+      ],
+      "figure_numbers": [
+        2,
+        21,
+        54,
+        85
+      ]
+    },
+    {
+      "id": 41,
+      "name": "Typed Composition and Readout Adapters",
+      "description": "Record which output fields provide the input sort needed by a subsequent operation.",
+      "stable_ids": [
+        47,
+        86,
+        91,
+        95
+      ],
+      "figure_numbers": [
+        19,
+        77,
+        82,
+        86
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Functional Dependence versus Recovery",
+      "description": "Test held-fixed sensitivity separately from reconstruction and statistical association.",
+      "stable_ids": [
+        22,
+        34,
+        58,
+        91,
+        96
+      ],
+      "figure_numbers": [
+        11,
+        36,
+        42,
+        82,
+        87
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Resource-bearing Formation Paths",
+      "description": "Separate the existence of a formed arrangement from its successful later operation.",
+      "stable_ids": [
+        47,
+        89,
+        95,
+        97
+      ],
+      "figure_numbers": [
+        19,
+        80,
+        86,
+        88
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Attracting Orbits and Normalization",
+      "description": "Identify which dimensions and phases are not fixed by attraction to a common orbit form.",
+      "stable_ids": [
+        13,
+        18,
+        64,
+        98,
+        3
+      ],
+      "figure_numbers": [
+        21,
+        22,
+        23,
+        55,
+        89
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Finite Samples and Model Identification",
+      "description": "Use competing rules to test what a limited report can establish.",
+      "stable_ids": [
+        38,
+        75,
+        83,
+        99
+      ],
+      "figure_numbers": [
+        10,
+        66,
+        74,
+        90
+      ]
+    },
+    {
+      "id": 46,
+      "name": "Task-sufficient Minimal Reports",
+      "description": "Compute the equivalence classes defined by the queries that must be answered.",
+      "stable_ids": [
+        22,
+        46,
+        91,
+        96,
+        100
+      ],
+      "figure_numbers": [
+        11,
+        18,
+        82,
+        87,
+        91
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Question-dependent Report Sufficiency",
+      "description": "Specify the new answer before deciding whether a prior report contains enough information.",
+      "stable_ids": [
+        22,
+        46,
+        100,
+        101
+      ],
+      "figure_numbers": [
+        11,
+        18,
+        91,
+        92
+      ]
+    },
+    {
+      "id": 48,
+      "name": "Closed versus Open Records",
+      "description": "Distinguish stipulated absence from unknown or unreported membership.",
+      "stable_ids": [
+        53,
+        75,
+        101,
+        102
+      ],
+      "figure_numbers": [
+        31,
+        66,
+        92,
+        93
+      ]
+    },
+    {
+      "id": 49,
+      "name": "Typed Relations and Derived Claims",
+      "description": "Use a declared carrier and typed membership to compute the answer being sought.",
+      "stable_ids": [
+        30,
+        75,
+        91,
+        103
+      ],
+      "figure_numbers": [
+        30,
+        66,
+        82,
+        94
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Coarse-path Lifting and Common Witnesses",
+      "description": "Check whether locally valid edges share compatible intermediate realizations.",
+      "stable_ids": [
+        23,
+        47,
+        99,
+        104
+      ],
+      "figure_numbers": [
+        12,
+        19,
+        90,
+        95
+      ]
+    },
+    {
+      "id": 51,
+      "name": "Charge Transformations and Field Reports",
+      "description": "Keep source values, spatial geometry, and vector-field readout distinct.",
+      "stable_ids": [
+        4,
+        15,
+        20,
+        105
+      ],
+      "figure_numbers": [
+        47,
+        51,
+        96,
+        97
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Four-region Cue Classification",
+      "description": "Evaluate overlap and coverage on the same carrier as membership changes over time.",
+      "stable_ids": [
+        1,
+        30,
+        102,
+        106
+      ],
+      "figure_numbers": [
+        1,
+        30,
+        93,
+        98
+      ]
+    },
+    {
+      "id": 53,
+      "name": "Constrained Transfer and Feasibility",
+      "description": "Check the receiving admissible class after transporting a mathematical minimum.",
+      "stable_ids": [
+        27,
+        51,
+        80,
+        107
+      ],
+      "figure_numbers": [
+        9,
+        28,
+        71,
+        99
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Period-obstructed Commuting Maps",
+      "description": "Test exact preservation of temporal updates, not only a similarity of labels.",
+      "stable_ids": [
+        17,
+        25,
+        94,
+        108
+      ],
+      "figure_numbers": [
+        2,
+        4,
+        85,
+        100
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Carrier Restriction and Reclassification",
+      "description": "Keep predicate extensions and admitted carrier separate when recomputing a profile.",
+      "stable_ids": [
+        1,
+        106,
+        109
+      ],
+      "figure_numbers": [
+        1,
+        98,
+        101
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Composition of Involutions",
+      "description": "Use the inverse formula and a commutation test before claiming the composition self-undoes.",
+      "stable_ids": [
+        17,
+        94,
+        108,
+        110
+      ],
+      "figure_numbers": [
+        2,
+        85,
+        100,
+        102
+      ]
+    },
+    {
+      "id": 57,
+      "name": "Correction Witnesses and Propagation",
+      "description": "Retain the counterexample, changed claim, and qualifications through dependent summaries.",
+      "stable_ids": [
+        80,
+        89,
+        111
+      ],
+      "figure_numbers": [
+        71,
+        80,
+        103
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Fixed Points of Involutions",
+      "description": "Test two-step return separately from the existence or absence of fixed points.",
+      "stable_ids": [
+        17,
+        94,
+        108,
+        112
+      ],
+      "figure_numbers": [
+        2,
+        85,
+        100,
+        104
+      ]
+    },
+    {
+      "id": 59,
+      "name": "Opposite Effects and Noninverse Updates",
+      "description": "Opposite signs of change require a separate test of inverse action.",
+      "stable_ids": [
+        20,
+        89,
+        110,
+        113
+      ],
+      "figure_numbers": [
+        47,
+        80,
+        102,
+        105
+      ]
+    },
+    {
+      "id": 60,
+      "name": "Inverse Image versus Inverse Function",
+      "description": "Distinguish a set-valued preimage from an inverse map requiring bijectivity.",
+      "stable_ids": [
+        26,
+        34,
+        100,
+        114
+      ],
+      "figure_numbers": [
+        6,
+        42,
+        91,
+        106
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Quantifier Order and Witness Scope",
+      "description": "Determine whether one witness must serve the entire carrier.",
+      "stable_ids": [
+        21,
+        99,
+        103,
+        115
+      ],
+      "figure_numbers": [
+        8,
+        90,
+        94,
+        107
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Map Inversion versus State Iteration",
+      "description": "Keep operations on functions separate from the dynamics of their state inputs.",
+      "stable_ids": [
+        17,
+        108,
+        110,
+        116
+      ],
+      "figure_numbers": [
+        2,
+        100,
+        102,
+        108
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Orbit Partitions and Acting Families",
+      "description": "Distinguish equal class counts from equal orbits and memberships.",
+      "stable_ids": [
+        17,
+        25,
+        112,
+        117
+      ],
+      "figure_numbers": [
+        2,
+        4,
+        104,
+        109
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Observation Delay and Feedback Stability",
+      "description": "Keep available history and update law beside each gain interval.",
+      "stable_ids": [
+        18,
+        48,
+        52,
+        118
+      ],
+      "figure_numbers": [
+        20,
+        21,
+        29,
+        110
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Pairwise Projections and Joint Constraints",
+      "description": "Test whether complete lower-order reports retain the global relation.",
+      "stable_ids": [
+        21,
+        75,
+        100,
+        119
+      ],
+      "figure_numbers": [
+        8,
+        66,
+        91,
+        111
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Carrier Expansion and Record Status",
+      "description": "Separate new admitted cases from new information about old cases.",
+      "stable_ids": [
+        102,
+        106,
+        109,
+        120
+      ],
+      "figure_numbers": [
+        93,
+        98,
+        101,
+        112
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Inverse Notation across Carriers",
+      "description": "Distinguish function inversion, inverse image, converse, and numerical reciprocal.",
+      "stable_ids": [
+        26,
+        114,
+        116,
+        121
+      ],
+      "figure_numbers": [
+        6,
+        106,
+        108,
+        113
+      ]
+    },
+    {
+      "id": 68,
+      "name": "Question-directed Index Routes",
+      "description": "Select terms and source locators by the question rather than a shared label alone.",
+      "stable_ids": [
+        100,
+        103,
+        121,
+        122
+      ],
+      "figure_numbers": [
+        91,
+        94,
+        113,
+        114
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Witness and Evidential Scope",
+      "description": "Keep what was read apart from further empirical or interpretive claims.",
+      "stable_ids": [
+        83,
+        99,
+        111,
+        123
+      ],
+      "figure_numbers": [
+        74,
+        90,
+        103,
+        115
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Displayed Theorems and Formal Checking",
+      "description": "Separate an established set identity from the proposed machine-checking record.",
+      "stable_ids": [
+        99,
+        103,
+        111,
+        124
+      ],
+      "figure_numbers": [
+        90,
+        94,
+        103,
+        116
+      ]
+    }
+  ],
+  "family_reassignment_13": {
+    "stable_18": {
+      "from": "Preserve",
+      "to": "Respond",
+      "reason": "Stability, feedback and attraction concern responses to update, not simply invariant conservation."
+    }
+  }
+}

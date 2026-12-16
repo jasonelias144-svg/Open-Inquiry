@@ -1,0 +1,69 @@
+\documentclass[11pt,tikz,border=6pt]{standalone}
+\usepackage{fontspec}
+\setmainfont{DejaVu Serif}
+\setsansfont{DejaVu Sans}
+\usepackage{unicode-math}
+\setmathfont{STIXTwoMath-Regular.otf}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\tikzset{
+  TOO diagram node/.style={draw=black,line width=.45pt,rounded corners=1.5pt,
+    inner xsep=7pt,inner ysep=5pt,font=\small\sffamily,align=center},
+  TOO diagram arrow/.style={-{Stealth[length=5pt,width=4pt]},line width=.5pt},
+  TOO diagram edge/.style={line width=.5pt},
+  TOO diagram label/.style={font=\footnotesize\sffamily,inner sep=2pt}}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[TOO diagram node] (M) at (-2.6,0) {Mira};
+\node[TOO diagram node] (S) at (2.6,0) {Sol};
+\node[TOO diagram node] (P) at (0,-2.25) {Proposal \(p\)};
+\draw[TOO diagram arrow] (M.north) to[out=55,in=125]
+  node[TOO diagram label,above,pos=.5]{sends-to} (S.north);
+\draw[TOO diagram arrow] (M.east) --
+  node[TOO diagram label,above,pos=.5]{trusts} (S.west);
+\draw[TOO diagram arrow] (S.south west) to[out=205,in=-25]
+  node[TOO diagram label,below,pos=.5]{approval-condition} (M.south east);
+\draw[TOO diagram arrow] (M.south west) to[out=-115,in=165]
+  node[TOO diagram label,left,pos=.53]{supports} (P.west);
+\draw[TOO diagram arrow] (S.south east) to[out=-65,in=15]
+  node[TOO diagram label,right,pos=.53]{opposes} (P.east);
+\end{tikzpicture}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[TOO diagram node] (w) at (0,0) {Assembly \(w\)};
+\node[TOO diagram node] (m) at (-1.65,-1.35) {Module \(m\)};
+\node[TOO diagram node] (c) at (2.15,-1.35) {Component \(c\)};
+\node[TOO diagram node] (a) at (-3.2,-2.7) {Component \(a\)};
+\node[TOO diagram node] (b) at (-.1,-2.7) {Component \(b\)};
+\draw[TOO diagram arrow] (w) -- (m);
+\draw[TOO diagram arrow] (w) -- (c);
+\draw[TOO diagram arrow] (m) -- (a);
+\draw[TOO diagram arrow] (m) -- (b);
+\end{tikzpicture}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={inner sep=5pt,font=\normalsize}]
+\node (H) at (0,1.5) {\(H\)};
+\node (A) at (-2.7,0) {\(A\)};
+\node (D) at (-.9,0) {\(D\)};
+\node (B) at (.9,0) {\(B\)};
+\node (C) at (2.7,0) {\(C\)};
+\node (O) at (0,-1.5) {\(\{0\}\)};
+\foreach \atom in {A,D,B,C}{
+  \draw[TOO diagram edge] (H) -- (\atom);
+  \draw[TOO diagram edge] (\atom) -- (O);
+}
+\end{tikzpicture}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[TOO diagram node] (C) at (-2.8,.8) {Carrier \(x(t)\)};
+\node[TOO diagram node] (U) at (-2.8,-.8) {Control \(m(t)\)};
+\node[TOO diagram node] (M) at (0,0) {Multiply};
+\node[TOO diagram node] (F) at (2.5,0) {Filter \(\mathcal F\)};
+\node[TOO diagram node] (S) at (4.8,0) {Sum};
+\node[TOO diagram node] (Y) at (7.3,0) {Output \(y(t)\)};
+\node[TOO diagram node] (D) at (6.05,-1.9) {Delay \(T\)\\and gain \(g\)};
+\draw[TOO diagram arrow] (C) -- (M);
+\draw[TOO diagram arrow] (U) -- (M);
+\draw[TOO diagram arrow] (M) -- (F);
+\draw[TOO diagram arrow] (F) -- (S);
+\draw[TOO diagram arrow] (S) -- (Y);
+\draw[TOO diagram arrow] (Y.south) |- (D.east);
+\draw[TOO diagram arrow] (D.west) -| (S.south);
+\end{tikzpicture}
+\end{document}

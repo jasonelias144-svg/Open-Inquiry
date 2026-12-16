@@ -1,0 +1,148 @@
+# Every web address in Master 19, checked 2026-11-20 with curl (follow redirects, 30 s); non-200 ones again through a web-fetch route.
+status	url	note
+200	https://arxiv.org/abs/1304.1115	works
+200	https://arxiv.org/abs/1609.06408	works
+200	https://arxiv.org/abs/2005.06418	works
+200	https://arxiv.org/abs/2204.07240	works
+200	https://arxiv.org/abs/2303.11385	works
+200	https://arxiv.org/abs/cond-mat/0012164	works
+200	https://arxiv.org/html/cond-mat/0012164v6	works
+200	https://arxiv.org/pdf/0804.3401	works
+200	https://arxiv.org/pdf/1703.00477	works
+200	https://arxiv.org/pdf/1704.03293	works
+200	https://arxiv.org/pdf/quant-ph/0406196	works
+200	https://arxiv.org/pdf/quant-ph/9508027	works
+200	https://arxiv.org/pdf/quant-ph/9605034	works
+200	https://arxiv.org/pdf/quant-ph/9701001	works
+200	https://authors.library.caltech.edu/records/9zps0-nn320	works
+200	https://brennantranslation.wordpress.com/2013/05/25/the-taiji-classics/	works
+200	https://creativecommons.org/publicdomain/zero/1.0/	works
+200	https://cs.brown.edu/people/jsavage/book/pdfs/ModelsOfComputation_Chapter3.pdf	works
+200	https://cs.brown.edu/people/jsavage/book/pdfs/ModelsOfComputation_Chapter8.pdf	works
+200	https://davidtong.org/pdfs/teaching/classical-dynamics/clas2.pdf	works
+200	https://davidtong.org/pdfs/teaching/fluid-mechanics/fluids1.pdf	works
+200	https://davidtong.org/pdfs/teaching/fluid-mechanics/fluids2.pdf	works
+200	https://davidtong.org/pdfs/teaching/fluid-mechanics/fluids3.pdf	works
+200	https://davidtong.org/teaching/classical-dynamics/dynhtml/S2	works
+200	https://doi.org/10.35662/unine-thesis-2116	works
+200	https://home.cern/cern-experiment-improves-precision-of-antiproton-mass-measurement-with-new-innovative-cooling-technique/	works
+200	https://home.cern/science/physics/antimatter/	works
+200	https://home.cern/science/physics/standard-model/	works
+200	https://homepages.cwi.nl/~rdewolf/qcnotes.pdf	works
+403	https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.39.1201	NOT CONFIRMED: refused automated requests (HTTP 403), by both routes
+200	https://link.springer.com/article/10.1007/s42452-020-04062-6	works
+200	https://link.springer.com/book/10.1007/978-3-032-13067-9	works
+200	https://metaphor.ethz.ch/x/2026/fs/401-2464-00L/newex/ps9sol.pdf	works
+000	https://msp.ucsd.edu/techniques/latest/book-html/node109.html	NOT CONFIRMED: not reached from this environment: TLS through the session proxy failed (self-signed certificate in chain); a second route (web fetch) got HTTP 503
+000	https://msp.ucsd.edu/techniques/latest/book-html/node129.html	NOT CONFIRMED: not reached from this environment: TLS through the session proxy failed (self-signed certificate in chain); a second route (web fetch) got HTTP 503
+000	https://msp.ucsd.edu/techniques/latest/book-html/node148.html	NOT CONFIRMED: not reached from this environment: TLS through the session proxy failed (self-signed certificate in chain); a second route (web fetch) got HTTP 503
+000	https://msp.ucsd.edu/techniques/latest/book-html/node47.html	NOT CONFIRMED: not reached from this environment: TLS through the session proxy failed (self-signed certificate in chain); a second route (web fetch) got HTTP 503
+000	https://msp.ucsd.edu/techniques/latest/book-html/node77.html	NOT CONFIRMED: not reached from this environment: TLS through the session proxy failed (self-signed certificate in chain); a second route (web fetch) got HTTP 503
+000	https://msp.ucsd.edu/techniques/latest/book-html/node79.html	NOT CONFIRMED: not reached from this environment: TLS through the session proxy failed (self-signed certificate in chain); a second route (web fetch) got HTTP 503
+200	https://musictheory.pugetsound.edu/mt21c/FugueAnalysis.html	works
+200	https://musictheory.pugetsound.edu/mt21c/MelodicAlteration.html	works
+200	https://musictheory.pugetsound.edu/mt21c/PassingTones.html	works
+200	https://musictheory.pugetsound.edu/mt21c/Suspension.html	works
+200	https://ocw.mit.edu/courses/2-003sc-engineering-dynamics-fall-2011/pages/lagrange-equations/	works
+200	https://ocw.mit.edu/courses/2-29-numerical-fluid-mechanics-spring-2015/16669ec637efae8468b8a85049bfbaf8_MIT2_29S15_Lecture18.pdf	works
+200	https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c1/c1s1/	works
+200	https://ocw.mit.edu/courses/6-004-computation-structures-spring-2017/pages/c8/c8s1/	works
+200	https://ocw.mit.edu/courses/6-441-information-theory-spring-2016/184197ca5d5418da2415d37e929860b9_MIT6_441S16_chapter_2.pdf	works
+200	https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter30.pdf	works
+200	https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/432d23acf0bce355921a8b9a4eefb0b6_MIT8_03SCF16_Lec13.pdf	works
+200	https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/782069da3820fc514c10c26ae0c15b01_MIT8_03SCF16_Text_Ch2.pdf	works
+200	https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/e4278fad9bdd90bc05f163fd7f670f65_MIT8_03SCF16_Lec9.pdf	works
+200	https://ocw.mit.edu/courses/8-06-quantum-physics-iii-spring-2018/439fc15f7ed10dd76c69dc3f7fea600e_MIT8_06S18ch2.pdf	works
+200	https://openlibrary.org/works/OL3027006W/Opposition	works
+200	https://openstax.org/books/university-physics-volume-1/pages/10-6-torque	works
+200	https://openstax.org/books/university-physics-volume-1/pages/11-2-angular-momentum	works
+200	https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium	works
+200	https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations	works
+200	https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law	works
+200	https://openstax.org/books/university-physics-volume-1/pages/7-1-work	works
+200	https://openstax.org/books/university-physics-volume-1/pages/7-4-power	works
+200	https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy	works
+200	https://openstax.org/books/university-physics-volume-1/pages/9-1-linear-momentum	works
+200	https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions	works
+200	https://openstax.org/books/university-physics-volume-1/pages/9-3-conservation-of-linear-momentum	works
+200	https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves	works
+200	https://openstax.org/books/university-physics-volume-2/pages/16-4-momentum-and-radiation-pressure	works
+200	https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law	works
+200	https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field	works
+200	https://openstax.org/books/university-physics-volume-2/pages/7-3-calculations-of-electric-potential	works
+200	https://openstax.org/books/university-physics-volume-2/pages/7-4-determining-field-from-potential	works
+200	https://openstax.org/books/university-physics-volume-3/pages/1-7-polarization	works
+200	https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf	works
+200	https://people.maths.ox.ac.uk/dellar/MMP_NonNewt_HT23.pdf	works
+200	https://physics.nist.gov/cgi-bin/Ionization/atom.php?element=H	works
+200	https://plato.stanford.edu/entries/square/	works
+200	https://quantummaterials.uniandes.edu.co/research/resonant-ultrasound-spectroscopy-rus	works
+200	https://quantummechanics.ucsd.edu/ph130a/130_notes/node361.html	works
+200	https://quantummechanics.ucsd.edu/ph130a/130_notes/node98.html	works
+200	https://ratmachines.com/philosophy/i-ching/appendix-5	works
+200	https://ratmachines.com/philosophy/i-ching/hexagram-63	works
+200	https://ratmachines.com/philosophy/i-ching/hexagram-64	works
+200	https://research.rug.nl/en/publications/the-condition-for-dynamic-stability/	works
+200	https://satyori.com/source-texts/tao-te-ching/11/	works
+200	https://satyori.com/source-texts/tao-te-ching/2/	works
+200	https://satyori.com/source-texts/tao-te-ching/22/	works
+200	https://satyori.com/source-texts/tao-te-ching/40/	works
+200	https://satyori.com/source-texts/tao-te-ching/42/	works
+200	https://satyori.com/source-texts/tao-te-ching/8/	works
+403	https://sciencedemonstrations.fas.harvard.edu/presentations/chladni-plates	NOT CONFIRMED: refused automated requests (HTTP 403), by both routes
+200	https://sethares.engr.wisc.edu/papers/consance.html	works
+200	https://sites.unimi.it/carati/didattica/fondamenti/BirkhoffVanNeumann.pdf	works
+200	https://sulukpress.com/books/the-music-of-life-hazrat-inayat-khan-book-sufism-effects-sound/	works
+200	https://thinksrs.com/downloads/pdfs/applicationnotes/Lock-In%20Basics.pdf	works
+200	https://underactuated.mit.edu/humanoids.html	works
+200	https://underactuated.mit.edu/limit_cycles.html	works
+200	https://underactuated.mit.edu/multibody.html	works
+200	https://underactuated.mit.edu/simple_legs.html	works
+200	https://underactuated.mit.edu/trajopt.html	works
+403	https://us.macmillan.com/books/9781250619297/thekybalion/	NOT CONFIRMED: refused automated requests (HTTP 403), by both routes
+403	https://viva.pressbooks.pub/openmusictheory/chapter/species-counterpoint/	NOT CONFIRMED: refused automated requests (HTTP 403), by both routes
+200	https://web.cs.miami.edu/home/burt/learning/csc595.251/Bernstein-Vazirani-QTM.pdf	works
+200	https://web.mit.edu/fluids-modules/www/potential_flows/LecturesHTML/lec09/lecture9.html	works
+000	https://web.stanford.edu/~boyd/cvxbook/bv_cvxslides.pdf	NOT CONFIRMED: not reached from this environment: TLS through the session proxy failed (self-signed certificate in chain); a second route (web fetch) got HTTP 503
+200	https://worrydream.com/refs/Bennett_1973_-_Logical_Reversibility_of_Computation.pdf	works
+200	https://www.cs.virginia.edu/~robins/Turing_Paper_1936.pdf	works
+200	https://www.damtp.cam.ac.uk/user/tong/sft/sfthtml/S1.html	works
+200	https://www.damtp.cam.ac.uk/user/tong/sft/sfthtml/S2.html	works
+200	https://www.dsprelated.com/freebooks/filters/Stability_Revisited.html	works
+200	https://www.energy.gov/science/doe-explainsprotons	works
+200	https://www.energy.gov/science/doe-explainsquantum-chromodynamics	works
+200	https://www.energy.gov/science/doe-explainsthe-weak-force	works
+403	https://www.feynmanlectures.caltech.edu/II_19.html	NOT CONFIRMED: refused automated requests (HTTP 403), by both routes
+403	https://www.feynmanlectures.caltech.edu/II_20.html	NOT CONFIRMED: refused automated requests (HTTP 403), by both routes
+503	https://www.gutenberg.org/files/216/216-h/216-h.htm	NOT CONFIRMED: HTTP 503 with Retry-After 21600 (rate limit), by both routes
+503	https://www.gutenberg.org/files/55108/55108-h/55108-h.htm	NOT CONFIRMED: HTTP 503 with Retry-After 21600 (rate limit), by both routes
+200	https://www.lorenzdemey.eu/papers	works
+200	https://www.marxists.org/admin/books/hegels-logic/Hegels-Logic.pdf	works
+200	https://www.marxists.org/reference/archive/hegel/works/sl/slessenc.htm	works
+200	https://www.mathnet.ru/eng/fssc12	works
+200	https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-a4.pdf	works
+200	https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/	works
+200	https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/alto.ily	works
+200	https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/soprano.ily	works
+200	https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusIV/contrapunctusIV-a4.pdf	works
+200	https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusIV/contrapunctusIV.ly	works
+200	https://www.nist.gov/atomic-clocks/how-atomic-clocks-work/beams-atoms-first-atomic-clocks	works
+200	https://www.nist.gov/pml/atomic-spectra-database	works
+200	https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-7-rules-and-style-conventions-expressing-values	works
+200	https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-8	works
+200	https://www.nobelprize.org/uploads/2018/06/kosterlitz-lecture-slides.pdf	works
+200	https://www.onlineclarity.co.uk/learn/beginners/change/	works
+200	https://www.onlineclarity.co.uk/learn/beginners/trace-the-changes/	works
+000	https://www.phys.lsu.edu/faculty/tohline/phys4412/howto/hologram.html	NOT CONFIRMED: not reached from this environment: TLS through the session proxy failed (self-signed certificate in chain); a second route (web fetch) got HTTP 503
+200	https://www.preskill.caltech.edu/ph219/chap2_15.pdf	works
+200	https://www.preskill.caltech.edu/ph219/chap3_15.pdf	works
+200	https://www.preskill.caltech.edu/ph229/notes/chap4_01.pdf	works
+403	https://www.sciencedirect.com/science/article/pii/S001999586590241X	NOT CONFIRMED: refused automated requests (HTTP 403), by both routes
+200	https://www.terpconnect.umd.edu/~nchopra/Publications_files/cdc05_Chopra.pdf	works
+200	https://www.vrin.fr/livre/9782711600731/structures-intellectuelles	works
+200	https://www.w3.org/TR/audio-eq-cookbook/	works
+200	https://yangfamilytaichi.com/2015/08/27/standing-on-one-leg/	works
+200	https://yangfamilytaichi.com/2015/08/28/empty-stance-of-yang-family-tai-chi-chuan/	works
+200	https://yangfamilytaichi.com/2015/08/29/bow-stance-of-traditional-yang-family-tai-chi-chuan/	works
+200	https://yangfamilytaichi.com/2017/03/26/the-body-shape-of-traditional-yang-family-tai-chi-chuan-ii/	works
+200	https://yangfamilytaichi.com/2019/08/28/the-ten-essentials-of-tai-chi-chuan/	works

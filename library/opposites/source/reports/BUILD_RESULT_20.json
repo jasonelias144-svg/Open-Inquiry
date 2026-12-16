@@ -1,0 +1,42 @@
+{
+  "revision": 20,
+  "master_file": "source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+  "master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "locked_master_sha256": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+  "final_master_mode": true,
+  "initial_measured_locators_match_final_master": true,
+  "initial_measured_locators_match_input_atlas": true,
+  "zero_locator_changes": true,
+  "atlas_overlay_report": "reports/ATLAS_OVERLAY_CHECK_20.json",
+  "overlay_iterations": 1,
+  "editions": {
+    "Volume_I": {
+      "name": "Volume_I",
+      "phase": "initial",
+      "pages": 343,
+      "console": "logs/Volume_I_initial_pass3.console.log",
+      "pdf_sha256": "5b8a9e816dd96ce3d8db8d664b98329a24ca7b526358b3d1dd48acb5cf058744"
+    },
+    "Volume_III": {
+      "name": "Volume_III",
+      "phase": "overlay_1",
+      "pages": 383,
+      "console": "logs/Volume_III_overlay_1_pass3.console.log",
+      "pdf_sha256": "fba3262f0a0a65c82244baaf2e3a952e82ffb0b420691e5f849e29791e19aed5"
+    },
+    "Volume_II": {
+      "name": "Volume_II",
+      "phase": "initial",
+      "pages": 411,
+      "console": "logs/Volume_II_initial_pass3.console.log",
+      "pdf_sha256": "4f27c2d07617a5582defb6d841b0d128f8e98924899ae0c3de64f293e13947ba"
+    },
+    "Complete_Master": {
+      "name": "Complete_Master",
+      "phase": "overlay_1",
+      "pages": 1123,
+      "console": "logs/Complete_Master_overlay_1_pass3.console.log",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d"
+    }
+  }
+}

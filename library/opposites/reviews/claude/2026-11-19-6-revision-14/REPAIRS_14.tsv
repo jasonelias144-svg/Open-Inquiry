@@ -1,0 +1,168 @@
+line	reason	before (as the line read after the automatic steps)	after
+2614	a DOI set as mathematics	\(10.1016/S0019-9958(65)90241-X\)	10.1016/S0019-9958(65)90241-X
+8649	subscript lost	and s0, with codomain W0, is	and \(s_{0}\), with codomain \(W_{0}\), is
+9290	space lost	For example,16/x	For example, \(16/x\)
+9332	subscript lost	Solution from z0	Solution from \(z_{0}\)
+9335	subscript lost	\(e^t\) z0	\(e^{t}z_{0}\)
+9500	a Unicode superscript or subscript inside a formula	\(T⁶=\mathrm{id}_{H}\)	\(T^{6}=\mathrm{id}_{H}\)
+9698	subscript lost	with x1 the bottom line and x6 the top line	with \(x_{1}\) the bottom line and \(x_{6}\) the top line
+9698	space lost	calculations,0 denotes	calculations, 0 denotes
+9700	subscript lost	(x1,x2,x3)	\((x_{1},x_{2},x_{3})\)
+9700	subscript lost	(x4,x5,x6)	\((x_{4},x_{5},x_{6})\)
+9789	space lost	For example,100001 is fixed by R;100100 is fixed by S;	For example, 100001 is fixed by R; 100100 is fixed by S;
+10236	blackboard letter lost; subscript lost	the real field R, the complex field C, and the binary field \(F2=\{0,1\}\). In F2,	the real field \(\mathbb{R}\), the complex field \(\mathbb{C}\), and the binary field \(\mathbb{F}_{2}=\{0,1\}\). In \(\mathbb{F}_{2}\),
+10240	subscript lost	vectors v1,…,vk	vectors \(v_{1},\ldots,v_{k}\)
+10345	blackboard letter lost	\(R^{2}\)	\(\mathbb{R}^{2}\)
+10349	subscript lost	| e1 and \(-e1\) |	| \(e_{1}\) and \(-e_{1}\) |
+10350	subscript lost	| e1 and e2 |	| \(e_{1}\) and \(e_{2}\) |
+10351	subscript lost	| e1 and \(e1+e2\) |	| \(e_{1}\) and \(e_{1}+e_{2}\) |
+10365	blackboard letter lost	\(C^{2}\)	\(\mathbb{C}^{2}\)
+10376	subscript lost	The pairs e0,e1 and \(e+\),\(e-\) are	The pairs \(e_{0},e_{1}\) and \(e_{+},e_{-}\) are
+10376	subscript lost	But ⟨e0,\(e+\rangle=1/\sqrt{2}\)	But \(\langle e_{0},e_{+}\rangle=1/\sqrt{2}\)
+10382	blackboard letter lost	In C viewed over R with product Re(ūv), 1 and i are orthogonal. As vectors over C they	In \(\mathbb{C}\) viewed over \(\mathbb{R}\) with product \(\operatorname{Re}(\bar{u}v)\), \(1\) and \(i\) are orthogonal. As vectors over \(\mathbb{C}\) they
+10400	subscript lost	pair e1,e2 to (1,0),(1,1)	pair \(e_{1},e_{2}\) to \((1,0),(1,1)\)
+10412	subscript lost	basis e1,…,ek of E	basis \(e_{1},\ldots,e_{k}\) of E
+10412	v pulled into the subscript	\(v-P_{Ev}\)	\(v-P_{E}v\)
+10416	blackboard letter lost	\(R^{2}\)	\(\mathbb{R}^{2}\)
+10432	span broken in an earlier markup round; subscript and blackboard F lost	\(V2=F2^{6}, a\) six-dimensional	\(V_{2}=\mathbb{F}_{2}^{6}\), a six-dimensional
+10457	blackboard letter lost; subscript lost	\(x=110000, B(x,x)=1+1=0\) in F2.	\(x=110000\), \(B(x,x)=1+1=0\) in \(\mathbb{F}_{2}\).
+10463	subscript lost	\(B(C0,Ce1)=1\), since Ce1 has	\(B(C0,Ce_{1})=1\), since \(Ce_{1}\) has
+10471	blackboard letter lost	form \(C^{64}\)	form \(\mathbb{C}^{64}\)
+10471	blackboard letter lost	\to C\)	\to\mathbb{C}\)
+11030	set braces not escaped, so they do not print	\(R_{k}={(u,v):(u,k,v)\in R}\)	\(R_{k}=\{(u,v):(u,k,v)\in R\}\)
+11256	blackboard letter lost	\(R^{2}\)	\(\mathbb{R}^{2}\)
+11358	subscript lost	the order x1,x2,x3.	the order \(x_{1},x_{2},x_{3}\).
+11378	subscript lost	fixing x1 and x2 requires	fixing \(x_{1}\) and \(x_{2}\) requires
+11493	subscript lost	scope {x1,x2,x3}.	scope \(\{x_{1},x_{2},x_{3}\}\).
+11501	subscript lost	coordinates w1,w2,w3.	coordinates \(w_{1},w_{2},w_{3}\).
+11533	subscript lost	Grouping (x1,x2,x3) as	Grouping \((x_{1},x_{2},x_{3})\) as
+11695	subscript lost	Rotate θ2 to zero.	Rotate \(\theta_{2}\) to zero.
+11892	subscript x lost	\(fx(a)=u\), \(fx(b)=v\), and \(fx(c)=t\)	\(f_{x}(a)=u\), \(f_{x}(b)=v\), and \(f_{x}(c)=t\)
+12153	blackboard letter lost	\(R^{2}\)	\(\mathbb{R}^{2}\)
+12347	subscript lost	initial e0,	initial \(e_{0}\),
+12386	subscript lost	sequence y0,...,yn,	sequence \(y_{0},\ldots,y_{n}\),
+12611	subscript lost	Write x1,...,x6 in	Write \(x_{1},\ldots,x_{6}\) in
+13688	set braces not escaped, so they do not print	\(X_{0}={u,v,w}\)	\(X_{0}=\{u,v,w\}\)
+14200	space lost	Nature Neuroscience 14,217–223(2011),	Nature Neuroscience 14, 217–223 (2011),
+14458	kets written with >	\(|0>=(1,0)^T\) and \(|1>=(0,1)^T\), and write \(|ij>=|i>\otimes|j>\)	\(|0\rangle=(1,0)^{T}\) and \(|1\rangle=(0,1)^{T}\), and write \(|ij\rangle=|i\rangle\otimes|j\rangle\)
+14510	kets written with >	\(|00>\) and \(|11>\)	\(|00\rangle\) and \(|11\rangle\)
+14512	kets written with >	exchanges \(|00>\) with \(|11>\)	exchanges \(|00\rangle\) with \(|11\rangle\)
+14512	kets written with >	\(|\Phi+>\)	\(|\Phi^{+}\rangle\)
+14512	kets written with >	on \(|00>\) and \(|11>\)	on \(|00\rangle\) and \(|11\rangle\)
+14527	kets written with >; sqrt written as a word	\(|\Phi+>\) and \(|\Phi->=(|00>-|11>)/\operatorname{sqrt}(2)\)	\(|\Phi^{+}\rangle\) and \(|\Phi^{-}\rangle=(|00\rangle-|11\rangle)/\sqrt{2}\)
+15090	sqrt written as a word	\(r_{*}=sqrt(\mu/g)\)	\(r_{*}=\sqrt{\mu/g}\)
+15244	sqrt written as a word	\(r_{*}=sqrt(\mu/g)\)	\(r_{*}=\sqrt{\mu/g}\)
+15455	accent written as the word "dot" in a subscript	\(\theta_{1_{dot}}=\Omega+\dot{\Delta}/2\) and \(\theta_{2_{dot}}=\Omega-\dot{\Delta}/2\)	\(\dot{\theta}_{1}=\Omega+\dot{\Delta}/2\) and \(\dot{\theta}_{2}=\Omega-\dot{\Delta}/2\)
+15504	accent written as the word "dot" in a subscript	\(\theta_{1_{dot}}=1.6-0.3=1.3\) and \(\theta_{2_{dot}}=1.0+0.3=1.3\)	\(\dot{\theta}_{1}=1.6-0.3=1.3\) and \(\dot{\theta}_{2}=1.0+0.3=1.3\)
+16342	accent typed as a combining mark, which the maths font cannot place	\(ẍ=\omega_{0}^{2}(x-p)+a_{ext}\)	\(\ddot{x}=\omega_{0}^{2}(x-p)+a_{\mathrm{ext}}\)
+16463	accent typed as a combining mark, which the maths font cannot place	\(m_{I}=R-|\xî|-\varepsilon\)	\(m_{I}=R-|\hat{\xi}|-\varepsilon\)
+16545	accent written as the word "dot" in a subscript	\(\xi=x+x_{dot}/\omega_{0}\)	\(\xi=x+\dot{x}/\omega_{0}\)
+16585	accent typed as a combining mark, which the maths font cannot place	\(I_{t}=[\xî-w(t),\xî+w(t)]\)	\(I_{t}=[\hat{\xi}-w(t),\hat{\xi}+w(t)]\)
+16621	accent typed as a combining mark, which the maths font cannot place	\(H_{A}=A-|\xî|\)	\(H_{A}=A-|\hat{\xi}|\)
+16696	accent typed as a combining mark, which the maths font cannot place	\(c(t)=p_{0}+(\xî-p_{0})e^{\omega_{0}t}\)	\(c(t)=p_{0}+(\hat{\xi}-p_{0})e^{\omega_{0}t}\)
+16698	accent typed as a combining mark, which the maths font cannot place	\(\xîe^{\omega_{0}t}\)	\(\hat{\xi}e^{\omega_{0}t}\)
+16885	a Unicode superscript or subscript inside a formula	\(J_{T}=∫_{0}ᵀu(t)^{2}dt\)	\(J_{T}=\int_{0}^{T}u(t)^{2}\,dt\)
+17122	letter pulled into the subscript	\(b_{i2}^i\)	\(b_{i}2^{i}\)
+17660	square pulled into the subscript	\(\mu_{F²}\)	\(\mu_{F}^{2}\)
+17708	a DOI set as mathematics	\(10.1016/S0019-9958(65)90241-X\)	10.1016/S0019-9958(65)90241-X
+17914	space lost	\(a=0.2,b=0.8, U=0.6,V=0\),while	\(a=0.2\), \(b=0.8\), \(U=0.6\), \(V=0\), while
+18065	blackboard letter lost	In \(C^{3}\)	In \(\mathbb{C}^{3}\)
+18065	blackboard letter lost	Only in \(C^{2}\)	Only in \(\mathbb{C}^{2}\)
+18081	v pulled into the subscript	\(P_{Mv}\) and \((I-P_{M})v\)	\(P_{M}v\) and \((I-P_{M})v\)
+18365	f pulled into the subscript	\(f=P_{Ef}+(I-P_{E})f\)	\(f=P_{E}f+(I-P_{E})f\)
+18365	f pulled into the subscript	both f and \(P_{Ef}\) belong	both f and \(P_{E}f\) belong
+18493	space lost	Mathematics 37(4)(1936),823–843.	Mathematics 37(4) (1936), 823–843.
+18493	space lost	here;no complete	here; no complete
+18495	space lost	Chapter 3,“Foundations II: Measurement and Evolution,”updated	Chapter 3, “Foundations II: Measurement and Evolution,” updated
+18631	letter pulled into the subscript	\((I+r_{xX} + r_{yY} + r_{zZ})/2\)	\((I+r_{x}X+r_{y}Y+r_{z}Z)/2\)
+18678	letter pulled into the subscript	\(\sigma_{a} = a_{xX} + a_{yY} + a_{zZ}\)	\(\sigma_{a}=a_{x}X+a_{y}Y+a_{z}Z\)
+18986	subscript lost	b0,…,\(b_{n−1}\)	\(b_{0},\ldots,b_{n-1}\)
+19017	space lost	the interval\([-T,T]\). A window from\(-T-1\) through	the interval \([-T,T]\). A window from \(-T-1\) through
+19083	space lost	series 2,42(1936–37),230–265.	series 2, 42 (1936–37), 230–265.
+19319	a word set as mathematics; space lost	approximated \(within2^{−m}\) in time	approximated within \(2^{-m}\) in time
+19352	space lost	Development 17(6)(1973),525–532.	Development 17(6) (1973), 525–532.
+19354	space lost	Computing 26(5)(1997),1411–1473.	Computing 26(5) (1997), 1411–1473.
+19354	space lost	construction,63-page	construction, 63-page
+19376	space lost	amplitude 1;1/2 and	amplitude 1; 1/2 and
+19505	a word set as mathematics; space lost	is 4, \(since2^4\)≡1 mod 15 and	is 4, since \(2^{4}\equiv1 \pmod{15}\) and
+19507	text set as mathematics; space lost	Use \(a16-s\)tate first register	Use a 16-state first register
+19567	space lost	because\(2^{2}\) \(mod15=4\)	because \(2^{2}\bmod 15=4\)
+19567	space lost	because\(2^{4}\) \(mod15=1\)	because \(2^{4}\bmod 15=1\)
+19571	a word set as mathematics; space lost	the \(value2^{r/2}=4\) is	the value \(2^{r/2}=4\) is
+19617	space lost	9605034v1,23 May 1996	9605034v1, 23 May 1996
+19619	space lost	9508027v2,25 January 1996	9508027v2, 25 January 1996
+19621	space lost	version 6,27 August 2026	version 6, 27 August 2026
+19785	a word set as mathematics; space lost	Schmidt \(rank2^m\).	Schmidt rank \(2^{m}\).
+19858	space lost	0804.3401v1,21 April	0804.3401v1, 21 April
+19860	space lost	0406196v5,18 June	0406196v5, 18 June
+19862	space lost	9701001v1,1 January	9701001v1, 1 January
+19864	space lost	§§13.2,20.2–20.3	§§13.2, 20.2–20.3
+20239	space lost	At\(+a\) \(e_{x}\),	At \(+a e_{x}\),
+20239	space lost	At\(-a\) \(e_{x}\),	At \(-a e_{x}\),
+20326	backslash of \parallel lost	\(F_{parallel} = F_{1←2}\cdot\hat{d} = k_{e}\) \(q_{1}q_{2}/r^{2}\)	\(F_{\parallel}=F_{1\leftarrow2}\cdot\hat{d}=k_{e}q_{1}q_{2}/r^{2}\)
+20326	backslash of \parallel lost	\(F_{x} = F_{parallel}(\hat{d})_x\)	\(F_{x}=F_{\parallel}(\hat{d})_{x}\)
+20711	letter pulled into the subscript	\(\Delta p=G_{pL}\)	\(\Delta p=G_{p}L\)
+20772	plus sign pulled into the subscript	\(q_{\varepsilon} = q_{*+\varepsilon}\eta\)	\(q_{\varepsilon}=q_{*}+\varepsilon\eta\)
+20827	accent written as the word "dot" in a subscript; span broken in an earlier markup round	\(K+U=m\) \(x_{dot}^{2}/2+kx^{2}/2\)	\(K+U=m\dot{x}^{2}/2+kx^{2}/2\)
+20938	accent written as the word "dot" in a subscript	rate c \(x_{dot}^{2}\)	rate \(c\dot{x}^{2}\)
+20951	letter pulled into the subscript	\(g_{nN}=0\)	\(g_{n}N=0\)
+20951	letter pulled into the subscript	\mu_{fN}	\mu_{f}N
+20964	accent written as the word "dot" in a subscript; span broken in an earlier markup round	| \(E_{loss}=∫c\) \(x_{dot}^{2}dt\) |	| \(E_{\mathrm{loss}}=\int c\dot{x}^{2}\,dt\) |
+21006	units set as mathematics	\(J\cdot m\)	J·m
+21035	blackboard letter lost	\(L^{2}(R^{3})\)	\(L^{2}(\mathbb{R}^{3})\)
+21094	subscript H lost (compare the next paragraph)	\(\psi_{aH}\)	\(\psi_{a_H}\)
+21096	exponent broken in an earlier markup round	\(∇^{2}e^(-r/a)=(a^{-2}-2/(ar))e^{-r/a}\)	\(\nabla^{2}e^{-r/a}=(a^{-2}-2/(ar))e^{-r/a}\)
+21096	subscript H lost	E_{1}\psi_{aH}	E_{1}\psi_{a_H}
+21392	letter pulled into the subscript	\(\Delta p=G_{pL}\)	\(\Delta p=G_{p}L\)
+21396	letter pulled into the subscript	\partial_{xU}(y)	\partial_{x}U(y)
+21418	units set as mathematics	\(U_{0}=5\times10^{-4} m/s=0.5\) mm/s	\(U_{0}=5\times10^{-4}\) m/s = 0.5 mm/s
+21443	letter pulled into the subscript	\rho\partial_{tU}	\rho\partial_{t}U
+21502	letter pulled into the subscript	\partial_{tF}	\partial_{t}F
+21508	letter pulled into the subscript	\partial_{xp}	\partial_{x}p
+21508	letter pulled into the subscript	\(\Delta p=G_{pL}\)	\(\Delta p=G_{p}L\)
+21539	letter pulled into the subscript	\(U'=-G_{py}/\mu\)	\(U'=-G_{p}y/\mu\)
+21539	letter pulled into the subscript	\mu U'=-G_{py}	\mu U'=-G_{p}y
+21541	letter pulled into the subscript	\(\tau_{xy}(h)=-G_{ph}\)	\(\tau_{xy}(h)=-G_{p}h\)
+21541	letter pulled into the subscript	\(-\tau_{xy}(-h)=-G_{ph}\)	\(-\tau_{xy}(-h)=-G_{p}h\)
+21608	letter pulled into the subscript	\(G_{ph}=10^{-3}\)	\(G_{p}h=10^{-3}\)
+21610	a Unicode superscript or subscript inside a formula	\times10⁻⁷\) W	\times10^{-7}\) W
+22074	square pulled into the subscript	\(\omega_{n²}\)	\(\omega_{n}^{2}\)
+22130	letter pulled into the subscript	\omega_{nt}	\omega_{n}t
+22154	units set as mathematics	\(2.5\times10^{-5}\pi^{2} J\)	\(2.5\times10^{-5}\pi^{2}\) J
+22174	letter pulled into the subscript	\(\omega=c_{wk}\)	\(\omega=c_{w}k\)
+22187	square pulled into the subscript	\nu_{P²})]	\nu_{P}^{2})]
+22187	units set as mathematics	B has units \(N\cdot m\).	B has units N·m.
+22359	accent typed as a combining mark, which the maths font cannot place	\(P̄_{max}=F_{d}^{2}/(2c)\)	\(\bar{P}_{\max}=F_{d}^{2}/(2c)\)
+22431	square pulled into the subscript	\(\Omega_{A^{2}}=-0.28\) s⁻²	\(\Omega_{A}^{2}=-0.28\) s⁻²
+22825	accent typed as a combining mark, which the maths font cannot place	\(X̂=X/X_{ref}\)	\(\hat{X}=X/X_{\mathrm{ref}}\)
+22933	accent typed as a combining mark, which the maths font cannot place; exponent broken in an earlier markup round	\(\prod Ā_i^(w_{i}\))	\(\prod\bar{A}_{i}^{w_{i}}\)
+22996	accent typed as a combining mark, which the maths font cannot place	\(K̃=(\pi/2)K_{R}\)	\(\tilde{K}=(\pi/2)K_{R}\)
+23727	space lost	notes 50,54 and 79–83	notes 50, 54 and 79–83
+23741	space lost	Härtel,1885	Härtel, 1885
+23915	space lost	Härtel,1885	Härtel, 1885
+24085	space lost	Härtel,1885	Härtel, 1885
+24120	space lost	Minor third,3 semitones	Minor third, 3 semitones
+24121	space lost	Minor tenth,15 semitones	Minor tenth, 15 semitones
+24122	space lost	Minor ninth,13 semitones	Minor ninth, 13 semitones
+24123	space lost	Major sixth,9 semitones	Major sixth, 9 semitones
+24124	space lost	Octave,12 semitones	Octave, 12 semitones
+24125	space lost	Major third,4 semitones	Major third, 4 semitones
+24141	span broken in an earlier markup round; space lost	The A3 begins at \(u=1, B3\) at \(u=1\)½ and C4 at \(u=2\). B3 occupies the interval[1½,2),	The A3 begins at \(u=1\), B3 at \(u=1\tfrac{1}{2}\) and C4 at \(u=2\). B3 occupies the interval \([1\tfrac{1}{2},2)\),
+24273	the word "note" lost, as the other eleven citations show	Existing 85 supplies	Existing note 85 supplies
+24273	the word "note" lost, as the other eleven citations show	Existing 87 is	Existing note 87 is
+24275	space lost	America 94(3),1218–1228(1993).	America 94(3), 1218–1228 (1993).
+24298	accent typed as a combining mark, which the maths font cannot place	\(\varphi̇=\omega_{c} + k_{f}\) m |	\(\dot{\varphi}=\omega_{c}+k_{f}m\) |
+24357	letter pulled into the subscript	k_{fm}(t)	k_{f}m(t)
+24359	dot accent misplaced	\(\betȧ(t)\sin(\omega_m t)\)	\(\dot{\beta}(t)\sin(\omega_m t)\)
+24387	brackets under the root	\(0.5/\sqrt{[}1+(330/440)^{2}]=0.400\)	\(0.5/\sqrt{1+(330/440)^{2}}=0.400\)
+24388	brackets under the root	\(0.5/\sqrt{[}1+(550/440)^{2}]\approx0.312\)	\(0.5/\sqrt{1+(550/440)^{2}}\approx0.312\)
+24650	space lost	lengths 1,2,3,or 6.	lengths 1, 2, 3, or 6.
+24722	a Unicode superscript or subscript inside a formula; set braces not escaped, so they do not print	\(x=(x_{1},…,x₆)\in\mathcal H={0,1}⁶\)	\(x=(x_{1},\ldots,x_{6})\in\mathcal{H}=\{0,1\}^{6}\)
+24763	subscript joined to the marked name	\(F_{e}_{1}\)	\(F_{e_{1}}\)
+28535	accent typed as a combining mark, which the maths font cannot place	\(ŷ=y(1+f)\)	\(\hat{y}=y(1+f)\)
+32192	a unit equation set as mathematics	\(2 m=200\) cm	2 m=200 cm
+32748	square pulled into the subscript	\rho_{K^{2}}=id	\rho_{K}^{2}=\mathrm{id}
+33646	subscript n+1 broken in an earlier markup round	\(e_{n+}_{1}=(1-k)e_{n}\) on ℝ,	\(e_{n+1}=(1-k)e_{n}\) on \(\mathbb{R}\),
+33830	letter pulled into the subscript	-2k_{eq}/a^{2}	-2k_{e}q/a^{2}
+34378	the entry now has two authors and was revised on 19 May 2025	| Terence Parsons, “The Traditional Square of Opposition,” Stanford Encyclopedia of Philosophy |	| Terence Parsons and Graziana Ciola, “The Traditional Square of Opposition,” Stanford Encyclopedia of Philosophy (first published 1997; substantive revision 2025) |
+34380	the thesis has a DOI, which resolves to the same record	https://libra.unine.ch/entities/publication/e0a976e3-ed71-4c17-aeee-4370e4ea718c	https://doi.org/10.35662/unine-thesis-2116

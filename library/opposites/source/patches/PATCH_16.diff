@@ -1,0 +1,2999 @@
+--- a/source/A_Mathematical_Theory_of_Opposites_Master_15.txt
++++ b/source/A_Mathematical_Theory_of_Opposites_Master_16.txt
+@@ -185,6 +185,8 @@
+ 
+ The text comprises twelve parts and thirteen reference appendices. Its subjects include logical relations, mathematical transformations, representations, dynamic systems, physical models, artistic and philosophical texts, practical choices, and methods of inquiry.
+ 
++Definitions and proved results in the chapters carry a label in bold, such as Definition 14.1.1 or Result 14.6.1. The number gives the section and the place within it: Definition 14.1.1 is the first labelled statement of Section 14.1. A result is proved in the text from the assumptions it states. Section 20.3 sets out the full status key. Appendix G records selected results, and their register numbers follow the label, as in Result 14.6.1 (G02). Examples keep their EX names. Interpretations, applications, and open questions carry no label; their wording says what they are.
++
+ Part I — The Field of Opposition
+ Chapters 1–9
+ 
+@@ -389,6 +391,7 @@
+ total source charge and the electric field at a point answer different
+ questions.
+ 
++**Definition 1.2.1.**
+ We call an arrangement of represented things, their relations, and
+ relevant conditions a configuration. Depending on the subject, its
+ description may need positions, magnitudes, connections, resources,
+@@ -1245,8 +1248,9 @@
+ that the two color descriptions exclude overlap across the original
+ collection, much less across every possible card.
+ 
++**Result 3.6.1 (G03).**
+ A separate comparison shows what restriction preserves. Retain the
+-complementary pair A and \(X\setminus A\). For any \(U\subseteq X\),
++complementary pair \(A\) and \(X\setminus A\). For any \(U\subseteq X\),
+ 
+ \[
+ (X\setminus A)\cap U=U\setminus(A\cap U).
+@@ -1474,6 +1478,7 @@
+ No selected member can be both \(a\) and \(b\). But the selected card
+ could be \(c\) or \(d\), making both claims false.
+ 
++**Definition 4.2.1.**
+ For this classical fragment, we call a pair contrary when its
+ categories exclude one another but leave some admitted case
+ outside both. Here the categories are
+@@ -4002,6 +4007,7 @@
+ 
+ 10.1 The Active Carrier
+ 
++**Definition 10.1.1.**
+ A carrier is a declared set of cases.
+ Its members may be counters, people, events,
+ values, configurations, or other specified things.
+@@ -4024,6 +4030,7 @@
+ say what counts as one case and how cases
+ are identified.
+ 
++**Definition 10.1.2.**
+ The active carrier is the collection over
+ which the present claim ranges. It need not
+ include everything represented elsewhere
+@@ -4112,6 +4119,7 @@
+ classification. Other constructions may
+ use it explicitly.
+ 
++**Result 10.3.1.**
+ The convention also matters for self-pairing.
+ If \((A,A)\) were complementary, exclusion
+ would require \(A=\varnothing\), while
+@@ -4123,6 +4131,7 @@
+ 
+ 10.4 Sorts Within a Working Description
+ 
++**Definition 10.4.1.**
+ A sort declares the kind of input or object
+ an expression is intended to use.
+ 
+@@ -4300,7 +4309,10 @@
+ 
+ Applicability can also depend
+ on eligibility within a broader
+-sort. Suppose a property is defined
++sort.
++
++**Definition 10.7.1.**
++Suppose a property is defined
+ only for cases in \(E\subseteq X\).
+ Its eligible lack is the remainder
+ within \(E\), not automatically
+@@ -4328,6 +4340,7 @@
+ 
+ 10.8 Retain the Relevant Context
+ 
++**Definition 10.8.1.**
+ A context holds the conditions
+ needed to interpret the present claim.
+ 
+@@ -4500,9 +4513,11 @@
+ red-feature condition and \(Q\) the selected
+ blue-feature condition.
+ 
++**Definition 11.1.1.**
+ A bearer is something to which a condition
+ is attributed. Here the bearers are counters.
+ 
++**Definition 11.1.2.**
+ A property is the feature being attributed
+ under the interpretation. A predicate is
+ the expression through which that condition
+@@ -4513,6 +4528,7 @@
+ Supplying \(b\) gives \(P(b)\), a complete
+ claim under the fixed context.
+ 
++**Definition 11.1.3.**
+ An assertion puts a claim forward.
+ Considering or displaying \(P(d)\) as
+ an example need not assert that it is true.
+@@ -4535,6 +4551,7 @@
+ 
+ 11.2 Predicates and Their Extensions
+ 
++**Definition 11.2.1.**
+ The extension of a unary predicate is
+ the set of admitted objects satisfying it.
+ Unary means that the predicate has one
+@@ -4683,6 +4700,7 @@
+ 
+ 11.5 Relations Have Argument Places
+ 
++**Definition 11.5.1.**
+ A predicate can have more than
+ one argument place. A binary
+ predicate expresses a relation
+@@ -4725,6 +4743,7 @@
+ reverses those sorts and fails
+ the present declaration.
+ 
++**Definition 11.5.2.**
+ The number of argument places
+ is called the relation's arity.
+ The order and expected kinds
+@@ -5026,6 +5045,7 @@
+ \(A,B\subseteq X\), retaining the same case
+ and declared context for their evaluation.
+ 
++**Definition 12.1.1.**
+ Define:
+ 
+ | Region | Set | Membership condition |
+@@ -5071,6 +5091,7 @@
+ in \(R_{01}\). When \(x\notin B\),
+ it lies in \(R_{00}\).
+ 
++**Result 12.2.1.**
+ The classical membership decisions exhaust
+ the possibilities. Therefore every admitted
+ case lies in at least one region:
+@@ -5113,6 +5134,7 @@
+ \quad\text{whenever }(i,j)\ne(k,l).
+ \]
+ 
++**Result 12.3.1 (G01).**
+ Together with coverage, this proves
+ that every case belongs to exactly
+ one of the four labelled regions.
+@@ -5162,6 +5184,7 @@
+ model gives no case contradictory
+ membership answers.
+ 
++**Result 12.4.1.**
+ Realizing all four regions requires
+ at least four distinct cases,
+ because each case occupies exactly
+@@ -5224,6 +5247,7 @@
+ |A\cup B|=n_{10}+n_{01}+n_{11}.
+ \]
+ 
++**Result 12.5.1.**
+ The shared cases appear in each
+ separate predicate count, but
+ only once in the union count.
+@@ -5250,6 +5274,7 @@
+ 
+ 12.6 Which Membership Patterns Occur?
+ 
++**Definition 12.6.1.**
+ Define the membership indicator
+ \(\mathbf1_A(x)\) to be \(1\)
+ when \(x\in A\), and \(0\)
+@@ -5269,6 +5294,7 @@
+ region. The map need not use
+ all four available labels.
+ 
++**Definition 12.6.2.**
+ Write the realized membership
+ profile as
+ 
+@@ -5288,6 +5314,7 @@
+ on whether \(R_{11}\) and
+ \(R_{00}\) are empty.
+ 
++**Result 12.6.3 (G05).**
+ Allowing the carrier and predicates
+ to vary without further restrictions,
+ there are fifteen possible nonempty
+@@ -5422,6 +5449,7 @@
+ set does not create a fifth
+ membership region.
+ 
++**Result 12.8.1 (G16).**
+ Unknown and neither thus
+ require different evidence.
+ Neither requires both negative
+@@ -5638,6 +5666,7 @@
+ interpreted by \(A,B\subseteq X\).
+ Retain their context throughout each test.
+ 
++**Definition 13.1.1.**
+ Exclusion means
+ 
+ \[
+@@ -5652,6 +5681,7 @@
+ \neg\bigl(P(x)\land Q(x)\bigr).
+ \]
+ 
++**Definition 13.1.2.**
+ Coverage means
+ 
+ \[
+@@ -6044,6 +6074,7 @@
+ R^V_{ij}=R_{ij}\cap V.
+ \]
+ 
++**Result 13.8.1.**
+ If the original both
+ region is empty, every
+ restricted both region
+@@ -6068,6 +6099,7 @@
+ original counterexamples
+ intact on \(X\).
+ 
++**Result 13.8.2.**
+ Enlargement behaves differently.
+ If old memberships are
+ preserved, an existing both
+@@ -6095,6 +6127,7 @@
+ The complement case deserves
+ an explicit general identity.
+ 
++**Result 13.9.1.**
+ Suppose \(B_0=X\setminus A_0\).
+ For \(V\subseteq X\), restrict
+ both extensions consistently:
+@@ -6238,6 +6271,7 @@
+ \(P,Q\) with extensions \(A,B\subseteq X\). Each predicate has a definite truth
+ answer at every admitted case.
+ 
++**Definition 14.1.1.**
+ Define the exclusion flag \(E\) and coverage flag \(C\) by
+ 
+ \[
+@@ -6269,7 +6303,10 @@
+ 
+ A class definition specifies conditions. A realization supplies a carrier and
+ extensions satisfying them. Many different pairs can realize the complementary
+-definition. Each fixed, fully interpreted pair receives exactly one row of the
++definition.
++
++**Result 14.2.1.**
++Each fixed, fully interpreted pair receives exactly one row of the
+ table.
+ 
+ The proof is short. Under the retained classical interpretation, either
+@@ -6316,6 +6353,7 @@
+ The third covers every case and shares \(b,c\). The fourth retains both kinds
+ of counterexample: \(b\) defeats exclusion and \(d\) defeats coverage.
+ 
++**Result 14.3.1.**
+ All four combinations are therefore realizable on one common carrier, even
+ with distinct, nonempty poles. This is an explicit realization result for the
+ declared collection of pairs. It supplies no probability distribution over that
+@@ -6382,6 +6420,7 @@
+ The class is determined by the emptiness of \(R_{11}\) and \(R_{00}\).
+ It leaves the occupancy of \(R_{10}\) and \(R_{01}\) open.
+ 
++**Result 14.5.1.**
+ Consequently, a class is coarser than the occupied-region profile. On a
+ sufficiently large carrier, the fifteen nonempty profiles divide among the
+ four classes as follows:
+@@ -6411,6 +6450,7 @@
+ 
+ 14.6 Population, Distinctness, and Complementarity
+ 
++**Result 14.6.1 (G02).**
+ Exclusion and coverage together are equivalent to relative complementation:
+ 
+ \[
+@@ -6530,6 +6570,7 @@
+ Statistical independence asks a different question after a probability model
+ has been supplied.
+ 
++**Definition 14.9.1.**
+ For a finite illustration, assign weights \(w(x)\geq0\) to the cases with
+ \(\sum_{x\in X}w(x)=1\). Define the probability of a subset by adding its
+ weights. The events \(A,B\) are independent exactly when
+@@ -6615,6 +6656,7 @@
+ 
+ 15.1 Signatures and Ordered Tuples
+ 
++**Definition 15.1.1.**
+ An \(n\)-argument relation, for an integer \(n\geq1\), has \(n\) argument
+ positions. Its signature declares the sort expected at each position. For
+ carriers \(X_1,\ldots,X_n\), its extension has the form
+@@ -6744,13 +6786,17 @@
+ The indices preserve which message and event the slice concerns. Keeping the
+ whole indexed family retains the original transfer memberships.
+ 
++**Definition 15.4.1.**
+ For any binary relation \(R\subseteq X\times Y\), define its converse by
+ 
+ \[
+ R^\smile=\{(y,x)\in Y\times X:(x,y)\in R\}.
+ \]
+ 
+-The argument sorts change places with the positions. Applying the definition
++The argument sorts change places with the positions.
++
++**Result 15.4.2.**
++Applying the definition
+ twice gives
+ 
+ \[
+@@ -6762,6 +6808,8 @@
+ so \((R^\smile)^\smile=R\).
+ 
+ Every binary relation has a converse, including empty and symmetric relations.
++
++**Definition 15.4.3.**
+ For a relation on one common carrier, symmetry is the additional condition
+ \(R=R^\smile\).
+ 
+@@ -6822,6 +6870,7 @@
+ (\text{Mira},\text{trusts},\text{Sol}).
+ \]
+ 
++**Result 15.6.1 (G06).**
+ A function assigning one kind in \(K\) to each retained ordered person-pair
+ cannot preserve both as separate kinds. Its one output would have to select
+ one. A family of binary relations, the displayed typed triples, or a function
+@@ -6899,6 +6948,7 @@
+ receiving only those projections receives the same input for both relations.
+ It cannot uniquely recover both different originals.
+ 
++**Result 15.8.1 (G07).**
+ This proves a precise limit: pairwise projections on the original coordinates
+ do not determine every joint relation. Some relations do equal the conjunction
+ of their projected pair conditions. Such a decomposition requires a proof or
+@@ -7142,6 +7192,7 @@
+ The universal conditional holds, and \(Q(b)\) is true, while \(P(b)\) is
+ false.
+ 
++**Definition 16.5.1.**
+ Semantic consequence makes the wider range explicit. Write
+ \(\Gamma\models_{\mathcal K}\psi\) when every model in the admitted class
+ \(\mathcal K\), under every suitable assignment of free variables, satisfies
+@@ -7320,6 +7371,7 @@
+ \(\varphi:X\to\{0,1\}\). Asserting that the condition holds at \(x\) claims
+ \(\varphi(x)=1\).
+ 
++**Definition 17.1.1.**
+ An action label \(u\) belongs to an action carrier \(U\). To describe what it
+ can do, specify an availability set \(\operatorname{Avail}(x)\subseteq U\)
+ and a transition rule on admitted pairs:
+@@ -7369,6 +7421,7 @@
+ 
+ 17.3 Effects Relative to an Observable
+ 
++**Definition 17.3.1.**
+ Choose a real-valued observable \(q:X\to\mathbb R\). For an admitted pair,
+ define
+ 
+@@ -7416,6 +7469,7 @@
+ person can speak individually, but \((\text{speak},\text{speak})\) is
+ excluded by the shared slot.
+ 
++**Result 17.4.1 (G17).**
+ Individual availability therefore does not establish joint compatibility.
+ The actors, timing, and shared constraint supply the test. The compatible
+ speaking/listening profile also shows that opposed role descriptions need not
+@@ -7460,6 +7514,7 @@
+ | Modeled result | An outcome fixed or permitted by the declared rule and conditions |
+ | Recorded result | Evidence about the particular event and resulting state |
+ 
++**Definition 17.6.1.**
+ To allow several modeled outcomes, replace the deterministic result by a
+ nonempty set \(\operatorname{Post}(x,u)\subseteq X\) for each admitted pair.
+ Possible success means
+@@ -7744,12 +7799,14 @@
+ Retaining the negative real inputs would add the fixed value \(-1\); the real
+ logarithmic chart used here does not cover that part of the domain.
+ 
++**Definition 18.5.1.**
+ More generally, for positive dimensionless \(a,b\), define
+ 
+ \[
+ R_{a,b}(x)=\frac{ab}{x}.
+ \]
+ 
++**Result 18.5.2.**
+ It exchanges \(a\) and \(b\), and
+ 
+ \[
+@@ -7770,6 +7827,7 @@
+ 
+ 18.6 A Physical Reciprocal Map under Two Normalizations
+ 
++**Definition 18.6.1.**
+ If \(\ell\) is a positive length, \(1/\ell\) has dimension inverse length.
+ To define an inversion taking lengths to lengths, choose a positive length
+ \(\ell_c\) and set
+@@ -7826,6 +7884,7 @@
+ \(x'\geq\alpha c+\beta\). For \(\alpha<0\), the corresponding inequality
+ reverses. The predicate must be transported along with the coordinate.
+ 
++**Result 18.7.1.**
+ An operation must be transported too. The old reflection \(x\mapsto-x\)
+ becomes
+ 
+@@ -7978,6 +8037,7 @@
+ 
+ 19.1 Four Questions in the Record
+ 
++**Definition 19.1.1.**
+ Formation asks whether an expression follows the declared grammar, arity, and
+ sort rules. Applicability asks whether the relevant admission conditions hold.
+ Truth asks whether an admitted claim holds under its interpretation. Evidence
+@@ -8100,6 +8160,7 @@
+ \(K\) of complete classical interpretations compatible with the current
+ record. Keep the language and reference conditions fixed.
+ 
++**Definition 19.6.1.**
+ Call the sentence settled true relative to \(K\) if every candidate makes it
+ true, and settled false if every candidate makes it false. It is unresolved
+ when some candidate makes it true and another makes it false.
+@@ -8212,7 +8273,10 @@
+ 
+ 20.2 Definitions and Assumptions
+ 
+-A stipulative definition introduces a meaning. For subsets \(A\) and \(B\) of a carrier \(X\), we can define relative complementarity by
++A stipulative definition introduces a meaning.
++
++**Definition 20.2.1.**
++For subsets \(A\) and \(B\) of a carrier \(X\), we can define relative complementarity by
+ 
+ \[
+ \operatorname{Comp}_X(A,B)
+@@ -8238,7 +8302,7 @@
+ 
+ 20.3 The Status Key
+ 
+-The following labels will identify contributions in the text and result register. A record can use several labels when it states what each applies to.
++The following labels identify contributions in the result register and in the records of later chapters. In the running text, definitions and proved results carry the words Definition and Result, in bold and numbered by section. A record can use several labels when it states what each applies to.
+ 
+ | Label | Contribution | What must remain available |
+ | --- | --- | --- |
+@@ -8281,8 +8345,12 @@
+ 
+ 20.5 A Conditional Result: Exact Coarse Dynamics
+ 
+-EX05 provides a result with conditions worth preserving. Let \(X\) and \(Y\) be nonempty sets, let \(F:X\to X\) and \(h:X\to Y\) be total maps, and suppose \(h\) is surjective. The fiber over \(y\) is the collection of fine states with \(h(x)=y\).
++EX05 provides a result with conditions worth preserving. Let \(X\) and \(Y\) be nonempty sets, let \(F:X\to X\) and \(h:X\to Y\) be total maps, and suppose \(h\) is surjective.
+ 
++**Definition 20.5.1.**
++The fiber over \(y\) is the collection of fine states with \(h(x)=y\).
++
++**Definition 20.5.2.**
+ Define the fiber condition:
+ 
+ \[
+@@ -8292,7 +8360,8 @@
+ \qquad(x,x'\in X).
+ \]
+ 
+-Proposition 20.A. There is a unique total map \(T:Y\to Y\) satisfying
++**Result 20.5.3 (G08).**
++There is a unique total map \(T:Y\to Y\) satisfying
+ 
+ \[
+ h\circ F=T\circ h
+@@ -8315,6 +8384,7 @@
+ 
+ Surjectivity supplies a preimage. The fiber condition makes the value independent of the selected preimage. Thus \(T\) is a total, well-defined map, and its definition gives the required equation. Any other map satisfying that equation must take the same value at every \(y\), again by surjectivity. This proves uniqueness.
+ 
++**Result 20.5.4.**
+ Induction then gives
+ 
+ \[
+@@ -8339,10 +8409,11 @@
+ | \(c\) | 1 | \(d\) | 2 |
+ | \(d\) | 2 | \(d\) | 2 |
+ 
+-Here \(X=\{a,b,c,d\}\) and \(Y=\{0,1,2\}\). The states \(b\) and \(c\) lie in the same fiber but have different coarse successors. The fiber condition fails, so Proposition 20.A excludes an exact deterministic \(T\) for these \(F\) and \(h\).
++Here \(X=\{a,b,c,d\}\) and \(Y=\{0,1,2\}\). The states \(b\) and \(c\) lie in the same fiber but have different coarse successors. The fiber condition fails, so Result 20.5.3 excludes an exact deterministic \(T\) for these \(F\) and \(h\).
+ 
+ An existential quotient can still admit an edge \(y\to z\) whenever some fine state in the fiber over \(y\) projects to \(z\) after one update. It admits \(0\to1\) through \(a\to b\) and \(1\to2\) through \(c\to d\). Nevertheless, the path \(0\to1\to2\) has no fine lift: \(a\) is the only initial preimage of 0, and its trajectory begins \(a,b,b\).
+ 
++**Result 20.6.1.**
+ This is an exact finite counterexample to an unrestricted assertion that every path assembled from those quotient edges has a fine lift. Its verification can receive RES and CHK. It does not refute the exact-map result, because its aggregation fails that result's fiber condition.
+ 
+ A counterexample must satisfy the hypotheses of the claim it challenges and fail its conclusion. The label “counterexample” cannot replace those checks. Equally, an unsuccessful or flawed attempted verification should be recorded as such, rather than being credited with the force of a sound completed argument.
+@@ -8361,7 +8432,8 @@
+ 
+ The symbol \(\sim\) means that the ratio of each side to its stated leading expression tends to one.
+ 
+-Proposition 20.B. For a real exponent \(r\),
++**Result 20.7.1.**
++For a real exponent \(r\),
+ 
+ \[
+ a(\varepsilon)^r b(\varepsilon)
+@@ -8387,6 +8459,7 @@
+ b=B\varepsilon^{-\alpha}(1+v).
+ \]
+ 
++**Result 20.7.2.**
+ If \(|u|\),\(|v|\leq\delta<1\) throughout a stated regime, then
+ 
+ \[
+@@ -8399,6 +8472,7 @@
+ 
+ The amplitudes remain in the answer. Changing \(A\) or \(B\) changes the finite constant. Dividing by \(A^rB\) normalizes the limit to one; that normalization does not establish that the original constant is universal. Invariance needs a specified family of transformations or parameter changes. Dynamic stability needs a stated evolution and perturbation question.
+ 
++**Result 20.7.3.**
+ A literal algebra containing an infinite element raises a further question. In an ordinary ring, distributivity and additive cancellation imply
+ 
+ \[
+@@ -8417,14 +8491,14 @@
+ | Result | A unique total \(T:Y\to Y\) with \(h\circ F=T\circ h\) exists if and only if \(h\circ F\) is constant on every fiber of \(h\). |
+ | Conditions | \(X\) and \(Y\) are nonempty sets; \(F:X\to X\) and \(h:X\to Y\) are total; \(h\) is surjective. |
+ | Status | RES. The four-state failure case is separately verified by CHK. |
+-| Support | Proposition 20.A and its necessity, construction, and uniqueness arguments in §20.5. |
++| Support | Result 20.5.3 and its necessity, construction, and uniqueness arguments in §20.5. |
+ | Consequence | For every \(x\) and every nonnegative integer \(n\), \(h(F^{n}(x))=T^{n}(h(x))\); every exact coarse orbit lifts from every compatible initial preimage. |
+ | Boundary witness | §20.6 supplies an aggregation failing the fiber condition and a quotient path without a lift. |
+ | Application question | Do the intended system's states, update, and aggregation satisfy the declared assumptions? No external implementation is established by this entry. |
+ 
+ Surjectivity matters to the compressed claim. If \(h\) omits a point of \(Y\), the equation does not constrain \(T\) there, so uniqueness on all of \(Y\) can fail. Totality matters to updating every admitted state. The fiber condition matters to existence. Removing these conditions changes the result.
+ 
+-A companion entry R20.02 can record Proposition 20.B as RES, retain positivity and the two asymptotic assumptions, give \(A^rB\) as the finite limit at \(r=\beta/\alpha\), and point to §20.7. Its error-bound subentry receives RES and APP with the \(\delta\) condition attached. Neither entry receives EMP merely because its variables can be given physical names.
++A companion entry R20.02 can record Result 20.7.1 as RES, retain positivity and the two asymptotic assumptions, give \(A^rB\) as the finite limit at \(r=\beta/\alpha\), and point to §20.7. Its error-bound subentry receives RES and APP with the \(\delta\) condition attached. Neither entry receives EMP merely because its variables can be given physical names.
+ 
+ A supporting locator should lead to the actual proof, checked table, observation record, or source passage. A chapter title or an unexplained status badge is insufficient when it leaves the reader unable to inspect the support.
+ 
+@@ -8457,6 +8531,7 @@
+ 
+ 21.1 Directional Reversal
+ 
++**Definition 21.1.1.**
+ Let \(V\) be a real vector space. Define directional reversal by the additive inverse:
+ 
+ \[
+@@ -8481,6 +8556,7 @@
+ 
+ 21.2 Relational Converse
+ 
++**Definition 21.2.1.**
+ Let \(R\subseteq X\times Y\) be a binary relation. Define its converse by
+ 
+ \[
+@@ -8527,6 +8603,7 @@
+ 
+ 21.4 Inverse Functions and Two Restoration Identities
+ 
++**Definition 21.4.1.**
+ Let \(X\) and \(Y\) be nonempty sets and \(f:X\to Y\) a total function. A total function \(g:Y\to X\) is a two-sided inverse of \(f\) when
+ 
+ \[
+@@ -8539,7 +8616,8 @@
+ 
+ These are claims about entire declared carriers. Restoring one selected input establishes neither universal identity. An application outside a map's domain must first be diagnosed as inadmissible.
+ 
+-Proposition 21.A. A total function has a two-sided inverse exactly when it is bijective, and that inverse is unique.
++**Result 21.4.2.**
++A total function has a two-sided inverse exactly when it is bijective, and that inverse is unique.
+ 
+ For injectivity, suppose \(f(x_{1})=f(x_{2})\). Applying \(g\) and using the first identity gives \(x_{1}=x_{2}\). For surjectivity, take any \(y\in Y\). The second identity writes \(y=f(g(y))\), so \(y\) lies in the image of \(f\).
+ 
+@@ -8553,10 +8631,12 @@
+ 
+ Thus \(g=h\), and we write \(g=f^{-1}\).
+ 
++**Result 21.4.3.**
+ The graph of any function has a relational converse. That converse is the graph of a total function \(Y\to X\) precisely when \(f\) is bijective: surjectivity supplies a predecessor for each \(y\), and injectivity makes it unique. Converse is therefore available in cases where an inverse function is not.
+ 
+ 21.5 Left and Right Inverses
+ 
++**Definition 21.5.1.**
+ The two identities can be required separately.
+ 
+ | Relative to \(f:X\to Y\) | Required equation | Necessary property of \(f\) |
+@@ -8579,6 +8659,7 @@
+ 
+ Regard the same successor rule instead as \(j:\mathbb{N}_{0}\to\{1,2,3,\ldots\}\). It is now bijective, with inverse \(k(m)=m-1\). The revised codomain is part of the revised result.
+ 
++**Result 21.5.2.**
+ If a left inverse \(l\) and a right inverse \(s\) exist for the same \(f\) and carriers, they coincide:
+ 
+ \[
+@@ -8686,7 +8767,7 @@
+ | Take relational converse | \(R\subseteq X\times Y\) | Exchange argument positions and sorts | \((R^{\mathrm{op}})^{\mathrm{op}}=R\) |
+ | Invert a map | Total \(f:X\to Y\) | Construct \(g:Y\to X\) satisfying both identities | \(g\circ f=\mathrm{id}_{X}\) and \(f\circ g=\mathrm{id}_{Y}\) |
+ 
+-The definition of converse receives DEF, and its double-application law receives RES by the membership argument in §21.2. Proposition 21.A receives RES under its stated total-map and carrier conditions. The projection supplies a finite counterexample to unrestricted recovery, with its complete cases available for CHK. An interpretation as an action still needs the action rules described in §21.8.
++The definition of converse receives DEF, and its double-application law receives RES by the membership argument in §21.2. Result 21.4.2 receives RES under its stated total-map and carrier conditions. The projection supplies a finite counterexample to unrestricted recovery, with its complete cases available for CHK. An interpretation as an action still needs the action rules described in §21.8.
+ 
+ The levels also matter. Applying \(g\) to an output state is an operation on that state. Assigning \(f^{-1}\) to \(f\) is an operation on maps. Taking converse acts on a relation. Similar restoration formulas do not erase those differences in inputs.
+ 
+@@ -8702,6 +8783,7 @@
+ 
+ 22.1 Composable Maps
+ 
++**Definition 22.1.1.**
+ Let \(X\), \(Y\), and \(Z\) be nonempty carriers, and let \(f:X\to Y\) and \(g:Y\to Z\) be total maps. Their composite is
+ 
+ \[
+@@ -8718,6 +8800,7 @@
+ 
+ 22.2 Identity on a Declared Carrier
+ 
++**Definition 22.2.1.**
+ The identity map returns each input unchanged:
+ 
+ \[
+@@ -8726,6 +8809,7 @@
+ \operatorname{id}_X(x)=x.
+ \]
+ 
++**Result 22.2.2.**
+ For \(f:X\to Y\), the identity laws are
+ 
+ \[
+@@ -8742,6 +8826,7 @@
+ 
+ 22.3 Associativity and the Order of Steps
+ 
++**Result 22.3.1.**
+ Let \(h:Z\to W\) be another total map, with \(W\) nonempty. Then
+ 
+ \[
+@@ -8760,6 +8845,7 @@
+ 
+ The orders differ at every real input. At \(x=3\), doubling then incrementing gives 7; incrementing then doubling gives 8.
+ 
++**Definition 22.3.2.**
+ For maps \(p,q:X\to X\), commutation means \(p\circ q=q\circ p\) throughout \(X\). It is an additional property. Agreement at one input does not establish it, and associativity supplies no general permission to exchange factors.
+ 
+ 22.4 Undoing a Sequence
+@@ -8787,6 +8873,7 @@
+ 
+ 22.5 Partial Operations and Composite Domains
+ 
++**Definition 22.5.1.**
+ A partial-operation record specifies an ambient input carrier \(X\), an output carrier \(Y\), an admission set \(D_{f}\subseteq X\), and a value \(f(x)\in Y\) for each \(x\in D_{f}\). Write
+ 
+ \[
+@@ -8797,6 +8884,7 @@
+ 
+ It is a total rule on its admitted inputs. The notation supplies no value at an excluded input and does not change the meaning of a total-map declaration. The admission set may be empty, representing no admitted input.
+ 
++**Definition 22.5.2.**
+ For another partial operation \(g:Y\rightharpoonup Z\), the composite has domain
+ 
+ \[
+@@ -8817,6 +8905,7 @@
+ 
+ whereas \(p\circ q\) has value \(1/x-1\) and domain \(\mathbb{R}\setminus\){0}. An input can admit one sequence while excluding the other. At \(0, q\circ p\) is admitted and \(p\circ q\) is not; at 1, the situation reverses.
+ 
++**Result 22.5.3.**
+ Associativity remains valid for partial maps with compatible ambient carriers. For three operations, both parenthesizations admit exactly those \(x\) satisfying
+ 
+ \[
+@@ -8829,6 +8918,7 @@
+ 
+ 22.6 Equality Includes the Domain
+ 
++**Definition 22.6.1.**
+ For partial maps with the same ambient input and output carriers, equality requires the same admission set and the same value at every admitted input. Agreement only where both happen to be defined is weaker.
+ 
+ Take \(S=\{0,1,2\}\). Let \(U\) add one when the result remains in \(S\), and let \(L\) subtract one under the same condition. Thus \(D_U=\{0,1\}\), \(D_L=\{1,2\}\), \(U(s)=s+1\), and \(L(s)=s-1\).
+@@ -8973,6 +9063,7 @@
+ 
+ 23.1 The Two-Step Law
+ 
++**Definition 23.1.1.**
+ Let \(X\) be a nonempty carrier and \(f:X\to X\) a total map. Define \(f\) to be an involution when
+ 
+ \[
+@@ -8981,10 +9072,15 @@
+ f(f(x))=x\quad\text{for every }x\in X.
+ \]
+ 
++**Result 23.1.2.**
+ Every involution is bijective, with \(f\) itself as its inverse. Both restoration identities from Chapter 21 reduce to this one equation. Conversely, a bijective self-map equal to its own inverse is an involution.
+ 
+-Here the identity counts as an involution. The equation requires return after two applications, without requiring change after the first. The order is the least positive number of applications whose composite is the identity. An involution different from the identity has order exactly two; the identity has order one. Thus the defining equation means that the order divides two.
++Here the identity counts as an involution. The equation requires return after two applications, without requiring change after the first.
++
++**Definition 23.1.3.**
++The order is the least positive number of applications whose composite is the identity. An involution different from the identity has order exactly two; the identity has order one. Thus the defining equation means that the order divides two.
+ 
++**Definition 23.1.4.**
+ A fixed point is an input left unchanged:
+ 
+ \[
+@@ -9007,10 +9103,12 @@
+ 
+ Conversely, start with a partition of \(X\) into singleton and two-element blocks. Fix each singleton element and exchange the two elements in every pair. The resulting total map restores every input after two applications. It is an involution.
+ 
++**Result 23.2.1.**
+ Involutions therefore correspond exactly to such partitions. Fixed-point-free involutions correspond to partitions entirely into pairs. Calling the law “self-pairing” must preserve the possibility of singleton blocks unless fixed points have been excluded separately.
+ 
+ 23.3 Counting Finite Pairs
+ 
++**Result 23.3.1.**
+ Suppose \(X\) has \(N\) elements, with \(k\) fixed points and \(p\) exchanged pairs. Then
+ 
+ \[
+@@ -9027,6 +9125,7 @@
+ 
+ In particular, \(N\) and \(k\) have the same parity. An involution on an odd finite carrier must fix at least one input. A fixed-point-free involution on a finite carrier requires an even number of elements.
+ 
++**Result 23.3.2.**
+ Even cardinality does not select a unique pairing. On a labeled carrier of size \(2m\), the number of pair partitions is
+ 
+ \[
+@@ -9057,6 +9156,7 @@
+ 
+ Admitting graded coordinates would change the carrier. On \([0,1]^{6}\), the same coordinate formula fixes the all-half vector. That comparison supplies no fixed word in the binary carrier and introduces no unknown membership into the calculation.
+ 
++**Result 23.4.1 (G04).**
+ The set version has the same classical obstruction. For a nonempty underlying carrier \(U\), define \(N_{U}(A)=U\setminus A\) on its subsets. Double complement restores \(A\). If \(A=U\setminus A\), any \(u\in U\) would satisfy \(u\in A\) exactly when \(u\notin A\), which classical membership does not admit.
+ 
+ Hence \((A,A)\) cannot be a classical complementary pair on nonempty \(U\). A fixed input of some other involution concerns another rule and does not overturn this result.
+@@ -9091,6 +9191,7 @@
+ 
+ 23.6 Restriction and Reciprocal Fixed States
+ 
++**Result 23.6.1.**
+ Restricting an involution requires closure. For a nonempty subset \(Y\subseteq X\), the retained rule defines an involution \(Y\to Y\) exactly when \(f[Y]\subseteq Y\).
+ 
+ Under that condition, each retained input keeps its partner and the original two-step equation still holds. Its fixed-point set is \(\operatorname{Fix}(f)\cap Y\). Equivalently, a closed subset consists of whole singleton or pair blocks.
+@@ -9129,6 +9230,7 @@
+ 
+ 23.8 Inversion as an Operation on Maps
+ 
++**Definition 23.8.1.**
+ Fix a nonempty carrier \(X\), and let \(\operatorname{Bij}(X)\) be the carrier of all bijections \(X\to X\). Define
+ 
+ \[
+@@ -9147,6 +9249,7 @@
+ f.
+ \]
+ 
++**Result 23.8.2 (G12).**
+ The proof uses the inverse identities. If \(f^{-1}\) undoes \(f\), those same two equations say that \(f\) undoes \(f^{-1}\). Uniqueness of the inverse then gives the displayed equality. Therefore \(I\) is an involution on its map carrier.
+ 
+ This holds even when \(f\) is not an involution on \(X\). For the six-line rotation, taking the inverse twice returns the original map \(T\). Applying \(T\) twice to a word need not return that word.
+@@ -9170,6 +9273,7 @@
+ f^2=\operatorname{id}_X.
+ \]
+ 
++**Result 23.9.1.**
+ The fixed inputs of map inversion are therefore all involutions on \(X\), including nonidentity ones. Identity maps are only one part of this family.
+ 
+ The complement map \(C\) makes the levels especially clear. On \(H\), \(C\) has no fixed word. On \(\operatorname{Bij}(H)\), \(C\) is a fixed input of \(I\) because \(C^{-1}=C\). Both statements hold: they concern different carriers and different operations.
+@@ -9197,6 +9301,7 @@
+ 
+ 24.1 Symmetry of a Declared Structure
+ 
++**Definition 24.1.1.**
+ Let \(X\) be a nonempty space with specified structure. A symmetry is a bijection \(\sigma:X\to X\) preserving the features included in that structure.
+ 
+ For a binary relation \(B\), preservation requires
+@@ -9207,6 +9312,7 @@
+ 
+ For a metric \(d\), it requires \(d(\sigma(x),\sigma(y))=d(x,y)\). A fixed label, an operation, or a valuation imposes its own additional preservation condition. What counts as symmetry therefore depends on what has been included.
+ 
++**Definition 24.1.2.**
+ A specified nonempty family \(G\) of such transformations acts on states by sending \(x\) to \(\sigma(x)\) for \(\sigma\in G\). An individual state is fixed by \(\sigma\) when \(\sigma(x)=x\). It is fixed by the whole family when every transformation in the family fixes it:
+ 
+ \[
+@@ -9221,6 +9327,7 @@
+ 
+ 24.2 A Fixed State and an Invariant Set
+ 
++**Definition 24.2.1.**
+ For a subset \(A\subseteq X\), setwise invariance means
+ 
+ \[
+@@ -9293,6 +9400,7 @@
+ 
+ 24.6 Equilibrium Requires an Evolution
+ 
++**Definition 24.6.1.**
+ An equilibrium is fixed by the system's specified evolution. For a discrete update \(F:X\to X\), its condition is \(F(p)=p\). For a continuous flow \(\Phi_{t}\), it is
+ 
+ \[
+@@ -9301,6 +9409,7 @@
+ 
+ For a flow generated by an autonomous differential equation \(\dot{x}=V(x)\), the corresponding equilibrium condition is \(V(p)=0\). The zero vector field value differs from an identity state map: it specifies zero rate of change.
+ 
++**Definition 24.6.2.**
+ A symmetry of the dynamics must respect evolution, rather than only a static picture. For a transformation \(\sigma\), the flow condition is
+ 
+ \[
+@@ -9314,6 +9423,7 @@
+ 
+ 24.7 Stability Needs a Distance and Perturbations
+ 
++**Definition 24.7.1.**
+ Fix a metric \(d\) and a forward evolution. An equilibrium \(p\) is Lyapunov stable when every requested tolerance \(\varepsilon>0\) admits an initial tolerance \(\delta>0\) such that
+ 
+ \[
+@@ -9325,6 +9435,7 @@
+ 
+ The same \(\delta\) must control every admitted initial state within it and every subsequent time. Stability is stronger than saying that trajectories are bounded.
+ 
++**Definition 24.7.2.**
+ Attraction adds convergence: some neighborhood of \(p\) consists of initial states whose trajectories approach \(p\). Asymptotic stability requires both stability and local attraction.
+ 
+ Three explicit complex-plane flows illustrate the distinction. Each commutes with rotations and has the origin as an equilibrium.
+@@ -9439,6 +9550,7 @@
+ 
+ 25.1 What a Permutation Permutes
+ 
++**Definition 25.1.1.**
+ A permutation of \(X\) is a bijection \(X\to X\). The carrier matters. A permutation of six line positions and a permutation of the 64 six-bit words act on different kinds of object.
+ 
+ Reordering the six positions induces a permutation of the word carrier \(H=\{0,1\}^{6}\). There are 6! position permutations, compared with 64! permutations of \(H\) itself. Different position permutations act differently on at least one single-one word. They form a particular family of word permutations.
+@@ -9449,9 +9561,13 @@
+ 
+ 25.2 Groups of Transformations
+ 
++**Definition 25.2.1.**
+ A group \(G\) has an associative operation, an identity element \(e\), and an inverse for every element. Its operation takes any two group elements to another element of \(G\). Commutativity is not required.
+ 
+-Permutations of \(X\) form a group under composition. The identity is \(\mathrm{id}_{X}\), and every permutation has its inverse. A selected family forms a subgroup when it contains the identity and is closed under composition and inversion.
++Permutations of \(X\) form a group under composition. The identity is \(\mathrm{id}_{X}\), and every permutation has its inverse.
++
++**Definition 25.2.2.**
++A selected family forms a subgroup when it contains the identity and is closed under composition and inversion.
+ 
+ A simple abstract example is the cyclic group
+ 
+@@ -9467,6 +9583,7 @@
+ 
+ 25.3 The Laws of an Action
+ 
++**Definition 25.3.1.**
+ An action of \(G\) on \(X\) is a map \(G\times X\to X\), written \(g\cdot x\), satisfying
+ 
+ \[
+@@ -9475,9 +9592,13 @@
+ (gh)\cdot x=g\cdot(h\cdot x).
+ \]
+ 
++**Result 25.3.2.**
+ For each \(g\), its action on \(X\) is a permutation: acting by \(g^{-1}\) undoes acting by \(g\). Thus an action assigns compatible state transformations to the group elements.
+ 
+-Different elements of an abstract group need not act differently on \(X\). An action is faithful when distinct group elements determine distinct maps on the whole carrier. This means that every nonidentity group element changes at least one state.
++Different elements of an abstract group need not act differently on \(X\).
++
++**Definition 25.3.3.**
++An action is faithful when distinct group elements determine distinct maps on the whole carrier. This means that every nonidentity group element changes at least one state.
+ 
+ Faithfulness does not require every nonidentity element to change every state. A faithful action can still have states fixed by the entire group.
+ 
+@@ -9513,6 +9634,7 @@
+ 
+ 25.5 Orbits and Stabilizers
+ 
++**Definition 25.5.1.**
+ The orbit of \(x\) under \(G\) is
+ 
+ \[
+@@ -9521,14 +9643,19 @@
+ \{g\cdot x:g\in G\}.
+ \]
+ 
+-It contains all states reachable from \(x\) by the admitted group operations. Orbits partition \(X\). If \(y=g\cdot x\), then acting by \(g^{-1}\) returns \(x\); further group actions from either point reach the same set.
++It contains all states reachable from \(x\) by the admitted group operations.
++
++**Result 25.5.2.**
++Orbits partition \(X\). If \(y=g\cdot x\), then acting by \(g^{-1}\) returns \(x\); further group actions from either point reach the same set.
+ 
++**Definition 25.5.3.**
+ The stabilizer of \(x\) is
+ 
+ \[
+ G_x=\{g\in G:g\cdot x=x\}.
+ \]
+ 
++**Result 25.5.4.**
+ It is a subgroup: the identity fixes \(x\), products of fixing operations fix \(x\), and their inverses fix \(x\).
+ 
+ The two kinds of fixed-point notation have different carriers:
+@@ -9543,6 +9670,7 @@
+ 
+ 25.6 How Orbit Size Depends on the Stabilizer
+ 
++**Result 25.6.1.**
+ For finite \(G\),
+ 
+ \[
+@@ -9607,6 +9735,7 @@
+ | 6 | 54 | 9 |
+ | Total | 64 | 14 |
+ 
++**Result 25.8.1 (G13).**
+ The full carrier therefore has two singleton orbits, one orbit of length two, two of length three, and nine of length six.
+ 
+ The count concerns equivalence under cyclic rotation. It does not count complement pairs or the orbits of every other six-line transformation.
+@@ -9633,6 +9762,7 @@
+ 14.
+ \]
+ 
++**Result 25.9.1.**
+ More generally, for a finite group acting on a finite carrier, this argument gives the average-fixed-point formula:
+ 
+ \[
+@@ -9872,6 +10002,7 @@
+ 
+ These 24 maps are distinct. The twelve position maps \(T^kR^b\) are distinguished by their effects on the two separate words whose single ones occupy positions 1 and 2: rotations preserve the cyclic direction, while the maps containing \(R\) reverse it. Complementation separates the remaining twelve by changing the all-zero word.
+ 
++**Result 26.8.1.**
+ The fixed counts have a uniform derivation. Let \(p\) permute the six positions, let \(P\) be its induced word map, and let \(c(p)\) count its position cycles. A fixed word of \(P\) is constant on each cycle. A fixed word of \(CP\) must instead alternate along each cycle. Therefore
+ 
+ \[
+@@ -10018,6 +10149,7 @@
+ 
+ 27.3 A General Reciprocal Center
+ 
++**Definition 27.3.1.**
+ For positive dimensionless \(a\) and \(b\), put \(K=ab\) and define
+ 
+ \[
+@@ -10026,6 +10158,7 @@
+ R_K(R_K(x))=x.
+ \]
+ 
++**Result 27.3.2.**
+ This map exchanges \(a\) and \(b\). Its positive fixed point satisfies \(x^{2}=K\) and is therefore \(m=\sqrt{K}=\sqrt{ab}\). If the domain is enlarged to all nonzero reals, \(-\sqrt{K}\) is a second fixed point.
+ 
+ In logarithmic coordinates,
+@@ -10052,6 +10185,7 @@
+ 
+ The logarithmic distance is a metric because \(L\) is injective and absolute value satisfies the metric laws. In particular, its triangle inequality is the ordinary triangle inequality applied to three logarithms.
+ 
++**Result 27.4.1.**
+ A metric midpoint \(m\) of \(a\) and \(b\) must satisfy \(d(a,m)=d(m,b)=d(a,b)/2\). For \(d_{\mathrm{lin}}\), the unique midpoint is \((a+b)/2\). For \(d_{\log}\), the unique midpoint is \(\sqrt{ab}\), obtained by averaging the endpoint logarithms and applying the exponential.
+ 
+ For endpoints 2 and 8:
+@@ -10078,6 +10212,7 @@
+ 
+ Both move from \(a\) to \(b\) and stay between the endpoints. The first assigns equal increments of \(t\) to equal ordinary differences. The second assigns them to equal logarithmic differences, hence equal ratios: \(G_{t+h}/G_t=(b/a)^h\) whenever both parameters are admitted.
+ 
++**Result 27.5.1.**
+ At \(t=1/2\), they give the arithmetic and geometric means. Their difference is
+ 
+ \[
+@@ -10091,6 +10226,7 @@
+ 
+ 27.6 Reference Quantities and Normalization
+ 
++**Definition 27.6.1.**
+ For a positive physical quantity \(Q\) of a specified kind, a same-kind reciprocal map can be defined using a fixed positive quantity \(Q_{c}\) of that kind:
+ 
+ \[
+@@ -10128,7 +10264,10 @@
+ 
+ Two reciprocal reflections compose to a positive scaling. In logarithmic coordinates, two reflections compose to a translation. Reversing their order gives the inverse scaling J/K.
+ 
+-For \(R_{16}\) and \(R_{4}\), one order sends \(x\) to \(4x\); the other sends it to \(x/4\). The composite \(4x\) is not an involution, although each contributing reciprocal map is. For this positive family the two reciprocal maps commute exactly when \(K=J\), when their composite is the identity.
++For \(R_{16}\) and \(R_{4}\), one order sends \(x\) to \(4x\); the other sends it to \(x/4\). The composite \(4x\) is not an involution, although each contributing reciprocal map is.
++
++**Result 27.7.1.**
++For this positive family the two reciprocal maps commute exactly when \(K=J\), when their composite is the identity.
+ 
+ More generally, every positive scaling \(x\mapsto sx\) can be written \(R_{s}\circ R_{1}\). Logarithms turn it into \(y\mapsto y+\log s\). This explicit correspondence connects the multiplicative and additive transformation families without identifying their input values or operations.
+ 
+@@ -10237,6 +10376,7 @@
+ 
+ Vectors need not be spatial arrows. They can be coordinate lists, functions, or other objects supplied with these operations. A set of binary words becomes a vector space only after its addition and scalar multiplication have been specified.
+ 
++**Definition 28.1.1.**
+ The span of vectors \(v_{1},\ldots,v_{k}\) consists of their linear combinations. They are linearly independent when
+ 
+ \[
+@@ -10245,17 +10385,22 @@
+ \alpha_1=\cdots=\alpha_k=0.
+ \]
+ 
++**Definition 28.1.2.**
+ A basis is an independent spanning family. Every vector then has a unique coordinate expansion in that basis. The number of basis vectors is the dimension. Dependence and dimension are always relative to the chosen scalar field.
+ 
+ 28.2 Linear and Affine Maps
+ 
++**Definition 28.2.1.**
+ For vector spaces \(V\) and \(W\) over the same field \(F\), a map \(A:V\to W\) is linear when
+ 
+ \[
+ A(\alpha u+\beta v)=\alpha A(u)+\beta A(v)
+ \]
+ 
+-for all admitted vectors and scalars. It follows that \(A(0)=0\) and \(A(-v)=-A(v)\). A linear map is determined by its values on a basis because it respects every coordinate expansion.
++for all admitted vectors and scalars.
++
++**Result 28.2.2.**
++It follows that \(A(0)=0\) and \(A(-v)=-A(v)\). A linear map is determined by its values on a basis because it respects every coordinate expansion.
+ 
+ After choosing bases for finite-dimensional \(V\) and \(W\), represent vectors as columns. If dim \(V=n\) and dim \(W=m\), the map has an \(m\)-by-n matrix \(M\), with output coordinates Mx. The matrix depends on both bases; the represented map includes their correspondence.
+ 
+@@ -10265,6 +10410,7 @@
+ 
+ 28.3 Kernels, Images, and Invertibility
+ 
++**Definition 28.3.1.**
+ For a linear map \(A:V\to W\), define
+ 
+ \[
+@@ -10281,10 +10427,13 @@
+ u-v\in\ker A.
+ \]
+ 
++**Result 28.3.2.**
+ Consequently, \(A\) is injective exactly when its kernel is {0}. It is surjective exactly when its image is \(W\). It has a two-sided inverse exactly when both conditions hold, as in Chapter 21.
+ 
++**Result 28.3.3.**
+ The inverse of a bijective linear map is linear. To see this, write \(w_{1}=A(v_{1})\) and \(w_{2}=A(v_{2})\). Linearity gives \(A(\alpha v_{1}+\beta v_{2})=\alpha w_{1}+\beta w_{2}\); applying the inverse proves the required linearity equation.
+ 
++**Result 28.3.4.**
+ For finite-dimensional \(V\), the rank-nullity identity is
+ 
+ \[
+@@ -10293,6 +10442,7 @@
+ 
+ One proof extends a basis of the kernel to a basis of \(V\). The images of the added vectors span the image and are independent: any relation among those images would put a combination of the added vectors in the kernel, contradicting independence of the full basis.
+ 
++**Result 28.3.5.**
+ Thus, for finite-dimensional \(V\) and \(W\) of equal dimension, injectivity and surjectivity are equivalent. A nonzero kernel signals lost distinctions. The finite, equal-dimension assumptions belong with this shortcut.
+ 
+ 28.4 A Matrix Whose Inverse Depends on the Field
+@@ -10325,6 +10475,7 @@
+ 
+ 28.5 Real and Complex Inner Products
+ 
++**Definition 28.5.1.**
+ A vector space alone does not define lengths or perpendicularity. For those questions, add an inner product. The standard products on real and complex coordinate spaces are
+ 
+ \[
+@@ -10336,6 +10487,7 @@
+ 
+ We use the convention that the complex product is linear in its second argument and conjugate-linear in its first. It is conjugate-symmetric, and \(\langle v,v\rangle\) is real and positive for every nonzero \(v\). The induced norm is \(\|v\|=\sqrt{\langle v,v\rangle}\).
+ 
++**Definition 28.5.2.**
+ Two vectors are orthogonal when \(\langle u,v\rangle=0\). The zero vector is orthogonal to every vector, so an assertion about independent directions must separately require nonzero vectors.
+ 
+ For an approximate comparison of nonzero directions, a useful scale-independent quantity is \(|\langle u,v\rangle|/(\|u\|\,\|v\|)\). A tolerance on the raw inner product alone changes when a vector is rescaled. The normalization and tolerance therefore belong with any approximate-orthogonality claim.
+@@ -10356,7 +10508,10 @@
+ \langle u,-u\rangle=-\|u\|^2\neq0.
+ \]
+ 
+-Exact additive opposition therefore does not give orthogonality in these spaces. Nonzero orthogonal vectors are independent: taking inner products with \(u\) and \(v\) in a relation \(\alpha u+\beta v=0\) forces \(\alpha=\beta=0\). Independence alone does not force a zero inner product, as the third table row shows.
++Exact additive opposition therefore does not give orthogonality in these spaces.
++
++**Result 28.6.1.**
++Nonzero orthogonal vectors are independent: taking inner products with \(u\) and \(v\) in a relation \(\alpha u+\beta v=0\) forces \(\alpha=\beta=0\). Independence alone does not force a zero inner product, as the third table row shows.
+ 
+ These distinctions support different questions about a configuration. Opposed directions occupy the same real line with reversed orientation. Independent directions permit separate linear variation. Orthogonality adds a geometric condition that removes the corresponding cross term from the squared norm of a sum.
+ 
+@@ -10385,6 +10540,7 @@
+ 
+ 28.8 Geometry-Preserving Maps and Their Inverses
+ 
++**Definition 28.8.1.**
+ A real square matrix \(Q\) is orthogonal when \(Q^{T}Q=I\). A complex square matrix \(U\) is unitary when \(U^{\dagger}U=I\). Their inverses are \(Q^{T}\) and \(U^{\dagger}\), respectively, and
+ 
+ \[
+@@ -10409,7 +10565,11 @@
+ E^\perp=\{w:\langle e,w\rangle=0\text{ for every }e\in E\}.
+ \]
+ 
+-Choose an orthonormal basis \(e_{1},\ldots,e_{k}\) of \(E\). The orthogonal projection is \(P_Ev=\sum_j e_j\langle e_j,v\rangle\). Its residual \(v-P_{E}v\) is orthogonal to every basis vector of \(E\). Thus every vector decomposes uniquely into a component in \(E\) and a component in \(E^{\perp}\).
++**Definition 28.9.1.**
++Choose an orthonormal basis \(e_{1},\ldots,e_{k}\) of \(E\). The orthogonal projection is \(P_Ev=\sum_j e_j\langle e_j,v\rangle\). Its residual \(v-P_{E}v\) is orthogonal to every basis vector of \(E\).
++
++**Result 28.9.2.**
++Thus every vector decomposes uniquely into a component in \(E\) and a component in \(E^{\perp}\).
+ 
+ Both subspaces contain zero, and \(E\cap E\perp=\{0\}\). Orthogonal complement is different from set complement: \(V\setminus E\) excludes every member of \(E\), including zero, and is generally not a subspace. The vector-space decomposition uses sums of components, not a partition of vectors into two disjoint sets.
+ 
+@@ -10470,7 +10630,10 @@
+ 
+ A Fourier construction likewise needs its carrier. Complex amplitudes indexed by the 64 words form \(\mathbb{C}^{64}\), whose vectors are functions \(f:V_{2}\to\mathbb{C}\). This is a 64-dimensional complex vector space, different from the six-dimensional binary space indexing its components. A transform of those amplitudes is a map on that function space. Its definition, normalization, and inverse must be supplied before drawing conclusions from it.
+ 
+-These are identified extensions. Their extra operations need their own development. For later real or complex analysis, a Hilbert space also requires completeness in the norm induced by its inner product: every Cauchy sequence must converge within the space. A sequence is Cauchy when, for every positive tolerance, all sufficiently late terms lie within that tolerance of one another. Finite coordinate spaces have completeness through completeness of \(\mathbb{R}\) or \(\mathbb{C}\); an arbitrary infinite-dimensional inner-product space need not.
++These are identified extensions. Their extra operations need their own development. For later real or complex analysis, a Hilbert space also requires completeness in the norm induced by its inner product: every Cauchy sequence must converge within the space.
++
++**Definition 28.12.1.**
++A sequence is Cauchy when, for every positive tolerance, all sufficiently late terms lie within that tolerance of one another. Finite coordinate spaces have completeness through completeness of \(\mathbb{R}\) or \(\mathbb{C}\); an arbitrary infinite-dimensional inner-product space need not.
+ 
+ 28.13 Coordinates and the Structure They Represent
+ 
+@@ -10506,6 +10669,7 @@
+ 
+ 29.2 Preservation and Reflection Have Opposite Directions
+ 
++**Definition 29.2.1.**
+ For the selected binary relations, preservation means
+ 
+ \[
+@@ -10520,6 +10684,7 @@
+ 
+ Both statements quantify over all \(x,x'\in X\). Preservation sends a true source relation forward. Reflection permits a true target relation between the displayed images to be inferred back at those particular source elements. This use of “reflection” is different from geometric reflection in Chapter 28.
+ 
++**Result 29.2.2.**
+ For unary predicates \(P_{X}\subseteq X\) and \(P_{Y}\subseteq Y\), both directions hold exactly when
+ 
+ \[
+@@ -10532,6 +10697,7 @@
+ 
+ 29.3 Embeddings and Isomorphisms
+ 
++**Definition 29.3.1.**
+ For the selected structure, an embedding is an injective map preserving operations and preserving and reflecting relations. It gives an exact copy of the source inside the target. An isomorphism is a bijection satisfying these requirements throughout the target as well.
+ 
+ For a binary operation \(\mu_{X}\) corresponding to \(\mu_{Y}\), the preservation equation is
+@@ -10542,8 +10708,10 @@
+ 
+ with analogous equations for other arities and named constants. An isomorphism also requires each selected relation to agree in both directions. Its inverse then preserves the same structure.
+ 
++**Result 29.3.2 (G10).**
+ A bijective relation-preserving map need not be an isomorphism. On \(X=\{0,1\}\), give the source the discrete partial order: \(x\leq_X x'\) exactly when \(x=x'\). Give \(Y=\{0,1\}\) its usual chain order \(0\leq_Y1\). The identity bijection preserves every source comparison. But the target comparison \(0\leq_Y1\) does not reflect a source comparison. Its inverse exists as a function and fails to preserve that target order.
+ 
++**Result 29.3.3.**
+ For structures consisting only of total operations, a bijective operation-preserving map does have an operation-preserving inverse: substitute \(x=h^{-1}(y)\) and \(x'=h^{-1}(y')\) into the preservation equation and apply \(h^{-1}\). Relations require their additional backward condition. Thus “has an inverse” must distinguish an inverse function from an inverse respecting the declared structure.
+ 
+ 29.4 Exact for Which Structure?
+@@ -10568,6 +10736,7 @@
+ 
+ 29.5 Fibers Identify Which Distinctions Can Survive
+ 
++**Result 29.5.1.**
+ Suppose \(h\) is surjective. Its fiber over \(y\) is \(h^{-1}[\{y\}]\), the source states sharing that image. Let \(g:X\to Z\) be an observable. A target observable \(\bar{g}:Y\to Z\) can recover it exactly when
+ 
+ \[
+@@ -10694,6 +10863,7 @@
+ 
+ 30.1 The Operation and the Observable
+ 
++**Definition 30.1.1.**
+ Let \(F:X\to X\) be a total map and \(I:X\to Z\) an observable. Call \(I\) invariant under \(F\) when
+ 
+ \[
+@@ -10762,6 +10932,7 @@
+ 
+ 30.5 Invariant Sets and Limits
+ 
++**Definition 30.5.1.**
+ For \(K\subseteq X\), forward invariance means \(F[K]\subseteq K\). Every level set of an invariant observable is forward invariant. This allows motion within the level; it does not mean that every point of the level is fixed. Equality \(F[K]=K\) is a stronger set statement than forward inclusion.
+ 
+ A forward-invariant set need not contain the limit of a trajectory in it unless additional closure conditions hold. For \(0<a<1\) in the sign model, the nonzero set is forward invariant, but its trajectories converge to zero outside that set.
+@@ -10778,6 +10949,7 @@
+ 
+ 30.6 When an Invariant Does Help Prove Stability
+ 
++**Result 30.6.1.**
+ An invariant can establish stability when it controls the relevant distance. Let \(Q\) be an orthogonal real matrix and use \(F(x)=Qx\) on \(R^d\), \(d\geq1\), with Euclidean distance. Then
+ 
+ \[
+@@ -10838,6 +11010,7 @@
+ | Stable target | Dynamics, metric, target, and admitted perturbations |
+ | Restoration | Starting disturbance, recovered feature, and recovery process |
+ 
++**Definition 30.8.1.**
+ Universality here means an asserted independence across a specified class. It is stronger than finding one constant in one model, and its scope must be proved or supported for that class. Stability asks a different question about trajectories under perturbation. A result can satisfy one of these requirements while failing another.
+ 
+ 30.9 From Transformations to Configurations
+@@ -11017,6 +11190,7 @@
+ 
+ The entries (Mira,sends-to,Sol) and (Mira,trusts,Sol) are different triples and may both belong to \(R\). Several kinds now coexist between the same ordered participants.
+ 
++**Result 32.3.1.**
+ This representation and the set-valued record are exactly interconvertible:
+ 
+ \[
+@@ -11182,7 +11356,10 @@
+ 
+ 33.3 Enablement Changes What Can Be Done
+ 
+-Let actions \(a\) and \(b\) have domains \(D_{a}\),\(D_{b}\) in a state carrier, with update \(F_{a}\) for action \(a\). Immediate enablement at \(x\) means
++Let actions \(a\) and \(b\) have domains \(D_{a}\),\(D_{b}\) in a state carrier, with update \(F_{a}\) for action \(a\).
++
++**Definition 33.3.1.**
++Immediate enablement at \(x\) means
+ 
+ \[
+ x\in D_a,
+@@ -11379,6 +11556,7 @@
+ 
+ 34.3 What the Pairwise Projections Record
+ 
++**Definition 34.3.1.**
+ For a ternary \(R\), define
+ 
+ \[
+@@ -11409,6 +11587,7 @@
+ 
+ 34.4 Reconstruction from All Pairwise Tests
+ 
++**Definition 34.4.1.**
+ Define the relation reconstructed from the three projections by
+ 
+ \[
+@@ -11417,14 +11596,17 @@
+ 
+ Always \(R\subseteq J(R)\): every allowed triple witnesses each of its own projected pairs. Reconstruction can admit additional triples because its three tests can rely on different original witnesses.
+ 
++**Result 34.4.2.**
+ Moreover, \(J(R)\) has exactly the same three pairwise projections as \(R\). Inclusion \(R\subseteq J(R)\) gives one direction. In the other direction, every tuple admitted by \(J(R)\) has each projected pair in the corresponding original table by definition.
+ 
++**Result 34.4.3.**
+ It follows that \(J(R)\) is the largest relation with those projections. Any other relation sharing them must pass the same three pair tests. Applying \(J\) again adds nothing, since the projections have not changed.
+ 
+ For parity, \(J(P)=B^{3}\). The reconstruction admits all four forbidden odd-parity assignments. The full cube and \(P\) therefore give identical projection data and different joint relations. No procedure receiving only those data can always recover the original relation: the same input would require different answers.
+ 
+ 34.5 When a Binary Conjunction Is Exact
+ 
++**Result 34.5.1.**
+ The reconstruction gives an exact criterion. A ternary relation can be represented as
+ 
+ \[
+@@ -11469,6 +11651,7 @@
+ 
+ Knowing two bits fixes the third. Conditioning on \(x_{3}=0\) requires \(x_{1}=x_{2}\); conditioning on \(x_{3}=1\) requires \(x_{1}\ne x_{2}\). Unconditional pairwise independence coexists with this conditional determination.
+ 
++**Definition 34.7.1.**
+ For a finite random variable \(Z\), define entropy in bits by
+ 
+ \[
+@@ -11573,6 +11756,7 @@
+ \exists x\in X\ \forall i:\ x\in C_i.
+ \]
+ 
++**Definition 35.1.1.**
+ Pairwise compatibility of requirements means \(C_{i}\cap C_{j}\) is nonempty for each distinct pair. Its witnesses can still differ. Without additional conditions on the family, this does not establish a common point of every Ci.
+ 
+ A preference introduces a further distinction. It can identify an ideal setting without excluding every departure from it. Turning that ideal into a hard requirement, or assigning a penalty to deviations, specifies different assessment problems.
+@@ -11636,6 +11820,7 @@
+ 
+ 35.5 The Sharp Global Bound
+ 
++**Result 35.5.1 (G20).**
+ Introduce three unit complex numbers \(z_j=\exp(i\theta_j)\), and put \(S=z_1+z_2+z_3\). Expanding the squared magnitude gives
+ 
+ \[
+@@ -11804,6 +11989,7 @@
+ 
+ 36.1 Membership and a Declared Part Relation
+ 
++**Definition 36.1.1.**
+ Let \(O\) be a carrier of objects. Choose a part relation \(\preceq\) on \(O\) satisfying
+ 
+ \[
+@@ -11812,7 +11998,10 @@
+ (x\preceq y\land y\preceq z)\Rightarrow x\preceq z.
+ \]
+ 
+-These are reflexivity, antisymmetry, and transitivity. Proper part, written \(x\prec y\), means \(x\preceq y\) and \(x\ne y\). It is irreflexive. For transitivity, \(x\prec y\prec z\) implies \(x\preceq z\); equality \(x=z\) would force \(x=y\) by antisymmetry, contradicting properness.
++These are reflexivity, antisymmetry, and transitivity.
++
++**Definition 36.1.2.**
++Proper part, written \(x\prec y\), means \(x\preceq y\) and \(x\ne y\). It is irreflexive. For transitivity, \(x\prec y\prec z\) implies \(x\preceq z\); equality \(x=z\) would force \(x=y\) by antisymmetry, contradicting properness.
+ 
+ These are chosen laws for this account. They do not assert that every possible collection has a corresponding assembled object, or that an object's connections can be recovered from its parts alone.
+ 
+@@ -12041,7 +12230,10 @@
+ 
+ The terms \(c_{i}x_{i}\) must be expressed in the common budget unit. Several resource types can instead require several inequalities; satisfying one total need not satisfy every material, time, or channel limit.
+ 
+-An additive expression does not establish independent choices. For a nonempty feasible set \(K\subseteq A\times B\), let PA and PB be its coordinate projections. Full combinatorial independence means
++An additive expression does not establish independent choices.
++
++**Definition 37.2.1.**
++For a nonempty feasible set \(K\subseteq A\times B\), let PA and PB be its coordinate projections. Full combinatorial independence means
+ 
+ \[
+ K=P_A\times P_B.
+@@ -12060,6 +12252,7 @@
+ \end{aligned}
+ \]
+ 
++**Result 37.3.1 (G11).**
+ Take \(R\geq0\). The target set is nonempty exactly when \(R\geq2\): every target needs at least two units, and (1,1) is a witness whenever that bound is available.
+ 
+ The nominated start (3,1) belongs to \(B_{R}\) exactly when \(R\geq4\), and it always fails the target ratio. Holding \(a=3\) requires \(b\geq3/2\), so such a target exists exactly when \(R\geq9/2\).
+@@ -12383,6 +12576,7 @@
+ 
+ 38.9 Retaining a Compatible History
+ 
++**Definition 38.9.1.**
+ For a proposed finite report sequence \(y_{0},\ldots,y_{n}\), retain the fine possibilities compatible with its entire prefix:
+ 
+ \[
+@@ -12391,7 +12585,8 @@
+ I_{t+1}=F[I_t]\cap h^{-1}(\{y_{t+1}\}).
+ \]
+ 
+-At each step, update the retained fine states and keep only those matching the next report. Induction shows that It contains exactly the fine states reachable after that reported prefix. Thus In is nonempty exactly when some compatible initial fine state realizes the whole finite sequence.
++**Result 38.9.2.**
++At each step, update the retained fine states and keep only those matching the next report. Induction shows that \(I_t\) contains exactly the fine states reachable after that reported prefix. Thus \(I_n\) is nonempty exactly when some compatible initial fine state realizes the whole finite sequence.
+ 
+ For 0,1,2 in the four-state example, the retained sets are \(\{a\}\), then \(\{b\}\), then the empty set. The final report is ruled out despite both coarse edges being individually possible.
+ 
+@@ -12637,7 +12832,10 @@
+ e:X\to H.
+ \]
+ 
+-The subject states might be mathematical assignments, stipulated scenarios, or states defined for an empirical inquiry. The interpretation of a code word can be recorded by its compatible subject states:
++The subject states might be mathematical assignments, stipulated scenarios, or states defined for an empirical inquiry.
++
++**Definition 40.3.1.**
++The interpretation of a code word can be recorded by its compatible subject states:
+ 
+ \[
+ \mathcal I(h)=\{s\in X:e(s)=h\}.
+@@ -12645,6 +12843,7 @@
+ 
+ This makes the direction of the correspondence explicit. A word can have several compatible states, one, or none within the declared subject carrier. Defining that interpretation does not establish that a compatible state actually occurs.
+ 
++**Definition 40.3.2.**
+ If the selected question is \(q:X\to V,\) a proposed answer-reading map \(d:H\to V\) is faithful for that question when
+ 
+ \[
+@@ -12706,6 +12905,7 @@
+ 
+ The code operation is well defined, but it fails to preserve this encoding's realized range. Thus it cannot correspond to a total subject-state transformation under the unchanged encoding.
+ 
++**Definition 40.6.1.**
+ More generally, a proposed subject transformation \(f:X\to X\) and code transformation \(\tau:H\to H\) agree exactly when
+ 
+ \[
+@@ -12779,6 +12979,7 @@
+ 
+ 41.1 The Maps and Their Domains
+ 
++**Definition 41.1.1.**
+ Let \(X\) be a nonempty subject carrier, \(P\) a pattern carrier, and
+ 
+ \[
+@@ -12787,6 +12988,7 @@
+ 
+ The encoding \(e\) assigns one pattern to each admitted subject. Its realized range \(A\) contains the reports that can arise under this exact rule. A word in \(P\) outside \(A\) is syntactically available but unrealized in this scheme.
+ 
++**Definition 41.1.2.**
+ A proposed state decoder is \(d:A\to X\). An interpretation can be written \(i:A\to M\), where \(M\) contains the meanings supplied by the scheme. A reader for a selected question \(q:X\to V\) instead has the form \(d_{q}\):\(A\to V\).
+ 
+ These output sorts matter. Recovering a subject, returning its class, and answering whether one predicate holds are different specifications. No decoder is faithful merely because it assigns an output to every report.
+@@ -12799,6 +13001,7 @@
+ d\circ e=\operatorname{id}_X.
+ \]
+ 
++**Result 41.2.1.**
+ Such a decoder exists on \(A\) exactly when \(e\) is injective. To prove necessity, suppose \(e(x)=e(y)\). Applying \(d\) gives \(x=d(e(x))=d(e(y))=y\). For sufficiency, injectivity makes each \(p\in A\) the report of exactly one \(x\); define \(d(p)\) to be that subject.
+ 
+ Thus \(d\) is the inverse of \(e\) viewed as a bijection \(X\to A\). Surjectivity onto the larger syntax carrier \(P\) is unnecessary. Conversely, injectivity makes exact decoding possible; it does not make an arbitrarily chosen reader correct.
+@@ -12839,12 +13042,14 @@
+ q=d_q\circ e.
+ \]
+ 
++**Result 41.4.1.**
+ The necessary and sufficient condition is that \(q\) be constant on each encoding fiber \(e^{-1}(\{p\})\). Necessity follows because equal reports receive equal decoded answers. For sufficiency, assign to \(p\) the common \(q\)-value of its compatible subjects. Every fiber over \(A\) is nonempty, so this defines \(d_{q}\) there.
+ 
+ Weight therefore recovers the number of 1s and whether that number is even. It cannot recover the first bit throughout \(H\): 111000 and 000111 have the same weight and different first bits.
+ 
+ Partial recovery of a state can consequently be exact recovery of a specified property. The word partial must name what remains available. Preserving some unspecified feature provides no usable reconstruction guarantee.
+ 
++**Result 41.4.2.**
+ No later deterministic processing can restore a distinction already erased by \(e\) alone. If \(e(x)=e(y)\), then \(j(e(x))=j(e(y))\) for every function \(j\) defined on those reports. New distinguishing evidence must enter through another input.
+ 
+ 41.5 Restricted, Partial, and Approximate Decoding
+@@ -12940,6 +13145,7 @@
+ 
+ 41.10 Convention and Faithfulness
+ 
++**Result 41.10.1.**
+ Suppose \(b:P\to P'\) is a bijective relabeling. Define
+ 
+ \[
+@@ -13096,6 +13302,7 @@
+ o\circ F=G\circ o.
+ \]
+ 
++**Result 42.7.1.**
+ Such a \(G\) exists exactly when \(o(F(x))\) agrees for every pair of states with the same current report. This is the fiber condition developed earlier.
+ 
+ For continuous-time evolution \(\Phi_{t}\) with \(t\geq0\), the corresponding demand is a compatible evolution \(\Psi_{t}\) with \(o(\Phi_{t}(x))=\Psi_{t}(o(x))\). Parameters and any inputs needed for prediction must be retained.
+@@ -13181,6 +13388,7 @@
+ 
+ 43.2 Entropy and the Information of an Outcome
+ 
++**Definition 43.2.1.**
+ For a finite variable, define Shannon entropy in bits by
+ 
+ \[
+@@ -13213,6 +13421,7 @@
+ 
+ 43.4 Conditional Entropy and Mutual Information
+ 
++**Definition 43.4.1.**
+ For finite \(X,Y\) with a specified joint law, define
+ 
+ \[
+@@ -13221,13 +13430,18 @@
+ 
+ Within each positive-probability condition, \(p_{X}(a|y)=p_{XY}(a,y)/p_{Y}(y)\). No division by a zero-probability condition is required.
+ 
+-Expanding the logarithm of \(p_{XY} = p_{Y} p_{X|Y}\) gives the chain identity \(H(X,Y)=H(Y)+H(X|Y)\). Mutual information is
++**Result 43.4.2.**
++Expanding the logarithm of \(p_{XY} = p_{Y} p_{X|Y}\) gives the chain identity \(H(X,Y)=H(Y)+H(X|Y)\).
++
++**Definition 43.4.3.**
++Mutual information is
+ 
+ \[
+ I(X;Y)=H(X)+H(Y)-H(X,Y)
+ =H(X)-H(X\mid Y).
+ \]
+ 
++**Result 43.4.4.**
+ It is symmetric in \(X,Y\). For finite variables, it is nonnegative and equals zero exactly when their joint law factors into the product of its marginals.[9]
+ 
+ Here is a finite proof. Write \(r(a,b)=p_{XY}(a,b)\) and \(s(a,b)=p_{X}(a)p_{Y}(b)\). Wherever \(r>0, s>0\). Expanding the entropy expressions gives
+@@ -13244,6 +13458,7 @@
+ 
+ 43.5 Reduction on Average
+ 
++**Result 43.5.1.**
+ The identity above implies \(H(X|Y)\leq H(X)\). This compares average conditional uncertainty with prior uncertainty. A particular observed value can leave greater uncertainty than the prior law did.
+ 
+ For a constructed example, let \(Y=0\) with probability \(4/5\) and force \(X=0\) there. Let \(Y=1\) with probability \(1/5\) and make \(X\) fair under that condition. Then \(\Pr(X=1)=1/10\), giving
+@@ -13395,6 +13610,7 @@
+ 
+ 44.2 Fibers and the Induced Equivalence
+ 
++**Definition 44.2.1.**
+ The fiber over \(y\) is
+ 
+ \[
+@@ -13403,8 +13619,10 @@
+ 
+ This is an inverse image, not an assertion that \(h\) has an inverse function. Fibers are nonempty, cover \(X\), and are pairwise disjoint: a state belongs to its own label's fiber, and a function cannot assign it two different labels.
+ 
++**Definition 44.2.2.**
+ Define \(x\sim x'\) when \(h(x)=h(x')\). Equality of labels makes this relation reflexive, symmetric, and transitive. Its equivalence classes are exactly the fibers.
+ 
++**Result 44.2.3.**
+ The quotient \(X/\sim\) is the set of those classes. The assignment
+ 
+ \[
+@@ -13434,6 +13652,7 @@
+ 
+ 44.4 Which Properties Descend?
+ 
++**Result 44.4.1.**
+ Let \(G\subseteq X\) be a fine property or target set. Its membership is recoverable from \(h\) exactly when it has one truth value throughout each fiber. Equivalently, there is a coarse subset \(D\subseteq Y\) such that
+ 
+ \[
+@@ -13448,6 +13667,7 @@
+ 
+ 44.5 Some Compatible Cases and All Compatible Cases
+ 
++**Definition 44.5.1.**
+ When \(G\) cuts through a fiber, two useful coarse questions remain. Define
+ 
+ \[
+@@ -13523,6 +13743,7 @@
+ 
+ A deterministic next-label rule would have to assign both 1 and 2 to the same input 1. The hidden distinction is therefore relevant to predicting the next report, even though the fine update \(F\) itself is deterministic.
+ 
++**Definition 44.8.1.**
+ One can still define the set-valued report
+ 
+ \[
+@@ -13572,6 +13793,7 @@
+ 
+ 45.1 The Commuting Condition
+ 
++**Definition 45.1.1.**
+ Let \(X,Y\) be nonempty carriers. Declare total maps \(F:X\to X\) and \(T:Y\to Y\), with a surjective aggregation \(h:X\to Y\). One application of each update represents the same declared time step. Exactness means
+ 
+ \[
+@@ -13584,6 +13806,7 @@
+ 
+ 45.2 Existence and Uniqueness
+ 
++**Result 45.2.1 (G08).**
+ An exact total \(T\) exists precisely when
+ 
+ \[
+@@ -13637,6 +13860,7 @@
+ 
+ 45.5 Lifting an Entire Coarse Trajectory
+ 
++**Result 45.5.1.**
+ Take any coarse initial state \(y_{0}\) and its trajectory \(y_{n}=T^{n}(y_{0})\). Surjectivity supplies at least one \(x_{0}\) with \(h(x_{0})=y_{0}\). Fix any such preimage and set \(x_{n}=F^{n}(x_{0})\). Then
+ 
+ \[
+@@ -13730,14 +13954,19 @@
+ 
+ The fiber \(\{b,c\}\) demands next labels 1 and 2. No exact deterministic \(T\) exists on these three labels.
+ 
++**Definition 45.9.1.**
+ The possible-successor function remains well defined:
+ 
+ \[
+ \Gamma(y)=\{h(F(x)):h(x)=y\}.
+ \]
+ 
+-Here \(\Gamma(0)=\{1\}, \Gamma(1)=\{1,2\}\), and \(\Gamma(2)=\{2\}\). In general, every \(\Gamma(y)\) is nonempty under the totality and surjectivity assumptions. An exact \(T\) exists precisely when every such set is a singleton.
++Here \(\Gamma(0)=\{1\}, \Gamma(1)=\{1,2\}\), and \(\Gamma(2)=\{2\}\).
++
++**Result 45.9.2.**
++In general, every \(\Gamma(y)\) is nonempty under the totality and surjectivity assumptions. An exact \(T\) exists precisely when every such set is a singleton.
+ 
++**Result 45.9.3 (G09).**
+ The graph path \(0\to1\to2\) is permitted by its separate edges, witnessed by \(a\to b\) and \(c\to d\). Its only possible fine start is \(a\), which instead continues \(a\to b\to b\). The path has no fine lift.
+ 
+ This failure belongs to an aggregation that violates closure. It cannot serve as a counterexample to lifting under the exact commuting condition.
+@@ -13761,6 +13990,7 @@
+ 
+ 45.11 Composing Exact Descriptions
+ 
++**Result 45.11.1.**
+ Suppose \(h:X\to Y\) and \(k:Y\to Z\) are surjective, with total updates \(F,T,U\) satisfying \(hF=Th\) and \(kT=Uk\). Then
+ 
+ \[
+@@ -13808,6 +14038,7 @@
+ 
+ 46.2 Sufficiency Is Relative to a Question
+ 
++**Definition 46.2.1.**
+ For a current-state question \(q:X\to V,\) a nonempty compatible set \(I\) supports an exact answer when \(q\) has the same value throughout \(I\). Unique fine-state recovery is stronger: it requires \(I\) to be a singleton.
+ 
+ The desired answer might be a present classification, a next report, or a future value \(q(F^k(x))\) at a specified horizon. Each asks for constancy of the relevant function on the retained possibilities.
+@@ -13845,6 +14076,7 @@
+ 
+ For this known autonomous \(F\), retain \(m_{n} = I_{n}\) rather than the whole record. Given the next observation, the same set update produces \(I_{n+1}\). The possible next reports are \(h[F[I_{n}]]\).
+ 
++**Result 46.4.1.**
+ Any two histories with the same current compatible set give the same possible future report sequences under this model. Following \(F\) from each member generates precisely those possibilities. The compatible set is therefore a sufficient information state for this possibility-prediction task.
+ 
+ It need not answer historical questions. Records 0,1 and 1,1 both yield \(\{b\}\), but their first reported labels differ. Compression has preserved their common future possibilities while discarding a distinction about their pasts.
+@@ -14225,6 +14457,7 @@
+ 
+ 48.2 What Exact Recovery Requires
+ 
++**Result 48.2.1.**
+ Let \(X\) be the admitted situations, \(e:X\to H\) an encoding into a nonempty \(H\subseteq\mathcal H\), and \(q:X\to V\) the answer the task requires. Suppose a decoder \(D:H\to V\) satisfies
+ 
+ \[
+@@ -14432,6 +14665,7 @@
+ \qquad\text{for every }x\in X.
+ \]
+ 
++**Result 49.4.1.**
+ If two states in one fiber have target values differing by more than \(2\varepsilon\), no common answer meets this condition. The triangle inequality proves the obstruction: two errors each at most \(\varepsilon\) would bound their target difference by \(2\varepsilon\).
+ 
+ At the boundary, recovery may be possible. Target values 0 and \(2\varepsilon\) can both be represented within \(\varepsilon\) by the answer \(\varepsilon\). Calling this report inadequate because it is not exact would ignore the stated task.
+@@ -14546,6 +14780,7 @@
+ 
+ 49.10 A Family of Tasks
+ 
++**Definition 49.10.1.**
+ One representation may be assessed against several questions. For a declared family \(\mathcal Q\) of answer functions on \(X\), define
+ 
+ \[
+@@ -14600,6 +14835,7 @@
+ 
+ Let \(X\) be the state carrier. Choosing it determines which distinctions the model retains at one time. It might contain a scalar error, position and velocity, a complex oscillation amplitude, or a tuple that includes a clock and stored values.
+ 
++**Definition 50.1.1.**
+ A state is sufficient for a specified update when its retained coordinates, together with the admitted input and known rule, determine the next modeled result. It need not describe every physical fact about the subject.
+ 
+ A reported position alone may fail this requirement when two equal positions have different velocities. A visible door label may fail when credentials or usage counts affect action availability. Relevant memory can be included in the current state, as Chapter 46 showed.
+@@ -14608,6 +14844,7 @@
+ 
+ 50.2 Autonomous Discrete Evolution
+ 
++**Definition 50.2.1.**
+ For a total map \(F:X\to X\), choose \(x_{0}\in X\) and define
+ 
+ \[
+@@ -14644,6 +14881,7 @@
+ 
+ To require a trajectory to remain in \(K\), impose \(x_{n}\in K\) at every relevant stage, together with action availability. A path between two permitted endpoints can still pass through an excluded intermediate state.
+ 
++**Definition 50.4.1.**
+ For a nonnegative horizon \(N\), define the reachable set from \(x_{0}\) to contain endpoints of admitted paths of at most \(N\) steps satisfying the declared constraints. It includes \(x_{0}\) through a zero-step path when the start itself is permitted.
+ 
+ This set can be much smaller than \(K\). In the door model, \(O\) is reachable from \(L\) in two actions but not one. Removing unlock makes it unreachable from \(L\) at every horizon, even though \(O\) remains a named state.
+@@ -14652,6 +14890,7 @@
+ 
+ 50.5 Policies Select Actions
+ 
++**Definition 50.5.1.**
+ An open-loop action schedule specifies \(u_{n}\) in advance. It still needs availability checks along the resulting path. A state-feedback policy selects an action from the current state:
+ 
+ \[
+@@ -14675,6 +14914,7 @@
+ \dot x=f(x),\qquad x(0)=x_0.
+ \]
+ 
++**Definition 50.6.1.**
+ A trajectory is a differentiable function on a time interval satisfying the equation and remaining in the domain. To represent evolution by a single-valued flow \(\varphi_{t}(x_{0})\), require existence and uniqueness on the times being used.
+ 
+ Autonomy and uniqueness give the composition rule
+@@ -14686,6 +14926,7 @@
+ 
+ whenever both sides are defined. Evolving for \(s\) and then \(t\) follows the same solution as evolving for \(t+s\).
+ 
++**Definition 50.6.2.**
+ A forward-only family is commonly called a semiflow. A two-sided flow additionally allows the relevant negative times and inverse evolution. Neither global existence nor unrestricted reversal follows from writing a differential equation.
+ 
+ For example, the scalar equation \(\dot{x}=x^{2}\) with \(x_{0}>0\) has solution \(x(t)=x_{0}/(1-x_{0}t)\). Direct differentiation verifies it, but the positive-time solution becomes unbounded as \(t\) approaches \(1/x_{0}\). The formula does not provide a finite state at that time.
+@@ -14783,6 +15024,7 @@
+ 
+ 51.1 What an Accumulator Retains
+ 
++**Definition 51.1.1.**
+ For a specified initial value \(z_{0}\), define a signed accumulator by
+ 
+ \[
+@@ -14830,6 +15072,7 @@
+ 
+ If \(e_{0}=0\), the error remains zero at every gain. Growth and alternation claims must retain their nonzero-start condition.
+ 
++**Result 51.3.1 (G18).**
+ Consequently every initial error converges to zero exactly for \(0<k<2\). Every initial error remains bounded for the larger interval \(0\leq k\leq2\). Decay and bounded persistence are different properties.
+ 
+ 51.4 Opposing an Error and Reducing It
+@@ -14912,6 +15155,7 @@
+ 
+ For either root \(\zeta\), the vector \((\zeta,1)\) is an eigenvector. Distinct roots give independent eigenvectors, so every initialized pair is a linear combination of the two modes. At \(k=1/4\), the repeated-root solution has the form \((A+Bn)2^{-n}\). These forms determine whether every initialized pair decays.
+ 
++**Result 51.8.1.**
+ For \(0<k<1/4\), both roots lie between zero and one. At \(k=1/4\), the extra factor \(n\) still permits decay. For \(1/4<k<1\), the roots are conjugate and have modulus \(\sqrt{k}<1\). Thus every initialized pair tends to (0,0) exactly when \(0<k<1\).
+ 
+ At \(k=0,\) a root at one permits persistent residual error. At \(k=1\), the roots have unit modulus and the return described below occurs. For \(k<0\), one real root exceeds one; for \(k>1\), the conjugate roots have modulus greater than one. Outside the open decay interval, some initialized histories therefore fail to decay, with growing modes outside [0,1].
+@@ -15000,8 +15244,10 @@
+ 
+ 52.2 Stability Means Small Perturbations Stay Small
+ 
++**Definition 52.2.1.**
+ Declare a metric \(d\) on \(X\): it is nonnegative, \(d(x,y)=0\) exactly when \(x=y\), it is symmetric, and it satisfies the triangle inequality. The open \(\varepsilon\)-neighborhood of \(p\) is the set of \(x\) with \(d(x,p)<\varepsilon\).
+ 
++**Definition 52.2.2.**
+ An equilibrium \(p\) is Lyapunov stable when
+ 
+ \[
+@@ -15022,12 +15268,14 @@
+ 
+ 52.3 Attraction and Its Basin
+ 
++**Definition 52.3.1.**
+ The basin of an equilibrium \(p\) is
+ 
+ \[
+ \mathcal B(p)=\{x\in X:d(\Phi_t(x),p)\to0\text{ as }t\to\infty\}.
+ \]
+ 
++**Definition 52.3.2.**
+ Call \(p\) locally attracting when its basin contains a neighborhood of \(p\). Call it asymptotically stable when it is both Lyapunov stable and locally attracting. With the stated forward-existence assumptions, global asymptotic stability additionally requires its basin to be all of \(X\).
+ 
+ Every equilibrium belongs to its own basin. That fact does not establish a neighborhood of converging states. The size and geometry of the basin supply the scope of attraction; uncertainty about that scope is a limit of knowledge, rather than another dynamical mechanism.
+@@ -15071,6 +15319,7 @@
+ 
+ 52.6 Stability of a Set
+ 
++**Definition 52.6.1.**
+ For a nonempty closed target set \(A\), define distance to it by
+ 
+ \[
+@@ -15211,8 +15460,10 @@
+ 
+ 53.2 Periodic Orbits and Limit Cycles
+ 
++**Definition 53.2.1.**
+ In the planar smooth autonomous systems considered here, call a nonconstant periodic orbit a limit cycle when it is isolated among periodic orbits: some neighborhood of its closed curve contains no other periodic orbit. Isolation does not, by definition, require attraction.
+ 
++**Definition 53.2.2.**
+ Apply Chapter 52's separate tests. Orbital Lyapunov stability means that sufficiently small initial distances from the orbit remain small. Local orbital attraction means that distances tend to zero from a neighborhood. Both together give asymptotic orbital stability. Distance is to the whole orbit, rather than to one prescribed timed position on it.[17]
+ 
+ An isolated cycle can repel or attract from only one side. For explicit local constructions on an annulus around radius \(a>0\), set \(u=r-a\) and \(\dot{\theta}=\omega>0\). The law \(\dot{u}=u\) repels on both sides. The law \(\dot{u}=u^{2}\) approaches \(u=0\) from \(u<0\) and departs from \(u>0\). In both cases the circle is isolated and periodic; neither is attracting from a full neighborhood. These are local examples, without any claim about continuation after a trajectory leaves the annulus.
+@@ -15386,6 +15637,7 @@
+ 
+ 53.12 More Than One Periodic Component
+ 
++**Result 53.12.1.**
+ A second distinction appears when the full state contains two angular variables. Consider the uncoupled torus model
+ 
+ \[
+@@ -15456,6 +15708,7 @@
+ 
+ 54.3 Locking and the Meaning of Frequency
+ 
++**Definition 54.3.1.**
+ Call a trajectory exactly phase locked when \(\Delta\) is constant modulo \(2\pi\). A continuous lift then remains at one fixed representative. Call it asymptotically locked when the relative phase approaches such a fixed value.
+ 
+ On any time interval,
+@@ -15466,6 +15719,7 @@
+ 
+ Thus a constant ordinary phase difference requires equal instantaneous phase rates, regardless of whether the coupling is symmetric. Conversely, equal instantaneous rates throughout an interval keep that difference constant. Exact locking cannot coexist with different instantaneous phase rates under these definitions.
+ 
++**Definition 54.3.2.**
+ Long-time mean frequency is another quantity. For a lifted phase, define \(\nu_{i}=\lim_{t\to\infty}[\theta_{i}(t)-\theta_{i}(0)]/t\) when the limit exists. Equality of these means only requires sublinear accumulated phase difference; it does not require a fixed offset.
+ 
+ For an explicit comparison outside the prescribed autonomous pair model, take \(\theta_{1}(t)=\Omega t+\log(1+t/\tau)\) and \(\theta_{2}(t)=\Omega t\), with \(\tau>0\). Their instantaneous rate difference \(1/(\tau+t)\) tends to zero and both mean frequencies equal \(\Omega\), yet their lifted phase difference grows without bound. Even asymptotically equal instantaneous rates alone do not guarantee a convergent phase difference.
+@@ -15474,6 +15728,7 @@
+ 
+ 54.4 The Strict Locking Regime
+ 
++**Result 54.4.1.**
+ A fixed relative phase satisfies \(\sin\Delta^{*}=\delta/(2K)\). When \(|\delta|<2K\), there are two distinct solutions modulo \(2\pi\):
+ 
+ \[
+@@ -15666,6 +15921,7 @@
+ 
+ Fix a positive integer \(N\) and a labeled phase tuple \(\theta=(\theta_{1},\ldots,\theta_{N})\), with each angle taken modulo \(2\pi\). Retain Chapter 54's circular distance and use its maximum over the \(N\) coordinates; local perturbation calculations use the Euclidean norm of phase lifts. Repeated phase values still represent different oscillators. Replacing the tuple by a set of distinct angles would discard their multiplicities.
+ 
++**Definition 55.1.1.**
+ For each positive integer \(m\), define
+ 
+ \[
+@@ -15681,6 +15937,7 @@
+ 
+ 55.2 What an Alignment Measure Retains
+ 
++**Result 55.2.1.**
+ The equality \(r_{1}=1\) holds exactly when all unit vectors \(\exp(i\theta_j)\) coincide. To attain equality in the triangle inequality, their directions must agree. Thus it characterizes complete in-phase alignment modulo \(2\pi\).
+ 
+ The equality \(r_{1}=0\) instead says that their vector sum vanishes. It does not identify disorder, random phases, unequal frequencies, or absence of a stable timing pattern. Several precisely arranged groups can cancel in that sum.
+@@ -15718,6 +15975,7 @@
+ 
+ 55.4 Local and Global Descriptions
+ 
++**Definition 55.4.1.**
+ Declare a partition into nonempty groups \(C_{a}\), with sizes \(n_{a}\). Define each group's first complex mean \(Z_{1,a}\) by averaging only over its members. Then
+ 
+ \[
+@@ -15771,6 +16029,7 @@
+ 
+ A square with only its four side edges behaves differently. Assign phases \((0,\pi,0,\pi)\) around it. Every side reaches antiphase. A cycle does not imply frustration merely by being a cycle.
+ 
++**Result 55.7.1.**
+ More generally, all antiphase targets on a graph can be met exactly when the graph is bipartite. A bipartition assigns one phase to one part and its antipode to the other. Conversely, satisfying the edges in a connected component forces every successive vertex to alternate between those two directions, supplying such a partition. An odd cycle would demand both directions at the same vertex and is impossible.
+ 
+ Connections, their target meanings, and their arrangement matter. A four-cycle and four nodes with all six pair connections are different constraint systems.
+@@ -15836,6 +16095,7 @@
+ 
+ 55.11 A Stability Result for the Three-Phase Shape
+ 
++**Result 55.11.1.**
+ At the equally spaced three-phase configuration, the gradient vanishes. Let \(H\) be the Hessian, the matrix of second derivatives of \(Q\). For a small perturbation vector \(\eta\), its quadratic form is
+ 
+ \[
+@@ -15930,6 +16190,7 @@
+ 
+ 56.4 Momentum in a Length Coordinate
+ 
++**Definition 56.4.1.**
+ Write horizontal linear momentum as \(\ell=Mv\). Its rate is \(\dot\ell=M\omega_0^2(x-p)\). Define the capture coordinate
+ 
+ \[
+@@ -15985,8 +16246,10 @@
+ 
+ 56.7 The Exact Nominal Capture Condition
+ 
++**Definition 56.7.1.**
+ Define nominal capture as existence of an admitted pressure history such that \((x(t),v(t))\to(c,0)\) for some \(c\in[-b,b]\), with no movement of the support region and no additional state constraints.
+ 
++**Result 56.7.2.**
+ The constant-pressure construction proves sufficiency when \(|\xi_{0}|\leq b\). To prove necessity for every admitted pressure history, use the integrating factor:
+ 
+ \[
+@@ -16133,6 +16396,7 @@
+ 
+ 57.2 Reaching a State Within a Horizon
+ 
++**Definition 57.2.1.**
+ For continuous time \(T\geq0\), define the constrained reachable set by
+ 
+ \[
+@@ -16174,6 +16438,7 @@
+ 
+ 57.4 Viability Requires a Continuing Path
+ 
++**Definition 57.4.1.**
+ Define the nominal viability kernel of \(K\) as
+ 
+ \[
+@@ -16192,6 +16457,7 @@
+ 
+ 57.5 Finite Models Make the Difference Computable
+ 
++**Definition 57.5.1.**
+ For a finite state carrier with deterministic update \(F\) on admitted pairs and full-state action selection, define
+ 
+ \[
+@@ -16199,6 +16465,7 @@
+ \{x\in K:\exists u\in\operatorname{Avail}(x),\ F(x,u)\in S\}.
+ \]
+ 
++**Result 57.5.2.**
+ Set \(V_{0}=K\) and \(V_{n+1} = \operatorname{Pre}_{K}(V_{n})\). These decreasing sets retain the starts from which \(n\) updates can stay within \(K\). They stabilize after finitely many removals. The fixed set is the infinite-horizon viability kernel: each retained state has an admitted successor in the set, and selecting those successors supplies a continuing policy. States with no available action fail the predecessor test.
+ 
+ For finite-time target reachability instead, set
+@@ -16214,6 +16481,7 @@
+ 
+ 57.6 Arrival, Settling, and Remaining There
+ 
++**Definition 57.6.1.**
+ Finite arrival means \(z(T)\in G\) for some finite \(T\). Asymptotic recovery means distance to \(G\) tends to zero along one admitted continuing trajectory. A requirement to reach \(G\) and remain there adds another condition.
+ 
+ The scalar law \(\dot{z}=-z\) from \(z_{0}=1\) gives \(z(t)=\exp(-t)\). It approaches the target {0} without reaching it at finite time. Conversely, \(\dot{z}=1\) from \(z_{0}=-1\) reaches 0 at time 1 and immediately leaves. No holding control has been supplied in that example.
+@@ -16272,6 +16540,7 @@
+ 
+ A robust viability statement has the order: there exists one allowed policy such that every admitted disturbance history produces a continuing trajectory in \(K\). Allowing a different clairvoyant policy for each disturbance history would state a weaker result.
+ 
++**Definition 57.10.1.**
+ For a discrete rule \(F(x,u,d)\), assume each listed available action has a defined update for every \(d\in D\). With \(u\) chosen before the current \(d\) is observed, the robust predecessor is
+ 
+ \[
+@@ -16286,6 +16555,7 @@
+ 
+ 57.11 What an Enlarged Control Set Preserves
+ 
++**Result 57.11.1.**
+ Hold dynamics, constraints, target, horizon, information, and disturbance assumptions fixed. Adding admitted controls preserves every previously successful existential construction. Reachable, viable, and recoverable sets can therefore only enlarge or remain equal; strict enlargement is not guaranteed.
+ 
+ A property required to hold under every admitted action behaves differently: a newly added action can violate it. Likewise, enlarging a disturbance class can reduce the states for which one policy guarantees success.
+@@ -16294,6 +16564,7 @@
+ 
+ 57.12 A Certificate's Complement Need Not Be a Failure Set
+ 
++**Result 57.12.1.**
+ Let \(A\subseteq X\) contain the starts with the specified property. A sufficient certificate \(S\) proves \(S\subseteq A\). A start outside \(S\) need not be outside \(A\). A necessary condition \(A\subseteq N\) instead proves that a start outside \(N\) cannot have the property. An exact characterization supplies both directions.
+ 
+ For EX09, the conservative region \(|\xi|\leq b/2\) is a sufficient nominal capture certificate. A state with \(\xi=3b/4\) lies outside it and is still capturable by the same model's admitted controls. No change of support is needed to demonstrate that the certificate is incomplete.
+@@ -16392,6 +16663,7 @@
+  +R(1-e^{-\gamma t}).
+ \]
+ 
++**Result 58.5.1 (G19).**
+ The inequality uses \(D/\gamma=R\). If \(|\xi_{0}|\leq R\), its right side is at most \(R\) for every \(t\geq0\). Thus this candidate never activates clipping, solves the globally specified feedback equation, and by uniqueness is its actual solution. This establishes preservation without assuming preservation in advance.
+ 
+ The two boundary margins give another useful expression of the same proof. Put \(h_{+}=R-\xi\) and \(h_{-}=R+\xi\). Along this solution, \(\gamma R=D\) yields
+@@ -16428,6 +16700,7 @@
+ 
+ Hence \(\xi\) grows without bound, regardless of the controller's permitted pressure choices. For \(\xi_{0}<-R\), the constant disturbance \(d=-D\) gives the corresponding negative divergence using \(p\geq-b\).
+ 
++**Result 58.7.1.**
+ Combined with the preserving policy, this proves that \(K\) is exactly the set of initial scalar states from which an admitted controller can guarantee bounded \(\xi\) against the entire declared disturbance class, within \(0\leq D<\omega_{0}b\). This is stronger than an inner sufficient certificate for that task.
+ 
+ Its exactness remains task-specific. It does not identify an exact robust resting-capture region for a richer mechanical system. Its necessity proof also uses the persistent extreme disturbances: if the allowed histories exclude them through duration or energy restrictions, this argument cannot simply be transferred.
+@@ -16660,6 +16933,7 @@
+ 
+ For periodic acquisition, the sampling period \(T_{s}\) and frequency \(f\) satisfy \(f=1/T_{s}\). They do not determine delivery or actuation latency.
+ 
++**Result 59.8.1.**
+ Suppose acquisitions occur every \(T_{s}\) and each corresponding update takes effect after a fixed total latency \(L\), with no losses or reordering. Once the sequence is established, the age of the most recently applied sample ranges from \(L\) to just below \(L+T_{s}\). Thus a high frequency can coexist with old applied information.
+ 
+ An average frequency alone does not bound the longest gap: reports can arrive in bursts separated by long pauses. A guaranteed gap budget needs an upper bound on the relevant age or update interval, including any admitted jitter and missed reports.
+@@ -16880,6 +17154,7 @@
+ 
+ 60.9 Fixed Time and Minimum Squared Effort
+ 
++**Result 60.9.1.**
+ For a separate scalar construction, let \(\dot{z}=u\), \(z(0)=0, z(T)=L>0\), and \(0\leq u\leq U\) with \(U>0\). Take finite \(T>0\) and piecewise continuous inputs. Feasibility requires \(L\leq UT\), and constant \(u=L/T\) proves sufficiency.
+ 
+ Minimize the squared-input criterion \(J_{T}=\int_{0}^{T}u(t)^{2}\,dt\). Every feasible input satisfies \(\int_{0}^{T}u(t)dt=L\), so
+@@ -16957,6 +17232,7 @@
+ 
+ Distinguish an action named in a repertoire, an action admitted now, and a goal reachable through an admitted continuation. Unlocking a door can make Enter immediately available even though entering was already reachable by the two-action route Unlock, Enter.
+ 
++**Definition 61.1.1.**
+ For a precise nominal construction, take a deterministic discrete model with state carrier \(X\), admitted actions \(U_{t}(z)\), update \(F_{t}\), and path constraint \(K\subseteq X\). Initially suppose all actions along the proposed route are selectable by the controller. Fix goal labels \(\Gamma\), target sets \(G_{g}\subseteq X\), and an absolute deadline \(N\). For \(t\leq N\), define
+ 
+ \[
+@@ -17112,6 +17388,7 @@
+ 
+ 62.1 Digits, Words, and Unsigned Value
+ 
++**Definition 62.1.1.**
+ Let \(B=\{0,1\}\) be the digit alphabet. For a fixed positive width \(n\), write a word as \(w=b_{n-1}\)…\(b_{1}b_{0}\in B^{n}\). The rightmost position has index zero. Define its unsigned value by
+ 
+ \[
+@@ -17121,6 +17398,7 @@
+ 
+ The digit \(b_{i}\) is not its positional weight \(2^i\); its contribution is \(b_{i}2^{i}\). Thus 1101 has value \(8+4+0+1=13\). Its zero digit contributes no quantity at that position, but the position is still present.
+ 
++**Result 62.1.2.**
+ At fixed width, different words have different unsigned values. At the highest differing position \(k\), its weight \(2^k\) exceeds the total \(2^k-1\) of all lower weights, so lower differences cannot cancel it. The \(2^{n}\) words consequently represent exactly the integers from zero through \(2^{n}-1\).
+ 
+ Across widths, leading zeros can preserve value: \(U_{3}(011)=U_{2}(11)=3\). Word equality and equality of represented quantities are therefore different relations. The empty word is excluded from the present input convention.
+@@ -17142,6 +17420,7 @@
+ 
+ 62.3 The Complete Column Rule
+ 
++**Definition 62.3.1.**
+ To add words \(a\) and \(b\) of width \(n\), retain an incoming carry \(c_{i}\in B\) at each position. Ordinary addition starts with \(c_{0}=0\). At position \(i\), define
+ 
+ \[
+@@ -17169,6 +17448,7 @@
+ 
+ 62.4 Why Carry Preserves the Sum
+ 
++**Result 62.4.1.**
+ Each column satisfies \(q_{i} = s_{i}+2c_(i+1)\). Multiplying by its positional weight gives
+ 
+ \[
+@@ -17206,6 +17486,7 @@
+ 
+ 62.6 Fixed Width and Two Overflow Questions
+ 
++**Result 62.6.1.**
+ Keeping only \(n\) output bits defines arithmetic modulo \(2^{n}\):
+ 
+ \[
+@@ -17256,6 +17537,7 @@
+ 
+ Ordinary integer negation of three is −3. A bit flip alone does not perform that operation.
+ 
++**Definition 62.8.1.**
+ Define \(N_{n}(w)\) by complementing and then adding one while retaining \(n\) bits. Its unsigned value satisfies
+ 
+ \[
+@@ -17353,6 +17635,7 @@
+ \end{aligned}
+ \]
+ 
++**Result 63.3.1.**
+ Each equality holds for every assignment of the displayed inputs in \(\mathbb B\). For example, a conjunction fails precisely when at least one input is 0; that is precisely when the disjunction of their negations is 1. This establishes the first De Morgan law through the truth conditions.
+ 
+ AND and OR are commutative and associative. They obey \(p\wedge1=p, p\vee0=p, p\wedge0=0, p\vee1=1\), and idempotence \(p\wedge p=p\vee p=p\). Both distributive laws hold:
+@@ -17397,8 +17680,10 @@
+ \end{aligned}
+ \]
+ 
++**Result 63.5.1.**
+ Here \(A\triangle B=(A\setminus B)\cup(B\setminus A)\) is symmetric difference. Each identity follows by evaluating the corresponding membership condition at the same entity. Intersection, for example, requires that both memberships hold there. Combining one entity's membership in \(A\) with another entity's membership in \(B\) does not establish shared membership.
+ 
++**Result 63.5.2.**
+ Conversely, every function \(f:X\to\mathbb B\) is the characteristic function of the unique subset \(\{x\in X:f(x)=1\}\). Thus the powerset \(P(X)\) and the collection \(\mathbb B^X\) of such functions correspond bijectively, preserving the displayed operations. These claims also apply to infinite \(X\); finite vectors require an additional finite ordering convention.
+ 
+ 63.6 A Finite Representation with All Coordinates Retained
+@@ -17583,6 +17868,7 @@
+ 
+ 64.5 Context, Calibration, and Measurement Error
+ 
++**Definition 64.5.1.**
+ The two transition endpoints are modelling choices. More generally, for \(0\leq\ell<h\leq1\), define
+ 
+ \[
+@@ -17647,6 +17933,7 @@
+ 
+ At \(\alpha=0.5\), tones 0.6 and 0.9 both pass, despite having grades 0.7 and 1. A single accepted/rejected label cannot recover their original grades. It also cannot recover the tone, since the membership function itself maps every \(g\geq0.75\) to the same grade 1.
+ 
++**Result 64.8.1.**
+ The complete family of positive cuts retains more information:
+ 
+ \[
+@@ -17701,6 +17988,7 @@
+ 
+ At the central threshold, both inclusive cuts contain the middle tone. Their crisp membership conditions are not classical negations of one another. At the higher threshold, neither condition holds for the tones in the gap. Changing the threshold changes the extensions being classified.
+ 
++**Result 64.10.1.**
+ Thresholding min and max does preserve intersection and union at a common positive \(\alpha\): \(\min(u,v)\geq \alpha\) exactly when both grades meet \(\alpha\), and \(\max(u,v)\geq \alpha\) exactly when at least one does. Preserving those operations does not automatically preserve negation.
+ 
+ We now have several distinct objects: a tonal coordinate, a predicate's membership function, a grade, an uncertain input, a probability distribution, a crisp cut, and a relation between two cuts.
+@@ -17722,6 +18010,7 @@
+ 
+ 65.2 Three Choices of Conjunction and Disjunction
+ 
++**Definition 65.2.1.**
+ Retain standard negation \(n(u)=1-u\). The initial conjunction and disjunction are min and max. For \(u=0.3\), combining \(u\) with \(n(u)=0.7\) gives 0.3 under min and 0.7 under max.
+ 
+ Two alternatives make the choice visible. In the table, the last columns evaluate the functions at \(u=0.7,v=0.3\).
+@@ -17784,6 +18073,7 @@
+ 
+ 65.5 An Implication Tied to Conjunction
+ 
++**Definition 65.5.1.**
+ For each of the three continuous \(t\)-norms above, define its residual implication by
+ 
+ \[
+@@ -17814,6 +18104,7 @@
+ 
+ 65.6 Exclusion, Coverage, and Complement Agreement
+ 
++**Definition 65.6.1.**
+ Let \(X\) now be finite and nonempty, and write \(a_{x} = \mu_{A}(x)\),\(b_{x} = \mu_{B}(x)\). For a chosen pair \(T,S\), define two global scores:
+ 
+ \[
+@@ -17826,6 +18117,7 @@
+ 
+ At a single case with grades 0.7 and 0.3, min/max gives \(E=C=0.7\). The Łukasiewicz strong pair gives \(E=C=1\). These numbers depend on the selected operations and aggregation rule.
+ 
++**Definition 65.6.2.**
+ Exact agreement with a chosen negation is another question. Define
+ 
+ \[
+@@ -17839,6 +18131,7 @@
+ 
+ 65.7 Composition Through a Complete Intermediate Field
+ 
++**Definition 65.7.1.**
+ Take finite nonempty carriers \(X,Y,Z\), with \(R:X\times Y\to[0,1]\) and \(Q:Y\times Z\to[0,1]\). Define composition in the order “\(R\) followed by \(Q\)”:
+ 
+ \[
+@@ -17917,6 +18210,7 @@
+ 
+ 65.9 Transitivity Depends on the Combining Rule
+ 
++**Definition 65.9.1.**
+ For a relation \(R\) on one carrier, define \(T\)-transitivity by
+ 
+ \[
+@@ -17934,6 +18228,7 @@
+ \max(0,H(a,b)+H(b,c)-1).
+ \]
+ 
++**Result 65.9.2.**
+ Indeed, the triangle inequality gives \(|a-c|\leq|a-b|+|b-c|\). Subtraction from 1 gives the sum-minus-one bound, and \(H\geq0\) supplies the maximum with 0. Equality holds when \(b\) lies between \(a\) and \(c\). This proves \(T_{L}\)-transitivity over the whole interval.
+ 
+ A crisp cut need not be transitive: at threshold 0.7, the two successive pairs pass and the endpoint pair fails. A compositional guarantee must retain the operation that actually governs it.
+@@ -17999,6 +18294,7 @@
+ 
+ 66.1 A Complete Inner-Product Space
+ 
++**Definition 66.1.1.**
+ We now change the mathematical carrier. A complex Hilbert space is a complex vector space with an inner product, complete in the norm that the inner product determines. Completeness means that every norm-Cauchy sequence converges within the space. In this chapter use \(H=\mathbb{C}^{n}\) for a fixed positive integer \(n\); finite-dimensional inner-product spaces already have this completeness property.
+ 
+ Vectors are columns. Adopt the convention that the inner product is conjugate-linear in its first input and linear in its second:
+@@ -18041,6 +18337,7 @@
+ 
+ 66.3 A Pure State Is a Ray
+ 
++**Definition 66.3.1.**
+ In the finite quantum model used here, a pure state is represented by a nonzero vector up to multiplication by a nonzero complex scalar. This equivalence determines a ray, identifiable with the vector's one-dimensional span. A normalized representative \(\psi\) has \(\langle\psi,\psi\rangle=1\); other normalized representatives of that same ray are \(e^{i\gamma}\psi.[31]\)
+ 
+ In particular, \(\psi\) and \(-\psi\) represent the same pure state. Vector additive inversion does not produce an orthogonal state. The span contains the zero vector as a mathematical element, but that zero vector is not a pure-state representative.
+@@ -18070,6 +18367,7 @@
+ 
+ 66.5 Projection and the Born Rule
+ 
++**Definition 66.5.1.**
+ Choose an orthonormal basis \(u_{1},\ldots,u_{r}\) of \(M\). Its orthogonal projector is
+ 
+ \[
+@@ -18078,6 +18376,7 @@
+ P_Mv=\sum_{a=1}^{r}u_a\langle u_a,v\rangle.
+ \]
+ 
++**Result 66.5.2.**
+ It satisfies \(P_{M}^{2}=P_{M}\) and \(P_{M}^{\dagger}=P_{M}\). Every \(v\) decomposes into orthogonal terms \(P_{M}v\) and \((I-P_{M})v\), so their squared norms sum to \(\|v\|^{2}\). Projection onto the span of a nonzero \(u\) consequently gives the Cauchy–Schwarz bound:
+ 
+ \[
+@@ -18228,6 +18527,7 @@
+ 
+ 66.11 Local Operators Retain Their Declared Action
+ 
++**Definition 66.11.1.**
+ For operators \(A\) on \(H_{A}\) and \(B\) on \(H_{B}\), define
+ 
+ \[
+@@ -18273,6 +18573,7 @@
+ 
+ 67.2 Meet, Join, and Orthocomplement
+ 
++**Definition 67.2.1.**
+ Order propositions by subspace inclusion. Define
+ 
+ \[
+@@ -18312,6 +18613,7 @@
+ 
+ 67.4 The Exact Failure of Distributivity
+ 
++**Result 67.4.1.**
+ Use the shared qubit construction:
+ 
+ \[
+@@ -18354,6 +18656,7 @@
+ 
+ 67.5 Orthomodularity Retains a Conditional Decomposition
+ 
++**Result 67.5.1.**
+ A retained law uses an inclusion premise:
+ 
+ \[
+@@ -18372,6 +18675,7 @@
+ 
+ Within this context, the sharp events form a Boolean algebra. The outcome labels can also be assigned eigenvalues \(\lambda_j\) of an observable \(\sum_j\lambda_jP_j\). Those labels are distinct from the individual projector's yes/no eigenvalues.
+ 
++**Definition 67.6.1.**
+ For two sharp propositions, compatibility means
+ 
+ \[
+@@ -18507,6 +18811,7 @@
+ 
+ The joint space is \(H_{A}\otimes H_{B}\), with computational basis \(\lvert00\rangle\), \(\lvert01\rangle\), \(\lvert10\rangle\), \(\lvert11\rangle\). A pure product state has the form \(|u\rangle_A\otimes|v\rangle_B\). A pure state is entangled across \(A|B\) when it has no such factorization.
+ 
++**Result 68.1.1.**
+ For a normalized two-qubit vector,
+ 
+ \[
+@@ -18523,6 +18828,7 @@
+ 
+ 68.2 Mixed Separability Is an Existence Claim
+ 
++**Definition 68.2.1.**
+ A product density state is \(\rho_{A}\otimes\rho_{B}\). Its local measurement probabilities factor. A separable density state allows shared classical randomness:
+ 
+ \[
+@@ -18540,6 +18846,7 @@
+ 
+ 68.3 What a Reduced State Retains
+ 
++**Definition 68.3.1.**
+ Define the local density operators by \(\rho_A=\operatorname{tr}_B\rho_{AB}\) and \(\rho_B=\operatorname{tr}_A\rho_{AB}\). In a product basis,
+ 
+ \[
+@@ -18559,6 +18866,7 @@
+ \qquad \lambda_r>0,\qquad \sum_r\lambda_r=1.
+ \]
+ 
++**Result 68.3.2.**
+ The two local families are orthonormal. Partial tracing gives reduced eigenvalues \(\lambda_{r}\) on both sides. Thus a pure joint state is a product exactly when either reduced state has rank one; more than one Schmidt term means entanglement.
+ 
+ That criterion requires joint purity. Mixed local states alone do not certify entanglement in an arbitrary joint preparation.
+@@ -18699,6 +19007,7 @@
+ 
+ 68.9 No-Signalling Concerns Unconditioned Outcomes
+ 
++**Result 68.9.1.**
+ Suppose Alice applies a local operation, keeps no selected outcome, and has no intervening interaction with Bob. Represent the operation by operators \(K_{k}\) on \(A\) satisfying \(\sum_k K_k^\dagger K_k=I_A\):
+ 
+ \[
+@@ -18723,6 +19032,7 @@
+ 
+ 68.10 Conditioning Requires a Record
+ 
++**Definition 68.10.1.**
+ If outcome \(k\) is retained, define its unnormalized Bob state and its probability by
+ 
+ \[
+@@ -18770,6 +19080,7 @@
+ P_A(s\mid x,\lambda)P_B(t\mid y,\lambda).
+ \]
+ 
++**Definition 68.12.1.**
+ The same \(p(\lambda)\) is assumed independent of the chosen settings. Define the correlation \(E_{xy}\) and \(S=E_{00} + E_{01} + E_{10} - E_{11}\).
+ 
+ For deterministic responses \(A_{0}\),\(A_{1}\),\(B_{0}\),\(B_{1}\in{\pm1}\), the expression \(A_{0}(B_{0} + B_{1})+A_{1}(B_{0} - B_{1})\) equals ±2: exactly one parenthesis vanishes. Stochastic responses are convex mixtures of deterministic ones, so \(|S|\leq2\). This is the CHSH bound under the stated factorization and setting-independence assumptions.[34]
+@@ -18797,6 +19108,7 @@
+ 
+ Every member has marginals \(I_{2}/2\) and correlation \(E_{v}(a,b)=-v a\cdot b\). Here \(v\) is the mixing weight; the singlet overlap is \((1+3v)/4\).
+ 
++**Result 68.13.1.**
+ The separability boundary can be proved directly. At \(v=1/3\), uniformly mix the six product preparations \(|j+\rangle|j-\rangle\) and \(|j-\rangle|j+\rangle\) for \(j=X,Y,Z\). Their average is
+ 
+ \[
+@@ -18841,6 +19153,7 @@
+ 
+ 69.1 The Machine Model and Its Conventions
+ 
++**Definition 69.1.1.**
+ Use a deterministic one-tape machine
+ 
+ \[
+@@ -18935,6 +19248,7 @@
+ 
+ 69.5 Why Every Permitted Input Halts Correctly
+ 
++**Result 69.5.1.**
+ Let \(k\) be the number of trailing ones in an \(n\)-bit input. After exactly \(n\) Seek moves and one boundary transition, the tape is unchanged and Carry scans cell \(n-1\).
+ 
+ After \(j\) Carry-on-1 transitions, for \(0\leq j\leq k\), the last \(j\) original bits have become zero, every earlier input bit is unchanged, and the head is at \(n-1-j\). This invariant follows directly by induction on \(j\).
+@@ -19012,6 +19326,7 @@
+ 
+ A different circuit translation reproduces configurations.
+ 
++**Result 69.8.1.**
+ Fix a machine \(M\), an input length \(n\), and a positive step budget \(T\). Extend its halted configurations by \(\bar{F}_M(c)=c\) so that all runs have a well-defined description at time \(T\). This padding convention does not turn a halted machine into one that performs additional original steps.
+ 
+ In \(T\) moves, the head cannot escape the interval \([-T,T]\). A window from \(-T-1\) through \(n+T\) contains the input, every possible visited cell, and blank guard cells.
+@@ -19050,6 +19365,7 @@
+ 
+ 69.10 A Circuit Family Needs a Generation Rule
+ 
++**Definition 69.10.1.**
+ One fixed combinational circuit has finitely many inputs. For arbitrary input lengths use a family \(\{C_{n}\}\). Effective uniformity means that one terminating algorithm, given \(n\) in a specified encoding, produces \(C_{n}\). Efficiency claims must also bound the generator's resources.[36]
+ 
+ For the incrementer, a generator can emit the \(n\) half-adder stages directly. For a machine with a computable common time bound \(T(n)\), it can emit the configuration layers described above.
+@@ -19058,6 +19374,7 @@
+ 
+ Variable-length outputs require padding and a length or delimiter convention. Partial computations that can diverge need an additional treatment; a finite total circuit at each length does not directly represent nontermination.
+ 
++**Result 69.10.2.**
+ Uniformity prevents a hidden source of answers. If \(A\) is an undecidable subset of positive integers, choose \(C_{n}\) to ignore its inputs and output 1 exactly when \(n\in A\). Every individual circuit is trivial, but a terminating generator for the family would decide \(A\). Existence of all the circuits therefore does not supply an effective algorithm.
+ 
+ 69.11 Finite Checks, Proofs, and Measured Resources
+@@ -19129,6 +19446,7 @@
+ 
+ With \(c=0\), the final target contains \(\operatorname{AND}(a,b)\). The three-bit output retains enough information to distinguish all four input pairs.
+ 
++**Definition 70.2.1.**
+ More generally, for a specified Boolean function \(f\) with an \(m\)-bit output, define
+ 
+ \[
+@@ -19180,6 +19498,7 @@
+ 
+ A permutation of an orthonormal computational basis extends linearly to a unitary operator. Its matrix has one 1 in every row and column, so its adjoint is its inverse.
+ 
++**Result 70.5.1.**
+ Consequently, Toffoli and the reversible map \(U_{f}\) act consistently on superpositions:
+ 
+ \[
+@@ -19318,6 +19637,7 @@
+ 
+ For efficient claims, the cost of obtaining the needed precision matters. Bernstein and Vazirani use amplitudes whose real and imaginary parts can be approximated within \(2^{-m}\) in time polynomial in \(m\). An unexplained arbitrary real constant cannot serve as a free store of answers.[38]
+ 
++**Result 70.11.1.**
+ Approximate gates also accumulate error. Suppose ideal and implemented unitary gates satisfy \(||U_{j} - V_{j}||\leq\varepsilon_{j}\) in operator norm. Inserting intermediate products and using that unitary factors have norm 1 gives
+ 
+ \[
+@@ -19381,12 +19701,14 @@
+ 
+ Assume exactly one marked string \(w\) among 00,01,10,11. The algorithm receives access to the unknown predicate \(f_{w}(x)=[x=w]\), rather than being handed \(w\).
+ 
++**Definition 71.2.1.**
+ A coherent Boolean oracle acts by
+ 
+ \[
+ U_f|x,y\rangle=|x,y\mathbin{\oplus}f(x)\rangle.
+ \]
+ 
++**Result 71.2.2.**
+ Prepare its target as \(\lvert-\rangle=(\lvert0\rangle-\lvert1\rangle)/\sqrt{2}\). Since \(X\lvert-\rangle=-\lvert-\rangle\),
+ 
+ \[
+@@ -19413,6 +19735,7 @@
+ =\frac{|00\rangle+|01\rangle+|10\rangle+|11\rangle}{2}.
+ \]
+ 
++**Definition 71.3.1.**
+ Define \(D=2|s\rangle\langle s|-I\). Because \(P=|s\rangle\langle s|\) satisfies \(P^{2}=P=P^{\dagger}\), we have \(D^{\dagger}=D\) and \(D^{2}=I\).
+ 
+ For any amplitude vector \(a=(a_{00},a_{01},a_{10},a_{11})\), let its arithmetic mean be \(\mu=(\sum_x a_x)/4\). Then
+@@ -19452,6 +19775,7 @@
+ 
+ 71.5 Two Reflections Rotate; They Do Not Improve Forever
+ 
++**Definition 71.5.1.**
+ For \(N\geq2\) candidates with one mark, define the normalized unmarked state \(|r\rangle\) and angle \(\theta\) by
+ 
+ \[
+@@ -19479,6 +19803,7 @@
+ 
+ For \(N=4, \theta=\pi/6\): success after zero, one, and two iterations is 1/4,1,1/4. An unnecessary second iteration loses the certainty already achieved.
+ 
++**Result 71.5.2.**
+ For large \(N\), choosing an integer \(k\) near \(\pi/(4\theta)-1/2\) gives \(O(\sqrt{N})\) iterations with high success probability under the unique-mark promise. This is a query upper bound in the stated model, not a physical runtime estimate. Multiple or unknown numbers of marks require their own angle and stopping treatment.
+ 
+ 71.6 Exact Queries, Verification, and Fresh Trials
+@@ -19524,6 +19849,7 @@
+ 
+ 71.8 The Fourier Sum Selects Four Frequencies
+ 
++**Definition 71.8.1.**
+ Define the positive-sign quantum Fourier transform by
+ 
+ \[
+@@ -19637,10 +19963,12 @@
+ 
+ Consequently, preparing a state proportional to a vector is not yet printing that vector's entries. Producing one period-related sample is not yet recovering the period. Computing an approximate observable is not reproducing an entire wavefunction. The useful output and its accuracy must remain attached to the resource claim.
+ 
++**Definition 72.1.1.**
+ For a promise problem, correctness is required on promised inputs; outside them the specification may impose no answer. An oracle is an allowed access operation, not an explanation of how a physical service implements that operation.
+ 
+ 72.2 Effective Descriptions and Computability
+ 
++**Definition 72.2.1.**
+ For a total classical function, computability means that one finite effective program returns its value on every permitted finite input. Termination is part of this assertion; a partial function instead requires a stated convention for undefined inputs.
+ 
+ Use the same discipline for quantum models. A circuit family must be generated by one effective procedure, with finite descriptions of its gates, measurements, and classical control. Its amplitudes must admit algorithms producing certified approximations. Efficient models impose efficiency on these descriptions and approximations as well.[38]
+@@ -19663,8 +19991,10 @@
+ 
+ 72.3 Polynomial Time and the Standard Classes
+ 
++**Definition 72.3.1.**
+ Let \(n\) be the input length. Polynomial time means a bound by a fixed polynomial in \(n\), for all inputs under consideration, within the stated model. It is an asymptotic classification; a large exponent or constant can still prevent useful performance.
+ 
++**Definition 72.3.2.**
+ For classical binary decision problems, the standard classes used here are:
+ 
+ | Class | Allowed computation | Resource and correctness |
+@@ -19718,6 +20048,7 @@
+ 
+ 72.6 What Unstructured Search Proves
+ 
++**Result 72.6.1.**
+ Fix \(N\geq2\) candidates, exactly one unknown mark \(w\), coherent Boolean predicate access, and success at least 2/3 for every \(w\). Count oracle calls; charge other operations separately.
+ 
+ The classical lower bound has an elementary explanation. Fix the random seed of a classical strategy using at most \(T\) distinct queries. Until it encounters the mark, every answer is zero and its query path is fixed. Under a uniformly distributed mark, at most \(T\) positions can be discovered by those queries; one further position can be its final unqueried guess. Its average success is therefore at most
+@@ -19758,6 +20089,7 @@
+ 
+ 72.8 Hilbert-Space Dimension Is Not a Lower Bound
+ 
++**Result 72.8.1.**
+ A \(q\)-qubit pure state can be written with \(2^q\) amplitudes. For \(T\) fixed-arity gates, direct state-vector simulation updates only a bounded number of entries per amplitude at each gate. It therefore uses \(O(T\,2^{q})\) arithmetic operations and \(O(2^q)\) stored numbers, with additional bit costs for precision.
+ 
+ This is an upper bound for one simulation method. It cannot establish that every classical algorithm for the required output needs exponential resources. It also counts arithmetic operations rather than assuming arbitrarily precise numbers cost one physical step.
+@@ -19909,6 +20241,7 @@
+ 
+ 73.3 Sets and Characteristic Vectors
+ 
++**Result 73.3.1.**
+ Define \(\Phi(A)(x)=1\) when \(x\in A\) and 0 otherwise. The characteristic-function correspondence gives
+ 
+ \[
+@@ -19931,6 +20264,7 @@
+ 
+ The enlarged algebra has additional behavior. For \(u=0.3\), its selected conjunction with \(n(u)=0.7\) is 0.3, and its selected disjunction is 0.7. Those results do not arise at Boolean endpoints. Min/max still obey distributivity, while the Boolean complement identities fail at interior grades.
+ 
++**Definition 73.4.1.**
+ A threshold produces a different map. For \(0<\alpha\leq1\), define \(C_{\alpha}(\mu)=\{x:\mu(x)\geq \alpha\}\). Then
+ 
+ \[
+@@ -19942,6 +20276,7 @@
+ \end{aligned}
+ \]
+ 
++**Result 73.4.2.**
+ A minimum meets the threshold exactly when both inputs do; a maximum meets it exactly when at least one does. This proves preservation of binary meet and join, as well as both bounds.
+ 
+ Complement need not survive. On a one-point carrier, take \(\mu=1/2\) and \(\alpha=1/2\). Both \(C_{\alpha}(\mu)\) and \(C_{\alpha}(1-\mu)\) contain the point, whereas the ordinary complement of \(C_{\alpha}(\mu)\) is empty. More generally, no map from the full grade interval into a nontrivial Boolean algebra can preserve standard negation: the fixed grade 1/2 would have to map to a Boolean element equal to its own complement, which does not exist.
+@@ -19957,6 +20292,7 @@
+ 
+ 73.5 A Boolean Context Inside Hilbert Space
+ 
++**Result 73.5.1.**
+ Now take \(H=C^X\) with orthonormal basis \({e_{x}:x\in X}\). Map a subset \(A\) to its coordinate subspace
+ 
+ \[
+@@ -19992,6 +20328,7 @@
+ 
+ The first result follows because \(B\vee C=H\); the second because the three lines are distinct. Thus distributivity fails, although orthocomplement still satisfies \(E\wedge E^{\perp}=\{0\}\) and \(E\vee E^{\perp}=H\).
+ 
++**Result 73.6.1.**
+ There can be no injective map of this whole lattice into a Boolean algebra preserving both meet and join. If there were, applying the map to the displayed expressions would give equal results by Boolean distributivity. Injectivity would then force \(A=\{0\}\), contradicting the construction.
+ 
+ This obstruction concerns the specified operations and faithfulness requirement. It leaves intact the Boolean contexts of 73.5 and encodings preserving less structure. It also explains why agreement on complement identities cannot establish equivalence of the full algebras.
+@@ -20024,6 +20361,7 @@
+ 
+ 73.8 A Grade Can Be Encoded Without Identifying the Algebras
+ 
++**Definition 73.8.1.**
+ A legitimate bridge can be constructed deliberately. For \(u\in[0,1]\), define
+ 
+ \[
+@@ -20051,6 +20389,7 @@
+ 
+ This direct-image map preserves unions. It need not preserve intersections: \(R=\{(0,0)\}\) and \(S=\{(1,0)\}\) both give the output set {0}, while \(R\cap S\) is empty. Separate witnesses cannot automatically be replaced by one common witness.
+ 
++**Definition 73.9.1.**
+ Universal elimination can be defined by complementing, existentially eliminating, and complementing again, with the source and target carriers retained:
+ 
+ \[
+@@ -20383,6 +20722,7 @@
+ 
+ 75.5 Local Cancellation and the Wider Field
+ 
++**Result 75.5.1.**
+ The opposite pair has no finite field-zero point outside its sources. Define the Coulomb vector kernel \(K(v)=v/|v|^{3}\) for \(v\ne0\). It is injective: equality \(K(u)=K(v)\) first gives \(|u|=|v|\) from the norms, then \(u=v\) by multiplying by the common cubed length.
+ 
+ For the opposite pair, zero field would require
+@@ -20515,6 +20855,7 @@
+ 
+ 76.2 Internal Exchange and Total Momentum
+ 
++**Definition 76.2.1.**
+ Define total mechanical momentum \(P=\sum_i p_i\). Summing the particle equations and grouping each internal pair gives
+ 
+ \[
+@@ -20524,6 +20865,7 @@
+ \left(\mathbf F_{i\leftarrow j}+\mathbf F_{j\leftarrow i}\right).
+ \]
+ 
++**Result 76.2.2.**
+ Now assume the instantaneous Newtonian pair rule \(F_{i\leftarrow j}=-F_{j\leftarrow i}\). Each parenthesis vanishes, leaving \(dP/dt=F_{\mathrm{net}}^{\mathrm{ext}}\). Consequently, a vanishing external resultant throughout an interval makes \(P\) constant throughout that interval.[47]
+ 
+ The forces within a pair act on different particles. They remain in the separate particle equations and can change both momenta. Their cancellation occurs in the derivative of the combined momentum. External forces can also sum to zero; external does not mean necessarily unbalanced.
+@@ -20564,6 +20906,7 @@
+ 
+ 76.5 Torque Needs Position as Well as Force
+ 
++**Definition 76.5.1.**
+ About a fixed inertial origin \(O\), define angular momentum and torque by
+ 
+ \[
+@@ -20582,6 +20925,7 @@
+ =(\mathbf r_i-\mathbf r_j)\times\mathbf F_{i\leftarrow j}.
+ \]
+ 
++**Result 76.5.2.**
+ For central forces, whose line is along \(r_{i} - r_{j}\), this is zero. Under this central-pair model, \(dL_O/dt=\tau_O^{\mathrm{ext}}\). A vanishing external torque then preserves angular momentum about \(O\). Equal and opposite vectors alone establish linear-momentum cancellation; centrality additionally establishes the pair's moment cancellation in this particle model.
+ 
+ 76.6 A Force Couple: Cancellation and a Retained Moment
+@@ -20609,6 +20953,7 @@
+ 
+ The two applied forces are not an internal central action–reaction pair. Each actuator receives its own reaction, outside the chosen body. Including the actuators would require their momentum and torque accounts too.
+ 
++**Result 76.6.1.**
+ For a shift of origin by \(b\), the moment changes according to \(\tau_{\mathrm{new}} = \tau_{\mathrm{old}}-b\times F_{\mathrm{net}}\). Therefore the couple's moment is origin independent. Opposite forces applied at the same point give zero moment; more generally, opposite forces with a common line of action do so. Their perpendicular separation supplies the retained couple.
+ 
+ The generative capability can now be stated exactly: with this two-force repertoire and no additional actuator, produce zero resultant force together with nonzero moment. Neither force alone meets that joint target; their configured combination does. Each force alone already produces a moment. The added capability lies in satisfying both conditions together, through ordinary mechanics.
+@@ -20761,6 +21106,7 @@
+ 
+ 77.2 Action Compares Whole Paths
+ 
++**Definition 77.2.1.**
+ Fix times \(t_{0}<t_{1}\) and endpoint configurations \(q(t_{0})=q_{A}, q(t_{1})=q_{B}\). For sufficiently smooth paths in the coordinate region, define
+ 
+ \[
+@@ -20806,6 +21152,7 @@
+ \qquad\text{for each independent coordinate }q_a.
+ \]
+ 
++**Result 77.3.1.**
+ These are the Euler–Lagrange equations.[50,51] For Cartesian particles with constant masses and position-dependent \(U\), they give \(m_i\ddot r_i=-\nabla_i U\). The path comparison and local force equation are equivalent under these assumptions. A trajectory-level formulation can therefore produce local differential equations.
+ 
+ The resulting equations can instead be solved from initial position and velocity. Fixed-endpoint and initial-value problems impose different data; a specified pair of endpoints need not determine exactly one solution.
+@@ -20887,14 +21234,17 @@
+ 
+ 77.7 Conjugate Momentum and Energy
+ 
++**Definition 77.7.1.**
+ Define the momentum conjugate to \(q_{a}\) as \(p_{a}=\partial L/\partial\dot{q}_{a}\). If \(L\) is independent of \(q_{a}\), the Euler–Lagrange equation gives \(\dot{p}_{a}=0\). This is the conservation associated with a cyclic coordinate. For an angle, the conjugate quantity can have angular-momentum units; it need not be a Cartesian linear momentum.
+ 
++**Definition 77.7.2.**
+ Define the Lagrangian energy function
+ 
+ \[
+ E_L=\sum_a\dot q_a p_a-L.
+ \]
+ 
++**Result 77.7.3.**
+ Differentiating, the terms \(\ddot{q}_{a} p_{a}\) cancel those from differentiating \(L\). Along an unforced Euler–Lagrange solution, the remainder is \(dE_{L}/dt=-\partial L/\partial t\). Therefore an autonomous Lagrangian, with no explicit time dependence, conserves \(E_{L}\).
+ 
+ For the oscillator and fixed-pivot pendulum, \(E_{L}=K+U\). A general coordinate or interaction model needs the displayed calculation before identifying \(E_{L}\) with a particular physical energy.
+@@ -20903,6 +21253,7 @@
+ 
+ 77.8 Different Lagrangians Can Describe the Same Motion
+ 
++**Result 77.8.1.**
+ Let \(f(q,t)\) be a smooth scalar with units J·s and define \(L'=L+df/dt\). Its action satisfies
+ 
+ \[
+@@ -20915,6 +21266,7 @@
+ 
+ 77.9 Drive and Damping Need a Force Account
+ 
++**Definition 77.9.1.**
+ For forces not already represented in \(U\), define generalized forces through virtual work:
+ 
+ \[
+@@ -21007,6 +21359,7 @@
+ 
+ 78.2 Separate Translation from Internal Motion
+ 
++**Definition 78.2.1.**
+ Define \(M=m_{e} + m_{p}\), the center of mass \(R\), relative position \(r\), and reduced mass \(\mu\) by
+ 
+ \[
+@@ -21026,6 +21379,7 @@
+ H=-\frac{\hbar^2}{2\mu}\nabla_r^2-\frac{\kappa}{r}.
+ \]
+ 
++**Result 78.2.2.**
+ The change of variables cancels the mixed kinetic derivatives and uses \(1/\mu=1/m_{e}+1/m_{p}\). A bound internal state can therefore accompany a freely translating center of mass. Binding the relative coordinate does not fix the atom's position in space.
+ 
+ The relative Hamiltonian uses the reduced mass, rather than assuming an infinitely heavy proton.[55] If \(a_{0}=\hbar^{2}/(m_{e}\kappa)\) is the conventional electron-mass Bohr radius, the finite-mass length will be \(a_{H}=\hbar^{2}/(\mu\kappa)=a_{0}(1+m_{e}/m_{p})\). These lengths are close, but not identical.
+@@ -21091,6 +21445,7 @@
+ 
+ The cross term uses \(\operatorname{div}(\hat{r})=2/r\) for \(r>0\). Integration by parts turns it into \(-(2/a_{H})\langle1/r\rangle\). The boundary contributions vanish with the appropriate origin limit and decay at infinity; the identity extends to the usual Coulomb form domain. Using \(\kappa=\hbar^{2}/(\mu a_H)\), the expanded expression is exactly the kinetic-plus-potential expectation.
+ 
++**Result 78.5.1.**
+ The square is nonnegative, proving \(\langle H\rangle\geq E_{1}\) throughout that domain. Equality requires \(\nabla\psi=-\hat{r} \psi/a_{H}\), whose normalized spatial solution is \(\psi_{a_H}\) up to an overall phase. This proves the ground-state lower bound across the model's state space.
+ 
+ The eigenvalue equation can also be checked directly: for \(r>0\), \(\nabla^{2}e^{-r/a}=(a^{-2}-2/(ar))e^{-r/a}\). At \(a=a_{H}\) the remaining \(1/r\) coefficient cancels, leaving \(H\psi_{a_H}=E_{1}\psi_{a_H}\).
+@@ -21365,6 +21720,7 @@
+ 
+ At an impermeable moving wall with velocity \(U_{w}\), no penetration requires \((u-U_{w})\cdot n=0\). The no-slip condition additionally matches tangential velocity, giving \(u=U_{w}\). For a stationary wall this becomes \(u=0\). No slip is supplied as a boundary condition; it is not inferred from the bulk equation alone.[48]
+ 
++**Result 79.7.1.**
+ For a fixed domain with velocity prescribed over its whole boundary, the divergence theorem requires
+ 
+ \[
+@@ -21401,6 +21757,7 @@
+ 0=G_p+\mu U''(y).
+ \]
+ 
++**Result 79.9.1.**
+ Integrating twice gives \(U(y)=-G_{p} y^{2}/(2\mu)+C_{1}y+C_{2}\). The two equal wall values require \(C_{1}=0\) and \(C_{2}=G_{p} h^{2}/(2\mu)\). Therefore
+ 
+ \[
+@@ -21522,6 +21879,7 @@
+ 
+ Thus \(Q=WJ\) is total volume flow rate, and the mean speed is \(\bar{U}=J/(2h)=2U_{0}/3\). \(J\) has units m²/s and \(Q\) has units m³/s. Mass flow rate is \(\rho Q\); it is a different quantity.
+ 
++**Definition 80.3.1.**
+ Writing \(Q=C\Delta p\) defines the hydraulic conductance of this ideal segment:
+ 
+ \[
+@@ -21548,6 +21906,7 @@
+ 
+ 80.5 The Local and Integrated Dissipation
+ 
++**Definition 80.5.1.**
+ For the declared constitutive law, define the mechanical-energy dissipation density by
+ 
+ \[
+@@ -21557,6 +21916,7 @@
+ \mathsf D:\mathsf D=\sum_{i,j}D_{ij}^{\,2}.
+ \]
+ 
++**Result 80.5.2.**
+ This has units W/m³. Positivity follows from \(\mu>0\) and the sum of squares. Zero dissipation requires zero strain, which permits rigid rotation as well as translation.[63]
+ 
+ For this channel the only nonzero strain components are \(D_{xy} = D_{yx}=U'/2\). Substitution yields \(\varphi=\mu(U')^{2}=G_{p}^{2}y^{2}/\mu\). Dissipation density is zero at the center and largest beside the walls, where the fluid velocity itself is zero. A speed alone does not determine the local energy conversion.
+@@ -21646,6 +22006,7 @@
+ 
+ Equality requires \(\eta'=0\) almost everywhere. Absolute continuity makes \(\eta\) constant, and its zero endpoint values force that constant to vanish. The parabola is the unique minimizer in this class.
+ 
++**Result 80.8.1.**
+ The minimum value is \(D_{\min}=3\mu J^{2}/(2h^{3})\). The result is global within the declared one-dimensional class: the exact identity covers every admissible variation, not merely small perturbations. Finite examples can illustrate the result, but the integration-by-parts argument proves it.
+ 
+ Remove the throughput requirement and \(w=0\) minimizes dissipation among wall-zero profiles. That candidate stops the transport. Preserving the task is what gives the nonzero optimum its meaning.
+@@ -21701,6 +22062,7 @@
+ =\frac{\mu}{2}\int_{-h}^{h}(\eta')^2\,dy\geq0.
+ \]
+ 
++**Result 80.10.1.**
+ Here flux preservation is unnecessary because the driving term cancels the linear variation. \(U\) uniquely minimizes \(F\). Dissipation alone over that free-flux class would again choose \(w=0\); that comparison profile fails the nonzero forced momentum equation. A trial field's admissibility for a variational problem does not make it an actual steady solution.
+ 
+ The physical comparisons also depend on the controlled quantity:
+@@ -21759,6 +22121,7 @@
+ 
+ 81.1 Define the Local and Integral Quantities
+ 
++**Definition 81.1.1.**
+ For a sufficiently smooth velocity field \(u\), define vorticity and circulation by
+ 
+ \[
+@@ -22118,6 +22481,7 @@
+ 
+ 82.6 Track Energy When Displacement Vanishes
+ 
++**Definition 82.6.1.**
+ For the undamped string, define
+ 
+ \[
+@@ -22149,6 +22513,7 @@
+ | 2 | \(200\pi\) rad/s | 100 Hz | \(x=L_{s}/2\) |
+ | 3 | \(300\pi\) rad/s | 150 Hz | \(x=L_{s}/3\), \(2L_s/3\) |
+ 
++**Result 82.7.1.**
+ The ideal string has \(f_{n}=nf_{1}\): an integer harmonic series. This property follows from the nondispersive string equation and its fixed endpoints; it is not a universal property of all vibrating objects.
+ 
+ If the fundamental amplitude is \(A=1\) mm, its largest slope is \(\pi A/L_{s}\approx0.00314\), consistent with the small-slope assumption. Its total energy is \(2.5\times10^{-5}\pi^{2}\) J, approximately 0.247 mJ. These are assigned-model calculations, not measurements of a particular instrument.
+@@ -22203,6 +22568,7 @@
+ 
+ In the ordinary Chladni demonstration, grains migrate away from strongly vibrating regions and gather near nodal lines. The drive, mounting, plate properties, and particle behavior participate in the observation.[70] The sand is an indirect readout of plate motion, not generally a projection of the entire three-dimensional sound-pressure field around it.
+ 
++**Definition 82.10.1.**
+ For a pure mode \(w=A\Phi(x,y)\cos(\omega t)\), define its persistent nodal set \(N(\Phi)=\{(x,y):\Phi=0\}\). Then
+ 
+ \[
+@@ -22213,6 +22579,7 @@
+ 
+ For the square example \(\Phi_{22}\), reflection across \(x=L_{p}/2\) sends \(\Phi\) to \(-\Phi\). A point fixed by that reflection must satisfy \(\Phi=-\Phi\), hence \(\Phi=0\). Antisymmetry forces a nodal axis. Even reflection symmetry alone does not.
+ 
++**Result 82.10.2.**
+ A symmetry that preserves the complete domain, material law, and boundary conditions maps each modal eigenspace into itself. With degeneracy, it can mix different shapes at the same frequency. The signed mode, its nodal readout, and the governing problem need not have identical symmetries. A grain pattern is therefore not a complete mode measurement, and a general forced pattern need not be one pure mode.
+ 
+ 82.11 An Available Mode Still Needs Excitation
+@@ -22320,6 +22687,7 @@
+ 
+ 83.4 Locate the Displacement-Response Peak
+ 
++**Result 83.4.1.**
+ Assume \(F_{d}>0\) and hold it fixed while sweeping \(\Omega\geq0\). Maximizing \(A\) is equivalent to minimizing its squared denominator. Differentiation gives
+ 
+ \[
+@@ -22341,6 +22709,7 @@
+ 
+ 83.5 Follow the Energy Into the Response
+ 
++**Definition 83.5.1.**
+ Define mechanical energy \(E=m\dot{x}^{2}/2+kx^{2}/2\). Multiplying the equation of motion by \(\dot{x}\) yields
+ 
+ \[
+@@ -22641,6 +23010,7 @@
+ \xi_0^-=\sqrt{\frac{c_0}{2a_0}}.
+ \]
+ 
++**Result 84.6.1.**
+ The mean-field correlation-length exponent is \(\nu=1/2\). The factor two follows from expansion about the ordered minimum. Using the curvature at \(\varphi=0\) would describe a different state and would miss this factor.
+ 
+ This \(\xi_-\) belongs to connected fluctuations about a scalar ordered phase. It is not inferred from the unconnected correlation, which also contains the nonzero mean contribution \(m^{2}\), or assigned indiscriminately to transverse fluctuations in a multicomponent theory.
+@@ -22822,6 +23192,7 @@
+ 
+ 85.3 Normalization Can Preserve a Prediction or Conceal a Difference
+ 
++**Definition 85.3.1.**
+ For a quantity \(X\) and a nonzero reference \(X_{\mathrm{ref}}\), define \(\hat{X}=X/X_{\mathrm{ref}}\). If \(X_{\mathrm{ref}}\) is specified independently, a predicted \(\hat{X}=1\) asserts \(X=X_{\mathrm{ref}}\) and can be tested.
+ 
+ If \(X_{\mathrm{ref}}\) is chosen to equal the observed \(X\) separately in every case, \(\hat{X}=1\) follows by definition. The reference values then contain the differences removed from the normalized report. They must remain available if those differences matter.
+@@ -23213,6 +23584,7 @@
+ 
+ 87.2 Locate the Mechanical Center
+ 
++**Definition 87.2.1.**
+ For a segment model with masses \(m_{i}\) and segment centers \(r_{i}\), define
+ 
+ \[
+@@ -23243,6 +23615,7 @@
+ 
+ 87.4 Separate Load Share from Center-Of-mass Position
+ 
++**Definition 87.4.1.**
+ For two contacts with normal forces \(N_{L}\),\(N_{R}\geq0\) and positive total, define the right support share \(\lambda_{R}\) and the scalar center of pressure \(p\):
+ 
+ \[
+@@ -23765,6 +24138,7 @@
+ 
+ 90.3 Put the Voices on One Time Coordinate
+ 
++**Definition 90.3.1.**
+ Reading horizontally means following events along one part: pitch succession, rhythm, holds, rests and continuation. Reading vertically means examining what sounds together at a specified time. The two readings meet in the same events.
+ 
+ The score is in 2/2. For precise locations below, each measure is divided into four quarter-note positions, numbered 1–4. These are locators within the measure, not a change to its two half-note beats. Position 2½ denotes the second eighth-note position within the second quarter.
+@@ -24285,6 +24659,7 @@
+ 
+ 93.1 Signals, Controls, and Units
+ 
++**Definition 93.1.1.**
+ A signal is a quantity varying over an index such as time. A control is a role that a quantity plays in an operation. An electrical control voltage is therefore also a signal. Likewise, amplitude gain is a parameter even when its variation is driven at an audible rate. The distinction concerns routing and function; it does not divide the world into mutually exclusive parameter objects and signal objects.[89]
+ 
+ An LFO usually supplies relatively slow variation, while an audio oscillator supplies variation intended for an audible result. Moving a modulation rate across this practical division changes the resulting behavior without changing multiplication into a different algebraic operation.
+@@ -24448,6 +24823,7 @@
+ 
+ 93.9 Prove the Stability Condition for That Loop
+ 
++**Definition 93.9.1.**
+ For this zero-state linear delay system, bounded-input, bounded-output stability means that every bounded \(v\) produces a bounded \(y\). If \(|g|<1\), the geometric series yields
+ 
+ \[
+@@ -24458,6 +24834,7 @@
+ 
+ This proves sufficiency directly. If \(|g|>1\), even an impulse input produces growing echoes. At \(|g|=1\), a bounded impulse response alone does not establish bounded-input, bounded-output stability. For \(g=1\), input \(v[jN]=1\) makes \(y[jN]=j+1\). For \(g=-1\), input \(v[jN]=(-1)^j\) makes \(y[jN]=(j+1)(-1)^j\). Set the other input samples to zero. Both inputs are bounded and both outputs grow.
+ 
++**Result 93.9.2.**
+ Consequently this loop is bounded-input, bounded-output stable exactly when \(|g|<1\). Its poles satisfy \(z^N=g\), so for nonzero \(g\) their magnitude is \(|g|^{1/N}\), consistent with the finite-order causal filter criterion.[91] The negative sign alone does not guarantee stability; it changes the echo phases in this example.
+ 
+ The result belongs to the declared topology. A loop containing additional filters, nonlinearities, or time-varying coefficients needs its own analysis. Adding a saturating element may bound an output, but it changes the equations and can introduce other behavior. The linear bound does not prove a particular bounded oscillation, desirable sound, or reliable physical implementation.
+@@ -24719,6 +25096,7 @@
+ 
+ 95.1 A Local Line Change Updates the Whole Pattern
+ 
++**Definition 95.1.1.**
+ Retain the bottom-to-top encoding \(x=(x_{1},\ldots,x_{6})\in\mathcal{H}=\{0,1\}^{6}\), with 0=yin and 1=yang. Let \(m\in\mathcal H\) select the positions to change: \(m_{i}=1\) means flip position \(i\), and \(m_{i}=0\) means retain it. Define
+ 
+ \[
+@@ -25776,6 +26154,7 @@
+ 
+ This does not require a complete description of every possible consequence before any action. It requires an honest scope: which effects are considered, which are uncertain, and which exclusions could materially change the judgment.
+ 
++**Definition 100.2.1.**
+ The result is a declared decision context, denoted by \(\theta\). It includes the purpose, participants, horizon, assumptions, requirements, and adopted commitments. Changing these can change what counts as fitting.
+ 
+ 100.3 Separate Four Evaluative Questions
+@@ -25807,6 +26186,7 @@
+ 
+ The feasibility predicate records the resources, capabilities, timing, and other conditions being tested. An imagined plan does not become feasible merely by appearing in \(A_H\).
+ 
++**Definition 100.4.1.**
+ Let \(E_\theta(a)\) state that a plan meets the adopted ethical admission conditions, and let \(C_\theta(a)\) state that it meets the task requirements. Then define:
+ 
+ \[
+@@ -27358,6 +27738,7 @@
+ 
+ Dropping \(C_2\) enlarges or preserves the allowed set. It may turn an empty intersection into a nonempty one; it does not generally empty the fitting set. Whether the omission is justified remains a separate question.
+ 
++**Definition 108.6.1.**
+ Call a difficulty dissolved only after identifying the premise, demand, or relation that ceased to generate it. A corrected misunderstanding can remove an apparent incompatibility. Renaming an unmet requirement cannot. Even a real dissolution of the present difficulty need not undo costs incurred before it was understood.
+ 
+ 108.7 Give Dissent a Definite Place
+@@ -28220,6 +28601,7 @@
+ =A^rB\,t^{r\alpha-\beta}(1+u(t))^r(1+v(t)).
+ \]
+ 
++**Result 113.3.1 (G21).**
+ The final two factors approach one. A finite positive limit therefore occurs exactly when
+ 
+ \[
+@@ -28393,7 +28775,7 @@
+ 
+ SOURCE NOTE
+ 
+-[113] The conditional power-balance result returns to Proposition 20.B and the developments in Chapters 27 and 84, with positivity and the asymptotic hypotheses retained. The error-rate bound, correlated-error factors, relative-error controls, oscillating paired families, and two-parameter quotient are explicit mathematical constructions. Their universal statements use the displayed algebra, bounds, and subsequence or path arguments; numerical examples illustrate those results rather than proving them by sampling. No empirical measurement law or physical formation mechanism is asserted.
++[113] The conditional power-balance result returns to Result 20.7.1 and the developments in Chapters 27 and 84, with positivity and the asymptotic hypotheses retained. The error-rate bound, correlated-error factors, relative-error controls, oscillating paired families, and two-parameter quotient are explicit mathematical constructions. Their universal statements use the displayed algebra, bounds, and subsequence or path arguments; numerical examples illustrate those results rather than proving them by sampling. No empirical measurement law or physical formation mechanism is asserted.
+ 
+ 
+ 
+@@ -28569,6 +28951,7 @@
+ 
+ For \(K=16\) and \(D=[2,6]\), the feasible set is \([8/3,6]\). The pair (2,8) remains a mathematical reciprocal pair but violates the chosen range. The pair (4,4) is feasible.
+ 
++**Result 114.9.1.**
+ More generally, a feasible pair exists under these symmetric interval bounds exactly when \(L^{2}\leq K\leq U^{2}\), or equivalently \(\sqrt{K}\) belongs to \(D\). Necessity follows by bounding the product of two admitted values. Sufficiency follows by taking the equal pair \((\sqrt{K},\sqrt{K})\).
+ 
+ Once \(E\) is nonempty, reciprocal exchange preserves it: each feasible partner is itself the first member of the reversed feasible pair. Closure on the full mathematical domain and feasibility in a restricted application are separate results.
+@@ -28834,6 +29217,7 @@
+ 
+ 116.1 Give Dependence an Admitted Variation Witness
+ 
++**Definition 116.1.1.**
+ Let \(F:D\to Z\), with \(D\subseteq X\times Y\). Say that \(F\) depends on its first argument on \(D\) when there exist admitted pairs with the same second argument and different outputs:
+ 
+ \[
+@@ -28851,6 +29235,7 @@
+ 
+ 116.2 Compare Constant, One-Input, Combining, and Retaining Rules
+ 
++**Result 116.2.1 (G14).**
+ Take \(a,b\in\{0,1\}\) and admit all four pairs. In the following table, dependence has the existence meaning just defined, and recovery means reconstructing the complete ordered pair from the output alone.
+ 
+ | Rule | Depends on a? | Depends on \(b\)? | Recovers the ordered pair? |
+@@ -28868,6 +29253,7 @@
+ 
+ 116.3 Separate Dependence on Both Inputs from an Additive Interaction
+ 
++**Definition 116.3.1.**
+ For a real-valued report on the full Boolean square, define the contrast
+ 
+ \[
+@@ -28876,6 +29262,7 @@
+ 
+ This compares the effect of changing \(a\) when \(b=1\) with its effect when \(b=0\). Ordinary sum has \(\Delta S=0\), product has \(\Delta M=1\), and the numerical XOR report has \(\Delta Q=-2\).
+ 
++**Result 116.3.2 (G15).**
+ On this square, \(\Delta F=0\) holds exactly when the report can be written \(F(a,b)=f(a)+g(b)\). One direction follows by cancellation. For the other, choose
+ 
+ \[
+@@ -29365,6 +29752,7 @@
+ 
+ 118.8 Retain the Parameters Left After Normalization
+ 
++**Result 118.8.1 (G22).**
+ Normalize radius by \(r_{*}\) and time by \(\mu\). With \(u=r/r_{*}\) and \(\tau=\mu t\), the equations become
+ 
+ \[
+@@ -29557,6 +29945,7 @@
+ 
+ Two rules can agree at every checked input while differing elsewhere. For example, \(f(x)=x\) and \(g(x)=x^{2}\) agree at zero and one but give 2 and 4 at \(x=2\).
+ 
++**Result 119.7.1.**
+ More generally, for \(k\geq1\) distinct sampled real inputs \(x_{1},\ldots,x_{k}\) and any rule \(f:\mathbb{R}\to \mathbb{R}\), define
+ 
+ \[
+@@ -30932,6 +31321,7 @@
+ 
+ There is no amplitude or input-rate bound in this first receiving problem. Signed inputs are allowed. Minimize the assigned input-change cost \(J[v]=\int_{0}^{T}\dot{v}^{2}dt\). This is a definition of the receiving comparison, not a physical energy law inherited from the fluid.
+ 
++**Definition 127.6.1.**
+ Define the profile map by
+ 
+ \[
+@@ -30957,6 +31347,7 @@
+ 
+ 127.7 Carry the Minimum Through the Verified Map
+ 
++**Result 127.7.1.**
+ The positive cost factor preserves every cost ranking. The bijection ensures that no receiving candidate lies outside the comparison. Consequently the image of \(U_{*}\) is the unique receiving minimizer:
+ 
+ \[
+@@ -33470,7 +33861,7 @@
+ 
+ Status and support: derived. Each case has exactly one of the four two-bit membership signatures. Any two different signatures disagree on a classical membership answer. The flag classification records whether the both and neither regions are empty; it does not retain every population or arrangement.
+ 
+-Location: Chapters 12.1–12.3 and 14.1.
++Location: Chapters 12.1–12.3 and 14.1; Result 12.3.1.
+ 
+ G02 — Complementarity does not require two populated poles
+ 
+@@ -33485,7 +33876,7 @@
+ 
+ On nonempty \(X\), complements are distinct. Equal extensions still belong to the other flag classes: \(A=B=\varnothing\) is contrary, \(A=B=X\) is subcontrary, and equal proper nonempty extensions have both overlap and a gap. Equality does not create a fifth flag combination.
+ 
+-Location: Chapter 14.6.
++Location: Chapter 14.6; Result 14.6.1.
+ 
+ G03 — Restriction preserves relative complement
+ 
+@@ -33497,7 +33888,7 @@
+ 
+ Status and support: derived elementwise; both sides contain exactly the members of \(U\) outside \(A\). Taking \(U=A\) can empty the restricted complementary pole without defeating complementarity. The identity also holds at \(U=\varnothing\); a separate nonempty-carrier convention still governs the classification being used.
+ 
+-Location: Chapter 3.6; R1.
++Location: Chapter 3.6; R1; Result 3.6.1.
+ 
+ G04 — Complement has no fixed subset on a nonempty carrier
+ 
+@@ -33505,7 +33896,7 @@
+ 
+ Status and support: derived. If \(A=N_{X}(A)\), any chosen \(x\in X\) would belong to \(A\) exactly when it does not belong. The empty-carrier exception is decisive: \(N_{\varnothing}(\varnothing)=\varnothing\). The unrestricted assertion that complement never has a fixed input is therefore false.
+ 
+-Location: Chapters 21–23; Appendix D.2.
++Location: Chapters 21–23; Appendix D.2; Result 23.4.1.
+ 
+ G05 — Occupied profiles support a finite reduction
+ 
+@@ -33513,7 +33904,7 @@
+ 
+ Status and support: finite construction and derived count. Assign one case to each desired signature and, if necessary, duplicate a desired signature to fill four places. A property determined solely by the profile can therefore be checked through this finite family. Population-sensitive properties cannot: the same singleton profile can describe four cases or five.
+ 
+-Location: Chapters 12.6 and 16.6.
++Location: Chapters 12.6 and 16.6; Result 12.6.3.
+ 
+ G.3 What a relational representation can retain
+ 
+@@ -33523,7 +33914,7 @@
+ 
+ Status and support: derived from single-valuedness. Typed triples \(R\subseteq N\times K\times N\) and a set-valued assignment \(\kappa(u,v)=\{k:(u,k,v)\in R\}\) are exactly interconvertible. This does not show that functions in general are inadequate: their codomain can contain the required structured information. Repeated occurrences sharing one triple need further event or edge identities.
+ 
+-Location: Chapters 15.6 and 32.2–32.4; R2.
++Location: Chapters 15.6 and 32.2–32.4; R2; Result 15.6.1.
+ 
+ G07 — Pairwise projections can lose a joint constraint
+ 
+@@ -33531,7 +33922,7 @@
+ 
+ Status and support: exhaustive finite counterexample. The projections display all four pairs, yet 001 is absent from \(J\) and present in the cube. Thus those projections do not determine the ternary relation. The statement concerns the specified projection; a richer representation with shared tuple identifiers can retain joint structure.
+ 
+-Location: Chapter 15.7–15.9; R2.
++Location: Chapter 15.7–15.9; R2; Result 15.8.1.
+ 
+ G.4 Exact reports and their limits
+ 
+@@ -33547,7 +33938,7 @@
+ 
+ This does not establish injectivity, a unique fine lift, or pointwise reflection of a chosen fine relation.
+ 
+-Location: Chapters 20, 29.7–29.8, and 45.1–45.5; R3.
++Location: Chapters 20, 29.7–29.8, and 45.1–45.5; R3; Results 20.5.3 and 45.2.1.
+ 
+ G09 — A stitched coarse path can fail when closure fails
+ 
+@@ -33555,7 +33946,7 @@
+ 
+ Status and support: finite counterexample to unrestricted lifting for the existential quotient. Separate edges admit \(0\to1\to2\), witnessed by \(a\to b\) and \(c\to d\). Its only fine start is \(a\), which follows \(a\to b\to b\). The fiber \(\{b,c\}\) has different successor labels, so no exact deterministic \(T\) exists. This witness does not refute G08.
+ 
+-Location: Chapter 45.9–45.10; EX05; R3.
++Location: Chapter 45.9–45.10; EX05; R3; Result 45.9.3.
+ 
+ G10 — An inverse function does not supply relation reflection
+ 
+@@ -33563,7 +33954,7 @@
+ 
+ Status and support: finite counterexample. Every source comparison is equality and is preserved. The target comparison \(0\leq1\) is not a source comparison, so it is not reflected. A relation isomorphism requires both directions. For structures containing only total operations, a bijective operation-preserving map does have an operation-preserving inverse; the relational counterexample does not defeat that result.
+ 
+-Location: Chapter 29.2–29.3.
++Location: Chapter 29.2–29.3; Result 29.3.2.
+ 
+ G.5 Resource feasibility and repair
+ 
+@@ -33575,7 +33966,7 @@
+ 
+ Thus “addition at fixed a fails” does not imply “both variables must change.” For \(R<2\), no target exists; for \(2\leq R<4\), targets exist but the nominated start violates the budget.
+ 
+-Location: Chapters 37.3–37.4 and 104.4–104.7; EX06; R4.
++Location: Chapters 37.3–37.4 and 104.4–104.7; EX06; R4; Result 37.3.1.
+ 
+ G.6 Inversion, fixed objects, and orbit counts
+ 
+@@ -33585,7 +33976,7 @@
+ 
+ Status and support: derived from inverse uniqueness. A three-cycle is restored by double inversion although its second iterate is not identity. Conversely, every nonidentity involution is fixed by Inv. EX03's bit complement fixes no word while itself being fixed under map inversion.
+ 
+-Location: Chapter 23.8–23.9; Appendix D.3; R6.
++Location: Chapter 23.8–23.9; Appendix D.3; R6; Result 23.8.2.
+ 
+ G13 — Orbit statements require the acting map or family
+ 
+@@ -33595,7 +33986,7 @@
+ 
+ Equal orbit counts do not identify a partition, and bijectivity alone does not give a pair partition.
+ 
+-Location: Chapters 25.8–25.9 and 26.4–26.9; Appendix E.
++Location: Chapters 25.8–25.9 and 26.4–26.9; Appendix E; Result 25.8.1.
+ 
+ G.7 Dependence, recovery, and interaction
+ 
+@@ -33605,7 +33996,7 @@
+ 
+ Status and support: exhaustive finite controls. The constant depends on neither input. The sum depends on each but merges (0,1) and (1,0). Pairing retains both through projections. Dependence uses admitted variations with the other argument held fixed; recovery uses the available output. A change of type alone proves neither dependence nor new physical capability.
+ 
+-Location: Chapter 111.2–111.4 and 116.1–116.2; EX21; R6.
++Location: Chapter 111.2–111.4 and 116.1–116.2; EX21; R6; Result 116.2.1.
+ 
+ G15 — Dependence on both arguments need not be additive interaction
+ 
+@@ -33619,7 +34010,7 @@
+ 
+ Status and support: derived. Separable terms cancel. Conversely, choose \(f(a)=F(a,0)\) and \(g(b)=F(0,b)-F(0,0)\); the fourth corner agrees exactly when \(\Delta F=0\). Sum, product, and numerical XOR have contrasts \(0,1,-2\). Squaring the sum changes its contrast to 2. Retain the numerical readout and baseline.
+ 
+-Location: Chapter 116.3.
++Location: Chapter 116.3; Result 116.3.2.
+ 
+ G.8 Carrier, knowledge, and practical compatibility
+ 
+@@ -33629,7 +34020,7 @@
+ 
+ Status and support: definitional consequence and explicit control. If \(P(x)\) is known true and \(Q(x)\) is unknown, the compatible signatures are 10 and 11, never 00. Adding a proposed case outside \(X\) changes the carrier; it does not refute coverage on the original \(X\). Revealing an existing case and enlarging the domain are different operations.
+ 
+-Location: Chapters 10, 12.8, and 14.7; R7.
++Location: Chapters 10, 12.8, and 14.7; R7; Result 12.8.1.
+ 
+ G17 — Opposed role words do not settle joint action compatibility
+ 
+@@ -33637,7 +34028,7 @@
+ 
+ Status and support: constructed finite counterexamples. (speak,listen) is admitted despite the opposed role descriptions; (speak,speak) is excluded by the shared slot. (idle,idle) is admitted but fails a goal requiring one speaker and one listener. Participants, timing, constraints, and success criteria determine different parts of the conclusion.
+ 
+-Location: Chapter 17.4–17.5; R7.
++Location: Chapter 17.4–17.5; R7; Result 17.4.1.
+ 
+ G.9 Dynamic and control results
+ 
+@@ -33647,7 +34038,7 @@
+ 
+ Status and support: derived from multiplier or characteristic-root arguments. At \(k=3\) in the immediate model, \(1,-2,4,-8\),… has repeating signs and growing magnitude. In EX07, attraction to the circle restores radius while preserving a phase offset. Neither report recurrence nor distance-to-orbit recovery establishes return of the timed full state.
+ 
+-Location: Chapters 51–53 and 118.4–118.6; Appendix F; R5 and R8.
++Location: Chapters 51–53 and 118.4–118.6; Appendix F; R5 and R8; Result 51.3.1.
+ 
+ G19 — Robust membership and feedback implementation are separate
+ 
+@@ -33655,7 +34046,7 @@
+ 
+ Status and support: derived trajectory bound with a policy-specific guarantee. The interval test \(|\hat{\xi}|+\varepsilon\leq R\) establishes possible-state membership only. With \(D>0\) and \(0<\varepsilon<R/2\), actual \(\xi=R\) and estimate \(\hat{\xi}=R-\varepsilon\), substituting the estimate into \(p=(b/R)\hat{\xi}\) gives outward derivative \(\omega_{0}(b/R)\varepsilon\) under \(d=D\). The membership test passes while that substituted policy fails.
+ 
+-Location: Chapter 58.3–58.10 and Chapter 59; Appendix F.8–F.10; R8.
++Location: Chapter 58.3–58.10 and Chapter 59; Appendix F.8–F.10; R8; Result 58.5.1.
+ 
+ G.10 Joint objectives and limiting products
+ 
+@@ -33669,7 +34060,7 @@
+ 
+ Status and support: derived sharp bound. Equal spacing \(0,2\pi/3,4\pi/3\) gives \(S=0\) and attains it. This minimizes that objective, not every possible criterion: \((0,\pi,0)\) satisfies more exact antiphase edges. A different weighting, dynamic law, or ethical evaluation needs its corresponding criterion and argument.
+ 
+-Location: Chapters 35.4–35.6 and 55.8–55.11; EX08; R8.
++Location: Chapters 35.4–35.6 and 55.8–55.11; EX08; R8; Result 35.5.1.
+ 
+ G21 — Cancelling rates leaves amplitudes
+ 
+@@ -33682,7 +34073,7 @@
+ 
+ Status and support: derived by separating the power \(t^{r\alpha-\beta}\) from the relative-error factors tending to one. With the same separate endpoint behavior, \((t,C/t)\) gives any fixed \(C>0\), \((t,t^{-1/2})\) gives a zero product limit, and \((t,t^{-2})\) gives divergence. Endpoint descriptions alone supply neither a product value nor an endpoint multiplication rule.
+ 
+-Location: Chapter 113.1–113.4; EX18; R9.
++Location: Chapter 113.1–113.4; EX18; R9; Result 113.3.1.
+ 
+ G22 — Normalization does not remove every parameter
+ 
+@@ -33695,7 +34086,7 @@
+ 
+ Status and support: derived rescaling. The radial equation is shared, while the full normalized evolution retains \(\omega/\mu\). The raw radius varies with \(\mu/g\). Shared qualitative attraction, a normalized value of one, and a parameter-independent dimensional amplitude are different assertions.
+ 
+-Location: Chapter 118.7–118.8; R9.
++Location: Chapter 118.7–118.8; R9; Result 118.8.1.
+ 
+ G.11 Repair cross-reference
+ 

@@ -1,0 +1,14 @@
+{
+  "name": "wayfarer-atlas",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "0.182.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

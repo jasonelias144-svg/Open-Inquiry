@@ -1,0 +1,133 @@
+{
+  "method": "Lossless PNG optimization; grayscale encoding only when all three channels were already identical; every decoded RGB pixel verified unchanged",
+  "files": [
+    {
+      "path": "reports/final_visuals_20/table_continuations_02.png",
+      "before_bytes": 1187018,
+      "after_bytes": 1187018,
+      "encoding": "original_color",
+      "rgb_pixels_identical": true,
+      "sha256": "bd2ecf0779aa9a856e5d0e43e325fb1b7ee78c83f00ace47468625c34ee3b68e"
+    },
+    {
+      "path": "reports/final_visuals_20/covers_01.png",
+      "before_bytes": 148525,
+      "after_bytes": 66597,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "3be63f6004840aeefcb2e77b7614ba46fb062fbadc809deb14e70a88944fb94f"
+    },
+    {
+      "path": "reports/final_visuals_20/table_continuations_03.png",
+      "before_bytes": 1368994,
+      "after_bytes": 591240,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "fe6e871e008bef6fad8da7bbc84f91ce540dfc27ca97634583e220e75f7eac5c"
+    },
+    {
+      "path": "reports/final_visuals_20/table_continuations_08.png",
+      "before_bytes": 127349,
+      "after_bytes": 54339,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "aa35cd0bf27971042dcd9efe5250f27692dc45420f9b5994c051f961d2718120"
+    },
+    {
+      "path": "reports/final_visuals_20/leadins_02.png",
+      "before_bytes": 373467,
+      "after_bytes": 158851,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "0b862bc57d880c2cbbb3419e1c30ccf82ee22f409a1e2f86916348ce22bfe9df"
+    },
+    {
+      "path": "reports/final_visuals_20/leadins_01.png",
+      "before_bytes": 1327333,
+      "after_bytes": 578787,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "773cfbdf488e800cd1c33030a50b362219ec219f187132e03ca6128cfe2a5600"
+    },
+    {
+      "path": "reports/final_visuals_20/volume_samples_02.png",
+      "before_bytes": 1071600,
+      "after_bytes": 1071600,
+      "encoding": "original_color",
+      "rgb_pixels_identical": true,
+      "sha256": "cb77ac89607829d34b4fa02dcc7ca655838f5628e9a7088a541fb3729f857c4b"
+    },
+    {
+      "path": "reports/final_visuals_20/front_and_boundaries_02.png",
+      "before_bytes": 580398,
+      "after_bytes": 251813,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "8d1e4ea86537bff594ada0a75014696ac2757843f8e6557b7f952c500976184c"
+    },
+    {
+      "path": "reports/final_visuals_20/table_continuations_04.png",
+      "before_bytes": 1248979,
+      "after_bytes": 545210,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "671910e3984aab3ce087df40b810f596351be67363964d59397f20f64e60e9d5"
+    },
+    {
+      "path": "reports/final_visuals_20/front_and_boundaries_01.png",
+      "before_bytes": 916578,
+      "after_bytes": 397210,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "8ff50ac6267b6bc6142dc3628a7159585b0db23462e07a8fc3c63b46a3ece8fd"
+    },
+    {
+      "path": "reports/final_visuals_20/table_continuations_06.png",
+      "before_bytes": 995954,
+      "after_bytes": 995954,
+      "encoding": "original_color",
+      "rgb_pixels_identical": true,
+      "sha256": "a35be1321387c2d61dae8f5ef65be750a409f875e31d885e8eb428aefcf3db9e"
+    },
+    {
+      "path": "reports/final_visuals_20/table_continuations_07.png",
+      "before_bytes": 1640651,
+      "after_bytes": 709364,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "4dba4128fcd457d7b858a1f3727b9283305d8a05759dd36bf7a35efb2a30ab2a"
+    },
+    {
+      "path": "reports/final_visuals_20/volume_samples_01.png",
+      "before_bytes": 724909,
+      "after_bytes": 320093,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "a4efda77bba3a92d6babe48d531992c111a24279c91f7fe439616b2a83b5ebf8"
+    },
+    {
+      "path": "reports/final_visuals_20/widow_orphan_01.png",
+      "before_bytes": 808429,
+      "after_bytes": 351511,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "4455206a84691c01d3383bf56d29eb3eacf3f4eb05949405ad6ec09b333fea89"
+    },
+    {
+      "path": "reports/final_visuals_20/table_continuations_05.png",
+      "before_bytes": 1342302,
+      "after_bytes": 578125,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "84eb5490e8217dbac822b873383fa6600a7b5747edcd5f7a488a49611388b4bd"
+    },
+    {
+      "path": "reports/final_visuals_20/table_continuations_01.png",
+      "before_bytes": 1476287,
+      "after_bytes": 641555,
+      "encoding": "grayscale",
+      "rgb_pixels_identical": true,
+      "sha256": "e322ad56a758bc407602904e3831a13f054f4f58e788eb3ba182e7723d9a97c0"
+    }
+  ]
+}

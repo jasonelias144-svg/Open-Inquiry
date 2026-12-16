@@ -1,0 +1,213 @@
+REVISION 20: CLAUDE'S REVIEW OF CHATGPT'S RETURN
+2026-11-20.
+
+VERDICT
+Accepted. Master 20 came back byte for byte as sent. Master 20 final, the text the PDFs
+are built from, differs from it only in 148 Appendix L page numbers (74 figures, each in
+both registers), and every page number is the page its plate is printed on. All six items
+(K1 to K6) are done. Every number in their notes that I could measure, I measured on their
+files, and each one reproduces.
+I then checked every page Revision 20 changed (below): each change in the text I read as
+a clip of its page, and the plates and Appendix L page numbers I checked by script. I
+found no fault in the text, the formulas or the figures.
+Their notes correct two numbers of mine, and they are right both times. They also found
+and fixed one stale record that my renumbering script missed (G2). All three are my
+errors.
+Two notes are for the print round: four loose lines (N1) and the items carried from
+Revision 19 (N2).
+
+WHAT CAME BACK
+- AMTO_Revision_20_Source_Package.zip: 20,803,051 bytes, SHA-256 b794ab14b5fe1c31d6c7f260e277b9f5a871a467ef284ce9c592e0a40650b59d
+- AMTO_Revision_20_PDF_Package.zip: 29,310,108 bytes, SHA-256 2376a4e30ef906f46ef5c186f14db1c827e26418b9d80f980066856d08255049
+- AMTO_Revision_20_Digital_Package.zip: 17,900,109 bytes, SHA-256 b932b13322c10a71d0fe615b8a9e204522954c5defd6c63304f48ab2eeab01c5
+- AMTO_Revision_20_Review_Evidence_Package.zip: 24,388,916 bytes, SHA-256 8a92e0f2d4a93c0f27765c2fae3ccc00fd1869ec58372bd53842e8ec72b89bf7
+- Their three notes (README_REVISION_20.md, PRODUCTION_REVIEW_20.md,
+  CLAUDE_HANDOFF_REVISION_20.md) are in each archive. They also came as separate files: the
+  same words, with the Markdown marks taken off.
+Each archive's size and SHA-256 are the ones in the archive list that came with them. Every
+file in the four archives matches their SHA256SUMS_REVISION_20.txt (825 copies; one file can
+sit in more than one archive), and no file is missing from it.
+
+WHAT I CHECKED, AND THE RESULT
+(tools/checks_20R.sh runs every scripted check below; logs/checks_20R.txt holds the commands
+and their output. The build logs are named where they are used.)
+K1 Master 20: SHA-256 afddc1c4...dbce, identical to the file I sent. Master 20 final:
+   66115988...db37. The two have the same 35,648 lines, and 148 differ: each one only in
+   a page number in Appendix L (L.2 and L.4), lines 34914 to 35626.
+K2 Figure numbers. In their complete edition, the 116 plate numbers rise with the page.
+   - Each plate, mapped through the three swaps (4/5, 14/15, 33/34), carries the same text
+     as in Revision 19, apart from figure numbers and the page number
+     (tools/plates2.py).
+   - The 256 cross-references printed on the plates each name a plate that has that
+     title.
+   - The drawings of exactly 20 plates changed: the six swapped plates and the 14 that
+     refer to one of them.
+   - Every figure's anchor lies in the section FIGURE_SECTIONS_20.tsv names, and every plate
+     follows its anchor: 110 on the next page, 4 two pages on, 2 three pages on
+     (tools/anchorsections.py).
+   - In Appendix L the 116 figures and the 70 operations agree, pairing for pairing: each
+     figure's own list of operations and each operation's list of figures name the same
+     pairs (tools/lops.py).
+   - The public atlas gives the chapter as 25 for Figure 3 and 53 for Figure 22, as the
+     plates and Appendix L do.
+K3 Web addresses and notes.
+   - The complete edition prints 157 addresses: the 156 of the master and the CC0 link on
+     the copyright page. All 157 print whole, with no gaps. In Revision 19, 37 of the 157
+     had gaps. All 146 distinct addresses print.
+   - Volumes I, II and III: 23, 130 and 8 addresses, none with a gap.
+   - Indents, note by note against Revision 19: complete edition 119 notes compared, 50
+     indented in both, none changed; Volumes I to III, 15, 72 and 32 notes, none changed.
+   - The engine log of the complete edition now has 29 underfull lines. Revision 19 had
+     118, and 67 of them lay in paragraphs that print a web address; the notes among those
+     paragraphs are now set ragged right, and 3 of the 29 lie in such paragraphs
+     (tools/underfull.py).
+     The tool could not place another 24 of the 118 (too few readable letters in the log).
+K4 Figure records.
+   - The sync script reads the master the build selects (AMTO_MASTER).
+   - No \emph{...} or \L{} is left in the text export, nor in the figure records.
+   - Figure 37's reading in Appendix L now says "span H. Hence B v C = H" (page 1100).
+   - Removing the machine note and the 116 figure blocks from the text export gives back
+     Master 20 final exactly (tools/exportcheck.py).
+K5 Page numbers. See K1: every Appendix L page number equals the printed page of its plate,
+   116 of 116 in both registers. Their final-mode build then changed no page number; that
+   is their report. I cannot repeat it here (my build breaks pages differently, below).
+K6 Report: the four editions and four covers, the source package, the checksums and the
+   build environment are there. Their notes say what they did not check (Lean not run, the
+   reader apps not opened, the four web addresses still unconfirmed).
+PDFs: 1,123, 343, 411 and 383 pages, as their notes say. US Letter (612 x 792 pt) in all
+   eight files, every font embedded, the author field empty. The smallest distance from a
+   visible character to a page edge is 37.828 pt in all four editions (tools/inset.py).
+   Engine log of the complete edition: no overfull line, no missing character, no
+   undefined reference; one warning, the known tocloft one.
+Digital editions: the EPUB is a valid archive (mimetype first); the HTML and the EPUB each
+   hold 13,904 formulas and 121 images (116 plates, 4 inline diagrams, the construction
+   plate), all 116 figures, and no raw TeX in their text. I did not open them in a reader.
+lean/: byte-identical to the lean/ of this repository (Revision 18's companion), apart
+   from this repository's .gitignore.
+Build as shipped: I ran build_from_source_20.sh on an unchanged copy of their Source
+   Package (TeX Live 2023, Pandoc 3.1.3; logs/build_as_shipped_TL2023.log).
+   - The patch chain from Revision 15 to 20 verifies.
+   - My check20.py passes, 0 failures.
+   - All four editions build, with their page counts.
+   - It then stops, as designed, at the check that the built pages match the page numbers
+     in the master. In my build Figures 107 to 116 fall one page later
+     (logs/compare_TL2023.txt). This is the same difference as in Revision 19 (that
+     review's note N1). It is not a fault in their files; their PDFs are the reference.
+   - The same build of the source/ kept in this repository (files left out, lines removed;
+     logs/build_kept_source_TL2023.log) runs the same steps, builds the same page counts,
+     moves the same ten figures, and stops at the same check.
+THE READ OF EVERY CHANGED PAGE
+- I compared the words of their Revision 19 and Revision 20 complete editions in reading
+  order, page heads and page numbers set aside (tools/pdfdiff2.py;
+  read/all_differences_19_to_20.json). There are 1,290 differences (tools/classify.py):
+  - 216 are only where a line breaks or a word is hyphenated;
+  - 814 are page numbers that moved by one or two pages;
+  - 33 are the swapped figure numbers;
+  - 227, on 130 pages, are changes of text (read/text_differences_19_to_20.tsv).
+  Each of the 227 is one of the edits Revision 20 made. None is anything else.
+- Some edits change no extracted word: a comma moved out of a formula, a letter set
+  upright, emphasis. To catch these, I placed each of the 221 changed lines of Master 20 on
+  its page (tools/locate.py; read/located_lines.tsv): 155 directly. The other 66 were
+  placed by the lines around them: 24 Appendix L lines whose words also occur elsewhere,
+  and 42 other lines that locate.py could not place by their own words (most of them are
+  formulas or table rows).
+- tools/pages.py then lists 223 pages (read/pages_changed.tsv gives each page and why it
+  is on the list): 184 with a change found on them, and 39 listed only as near a line
+  locate.py could not place (the page of its nearest placed line, or a page either side).
+  - 20 of the 184 are plates: 14 whose only change is a swapped figure number in a
+    cross-reference, and the 6 swapped plates. tools/plates2.py checked those (above).
+  - 4 are Appendix L pages whose only change is a page number. K1 and K5 checked those.
+- On the other 160, and on 3 of the 39, I rendered every change as a clip of the page
+  around it: 212 clips on 163 pages, on 20 sheets (read/clips_01.png to clips_20.png;
+  tools/clips.py). Each of the 42 lines locate.py could not place has a clip on the page
+  of the neighbouring line that placed it. Three clip targets were
+  not found on their page and fell back to the page top (pages 488, 784 and 1033); other
+  clips cover the changes on 784 and 1033, and I rendered the table on 488 separately, as
+  I did the table on 571. I read every clip.
+- Every change reads and renders as intended.
+- I checked the mathematics in the changed passages again where the change touches it.
+  These all hold: the natural-log convention and the base-2 factor in the
+  mutual-information proof (page 298); the half-width r and its two inequalities (page 763)
+  and T <= log 2 (page 764); reflection about (log K)/2, with 16 sending 2 to 8 (page
+  1033); the Bell and hyperfine tables (pages 488, 571); {b} not a subset of the empty set
+  (page 530).
+
+MY ERRORS, WHICH THEIR NOTES CORRECT
+- My letter says once that I "did not look at all 219 changed lines" (line 267 of
+  2026-11-20-4-for-chatgpt.txt). The count is 221, as the letter says at its start. The
+  219 was left from an earlier draft.
+- My letter says the Revision 19 PDF printed 159 addresses, and my test build 159. Both are
+  157. My urlocc.py also counted a shorter address found inside a longer one: the Mutopia
+  folder address inside two file addresses. The overlap-aware count
+  (tools/urlocc2.py) gives 157 in both. The gap counts in my letter stand (37 occurrences,
+  31 distinct addresses).
+The letter stays as it was sent; this review corrects it.
+
+G2 MY GAP: A SECOND COPY OF THE OPERATION INDEX
+(G2, because my Revision 20 letter already has a G1.)
+renumber_figures_20.py, my script for the three swaps, rewrote the operation-to-figure
+lists in atlas/figure_mapping_15.json. The public atlas (Atlas_of_Figures_19.json) keeps a
+second copy of the same index, and my script did not touch it. Seven of its 70 lists would
+have kept the old numbers. ChatGPT found it. Their sync script now rebuilds that copy from
+the stable figure identities (synchronize_figure_records_20.py, lines 155 to 173). I
+checked: all 70 lists in Atlas_of_Figures_20.json now agree with the stable identities. The
+lesson for me: when a number is renumbered, search every file for every place it is
+written, not only the ones I know.
+
+N1 FOUR LOOSE LINES (cosmetic; for the print round)
+- Page 1057 (Appendix G): "Status and support: constructed finite counterexamples. The
+  profile" is set very loose (engine badness 6,944). My edit made it: the new words "The
+  profile (speak, listen)" leave a long unbreakable formula at the start of the next line.
+- Page 234: the line breaks inside "Pr(X = | 0)" and is loose. Revision 19 broke in the
+  same place, a little less loosely.
+- Pages 1006 and 880 have two older loose lines (badness 10,000 and 7,558), already in
+  Revision 19.
+None is a fault in their build. The print round breaks every line again. Its new page size
+will move these lines, and may make others, so the print round should list the underfull
+lines from its own log and fix them then.
+
+N2 CARRIED FROM REVISION 19
+- The print round must measure the 232 Appendix L page numbers again and write them back
+  (Revision 19 review, N2).
+- Four web addresses still gave 403 or 503 to automatic retrieval: two Project Gutenberg
+  books, a Pressbooks chapter and a ScienceDirect article. Opening them once in a browser
+  would settle them.
+
+WHAT I DID NOT CHECK
+- I did not open the HTML or EPUB in a browser or reader. I checked their contents (above).
+- I did not repeat their final-mode build: my set-up breaks pages differently (above).
+  Neither of my builds reached the steps after the page-number check.
+- I did not reread every line of their changed scripts. I ran them in the build as shipped,
+  and checked their results on their PDFs.
+- I did not run Lean; lean/ is unchanged since it last built (0 non-standard axioms).
+- I did not open the four unconfirmed web addresses (N2).
+
+TOOLS (tools/, run with python3 -I; they need PyMuPDF)
+plates2.py         every plate in two PDFs, through the swaps: text, cross-references, drawings
+urlocc2.py         printed web addresses, without counting one inside another; gaps
+lops.py            Appendix L: each figure's operations against each operation's figures
+pdfdiff2.py        words of two PDFs in reading order, each difference with its page and context
+locate.py          the page of each changed master line in a PDF
+clips.py           renders the text around each change, onto sheets
+classify.py        sorts pdfdiff2.py's differences into reflow, page numbers, swaps and text
+pages.py           the changed pages, each with the reason it is on the list
+underfull.py       places each underfull line of an engine log in its master paragraph
+checks_20R.sh      runs every scripted check above and prints the commands and output
+exportcheck.py, anchorsections.py, inset.py   from the Revision 19 review, unchanged
+noteindent2.py     from Revision 20, unchanged: note indents, two PDFs compared
+READ (read/)
+clips_01.png to clips_20.png        the 212 clips I read, each labelled with its page and change
+clip_targets.json                   what each clip was placed on
+all_differences_19_to_20.json       pdfdiff2.py's 1,290 differences, with pages and context
+text_differences_19_to_20.tsv       the 227 text differences (header row: R19 page, R20 page,
+                                    R19 text, R20 text)
+located_lines.tsv                   locate.py's output: master line, page (empty if not placed), text
+pages_changed.tsv                   the 223 pages pages.py lists, each with its reasons
+LOGS (logs/). Local folder names are replaced: <return> the four archives as received,
+extracted; <r19> ChatGPT's Revision 19 return; <sent> the Master 20 I sent; <repo> this
+repository; <build> the folder a build ran in; <work> my working folder; <tmp> a temporary
+folder.
+checks_20R.txt                 the output of tools/checks_20R.sh
+build_as_shipped_TL2023.log    my run of build_from_source_20.sh on their Source Package
+build_kept_source_TL2023.log   the same, on the source/ kept in this repository
+compare_TL2023.txt             both builds' page counts and plate pages against theirs

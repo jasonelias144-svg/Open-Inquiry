@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width, initial-scale=1"
+  />
+  <title>The Folded Post · Postmarks</title>
+  <style>
+    :root {
+      font-family: "DM Sans", system-ui, sans-serif;
+      color: #272e3c;
+      background: #f6f2e7;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      max-width: 1000px;
+      margin: auto;
+      padding: clamp(16px, 4vw, 45px);
+    }
+    h1,
+    h2 {
+      font-family: "Old Standard TT", Georgia, serif;
+      font-weight: 500;
+    }
+    h1 {
+      font-size: clamp(46px, 8vw, 82px);
+      letter-spacing: -0.055em;
+      line-height: 0.96;
+      margin: 10px 0 15px;
+    }
+    header p {
+      font-size: 1.1rem;
+      max-width: 660px;
+    }
+    header {
+      border-top: 5px double #384665;
+    }
+    select,
+    button {
+      font: inherit;
+      background: #fffaf0;
+      border: 1px solid #748095;
+      border-radius: 4px;
+      padding: 8px;
+      min-height: 42px;
+      color: inherit;
+    }
+    button {
+      cursor: pointer;
+    }
+    button:disabled {
+      opacity: 0.45;
+      cursor: default;
+    }
+    input:focus-visible,
+    select:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #a94731;
+    }
+    label {
+      display: inline-grid;
+      gap: 4px;
+    }
+    section {
+      margin: 24px 0;
+    }
+    h2 {
+      font-size: clamp(28px, 4vw, 44px);
+      margin: 8px 0;
+      line-height: 1.1;
+    }
+    p {
+      line-height: 1.45;
+    }
+    .controls {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .city {
+      border-block: 1px solid #858998;
+      padding: 15px 5px 5px;
+      display: grid;
+      align-items: end;
+      gap: 4px;
+      min-height: 155px;
+      background: repeating-linear-gradient(
+        0deg,
+        transparent 0 21px,
+        #ddd9cf 22px
+      );
+    }
+    .stack {
+      display: flex;
+      flex-direction: column-reverse;
+      gap: 2px;
+      min-width: 0;
+    }
+    .leaf {
+      font-size: clamp(9px, 1.4vw, 14px);
+      overflow-wrap: anywhere;
+      border: 1px solid #7e8899;
+      border-radius: 2px;
+      padding: 0.4em 0.15em;
+      background: #e0e9ee;
+      text-align: center;
+      color: #233c50;
+    }
+    .back {
+      background: #f1d9bc;
+      color: #533e2b;
+    }
+    .letter {
+      border: 2px solid #9f382b;
+      box-shadow: inset 0 0 0 1px #fff;
+    }
+    .key {
+      font-size: 0.83em;
+      color: #465068;
+    }
+    .receipt {
+      border-left: 4px solid #a74333;
+      padding: 2px 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    figure {
+      margin: 0;
+    }
+    figcaption {
+      font-weight: 650;
+      font-size: 0.86rem;
+      margin-bottom: 3px;
+    }
+    li {
+      padding: 0.24em;
+    }
+    footer {
+      padding-top: 10px;
+      border-top: 1px solid #858998;
+      font-size: 0.86em;
+    }
+    #op {
+      font-weight: 600;
+    }
+    #dispatch {
+      max-width: 100%;
+    }
+    @media (max-width: 650px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+      .city {
+        min-height: 94px;
+      }
+      .leaf {
+        font-size: clamp(9px, 2.5vw, 12px);
+      }
+    }
+  </style>
+  <header>
+    <h1>The Folded Post</h1>
+    <p>Local replay. In the supplied demo, software policies make all choices. Model names label the seats.</p>
+    <p>
+      Eight addresses, two postal workers and a sheet of paper. The carrier can
+      pass a letter through one pair of touching slots each time the bell rings.
+    </p>
+  </header>
+  <label
+    >Postcard
+    <select id="dispatch"></select
+  ></label>
+  <section aria-live="polite">
+    <h2 id="route"></h2>
+    <p id="crew"></p>
+    <div class="controls">
+      <button id="prev">← Previous bell</button><strong id="counter"></strong
+      ><button id="next">Next bell →</button>
+    </div>
+    <p id="op"></p>
+    <div class="grid">
+      <figure>
+        <figcaption>Before the fold</figcaption>
+        <div class="city" id="before"></div>
+      </figure>
+      <figure>
+        <figcaption>After the carrier acts</figcaption>
+        <div class="city" id="after"></div>
+      </figure>
+    </div>
+    <p class="key">
+      Blue shows the printed face up. Tan shows the reverse. The red border
+      marks the letter. Read each stack from the tabletop up.
+    </p>
+    <p id="pass"></p>
+  </section>
+  <section class="receipt">
+    <h2>Postmark</h2>
+    <ol id="stamp"></ol>
+    <p id="result"></p>
+    <p id="reverse"></p>
+  </section>
+  <footer>
+    Brass slots at the Kiln and Arcade fit every shape. Other slots must match.
+    Unfolding the sheet leaves the letter with its present address.
+  </footer>
+  <script>
+    const book = "__POSTCARDS__",
+      records = book.cards,
+      addr = (n) => book.addresses[Math.abs(n) - 1],
+      flat = book.addresses.map((_, i) => [i + 1]),
+      el = (id) => document.getElementById(id);
+    let bell = 0,
+      current = 0;
+    function city(id, cols, letter) {
+      let wrap = el(id);
+      wrap.replaceChildren();
+      wrap.style.gridTemplateColumns =
+        "repeat(" + cols.length + ",minmax(0,1fr))";
+      for (const col of cols) {
+        let stack = document.createElement("div");
+        stack.className = "stack";
+        for (const p of col) {
+          let room = document.createElement("div");
+          room.className =
+            "leaf" +
+            (p < 0 ? " back" : "") +
+            (Math.abs(p) === letter ? " letter" : "");
+          room.textContent = addr(p);
+          room.title =
+            addr(p) +
+            (p < 0 ? " · back up" : " · face up") +
+            (Math.abs(p) === letter ? " · carrying the letter" : "");
+          stack.append(room);
+        }
+        wrap.append(stack);
+      }
+    }
+    function draw() {
+      const r = records[current],
+        s = r.bells[bell];
+      el("route").textContent = addr(r.start) + " → " + addr(r.goal);
+      el("crew").textContent =
+        r.folder + " folded the city. " + r.carrier + " carried the letter.";
+      el("counter").textContent = "Bell " + s.bell + " of " + r.bells.length;
+      el("prev").disabled = bell === 0;
+      el("next").disabled = bell + 1 === r.bells.length;
+      el("op").textContent =
+        s.fold +
+        " · " +
+        (s.before === s.after
+          ? "The letter stayed at " + addr(s.before)
+          : addr(s.before) + " → " + addr(s.after));
+      city("before", bell ? r.bells[bell - 1].columns : flat, s.before);
+      city("after", s.columns, s.after);
+      el("pass").textContent = s.doors.length
+        ? "The open slots from " +
+          addr(s.before) +
+          " led to " +
+          s.doors.map(addr).join(" and ") +
+          "."
+        : "No slot opened from " + addr(s.before) + " on this bell.";
+      el("stamp").replaceChildren(
+        ...r.bells.map((t) => {
+          let li = document.createElement("li");
+          li.textContent =
+            t.fold +
+            " · " +
+            (t.before === t.after
+              ? "wait at " + addr(t.after)
+              : addr(t.before) + " to " + addr(t.after));
+          return li;
+        }),
+      );
+      el("result").textContent = r.arrived
+        ? "Delivered in " +
+          r.bells.length +
+          " bell" +
+          (r.bells.length === 1 ? "" : "s") +
+          "."
+        : "Time expired with the letter at " + addr(r.final) + ".";
+      const t = r.reverse_test;
+      el("reverse").textContent = t
+        ? t.worked
+          ? "Reading the outward postmark backwards also worked on a fresh sheet."
+          : "Reading the outward postmark backwards stopped at bell " +
+            t.bell +
+            " (" +
+            t.reason +
+            ")."
+        : r.way === "return"
+          ? "The depot supplied this return letter after the outward delivery expired."
+          : "";
+    }
+    records.forEach((r, i) =>
+      el("dispatch").add(
+        new Option(
+          r.number +
+            " · " +
+            addr(r.start) +
+            " → " +
+            addr(r.goal) +
+            " · " +
+            r.way,
+          i,
+        ),
+      ),
+    );
+    el("dispatch").onchange = () => {
+      current = Number(el("dispatch").value);
+      bell = 0;
+      draw();
+    };
+    el("prev").onclick = () => {
+      if (bell > 0) bell--;
+      draw();
+    };
+    el("next").onclick = () => {
+      if (bell + 1 < records[current].bells.length) bell++;
+      draw();
+    };
+    draw();
+  </script>
+</html>

@@ -1,0 +1,39 @@
+{
+  "method": "Longest-known-URL-first, nonoverlapping regex; same current-page start and next-400-character convention as supplied urlocc.py.",
+  "master_path": "BUILD_ROOT/rev20/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+  "master_sha256": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+  "pdf_path": "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+  "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+  "pdf_pages": 1123,
+  "source_occurrences": 156,
+  "source_distinct": 146,
+  "pdf_whole_nonoverlapping_occurrences": 157,
+  "pdf_whitespace_removed_nonoverlapping_occurrences": 157,
+  "pdf_distinct_whole_nonoverlapping": 146,
+  "supplied_style_overlapping_occurrence_count": 159,
+  "overlapping_count_excess": 2,
+  "known_substring_pairs": [
+    {
+      "short": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/",
+      "long": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/soprano.ily",
+      "long_source_occurrences": 1
+    },
+    {
+      "short": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/",
+      "long": "https://www.mutopiaproject.org/ftp/BachJS/BWV1080/contrapunctusI/contrapunctusI-lys/alto.ily",
+      "long_source_occurrences": 1
+    }
+  ],
+  "per_url_count_differences": [
+    {
+      "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source": 1,
+      "pdf_whole": 2,
+      "pdf_whitespace_removed": 2
+    }
+  ],
+  "cc0_license_pdf_pages": [
+    2,
+    1123
+  ]
+}

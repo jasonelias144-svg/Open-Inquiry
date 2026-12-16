@@ -1,0 +1,1354 @@
+{
+  "pdf_path": "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+  "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+  "pdf_page_count": 1123,
+  "pdf_unchanged_during_render": true,
+  "anchor_file": "BUILD_ROOT/rev20/review_source/visual_target_anchors.json",
+  "anchor_file_sha256": "90f0456d8441b3efdeb066f09fd1df7eb8834daab381c0cef8f88f0d08ab3562",
+  "rasterizer": "pdftoppm",
+  "dpi": 144,
+  "scope": "Manual visual inspection of all 30 rendered pages covering31 selected changed-math/citation anchors. This is a targeted visual review, not a full-book visual or proof audit.",
+  "targets": [
+    {
+      "id": "log_first",
+      "section": "18.2",
+      "phrase": "Composition Checks the Intermediate Value",
+      "matched_pdf_pages_1_based": [
+        136
+      ]
+    },
+    {
+      "id": "mi_log",
+      "section": "43.4",
+      "phrase": "Expanding the entropy expressions with the natural logarithm",
+      "matched_pdf_pages_1_based": [
+        298
+      ]
+    },
+    {
+      "id": "ket_index",
+      "section": "70.3",
+      "phrase": "Compute, Retain the Output, Then Uncompute",
+      "matched_pdf_pages_1_based": [
+        503
+      ]
+    },
+    {
+      "id": "gain_offset",
+      "section": "85.8",
+      "phrase": "A Measured Ratio Retains Its Measurement Conditions",
+      "matched_pdf_pages_1_based": [
+        629
+      ]
+    },
+    {
+      "id": "superscript_i",
+      "section": "101.4",
+      "phrase": "A Formal Record of Access",
+      "matched_pdf_pages_1_based": [
+        760
+      ]
+    },
+    {
+      "id": "bell_table",
+      "section": "68.5",
+      "phrase": "Complementary Correlations Expose the Difference",
+      "matched_pdf_pages_1_based": [
+        486
+      ]
+    },
+    {
+      "id": "bell_signs",
+      "section": "68.7",
+      "phrase": "Four Bell States, Different Joint Signs",
+      "matched_pdf_pages_1_based": [
+        488
+      ]
+    },
+    {
+      "id": "singlet",
+      "section": "68.8",
+      "phrase": "The Singlet and Geometric Opposition",
+      "matched_pdf_pages_1_based": [
+        489
+      ]
+    },
+    {
+      "id": "chsh_factors",
+      "section": "68.12",
+      "phrase": "Bell Inequalities Add a Different Set of Assumptions",
+      "matched_pdf_pages_1_based": [
+        492
+      ]
+    },
+    {
+      "id": "young_modulus",
+      "section": "82.9",
+      "phrase": "Keep the Governing Operators Distinct",
+      "matched_pdf_pages_1_based": [
+        605
+      ]
+    },
+    {
+      "id": "halfwidth",
+      "section": "101.7",
+      "phrase": "Executable Controls Can Have Different Continuation Effects",
+      "matched_pdf_pages_1_based": [
+        763
+      ]
+    },
+    {
+      "id": "follett",
+      "section": "104.2",
+      "phrase": "Investigate Without Inventing a Hidden Motive",
+      "matched_pdf_pages_1_based": [
+        784
+      ]
+    },
+    {
+      "id": "follett_note",
+      "section": "note104",
+      "phrase": "The window passage was consulted",
+      "matched_pdf_pages_1_based": [
+        790
+      ]
+    },
+    {
+      "id": "split_inline",
+      "section": "22.5",
+      "phrase": "Partial Operations and Composite Domains",
+      "matched_pdf_pages_1_based": [
+        162
+      ]
+    },
+    {
+      "id": "exp_error_1",
+      "section": "46.7",
+      "phrase": "Dated Information and Current Uncertainty",
+      "matched_pdf_pages_1_based": [
+        319
+      ]
+    },
+    {
+      "id": "exp_error_2",
+      "section": "50.9",
+      "phrase": "Exact Sampling and Numerical Updates",
+      "matched_pdf_pages_1_based": [
+        353
+      ]
+    },
+    {
+      "id": "exp_error_3",
+      "section": "59.3",
+      "phrase": "Deriving the Possible Interval",
+      "matched_pdf_pages_1_based": [
+        416
+      ]
+    },
+    {
+      "id": "upright_rho",
+      "section": "49.8",
+      "phrase": "What a Joint Measurement Adds",
+      "matched_pdf_pages_1_based": [
+        343
+      ]
+    },
+    {
+      "id": "sum_1",
+      "section": "55.8",
+      "phrase": "The Three-Phase Objective",
+      "matched_pdf_pages_1_based": [
+        389
+      ]
+    },
+    {
+      "id": "sum_2",
+      "section": "55.11",
+      "phrase": "A Stability Result for the Three-Phase Shape",
+      "matched_pdf_pages_1_based": [
+        391
+      ]
+    },
+    {
+      "id": "q_star",
+      "section": "F.5",
+      "phrase": "An attracting circle with a persistent phase",
+      "matched_pdf_pages_1_based": [
+        1046
+      ]
+    },
+    {
+      "id": "f_star",
+      "section": "C.11",
+      "phrase": "Constrained variation and a proved minimum",
+      "matched_pdf_pages_1_based": [
+        1025
+      ]
+    },
+    {
+      "id": "interval_K",
+      "section": "F.8",
+      "phrase": "Disturbance reserve under an explicit feedback",
+      "matched_pdf_pages_1_based": [
+        1049
+      ]
+    },
+    {
+      "id": "natural_log_key",
+      "section": "B.6",
+      "phrase": "Shannon entropy uses",
+      "matched_pdf_pages_1_based": [
+        1016
+      ]
+    },
+    {
+      "id": "emphasis_wait",
+      "section": "Appendix L",
+      "phrase": "the common policy action wait",
+      "matched_pdf_pages_1_based": [
+        1099
+      ]
+    },
+    {
+      "id": "lukasiewicz",
+      "section": "Appendix L",
+      "phrase": "Łukasiewicz",
+      "matched_pdf_pages_1_based": [
+        1102
+      ]
+    },
+    {
+      "id": "entropy_bits_context",
+      "section": "43.2",
+      "phrase": "Entropy and the Information of an Outcome",
+      "matched_pdf_pages_1_based": [
+        297
+      ]
+    },
+    {
+      "id": "halfwidth_numeric",
+      "section": "101.8",
+      "phrase": "Thus this holding contract permits a gap",
+      "matched_pdf_pages_1_based": [
+        764
+      ]
+    },
+    {
+      "id": "interval_K_report",
+      "section": "F.9",
+      "phrase": "An uncertainty interval does not implement a controller",
+      "matched_pdf_pages_1_based": [
+        1050
+      ]
+    },
+    {
+      "id": "interval_K_hold",
+      "section": "F.10",
+      "phrase": "All candidates remain in",
+      "matched_pdf_pages_1_based": [
+        1050
+      ]
+    },
+    {
+      "id": "hilbert_H_G1",
+      "section": "Appendix L Figure37",
+      "phrase": "Every distinct middle ray meets another middle ray",
+      "matched_pdf_pages_1_based": [
+        1100
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "pdf_page_number_1_based": 136,
+      "pdf_page_index_0_based": 135,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "log_first"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0136.png",
+      "image_sha256": "03d1598140dfbf221af7d2a2e1e3f72c5a4c3bfc7ea24972220b90fe9c5d126f",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "136",
+        "-l",
+        "136",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0136"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "136",
+      "observed_finding": "The first-use natural-log convention is explicit; log commands render upright and the reciprocal/composition formulas are clear.",
+      "original_raster_sha256": "30d4690bd99bb1030c93c7d7c30262c40c6d86840ef28b5612e46428be114c9a",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0136.png",
+      "release_image_relative_path": "final_visual/page_0136.png"
+    },
+    {
+      "pdf_page_number_1_based": 162,
+      "pdf_page_index_0_based": 161,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "split_inline"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0162.png",
+      "image_sha256": "ba47daa63aca4ef911dfd6ead9e4a710595f9e4e2e29ea44dde314e65906234e",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "162",
+        "-l",
+        "162",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0162"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "162",
+      "observed_finding": "At 0, q composed with p is admitted: inline math and prose commas are separated naturally and remain legible.",
+      "original_raster_sha256": "345e03e0230dca494d20b3e47ec8c18c27438fcc02e4d4019281cb053e9ae2d8",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0162.png",
+      "release_image_relative_path": "final_visual/page_0162.png"
+    },
+    {
+      "pdf_page_number_1_based": 297,
+      "pdf_page_index_0_based": 296,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "entropy_bits_context"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0297.png",
+      "image_sha256": "dd4441a70ecbbf311e543b50d2f83523dc9f7a1e11f31c43c5bb0b2c24e8438d",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "297",
+        "-l",
+        "297",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0297"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "297",
+      "observed_finding": "Entropy remains visibly in bits with log base2; the conditional-entropy display is intact before its continuation on page298.",
+      "original_raster_sha256": "1f9868ba8a772b713606b81fb5e3f7aac2adba560049601bbd15543260bc8dbc",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0297.png",
+      "release_image_relative_path": "final_visual/page_0297.png"
+    },
+    {
+      "pdf_page_number_1_based": 298,
+      "pdf_page_index_0_based": 297,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "mi_log"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0298.png",
+      "image_sha256": "f8c0370bc5b93673dc50719efccb7dfa0cf6f8a8abfc0afdd89612a59e2d4975",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "298",
+        "-l",
+        "298",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0298"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "298",
+      "observed_finding": "Natural-log proof renders the I(X;Y) log 2 factor and both summations clearly; inequality signs and explanation are intact.",
+      "original_raster_sha256": "1d01474661382be9ff8866af1c41aba8d1779ff7122829571d314b11d7c4faca",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0298.png",
+      "release_image_relative_path": "final_visual/page_0298.png"
+    },
+    {
+      "pdf_page_number_1_based": 319,
+      "pdf_page_index_0_based": 318,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "exp_error_1"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0319.png",
+      "image_sha256": "ca683b619b1ef7b13102db2143b4432bee8a01a193d7f983e4c42b5038fc0ab5",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "319",
+        "-l",
+        "319",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0319"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "319",
+      "observed_finding": "The error e is visually distinct from upright exp(omega0 tau) and exp(omega0(tau-s)); adjacent inline terms do not collide.",
+      "original_raster_sha256": "01d21c0582cf9f1d66826f2fc904e71dd14817eb2e3f9e44c3ac360766885f0a",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0319.png",
+      "release_image_relative_path": "final_visual/page_0319.png"
+    },
+    {
+      "pdf_page_number_1_based": 343,
+      "pdf_page_index_0_based": 342,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "upright_rho"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0343.png",
+      "image_sha256": "95aba11dd5d12ee0ed12f04802c5a3f9dbbc3c8f32e78d5a561ddf47136a58c6",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "343",
+        "-l",
+        "343",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0343"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "343",
+      "observed_finding": "Table labels use upright B and M subscripts for the Bell and mixture preparations; rows and probability values are aligned.",
+      "original_raster_sha256": "7e151d38cdf1f88281fac60d66485ab750006f5776786c14bb87aae8a73f84ac",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0343.png",
+      "release_image_relative_path": "final_visual/page_0343.png"
+    },
+    {
+      "pdf_page_number_1_based": 353,
+      "pdf_page_index_0_based": 352,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "exp_error_2"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0353.png",
+      "image_sha256": "66b16458c9ffc61328385710a7da8a74b4e98369dd65cd381d1a44176767c0e9",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "353",
+        "-l",
+        "353",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0353"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "353",
+      "observed_finding": "Exact sampled recurrence uses upright exp(-lambda Delta) followed by error e_n; both it and the Euler comparison render clearly.",
+      "original_raster_sha256": "ca4bb1d48ec6c19e19f869539af018f5a7455a860ee25f53146713ec8e89ba1f",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0353.png",
+      "release_image_relative_path": "final_visual/page_0353.png"
+    },
+    {
+      "pdf_page_number_1_based": 389,
+      "pdf_page_index_0_based": 388,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "sum_1"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0389.png",
+      "image_sha256": "434f709821edc3fe7252cb9589c4056e1e3a1fe00057955404a80e24e2b41620",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "389",
+        "-l",
+        "389",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0389"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "389",
+      "observed_finding": "Three-phase squared-magnitude identity now contains a summation operator with i<j; the subsequent Q=(3+|S|^2)/2 bound is clear.",
+      "original_raster_sha256": "b0636901335f8623f66f79ef12196c7fa6610bd9216b410f22f013d559a83014",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0389.png",
+      "release_image_relative_path": "final_visual/page_0389.png"
+    },
+    {
+      "pdf_page_number_1_based": 391,
+      "pdf_page_index_0_based": 390,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "sum_2"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0391.png",
+      "image_sha256": "2c5d30204a5523f7a999f59a95b094228ea429e08991e35d5dcbb752517dabff",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "391",
+        "-l",
+        "391",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0391"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "391",
+      "observed_finding": "Centered-perturbation identity uses real summation signs with j indices; the quadratic form and 3/2 statement are legible.",
+      "original_raster_sha256": "83c2d6f752bc8671eadfafa530acbf01490bedbccb7c575ad223aa8feea7a7d2",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0391.png",
+      "release_image_relative_path": "final_visual/page_0391.png"
+    },
+    {
+      "pdf_page_number_1_based": 416,
+      "pdf_page_index_0_based": 415,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "exp_error_3"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0416.png",
+      "image_sha256": "63b4795eb1509177b9530908df22644aa733967589c3b39b11b7548985a32234",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "416",
+        "-l",
+        "416",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0416"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "416",
+      "observed_finding": "Error solution and integral use upright exp with complete arguments; the displayed line fits and preserves the separate error variable.",
+      "original_raster_sha256": "04bca67df5b608d9204df4e2f2b6b6b636f2d05cba4bbe157da21584b9eb9cb5",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0416.png",
+      "release_image_relative_path": "final_visual/page_0416.png"
+    },
+    {
+      "pdf_page_number_1_based": 486,
+      "pdf_page_index_0_based": 485,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "bell_table"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0486.png",
+      "image_sha256": "c1fb7ab36a5e2ed4957ffd762b912694b47148a94d137aba325b28ca4e970905",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "486",
+        "-l",
+        "486",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0486"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "486",
+      "observed_finding": "Probability-table headers use upright Pr; all four probability columns align and signs are clear.",
+      "original_raster_sha256": "c85d70cf74f3ff378a9f7b5e4293964b596a1d26a6a78c71eb098ad6626d1089",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0486.png",
+      "release_image_relative_path": "final_visual/page_0486.png"
+    },
+    {
+      "pdf_page_number_1_based": 488,
+      "pdf_page_index_0_based": 487,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "bell_signs"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0488.png",
+      "image_sha256": "be9e75fde012476e1a66910a5a115da5ea8f63bfc0c3cdf82a0a14903bc393c3",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "488",
+        "-l",
+        "488",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0488"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "488",
+      "observed_finding": "Bell-state sign table uses consistent mathematical minus signs; entries remain aligned.",
+      "original_raster_sha256": "97d496244e09e23b7cfad20934ffa9c48db178b3fc5e7594099babca724db181",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0488.png",
+      "release_image_relative_path": "final_visual/page_0488.png"
+    },
+    {
+      "pdf_page_number_1_based": 489,
+      "pdf_page_index_0_based": 488,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "singlet"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0489.png",
+      "image_sha256": "10647e6c50ffbe572991f82574ec33dc25995904b59bfefb61048aefbc4ac4f2",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "489",
+        "-l",
+        "489",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0489"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "489",
+      "observed_finding": "Singlet probability uses upright Pr and the intended minus sign; the fraction and correlation expression are readable.",
+      "original_raster_sha256": "4952287dacc3e6b3513f11e34051fd7bd188bcbf669d93e0b5604220157caf66",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0489.png",
+      "release_image_relative_path": "final_visual/page_0489.png"
+    },
+    {
+      "pdf_page_number_1_based": 492,
+      "pdf_page_index_0_based": 491,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "chsh_factors"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0492.png",
+      "image_sha256": "be8bdc45db4a9a5f1b062c748f514009bf0fc0c9e9a6c368d43369d585614e2b",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "492",
+        "-l",
+        "492",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0492"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "492",
+      "observed_finding": "CHSH local-model integral clearly shows Pr(s|x,lambda) and Pr(t|y,lambda), with the intended distinct settings and outcome symbols.",
+      "original_raster_sha256": "61c889667770b873758cb120155acd4aa127e4b1e66449f6f03f597e09a90962",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0492.png",
+      "release_image_relative_path": "final_visual/page_0492.png"
+    },
+    {
+      "pdf_page_number_1_based": 503,
+      "pdf_page_index_0_based": 502,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "ket_index"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0503.png",
+      "image_sha256": "bbf17346ce9c8fdd1ec147d4d8dd32f28aff255fa54083be509adc3b86ef1d05",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "503",
+        "-l",
+        "503",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0503"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "503",
+      "observed_finding": "Workspace overlap is legible; the prime is on the index x in g_{x-prime}, not on g. No clipping of the target paragraph.",
+      "original_raster_sha256": "24623788533b6afc2565d82712e66c65618d787ec6f788bfd8b21c743a1125e0",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0503.png",
+      "release_image_relative_path": "final_visual/page_0503.png"
+    },
+    {
+      "pdf_page_number_1_based": 605,
+      "pdf_page_index_0_based": 604,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "young_modulus"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0605.png",
+      "image_sha256": "e1061191004fc7395e4fcaa252a3a62f496b9e7442b7727a1d00072079f3aa1f",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "605",
+        "-l",
+        "605",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0605"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "605",
+      "observed_finding": "Young modulus E_Y appears in both the plate rigidity formula and its definition; table and long inline formula remain legible.",
+      "original_raster_sha256": "a25c904e0b723b557dbaa5c7964a316a3762123e919733b089d519507b351a2e",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0605.png",
+      "release_image_relative_path": "final_visual/page_0605.png"
+    },
+    {
+      "pdf_page_number_1_based": 629,
+      "pdf_page_index_0_based": 628,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "gain_offset"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0629.png",
+      "image_sha256": "a2db71eb9456bc63d73ba4f67282057f8853241ea1b41114c6f32964890f74cb",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "629",
+        "-l",
+        "629",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0629"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "629",
+      "observed_finding": "Gain-plus-offset model shows a full-size plus between gX_pm and delta_pm; quotient and 7/4 example remain clear.",
+      "original_raster_sha256": "0cab04f12598046c671c979d1960dbc8eaeb9cce6f9001c931f95c1b05a7d9ff",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0629.png",
+      "release_image_relative_path": "final_visual/page_0629.png"
+    },
+    {
+      "pdf_page_number_1_based": 760,
+      "pdf_page_index_0_based": 759,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "superscript_i"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0760.png",
+      "image_sha256": "d34156b166da5fb59fffd9c8d4b40e918dbf9cdf3ee883b7752457a05b96793f",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "760",
+        "-l",
+        "760",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0760"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "760",
+      "observed_finding": "A-hat and K carry superscript i without a stray comma; the two set-difference expressions are legible.",
+      "original_raster_sha256": "1919521f0b79fd6b1fedfd96f60b8aaa3c6c3d59945d26ff7e6b5941baa39cdb",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0760.png",
+      "release_image_relative_path": "final_visual/page_0760.png"
+    },
+    {
+      "pdf_page_number_1_based": 763,
+      "pdf_page_index_0_based": 762,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "halfwidth"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0763.png",
+      "image_sha256": "e1a47e57c59017bfc61f9d668e1c08180f7da0f76b956c31ec77fd5623a11deb",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "763",
+        "-l",
+        "763",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0763"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "763",
+      "observed_finding": "Lowercase r is clear in definition, invariant interval, feedback and hold inequality; displayed formulas fit the text area.",
+      "original_raster_sha256": "2e1d9e52f60969747549e52ae9d3aaa046e1aff0dd1a0b82160d94803665051d",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0763.png",
+      "release_image_relative_path": "final_visual/page_0763.png"
+    },
+    {
+      "pdf_page_number_1_based": 764,
+      "pdf_page_index_0_based": 763,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "halfwidth_numeric"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0764.png",
+      "image_sha256": "7d8045baa2fbca4ba1620d5edc184e46aaefccd2c711fc549945effb197b01bb",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "764",
+        "-l",
+        "764",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0764"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "764",
+      "observed_finding": "Continuation example shows r=0.8 and T<=log 2 with the stated numerical bound; no displaced subscripts or clipped symbols.",
+      "original_raster_sha256": "179e695c60fc2e8937586e88fd78b2e527c8d487f3ecd6e9a10667340d962f7a",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0764.png",
+      "release_image_relative_path": "final_visual/page_0764.png"
+    },
+    {
+      "pdf_page_number_1_based": 784,
+      "pdf_page_index_0_based": 783,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "follett"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0784.png",
+      "image_sha256": "94b30cfe0fb9fc86a88c03f370415b42f3db09714d6f4c1c06763b0682a488ce",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "784",
+        "-l",
+        "784",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0784"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "784",
+      "observed_finding": "Mary Parker Follett is explicitly credited in the window-example paragraph; text and its scope qualification are intact.",
+      "original_raster_sha256": "d251f5ff75a05f85b58197a9d28b6ac20917481411b5aa3d36a0d42d235833c2",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0784.png",
+      "release_image_relative_path": "final_visual/page_0784.png"
+    },
+    {
+      "pdf_page_number_1_based": 790,
+      "pdf_page_index_0_based": 789,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "follett_note"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_0790.png",
+      "image_sha256": "4b01cd76aea9e0a1d24609e059554d607f81442d237344d5715163092a991f05",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "790",
+        "-l",
+        "790",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_0790"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "790",
+      "observed_finding": "Source note104 includes Follett title, conference date, editors, collection and pages, plus the consulted-excerpt limitation; the note fits cleanly.",
+      "original_raster_sha256": "4e837baaa58e10ba4e61d53cb8db0bcd0ff9b6674b1a40e2d949ea8bac06b8dc",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_0790.png",
+      "release_image_relative_path": "final_visual/page_0790.png"
+    },
+    {
+      "pdf_page_number_1_based": 1016,
+      "pdf_page_index_0_based": 1015,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "natural_log_key"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_1016.png",
+      "image_sha256": "4928558348fde30079b4ec410d2d47044bc7f8f6db38ab6c3f99c432b4d35d9a",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "1016",
+        "-l",
+        "1016",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_1016"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "1016",
+      "observed_finding": "Notation key explicitly distinguishes Shannon log base2 from natural log; both text and following physical-coordinate log display render correctly.",
+      "original_raster_sha256": "d60976bc9466b092fd37b5ccb69e96928b8b3dd7a0a23fb4f9836efcb2093f38",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_1016.png",
+      "release_image_relative_path": "final_visual/page_1016.png"
+    },
+    {
+      "pdf_page_number_1_based": 1025,
+      "pdf_page_index_0_based": 1024,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "f_star"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_1025.png",
+      "image_sha256": "ccd9ab63d5185954e47cf381470686d71f2e30c86bb7078edfff82ecc702c613",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "1025",
+        "-l",
+        "1025",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_1025"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "1025",
+      "observed_finding": "The minimizing function is consistently f_* in its definition and conclusion; the star sits below the baseline and the path-cost proof is legible.",
+      "original_raster_sha256": "3389fffb6d51ac937bdf697a5efe4e9a23bc96740b25b91055da3851b9673774",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_1025.png",
+      "release_image_relative_path": "final_visual/page_1025.png"
+    },
+    {
+      "pdf_page_number_1_based": 1046,
+      "pdf_page_index_0_based": 1045,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "q_star"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_1046.png",
+      "image_sha256": "3702de0d4eeda5a0bd4cca50763ee9ec6b5afc1e61e569ade2f0caab9d65cb6b",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "1046",
+        "-l",
+        "1046",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_1046"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "1046",
+      "observed_finding": "q_* is a subscript in both equilibrium definition and exact solution; q_0 remains the initial squared radius.",
+      "original_raster_sha256": "62a7fe2d680ac6ecc4b17931da9bce6f6b0b9dff4ce4829001d9f34954648467",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_1046.png",
+      "release_image_relative_path": "final_visual/page_1046.png"
+    },
+    {
+      "pdf_page_number_1_based": 1049,
+      "pdf_page_index_0_based": 1048,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "interval_K"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_1049.png",
+      "image_sha256": "6866f4c80729e5843e0718a4ecffb080b8e491e4f9e4bdcb24ac7eb675ba2e77",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "1049",
+        "-l",
+        "1049",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_1049"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "1049",
+      "observed_finding": "Appendix F interval K is plain mathematical K in its definition and feedback discussion; formulas fit without clipping.",
+      "original_raster_sha256": "3af60a3ba55d8d6e1de296bdde4f5ff8ab850db6c7d955232aa5d5deb9d6017a",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_1049.png",
+      "release_image_relative_path": "final_visual/page_1049.png"
+    },
+    {
+      "pdf_page_number_1_based": 1050,
+      "pdf_page_index_0_based": 1049,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "interval_K_report",
+        "interval_K_hold"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_1050.png",
+      "image_sha256": "00f5a104014b029877a9a4a546989c8ae748c8ba6b47f6aee7e7d622d254d60e",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "1050",
+        "-l",
+        "1050",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_1050"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "1050",
+      "observed_finding": "The containment glyph followed by K renders properly in F.9; later occurrences of interval K in the handover argument remain intact.",
+      "original_raster_sha256": "d900e5cfea866886d6d3d1538e764e4ecb1b700677af831d216475f0a48e1a75",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_1050.png",
+      "release_image_relative_path": "final_visual/page_1050.png"
+    },
+    {
+      "pdf_page_number_1_based": 1099,
+      "pdf_page_index_0_based": 1098,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "emphasis_wait"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_1099.png",
+      "image_sha256": "38d9ed8817ae7738853518ead46597fca99d0ef209cdd663c0d775db5d690e4e",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "1099",
+        "-l",
+        "1099",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_1099"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "1099",
+      "observed_finding": "Appendix L preserves the word wait and its italic emphasis in the Figure18 reading paragraph.",
+      "original_raster_sha256": "4fa37e91ea95f4827608cbfe006c988288aad54769d350069f83e0760dbfcec7",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_1099.png",
+      "release_image_relative_path": "final_visual/page_1099.png"
+    },
+    {
+      "pdf_page_number_1_based": 1100,
+      "pdf_page_index_0_based": 1099,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "hilbert_H_G1"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_1100.png",
+      "image_sha256": "cae2eba530f16da51908dfd2f879793266b77c4d545da1caa68029e01acd2b15",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "1100",
+        "-l",
+        "1100",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_1100"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "1100",
+      "observed_finding": "Figure37 reading paragraph uses plain Hilbert-space H in both span and join statements; no calligraphic H remains in the inspected passage.",
+      "original_raster_sha256": "bb92d4518e8b3ff7b9e76d36b099935fe92068226ff2b18f33a779adba3fbd3b",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_1100.png",
+      "release_image_relative_path": "final_visual/page_1100.png"
+    },
+    {
+      "pdf_page_number_1_based": 1102,
+      "pdf_page_index_0_based": 1101,
+      "page_rect_points": [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      "target_ids": [
+        "lukasiewicz"
+      ],
+      "image_path": "BUILD_ROOT/rev20/clean_release/reports/source_review_20/final_visual/page_1102.png",
+      "image_sha256": "633fb46dbf0a5cbb3406ec00af485adc52432d9952f6a82fbdda8381c8ed987f",
+      "render_command": [
+        "pdftoppm",
+        "-f",
+        "1102",
+        "-l",
+        "1102",
+        "-singlefile",
+        "-r",
+        "144",
+        "-png",
+        "BUILD_ROOT/rev20/clean_release/pdf/AMTO_Revision_20_Complete.pdf",
+        "BUILD_ROOT/rev20/review_source/final_visual/page_1102"
+      ],
+      "render_stderr": "",
+      "inspection_status": "visually_reviewed_no_target_defect",
+      "visible_printed_page_label": "1102",
+      "observed_finding": "The Ł in Łukasiewicz renders visibly in the Figure33 paragraph; surrounding figure text and formulas remain legible.",
+      "original_raster_sha256": "969d613c88cf65371744bcebdc6a0a7ed92841cda79867c87e0e390c904f8635",
+      "compression": "Lossless exact grayscale encoding; decoded RGB pixels verified identical to the inspected original.",
+      "original_review_image_path": "BUILD_ROOT/rev20/review_source/final_visual/page_1102.png",
+      "release_image_relative_path": "final_visual/page_1102.png"
+    }
+  ],
+  "visual_review_completed": true,
+  "visually_reviewed_pages": 30,
+  "target_defects_found": 0,
+  "pdf_sha256_after_visual_review": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+  "screenshot_compression": {
+    "before_bytes": 9224540,
+    "after_bytes": 4441185,
+    "losslessly_reencoded_pages": 30,
+    "decoded_RGB_pixels_identical": true
+  }
+}

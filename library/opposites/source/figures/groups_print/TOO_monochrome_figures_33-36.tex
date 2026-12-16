@@ -1,0 +1,226 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.43}
+\definecolor{palegray}{gray}{0.85}
+\definecolor{softgray}{gray}{0.925}
+\definecolor{quartergray}{gray}{0.73}
+\definecolor{halfgray}{gray}{0.42}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.27em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+
+% ------ FIGURE 41 ------------------------------------------------------------
+\figurehead{41}{69}{One answer, two retained histories}
+The six-rule Turing incrementer and a direct ripple-carry circuit compute the same successor. What each construction retains about the computation is different.
+\[
+  (0111)_2+1=(1000)_2,\qquad n=4,\quad k=3,\quad t_{\mathrm{machine}}=n+k+2=9.
+\]
+\vspace{0.33cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+ \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0.10,3.75) {ONE-TAPE MACHINE: SELECTED COMPLETE CONFIGURATIONS};
+ \foreach \xx/\t/\stat/\h/\bits in {0.48/0/Seek/0/0111,5.20/5/Carry/3/0111,9.92/9/Halt/0/1000} {
+   \node[anchor=west,font=\footnotesize] at (\xx,3.14) {$t=\t$; \stat; head $h=\h$};
+   \foreach \i in {0,...,3} {\draw[fill=white,line width=0.7pt] (\xx+0.80*\i,2.16) rectangle +(0.80,0.73);}
+ }
+ % explicitly mark cells
+ \foreach \i/\b in {0/0,1/1,2/1,3/1}{\node at (0.88+0.80*\i,2.52) {\b};}
+ \foreach \i/\b in {0/0,1/1,2/1,3/1}{\node at (5.60+0.80*\i,2.52) {\b};}
+ \foreach \i/\b in {0/1,1/0,2/0,3/0}{\node at (10.32+0.80*\i,2.52) {\b};}
+ \draw[-{Stealth[length=2mm]},line width=1.0pt] (0.88,2.04)--(0.88,1.74);
+ \draw[-{Stealth[length=2mm]},line width=1.0pt] (8.00,2.04)--(8.00,1.74);
+ \draw[-{Stealth[length=2mm]},line width=1.0pt] (10.32,2.04)--(10.32,1.74);
+ \draw[-{Stealth[length=2.3mm]},gray,line width=0.9pt] (3.83,2.52)--(4.95,2.52) node[midway,above,font=\scriptsize] {$5$ steps};
+ \draw[-{Stealth[length=2.3mm]},gray,line width=0.9pt] (8.54,2.52)--(9.68,2.52) node[midway,above,font=\scriptsize] {$4$ steps};
+ \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0.10,0.94) {DIRECT CIRCUIT: PROPAGATING THE CARRY FROM RIGHT TO LEFT};
+ \foreach \ii/\b/\c/\y/\cc in {0/1/1/0/1,1/1/1/0/1,2/1/1/0/1,3/0/1/1/0} {
+  \pgfmathsetmacro{\xx}{0.74+3.38*\ii}
+  \node[draw,fill=softgray,minimum width=2.90cm,minimum height=1.38cm,align=center,font=\footnotesize] (s\ii) at (\xx+0.91,-0.17) {$b_{\ii}=\b,\ c_{\ii}=\c$\\ $y_{\ii}=\y,\ c_{\the\numexpr\ii+1\relax}=\cc$};
+ }
+ \foreach \ii/\jj in {0/1,1/2,2/3} {\draw[-{Stealth[length=2.2mm]},line width=1pt] (s\ii.east)--(s\jj.west);}
+ \node[font=\scriptsize,anchor=west] at (0.44,-1.35) {Least significant bit first: $y_i=b_i\oplus c_i,\quad c_{i+1}=b_i\land c_i$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.38cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Same arithmetic, distinct translation targets.} The circuit yields $c_4y_3y_2y_1y_0=01000$; suppressing only its added leading zero gives $1000$. The machine also leaves a definite final head position and a history of tape updates.
+}}\end{center}
+\vspace{0.20cm}
+\capline{Reading the figure}\par
+The upper track records three points in a nine-transition machine run; it does not suppress the intervening steps from the count. The lower track implements the numerical successor directly, stage by stage, without simulating the machine's head motion.
+\scope{The machine begins on cell 0 with the four-bit input $0111$ and uses the six rules and output conventions of Chapter 69. The circuit uses the same number representation but an extra overflow wire. This is an example of function preservation, not equivalence of internal processes or physical runtimes.}
+\xref{FIGURE 11: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 12: LOST DETAIL CAN COEXIST WITH EXACT PREDICTION}
+
+\newpage
+% ------ FIGURE 42 ------------------------------------------------------------
+\figurehead{42}{70}{A reversible computation retains the distinction}
+An ordinary Boolean AND gate merges inputs. The Toffoli transformation produces the AND result on a prepared target while retaining the two controls.
+\[
+ f(a,b)=a\land b,\qquad
+ T(a,b,c)=(a,b,c\oplus(a\land b)),\qquad T^2=I.
+\]
+\vspace{0.52cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+  \node[font=\footnotesize\sffamily\bfseries] at (2.88,5.17) {AND: MANY-TO-ONE};
+  \node[font=\footnotesize\sffamily\bfseries] at (10.18,5.17) {TOFFOLI WITH $c=0$: ONE-TO-ONE};
+  \node[font=\footnotesize\sffamily] at (0.42,4.62) {input};
+  \node[font=\footnotesize\sffamily] at (4.99,4.62) {output};
+  \node[font=\footnotesize\sffamily] at (7.64,4.62) {input};
+  \node[font=\footnotesize\sffamily] at (13.04,4.62) {output};
+  \foreach \i/\inp in {0/00,1/01,2/10,3/11} {
+    \pgfmathsetmacro{\yy}{3.90-0.90*\i}
+    \node[draw,minimum width=0.88cm,minimum height=0.57cm,fill=white] (l\i) at (0.85,\yy) {$\inp$};
+  }
+  \node[draw,minimum width=0.88cm,minimum height=0.57cm,fill=softgray] (z) at (5.10,3.00) {$0$};
+  \node[draw,minimum width=0.88cm,minimum height=0.57cm,fill=softgray] (o) at (5.10,1.20) {$1$};
+  \foreach \i in {0,1,2} {\draw[-{Stealth[length=2.4mm]},line width=0.88pt] (l\i.east)--(z.west);}
+  \draw[-{Stealth[length=2.4mm]},line width=0.88pt] (l3.east)--(o.west);
+  \foreach \i/\inp/\out in {0/000/000,1/010/010,2/100/100,3/110/111} {
+    \pgfmathsetmacro{\yy}{3.90-0.90*\i}
+    \node[draw,minimum width=1.18cm,minimum height=0.57cm,fill=white] (ri\i) at (8.07,\yy) {$\inp$};
+    \node[draw,minimum width=1.18cm,minimum height=0.57cm,fill=softgray] (ro\i) at (12.95,\yy) {$\out$};
+    \draw[-{Stealth[length=2.4mm]},line width=0.88pt] (ri\i.east)--(ro\i.west);
+  }
+  \draw[palegray,line width=0.75pt] (6.70,0.55)--(6.70,4.88);
+  \node[font=\footnotesize,align=center] at (3.00,0.10) {Three inputs have the same image $0$};
+  \node[font=\footnotesize,align=center] at (10.38,0.10) {All four outputs remain distinguishable};
+\end{tikzpicture}
+\end{center}
+\vspace{0.38cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{The output bit is not the whole output state.} For target input $c=0$, the third Toffoli bit is $a\land b$, while the retained first two bits distinguish the cases that AND alone merges.
+}}\end{center}
+\vspace{0.25cm}
+\capline{Reading the figure}\par
+The left map cannot be inverted from its single output bit. The right map is the restriction of a reversible three-bit permutation to the prepared inputs $c=0$. Its outputs are distinct. On the full eight-element carrier, Toffoli exchanges $110$ and $111$ and fixes the other six strings.
+\scope{This is logical reversibility on a finite binary carrier. The gate is not a physical energy model. Copying a computational-basis value is not a license to clone an arbitrary unknown quantum state, and reversible embedding alone establishes no algorithmic speedup.}
+\xref{FIGURE 4: THE SAME MATRIX CAN LOSE ITS INVERSE}
+\xref{FIGURE 41: ONE ANSWER, TWO RETAINED HISTORIES}
+
+\newpage
+% ------ FIGURE 43 ------------------------------------------------------------
+\figurehead{43}{71}{Phase becomes an observable amplitude difference}
+In the four-candidate, unique-mark search problem, a phase oracle changes a sign without changing any immediate basis-state probability. Diffusion then converts that relative-phase information into a definite output.
+\[
+ |s\rangle=\tfrac12\!\sum_{x\in\{00,01,10,11\}}|x\rangle,\qquad
+ O_{11}=I-2|11\rangle\langle11|,\qquad D=2|s\rangle\langle s|-I.
+\]
+\vspace{0.29cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\footnotesize},>=Stealth]
+  \foreach \shift/\title in {0/{PREPARE $|s\rangle$},4.68/{AFTER ORACLE $O_{11}$},9.36/{AFTER DIFFUSER $D$}} {
+    \begin{scope}[shift={(\shift,0)}]
+     \node[font=\footnotesize\sffamily\bfseries] at (1.78,4.34) {\title};
+     \draw[line width=0.84pt] (0.22,1.65)--(3.71,1.65);
+     \draw[palegray,densely dotted] (0.22,2.70)--(3.71,2.70);
+     \draw[palegray,densely dotted] (0.22,3.75)--(3.71,3.75);
+     \draw[palegray,densely dotted] (0.22,0.60)--(3.71,0.60);
+     \foreach \x/\w in {0.65/00,1.47/01,2.29/10} {
+       \node[anchor=north,yshift=-5pt] at (\x,1.49) {$\w$};
+     }
+    \end{scope}
+  }
+  \node[anchor=north,yshift=-5pt] at (3.11,1.49) {$11$};
+  \node[anchor=north] at (7.79,0.40) {$11$};
+  \node[anchor=north,yshift=-5pt] at (12.47,1.49) {$11$};
+  \foreach \x in {0.65,1.47,2.29,3.11} {\draw[line width=3.8pt] (\x,1.65)--(\x,2.70); \fill (\x,2.70) circle (1.8pt);}
+  \foreach \x in {5.33,6.15,6.97} {\draw[line width=3.8pt] (\x,1.65)--(\x,2.70); \fill (\x,2.70) circle (1.8pt);}
+  \draw[line width=3.8pt] (7.79,1.65)--(7.79,0.60); \fill (7.79,0.60) circle (1.8pt);
+  \foreach \x in {10.01,10.83,11.65} {\draw[fill=white,line width=0.9pt] (\x,1.65) circle (2pt);}
+  \draw[line width=3.8pt] (12.47,1.65)--(12.47,3.75); \fill (12.47,3.75) circle (1.8pt);
+  \node[anchor=west] at (0.1,-0.09) {$a=(\tfrac12,\tfrac12,\tfrac12,\tfrac12)$};
+  \node[anchor=west] at (4.78,-0.09) {$a=(\tfrac12,\tfrac12,\tfrac12,-\tfrac12)$};
+  \node[anchor=west] at (9.46,-0.09) {$a=(0,0,0,1)$};
+  \node[font=\scriptsize,color=midgray,anchor=east] at (-0.15,3.75) {$+1$};
+  \node[font=\scriptsize,color=midgray,anchor=east] at (-0.15,2.72) {$+\tfrac12$};
+  \node[font=\scriptsize,color=midgray,anchor=east] at (-0.15,0.61) {$-\tfrac12$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.43cm}
+\[
+ \renewcommand{\arraystretch}{1.45}\begin{array}{c|ccc}
+ &\text{initial}&\text{after oracle}&\text{after diffuser}\\ \hline
+ P(11)&\tfrac14&\tfrac14&1\\
+ P(00),P(01),P(10)&\tfrac14\text{ each}&\tfrac14\text{ each}&0\text{ each}
+ \end{array}
+\]
+\vspace{0.18cm}
+\begin{center}\fbox{\parbox{0.91\textwidth}{\small\centering
+\textbf{The sign is not a negative probability.} The oracle's relative sign is invisible to immediate computational-basis sampling. A second coherent operation, $D$, makes it decisive for the final measurement.
+}}\end{center}
+\vspace{0.18cm}
+\capline{Reading the figure}\par
+The three panels share a common amplitude scale and keep all four basis labels fixed. Only the marked branch $11$ changes sign under the oracle. The diffuser reflects amplitudes about their mean, canceling the other three and concentrating the normalized state at $11$.
+\scope{Exactly four candidates, exactly one mark, ideal coherent oracle and diffusion, and a computational-basis readout. The displayed oracle labels the mark for analysis; the algorithm is not supplied its location. A one-query result in this model does not give a full physical runtime or speedup claim.}
+\xref{FIGURE 30: INCLUSIVE OR AND EXCLUSIVE OR}
+\xref{FIGURE 39: EQUAL LOCAL STATES, UNEQUAL JOINT CORRELATIONS}
+
+\newpage
+% ------ FIGURE 45 ------------------------------------------------------------
+\figurehead{45}{72}{A query advantage is not a total-cost theorem}
+Preserve the task and the stated hypothetical cost model, then change only how many equivalent searches share a one-time setup. The resource conclusion can reverse.
+\[
+ T_C=N,\qquad
+ T_Q(K)=\frac{N}{K}+R\,10\sqrt N,
+ \qquad N=10^6,\quad R=3.
+\]
+\vspace{0.48cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+  \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0.15,5.55) {$K=1$: NEW SETUP FOR EACH SEARCH};
+  \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0.15,2.66) {$K=100$: SHARED SETUP, AMORTIZED OVER 100 SEARCHES};
+  \draw[palegray,dashed] (3.05,0.61)--(3.05,2.25) (3.05,3.60)--(3.05,5.12);
+  \draw[palegray,dashed] (12.15,0.61)--(12.15,2.25) (12.15,3.60)--(12.15,5.12);
+  \node[font=\scriptsize,color=midgray] at (3.05,0.37) {$0$};
+  \node[font=\scriptsize,color=midgray] at (12.15,0.37) {$10^6$ units};
+  \node[anchor=east] at (2.79,4.76) {classical};
+  \draw[line width=7.2pt] (3.05,4.76)--(12.15,4.76);
+  \node[anchor=west,font=\footnotesize] at (12.34,4.76) {$1{,}000{,}000$};
+  \node[anchor=east] at (2.79,3.98) {quantum};
+  \draw[line width=7.2pt,color=halfgray] (3.05,3.98)--(12.423,3.98);
+  \node[anchor=west,font=\footnotesize] at (12.58,3.98) {$1{,}030{,}000$};
+  \node[anchor=east] at (2.79,1.88) {classical};
+  \draw[line width=7.2pt] (3.05,1.88)--(12.15,1.88);
+  \node[anchor=west,font=\footnotesize] at (12.34,1.88) {$1{,}000{,}000$};
+  \node[anchor=east] at (2.79,1.10) {quantum};
+  \draw[line width=7.2pt,color=halfgray] (3.05,1.10)--(3.414,1.10);
+  \node[anchor=west,font=\footnotesize] at (3.61,1.10) {$40{,}000$};
+  \draw[palegray,line width=0.8pt] (0.12,3.23)--(14.8,3.23);
+\end{tikzpicture}
+\end{center}
+\vspace{0.43cm}
+\begin{center}
+\renewcommand{\arraystretch}{1.35}\begin{tabular}{c|rr|l}
+$K$ & $T_C$ per search & $T_Q(K)$ per search & under the stipulated costs\\\hline
+$1$ & $1{,}000{,}000$ & $1{,}030{,}000$ & quantum total is larger\\
+$100$ & $1{,}000{,}000$ & $40{,}000$ & quantum total is smaller
+\end{tabular}
+\end{center}
+\vspace{0.35cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Hold the algorithm constant; vary the workload.} The $O(\sqrt N)$ search-query mechanism survives both cases. A complete cost comparison also depends on setup, access, preparation, repetition, and reuse.
+}}\end{center}
+\vspace{0.20cm}
+\capline{Reading the figure}\par
+All bars use one common horizontal scale. With one search, setup overwhelms the stipulated quantum core. When 100 equivalent searches share setup, each receives a $10{,}000$-unit setup charge instead of $1{,}000{,}000$, while the three complete runs still cost $30{,}000$ per search.
+\scope{The numerical costs are illustrative stipulated units from Chapter 72, not hardware measurements, implementation promises, or general lower bounds. The model assumes identical sequential runs, one shared reusable setup, and the stated equal task and access conventions. Different tasks or architectures require new accounting.}
+\xref{FIGURE 41: ONE ANSWER, TWO RETAINED HISTORIES}
+\xref{FIGURE 43: PHASE BECOMES AN OBSERVABLE AMPLITUDE DIFFERENCE}
+\end{document}

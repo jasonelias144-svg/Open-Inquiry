@@ -1,0 +1,132 @@
+{
+  "random": [
+    {
+      "seed": 11272673,
+      "dispatches": 24,
+      "deliveries": 2,
+      "paid_bells": 135,
+      "complete_return_pairs": 0,
+      "copied_reverse_possible": 0,
+      "reverse_tests": 0
+    },
+    {
+      "seed": 8701,
+      "dispatches": 24,
+      "deliveries": 2,
+      "paid_bells": 138,
+      "complete_return_pairs": 0,
+      "copied_reverse_possible": 0,
+      "reverse_tests": 1
+    },
+    {
+      "seed": 8702,
+      "dispatches": 24,
+      "deliveries": 1,
+      "paid_bells": 141,
+      "complete_return_pairs": 0,
+      "copied_reverse_possible": 1,
+      "reverse_tests": 1
+    },
+    {
+      "seed": 8703,
+      "dispatches": 24,
+      "deliveries": 3,
+      "paid_bells": 133,
+      "complete_return_pairs": 0,
+      "copied_reverse_possible": 0,
+      "reverse_tests": 1
+    },
+    {
+      "seed": 8704,
+      "dispatches": 24,
+      "deliveries": 2,
+      "paid_bells": 141,
+      "complete_return_pairs": 0,
+      "copied_reverse_possible": 0,
+      "reverse_tests": 1
+    },
+    {
+      "seed": 8705,
+      "dispatches": 24,
+      "deliveries": 1,
+      "paid_bells": 143,
+      "complete_return_pairs": 0,
+      "copied_reverse_possible": 0,
+      "reverse_tests": 0
+    },
+    {
+      "seed": 8706,
+      "dispatches": 24,
+      "deliveries": 1,
+      "paid_bells": 139,
+      "complete_return_pairs": 0,
+      "copied_reverse_possible": 1,
+      "reverse_tests": 1
+    }
+  ],
+  "guided": [
+    {
+      "seed": 11272673,
+      "dispatches": 24,
+      "deliveries": 18,
+      "paid_bells": 76,
+      "complete_return_pairs": 8,
+      "copied_reverse_possible": 2,
+      "reverse_tests": 9
+    },
+    {
+      "seed": 8701,
+      "dispatches": 24,
+      "deliveries": 15,
+      "paid_bells": 81,
+      "complete_return_pairs": 7,
+      "copied_reverse_possible": 2,
+      "reverse_tests": 8
+    },
+    {
+      "seed": 8702,
+      "dispatches": 24,
+      "deliveries": 17,
+      "paid_bells": 80,
+      "complete_return_pairs": 7,
+      "copied_reverse_possible": 2,
+      "reverse_tests": 10
+    },
+    {
+      "seed": 8703,
+      "dispatches": 24,
+      "deliveries": 15,
+      "paid_bells": 84,
+      "complete_return_pairs": 6,
+      "copied_reverse_possible": 2,
+      "reverse_tests": 6
+    },
+    {
+      "seed": 8704,
+      "dispatches": 24,
+      "deliveries": 17,
+      "paid_bells": 79,
+      "complete_return_pairs": 6,
+      "copied_reverse_possible": 2,
+      "reverse_tests": 7
+    },
+    {
+      "seed": 8705,
+      "dispatches": 24,
+      "deliveries": 16,
+      "paid_bells": 82,
+      "complete_return_pairs": 7,
+      "copied_reverse_possible": 2,
+      "reverse_tests": 7
+    },
+    {
+      "seed": 8706,
+      "dispatches": 24,
+      "deliveries": 15,
+      "paid_bells": 84,
+      "complete_return_pairs": 6,
+      "copied_reverse_possible": 2,
+      "reverse_tests": 7
+    }
+  ]
+}

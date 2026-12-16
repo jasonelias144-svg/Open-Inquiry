@@ -1,0 +1,178 @@
+[
+  {
+    "figure": 4,
+    "proof_page": 4,
+    "candidate_rows": 1,
+    "clip_pdf_points": [
+      242.7,
+      392.4,
+      367.7,
+      465.4
+    ],
+    "render": "Figure_004_textclash.png",
+    "pixels": [
+      501,
+      293
+    ]
+  },
+  {
+    "figure": 7,
+    "proof_page": 7,
+    "candidate_rows": 1,
+    "clip_pdf_points": [
+      155.1,
+      486.3,
+      280.1,
+      559.3
+    ],
+    "render": "Figure_007_textclash.png",
+    "pixels": [
+      501,
+      293
+    ]
+  },
+  {
+    "figure": 14,
+    "proof_page": 14,
+    "candidate_rows": 1,
+    "clip_pdf_points": [
+      245.8,
+      169.7,
+      370.8,
+      242.7
+    ],
+    "render": "Figure_014_textclash.png",
+    "pixels": [
+      501,
+      293
+    ]
+  },
+  {
+    "figure": 15,
+    "proof_page": 15,
+    "candidate_rows": 1,
+    "clip_pdf_points": [
+      128.6,
+      386.0,
+      253.6,
+      459.0
+    ],
+    "render": "Figure_015_textclash.png",
+    "pixels": [
+      501,
+      292
+    ]
+  },
+  {
+    "figure": 34,
+    "proof_page": 34,
+    "candidate_rows": 2,
+    "clip_pdf_points": [
+      347.1,
+      172.7,
+      485.2,
+      245.7
+    ],
+    "render": "Figure_034_textclash.png",
+    "pixels": [
+      553,
+      293
+    ]
+  },
+  {
+    "figure": 44,
+    "proof_page": 44,
+    "candidate_rows": 1,
+    "clip_pdf_points": [
+      312.1,
+      582.1,
+      437.1,
+      655.1
+    ],
+    "render": "Figure_044_textclash.png",
+    "pixels": [
+      501,
+      293
+    ]
+  },
+  {
+    "figure": 50,
+    "proof_page": 50,
+    "candidate_rows": 1,
+    "clip_pdf_points": [
+      344.9,
+      317.9,
+      469.9,
+      390.9
+    ],
+    "render": "Figure_050_textclash.png",
+    "pixels": [
+      501,
+      293
+    ]
+  },
+  {
+    "figure": 51,
+    "proof_page": 51,
+    "candidate_rows": 1,
+    "clip_pdf_points": [
+      416.6,
+      488.70000000000005,
+      541.6,
+      561.7
+    ],
+    "render": "Figure_051_textclash.png",
+    "pixels": [
+      501,
+      293
+    ]
+  },
+  {
+    "figure": 77,
+    "proof_page": 77,
+    "candidate_rows": 7,
+    "clip_pdf_points": [
+      137.6,
+      175.4,
+      524.0,
+      248.4
+    ],
+    "render": "Figure_077_textclash.png",
+    "pixels": [
+      1546,
+      293
+    ]
+  },
+  {
+    "figure": 84,
+    "proof_page": 84,
+    "candidate_rows": 12,
+    "clip_pdf_points": [
+      186.9,
+      366.7,
+      427.4,
+      439.7
+    ],
+    "render": "Figure_084_textclash.png",
+    "pixels": [
+      963,
+      293
+    ]
+  },
+  {
+    "figure": 85,
+    "proof_page": 85,
+    "candidate_rows": 1,
+    "clip_pdf_points": [
+      183.6,
+      339.6,
+      308.6,
+      412.6
+    ],
+    "render": "Figure_085_textclash.png",
+    "pixels": [
+      501,
+      293
+    ]
+  }
+]

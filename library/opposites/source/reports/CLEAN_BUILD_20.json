@@ -1,0 +1,2090 @@
+{
+  "revision": 20,
+  "candidate_archive": "AMTO_Revision_20_Source_Candidate.zip",
+  "candidate_archive_sha256": "70229ba06bec033fe0c503486b91956467de5e7c389205361db4204f865c2619",
+  "candidate_extracted_files": 492,
+  "immutable_input_count": 350,
+  "unchanged_input_count": 350,
+  "input_changes": [],
+  "inputs": [
+    {
+      "path": "FIGURE_SECTIONS_20.tsv",
+      "before": "cd236401904733d0849659f6423046ebc4d8faec1d8cbcd856b1cd15dc4bbf5b",
+      "after": "cd236401904733d0849659f6423046ebc4d8faec1d8cbcd856b1cd15dc4bbf5b",
+      "match": true
+    },
+    {
+      "path": "qc_revision_15.py",
+      "before": "efe2308fa32e06500bb47cf9b9280ccf162acc23c631f1cf3b74fe3850bb5087",
+      "after": "efe2308fa32e06500bb47cf9b9280ccf162acc23c631f1cf3b74fe3850bb5087",
+      "match": true
+    },
+    {
+      "path": "run_revision16_build.py",
+      "before": "a4227877b4e25e4d58b05ff673e51a3f8f0ea948bb63b285eb1136411d83fe83",
+      "after": "a4227877b4e25e4d58b05ff673e51a3f8f0ea948bb63b285eb1136411d83fe83",
+      "match": true
+    },
+    {
+      "path": "verify_patch_18.sh",
+      "before": "207e0ecdc33f2b0125700b7a8fb172674252505d355d9738fc1fe1d9e9f63d7c",
+      "after": "207e0ecdc33f2b0125700b7a8fb172674252505d355d9738fc1fe1d9e9f63d7c",
+      "match": true
+    },
+    {
+      "path": "too_latex_template.tex",
+      "before": "0996a61d998e16546a58119ec18b5a4e26fbeaca0c2e2110960e0f04971679fe",
+      "after": "0996a61d998e16546a58119ec18b5a4e26fbeaca0c2e2110960e0f04971679fe",
+      "match": true
+    },
+    {
+      "path": "synchronize_atlas_pages_19.py",
+      "before": "6ace369ca0d1ea1fc4251954b6e0229429d0d0ae6c74970a53172a23f390d686",
+      "after": "6ace369ca0d1ea1fc4251954b6e0229429d0d0ae6c74970a53172a23f390d686",
+      "match": true
+    },
+    {
+      "path": "layout_revision19.py",
+      "before": "66f9e3a91dd7e87a614e5a829771f0c4b38279f6aeed16590eefe09fc939a94f",
+      "after": "66f9e3a91dd7e87a614e5a829771f0c4b38279f6aeed16590eefe09fc939a94f",
+      "match": true
+    },
+    {
+      "path": "too_layout_20.tex",
+      "before": "fd43137346da42b5eb573111e8c94f77544f00ad8c3a603b380c7431001f3ee3",
+      "after": "fd43137346da42b5eb573111e8c94f77544f00ad8c3a603b380c7431001f3ee3",
+      "match": true
+    },
+    {
+      "path": "verify_patch_15.sh",
+      "before": "4cbf842b517be0be2d269bf19edee576469368020ba49e7762ece3db49ea2876",
+      "after": "4cbf842b517be0be2d269bf19edee576469368020ba49e7762ece3db49ea2876",
+      "match": true
+    },
+    {
+      "path": "package_revision18.py",
+      "before": "637f0b633913122a50b692907b40640f6103ae915f11f4d5ddc18fe47ea6dd8f",
+      "after": "637f0b633913122a50b692907b40640f6103ae915f11f4d5ddc18fe47ea6dd8f",
+      "match": true
+    },
+    {
+      "path": "generate_machine_exports_15.py",
+      "before": "b3305511fd1574f6784c05c180d7509fd433952ed35ca31414a1002ddb9e51aa",
+      "after": "b3305511fd1574f6784c05c180d7509fd433952ed35ca31414a1002ddb9e51aa",
+      "match": true
+    },
+    {
+      "path": "synchronize_atlas_pages_18.py",
+      "before": "f99f15b83e01924a26eb60036b21747c9a43ec9f9b1ed9ca333f1d58cab06d1e",
+      "after": "f99f15b83e01924a26eb60036b21747c9a43ec9f9b1ed9ca333f1d58cab06d1e",
+      "match": true
+    },
+    {
+      "path": "typeset_adjustments_15.py",
+      "before": "605888d8951db9824902fa8f2a2890d0e672de07cc2c683ede2e839ad5e8880c",
+      "after": "605888d8951db9824902fa8f2a2890d0e672de07cc2c683ede2e839ad5e8880c",
+      "match": true
+    },
+    {
+      "path": "too_plate_queue_20.tex",
+      "before": "50bb66d9c1b023721e0b45c884ea1b9efd93c02820f792c3e1947c8a53a9abd9",
+      "after": "50bb66d9c1b023721e0b45c884ea1b9efd93c02820f792c3e1947c8a53a9abd9",
+      "match": true
+    },
+    {
+      "path": "verify_patch_16.sh",
+      "before": "be3028f4f128ac5c877131e45bc9976612935a65594a5b0f43f9c04171a3d574",
+      "after": "be3028f4f128ac5c877131e45bc9976612935a65594a5b0f43f9c04171a3d574",
+      "match": true
+    },
+    {
+      "path": "pm_pages.tsv",
+      "before": "f0820947a5fe1ba68264dc58b97b56663406fe4ad5b2f668bc7de097709f3ec0",
+      "after": "f0820947a5fe1ba68264dc58b97b56663406fe4ad5b2f668bc7de097709f3ec0",
+      "match": true
+    },
+    {
+      "path": "synchronize_atlas_pages_20.py",
+      "before": "b21b4b50a4bc68c113b069608f6be459bb79fd2a21a27e580e00776ba8494f00",
+      "after": "b21b4b50a4bc68c113b069608f6be459bb79fd2a21a27e580e00776ba8494f00",
+      "match": true
+    },
+    {
+      "path": "run_revision18_build.py",
+      "before": "0d124a21c61f9af4715b1e764c55eeb2f906f98ee23936e7b76356e3c88aa7b9",
+      "after": "0d124a21c61f9af4715b1e764c55eeb2f906f98ee23936e7b76356e3c88aa7b9",
+      "match": true
+    },
+    {
+      "path": "synchronize_atlas_pages_15.py",
+      "before": "6ccecba85481b4aee6b4ae54d226718eda1a49bbed8511ee18716eb3d7572f8a",
+      "after": "6ccecba85481b4aee6b4ae54d226718eda1a49bbed8511ee18716eb3d7572f8a",
+      "match": true
+    },
+    {
+      "path": "package_revision19.py",
+      "before": "38f30be5d0b07db2e3a65501f7510e70c295e19b947898c139f821e69758e483",
+      "after": "38f30be5d0b07db2e3a65501f7510e70c295e19b947898c139f821e69758e483",
+      "match": true
+    },
+    {
+      "path": "build_from_source_16.sh",
+      "before": "782cfdb059c712930a3d7edcbf66e8330755e0f570f43a6a47ecddf2c11cd0d1",
+      "after": "782cfdb059c712930a3d7edcbf66e8330755e0f570f43a6a47ecddf2c11cd0d1",
+      "match": true
+    },
+    {
+      "path": "run_revision20_build.py",
+      "before": "1cf7626db9ab31a118493d48196d9963b5b48af60f32e03d6a8168cf285b91a2",
+      "after": "1cf7626db9ab31a118493d48196d9963b5b48af60f32e03d6a8168cf285b91a2",
+      "match": true
+    },
+    {
+      "path": "package_revision20.py",
+      "before": "d38eea1f02258cc73045b26f7950bf0c5afbf38907f0700b61843672b97f9dc2",
+      "after": "d38eea1f02258cc73045b26f7950bf0c5afbf38907f0700b61843672b97f9dc2",
+      "match": true
+    },
+    {
+      "path": "run_revision19_build.py",
+      "before": "96838b53e7238263779e85112860d715ee1f4b610a549657a01cb4f977610635",
+      "after": "96838b53e7238263779e85112860d715ee1f4b610a549657a01cb4f977610635",
+      "match": true
+    },
+    {
+      "path": "build_from_source_20.sh",
+      "before": "2554069442d8c0279be2288ed3da15aa420739878721d552aaf6a1aefcad8917",
+      "after": "2554069442d8c0279be2288ed3da15aa420739878721d552aaf6a1aefcad8917",
+      "match": true
+    },
+    {
+      "path": "build_from_source_19.sh",
+      "before": "119cb1c519a773a176ddae2da09d71018774ba82ce8398095d04a8fe2fcbcf35",
+      "after": "119cb1c519a773a176ddae2da09d71018774ba82ce8398095d04a8fe2fcbcf35",
+      "match": true
+    },
+    {
+      "path": "qc_revision_20.py",
+      "before": "12cdd20b51c67b2f0a78965097812d15e9ff0c62ed3e3e51f35160a6205ca830",
+      "after": "12cdd20b51c67b2f0a78965097812d15e9ff0c62ed3e3e51f35160a6205ca830",
+      "match": true
+    },
+    {
+      "path": "postprocess_layout_19.py",
+      "before": "0ab5d4183c3abf6334dca5a4de61b545a8e120e24620d23e55d3d933fd28a09e",
+      "after": "0ab5d4183c3abf6334dca5a4de61b545a8e120e24620d23e55d3d933fd28a09e",
+      "match": true
+    },
+    {
+      "path": "READ_19_REPORT.txt",
+      "before": "779676c48987f7ee2d8637ef1f3b7cfc7700033f6ab2edb206b0f4d2d17c4ad9",
+      "after": "779676c48987f7ee2d8637ef1f3b7cfc7700033f6ab2edb206b0f4d2d17c4ad9",
+      "match": true
+    },
+    {
+      "path": "EDIT_LOG_20.tsv",
+      "before": "26ddfe8cf83a5ef1b7882dcaffe15e0ca7c3bf871d9cb134069bdf67f7b4cb48",
+      "after": "26ddfe8cf83a5ef1b7882dcaffe15e0ca7c3bf871d9cb134069bdf67f7b4cb48",
+      "match": true
+    },
+    {
+      "path": "READ_LOG_20.tsv",
+      "before": "acdd89f07931f28f1cfbf9e4e3d2dd523a41090f165b882e236c6953b4f6e7ba",
+      "after": "acdd89f07931f28f1cfbf9e4e3d2dd523a41090f165b882e236c6953b4f6e7ba",
+      "match": true
+    },
+    {
+      "path": "too_plate_queue_18.tex",
+      "before": "56ca74478c4697efa1e403178317b3701d62db270e0f604c9f0bfad9930dac31",
+      "after": "56ca74478c4697efa1e403178317b3701d62db270e0f604c9f0bfad9930dac31",
+      "match": true
+    },
+    {
+      "path": "postprocess_layout_20.py",
+      "before": "fcd47dd687d0d1f30edaa3cc00d20bf09d45f086b1d3f14013929279e95ce436",
+      "after": "fcd47dd687d0d1f30edaa3cc00d20bf09d45f086b1d3f14013929279e95ce436",
+      "match": true
+    },
+    {
+      "path": "verify_patch_19.sh",
+      "before": "142497871b7af5b22d5a29ec201c6f575646db192247c4aa1fec73eacdb9f62e",
+      "after": "142497871b7af5b22d5a29ec201c6f575646db192247c4aa1fec73eacdb9f62e",
+      "match": true
+    },
+    {
+      "path": "TOO_retypeset_pipeline_15.py",
+      "before": "12b4a63741ae2c9357cd1f79c4fbe5d6eb9508c376c8fffce2ab0c584a6f636d",
+      "after": "12b4a63741ae2c9357cd1f79c4fbe5d6eb9508c376c8fffce2ab0c584a6f636d",
+      "match": true
+    },
+    {
+      "path": "LICENSE",
+      "before": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "after": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "match": true
+    },
+    {
+      "path": "qc_revision_18.py",
+      "before": "27af1cf177b3d5ebc03977c16f332046363d04442afcc102ace8921d86082fd1",
+      "after": "27af1cf177b3d5ebc03977c16f332046363d04442afcc102ace8921d86082fd1",
+      "match": true
+    },
+    {
+      "path": "verify_patch_20.sh",
+      "before": "d11defd76ffd2c43ae7ff98a62fa738e83c75c70f75fd99ad7e56cbf9d165086",
+      "after": "d11defd76ffd2c43ae7ff98a62fa738e83c75c70f75fd99ad7e56cbf9d165086",
+      "match": true
+    },
+    {
+      "path": "verify_patch_17.sh",
+      "before": "7c37a8591784362a04504926b2a2263f9c757bd1021592383828e4a5d7a8e4be",
+      "after": "7c37a8591784362a04504926b2a2263f9c757bd1021592383828e4a5d7a8e4be",
+      "match": true
+    },
+    {
+      "path": "build_from_source_15.sh",
+      "before": "4f456ddb7eed61043430b31cc847dc6f9296f757d29a4bb5fb10750eae755238",
+      "after": "4f456ddb7eed61043430b31cc847dc6f9296f757d29a4bb5fb10750eae755238",
+      "match": true
+    },
+    {
+      "path": "too_plate_queue_19.tex",
+      "before": "811fbf1a0db6f6048e2099c54826fef8bbe08654e1429a7362f5e60f7af91468",
+      "after": "811fbf1a0db6f6048e2099c54826fef8bbe08654e1429a7362f5e60f7af91468",
+      "match": true
+    },
+    {
+      "path": "too_layout_19.tex",
+      "before": "d26970f1e9e3cddff7d196da6f620761ecddd52f6fd0bffa9f36ec341ea727c5",
+      "after": "d26970f1e9e3cddff7d196da6f620761ecddd52f6fd0bffa9f36ec341ea727c5",
+      "match": true
+    },
+    {
+      "path": "build_covers_15.py",
+      "before": "fece2d01ee681c1fc55c133f58c3463bb381d8c5ea1346d80298e8987873b217",
+      "after": "fece2d01ee681c1fc55c133f58c3463bb381d8c5ea1346d80298e8987873b217",
+      "match": true
+    },
+    {
+      "path": "CHANGES_20.tsv",
+      "before": "864223ff19b0a9af577c80c7f0f926ada9ef5877f86dc8309982589aeb497636",
+      "after": "864223ff19b0a9af577c80c7f0f926ada9ef5877f86dc8309982589aeb497636",
+      "match": true
+    },
+    {
+      "path": "layout_revision20.py",
+      "before": "e44fb9ae914c2b291d4b88772ce1d46ab6af50bf936b6cd91b5b471cadbdaf76",
+      "after": "e44fb9ae914c2b291d4b88772ce1d46ab6af50bf936b6cd91b5b471cadbdaf76",
+      "match": true
+    },
+    {
+      "path": "run_revision17_build.py",
+      "before": "79a19fe524a331bd30caa53f76dec3ab012052da6f9a139fd8ec80adda3d61bb",
+      "after": "79a19fe524a331bd30caa53f76dec3ab012052da6f9a139fd8ec80adda3d61bb",
+      "match": true
+    },
+    {
+      "path": "verify_formula_patch_15.sh",
+      "before": "87beedf750289619f7b75347c3d2b24a256766d03f15ad2b758cb7f04280883e",
+      "after": "87beedf750289619f7b75347c3d2b24a256766d03f15ad2b758cb7f04280883e",
+      "match": true
+    },
+    {
+      "path": "build_from_source_17.sh",
+      "before": "ffd5c5eefc9b43bedceeac062ccc787809fb556ce60917ab439c4b19030f950e",
+      "after": "ffd5c5eefc9b43bedceeac062ccc787809fb556ce60917ab439c4b19030f950e",
+      "match": true
+    },
+    {
+      "path": "machine_note_template_20.md",
+      "before": "b28a7d9e2cb9c8cf5c44b45f9125091a64e9993a7b2a6348d61c30aa4b10332a",
+      "after": "b28a7d9e2cb9c8cf5c44b45f9125091a64e9993a7b2a6348d61c30aa4b10332a",
+      "match": true
+    },
+    {
+      "path": "qc_revision_19.py",
+      "before": "e988f4efaff77ced1297a16c5aa8668747a06b2dae83b36cb9c08bb05102aae9",
+      "after": "e988f4efaff77ced1297a16c5aa8668747a06b2dae83b36cb9c08bb05102aae9",
+      "match": true
+    },
+    {
+      "path": "build_from_source_18.sh",
+      "before": "e777bc2c6e4b056f5aec8d3e31ff958ae3520a8bc36d157e4ca62d7ddd08db61",
+      "after": "e777bc2c6e4b056f5aec8d3e31ff958ae3520a8bc36d157e4ca62d7ddd08db61",
+      "match": true
+    },
+    {
+      "path": "nm_pages.tsv",
+      "before": "021cce7db13c1972e7a5b5742487db20e60beda3f36adcf81693aab2d7cde5a4",
+      "after": "021cce7db13c1972e7a5b5742487db20e60beda3f36adcf81693aab2d7cde5a4",
+      "match": true
+    },
+    {
+      "path": "machine_note_template_15.md",
+      "before": "8e5dcb889a7f46137acecca1e639e8077c6b51a247554a469a08931fa2e0d664",
+      "after": "8e5dcb889a7f46137acecca1e639e8077c6b51a247554a469a08931fa2e0d664",
+      "match": true
+    },
+    {
+      "path": "generate_machine_exports_20.py",
+      "before": "756e50dceefafc21536178d7fd3db68a656b8806f67406d4fa3a9192388a9706",
+      "after": "756e50dceefafc21536178d7fd3db68a656b8806f67406d4fa3a9192388a9706",
+      "match": true
+    },
+    {
+      "path": "source/A_Mathematical_Theory_of_Opposites_Master_16.txt",
+      "before": "7ec9d6229daeac364e58dbd8f785496a57f060064b259cede76337e037c29ec7",
+      "after": "7ec9d6229daeac364e58dbd8f785496a57f060064b259cede76337e037c29ec7",
+      "match": true
+    },
+    {
+      "path": "source/A_Mathematical_Theory_of_Opposites_Master_18.txt",
+      "before": "5b98112deb48458d89375e034e98ee1caedf0e0d674cad7666e34bb592123c43",
+      "after": "5b98112deb48458d89375e034e98ee1caedf0e0d674cad7666e34bb592123c43",
+      "match": true
+    },
+    {
+      "path": "source/A_Mathematical_Theory_of_Opposites_Master_20.txt",
+      "before": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+      "after": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+      "match": true
+    },
+    {
+      "path": "source/A_Mathematical_Theory_of_Opposites_Master_17.txt",
+      "before": "be929bd50e9d857b28a192388916007fcf8e748eed73c1b33555ba4abe165df3",
+      "after": "be929bd50e9d857b28a192388916007fcf8e748eed73c1b33555ba4abe165df3",
+      "match": true
+    },
+    {
+      "path": "source/A_Mathematical_Theory_of_Opposites_Master_19.txt",
+      "before": "0c539eae3052ee44ea653a42a5fee99e454c2c96c8cfcf0b15af96123da8b53c",
+      "after": "0c539eae3052ee44ea653a42a5fee99e454c2c96c8cfcf0b15af96123da8b53c",
+      "match": true
+    },
+    {
+      "path": "source/A_Mathematical_Theory_of_Opposites_Master_20_final.txt",
+      "before": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+      "after": "66115988c72586b54615f76f51464cf4d9c09406fa6c599d220c9f2ed0b2db37",
+      "match": true
+    },
+    {
+      "path": "source/A_Mathematical_Theory_of_Opposites_Master_15.txt",
+      "before": "1e3056e5fda59a2d9add4bb7aa45ed89f8ecca02db98c7fa7391611729930089",
+      "after": "1e3056e5fda59a2d9add4bb7aa45ed89f8ecca02db98c7fa7391611729930089",
+      "match": true
+    },
+    {
+      "path": "source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt",
+      "before": "04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8",
+      "after": "04c02870bc4dd8671e6c6a8d2ca13792166c4d9a734dcae607dffb52ca47a6a8",
+      "match": true
+    },
+    {
+      "path": "patches/PATCH_18.diff",
+      "before": "7a8d3745255d25596a192365b82cf309dfcda5b96bb6eff963c0b3f69f39c6fc",
+      "after": "7a8d3745255d25596a192365b82cf309dfcda5b96bb6eff963c0b3f69f39c6fc",
+      "match": true
+    },
+    {
+      "path": "patches/FIGURES_18.diff",
+      "before": "8f566413f84a385076bbae642de744cda3e5e0430807ff3397670c9d2a7a5c47",
+      "after": "8f566413f84a385076bbae642de744cda3e5e0430807ff3397670c9d2a7a5c47",
+      "match": true
+    },
+    {
+      "path": "patches/PATCH_19.diff",
+      "before": "caa6a7bf9d08c9f3690b08ab952dccc7aa05a4433cd3f265ddc8ff825dee4fa5",
+      "after": "caa6a7bf9d08c9f3690b08ab952dccc7aa05a4433cd3f265ddc8ff825dee4fa5",
+      "match": true
+    },
+    {
+      "path": "patches/PIPELINE_19.diff",
+      "before": "144ab0f593b4175f42d5eebd38a9a94d5781055fcb93950b133bcb17edee237b",
+      "after": "144ab0f593b4175f42d5eebd38a9a94d5781055fcb93950b133bcb17edee237b",
+      "match": true
+    },
+    {
+      "path": "patches/PIPELINE_16.diff",
+      "before": "f54a46c81378bbc4504e489359dda59bc75a1274598de6f54cdde187a056169a",
+      "after": "f54a46c81378bbc4504e489359dda59bc75a1274598de6f54cdde187a056169a",
+      "match": true
+    },
+    {
+      "path": "patches/PIPELINE_20.diff",
+      "before": "a913fb56d18b4623f28523aff2786144f4c89889c5053e2e6b54f459a0f907bb",
+      "after": "a913fb56d18b4623f28523aff2786144f4c89889c5053e2e6b54f459a0f907bb",
+      "match": true
+    },
+    {
+      "path": "patches/PIPELINE_18.diff",
+      "before": "f16678d89c5b39285dbd48f3df6a6aa3d36b9d45176a58317eb42c0edb6f659d",
+      "after": "f16678d89c5b39285dbd48f3df6a6aa3d36b9d45176a58317eb42c0edb6f659d",
+      "match": true
+    },
+    {
+      "path": "patches/PATCH_15.diff",
+      "before": "0d0131dc1ce131350bdee300767ac385bf7fac919829c1c085b92c9099648870",
+      "after": "0d0131dc1ce131350bdee300767ac385bf7fac919829c1c085b92c9099648870",
+      "match": true
+    },
+    {
+      "path": "patches/TABLES_15B.diff",
+      "before": "12b4226a4a6e90ddf89acc2a72736351d777dbcc1e5948f5b9162b57af9d852f",
+      "after": "12b4226a4a6e90ddf89acc2a72736351d777dbcc1e5948f5b9162b57af9d852f",
+      "match": true
+    },
+    {
+      "path": "patches/FIGURES_56_95.diff",
+      "before": "71cba3a0fd1538c90ede49a94b7464cbbf9d5e4abf0daec845fc4cd4735b7048",
+      "after": "71cba3a0fd1538c90ede49a94b7464cbbf9d5e4abf0daec845fc4cd4735b7048",
+      "match": true
+    },
+    {
+      "path": "patches/PATCH_17.diff",
+      "before": "f8c07926257cba42fedd145aed861fb82e7eee62c4ad6f281676464c853df271",
+      "after": "f8c07926257cba42fedd145aed861fb82e7eee62c4ad6f281676464c853df271",
+      "match": true
+    },
+    {
+      "path": "patches/PATCH_16.diff",
+      "before": "9f01f0dd1c1208b2f5c7cf7d5aad3681638538a689185d1292ad23e099917427",
+      "after": "9f01f0dd1c1208b2f5c7cf7d5aad3681638538a689185d1292ad23e099917427",
+      "match": true
+    },
+    {
+      "path": "patches/PIPELINE_17.diff",
+      "before": "c507d7b62f50a29ec61d9998ad565e0cedbe6386d58167947a7652a81337c7a9",
+      "after": "c507d7b62f50a29ec61d9998ad565e0cedbe6386d58167947a7652a81337c7a9",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/frun15.py",
+      "before": "857e2797784340164116c36cc70ca47ca481ca0eb392c8855cc8e7decdcf2c69",
+      "after": "857e2797784340164116c36cc70ca47ca481ca0eb392c8855cc8e7decdcf2c69",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/fapply15.py",
+      "before": "2a33172e01350cc97f8b8f394be3b2935da9af369d21ebc2ba1fa27ad443fe8e",
+      "after": "2a33172e01350cc97f8b8f394be3b2935da9af369d21ebc2ba1fa27ad443fe8e",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/fmark.py",
+      "before": "7ae3cbcf1d6b9344a4e73f33d8a8f46ccb6f0fe38b58eeba4fbc390768bf1906",
+      "after": "7ae3cbcf1d6b9344a4e73f33d8a8f46ccb6f0fe38b58eeba4fbc390768bf1906",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/REVIEW_NOTES_15.txt",
+      "before": "c54487978a08a47685369c74e7d91a646218e321d2007615eac0804adabf7b21",
+      "after": "c54487978a08a47685369c74e7d91a646218e321d2007615eac0804adabf7b21",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/fprop15.py",
+      "before": "871b5a0fb9178f672d9db66e6ab01ee6940d0f614fc1a2422a837c90fc6c388c",
+      "after": "871b5a0fb9178f672d9db66e6ab01ee6940d0f614fc1a2422a837c90fc6c388c",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/overrides15.py",
+      "before": "bb5f61ffcf28c0f449c46146d094d9d27a42d92d56a1919aa9733224e440da81",
+      "after": "bb5f61ffcf28c0f449c46146d094d9d27a42d92d56a1919aa9733224e440da81",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/fdetect15s.py",
+      "before": "b95932b6b40d7df36455d72efeaf8befc6967bc00d417cec243daadb125eab9c",
+      "after": "b95932b6b40d7df36455d72efeaf8befc6967bc00d417cec243daadb125eab9c",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/check15.py",
+      "before": "64d1e5ac38d30d0691380549895f6e75b7ea3dd92d86377bf05726f8f27a9225",
+      "after": "64d1e5ac38d30d0691380549895f6e75b7ea3dd92d86377bf05726f8f27a9225",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/normlib.py",
+      "before": "83026c7f1f0580c19e532b50f2a5080a7af93b1d9a9ac3e568e46eb40b37a79e",
+      "after": "83026c7f1f0580c19e532b50f2a5080a7af93b1d9a9ac3e568e46eb40b37a79e",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/show15.py",
+      "before": "580f380db88f747dd6bdb5d64f980526116c735d37c2f6c2636bab2077e7f748",
+      "after": "580f380db88f747dd6bdb5d64f980526116c735d37c2f6c2636bab2077e7f748",
+      "match": true
+    },
+    {
+      "path": "claude_tools_15/fdetect15.py",
+      "before": "86427e81644bb22294c2dce9f171c7fd0ef7b46f5bd216f2bc8791452a112752",
+      "after": "86427e81644bb22294c2dce9f171c7fd0ef7b46f5bd216f2bc8791452a112752",
+      "match": true
+    },
+    {
+      "path": "lean/FINDINGS.txt",
+      "before": "577b127965596938641cbd69c173200a31b8159666a458fc25c4a0a837cbf5fa",
+      "after": "577b127965596938641cbd69c173200a31b8159666a458fc25c4a0a837cbf5fa",
+      "match": true
+    },
+    {
+      "path": "lean/lake-manifest.json",
+      "before": "9672fdf63cac6a3b353d92dea402e63c41fa062fcec141f55713dd2ec89d8274",
+      "after": "9672fdf63cac6a3b353d92dea402e63c41fa062fcec141f55713dd2ec89d8274",
+      "match": true
+    },
+    {
+      "path": "lean/README.md",
+      "before": "a84403abe90b7f16fdea4cffbce5a7054dd85e653c00c9aadbe148dda7328ab5",
+      "after": "a84403abe90b7f16fdea4cffbce5a7054dd85e653c00c9aadbe148dda7328ab5",
+      "match": true
+    },
+    {
+      "path": "lean/lean-toolchain",
+      "before": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "after": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+      "match": true
+    },
+    {
+      "path": "lean/PROOF_REGISTER.tsv",
+      "before": "8ddaa98368ccbb6fa4fe6b06036a4bfcd7c4433739e68494a79d186d94ac0fdb",
+      "after": "8ddaa98368ccbb6fa4fe6b06036a4bfcd7c4433739e68494a79d186d94ac0fdb",
+      "match": true
+    },
+    {
+      "path": "lean/lakefile.toml",
+      "before": "ff339cbdaed4a6330ade2fe3ee041c64eeb6c3b9589f89882b1356a2ca478115",
+      "after": "ff339cbdaed4a6330ade2fe3ee041c64eeb6c3b9589f89882b1356a2ca478115",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/noteindent2.py",
+      "before": "d2ab847ae349828cc137b35c30f75dc34575b47ca2a7018e2ca2061b21cc5df7",
+      "after": "d2ab847ae349828cc137b35c30f75dc34575b47ca2a7018e2ca2061b21cc5df7",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/planted20.py",
+      "before": "5f989d4f8155e587c7d7d295046779bbe59d25c8a775a0056442ce9ae69ae5b3",
+      "after": "5f989d4f8155e587c7d7d295046779bbe59d25c8a775a0056442ce9ae69ae5b3",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/check20.py",
+      "before": "6565402c58cbc3b5384ad53dbb602e41ce4d5aea5f2f88e148d6bac42ae6b04c",
+      "after": "6565402c58cbc3b5384ad53dbb602e41ce4d5aea5f2f88e148d6bac42ae6b04c",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/urlocc.py",
+      "before": "e9b101f3dc99260322a60d59dbd816e89515f2bc3b9d563fd29554424ecebaba",
+      "after": "e9b101f3dc99260322a60d59dbd816e89515f2bc3b9d563fd29554424ecebaba",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/urlgaps.py",
+      "before": "3fa43d494f772804ecebc255243aaa343e545700b6ed24e12dc9f65ea4fa7b06",
+      "after": "3fa43d494f772804ecebc255243aaa343e545700b6ed24e12dc9f65ea4fa7b06",
+      "match": true
+    },
+    {
+      "path": "tests/verify_plate_placement_18.py",
+      "before": "1669773c3769c2de3239febb1df04f1e6e9886fd6430b3d2b0d24ff919e30542",
+      "after": "1669773c3769c2de3239febb1df04f1e6e9886fd6430b3d2b0d24ff919e30542",
+      "match": true
+    },
+    {
+      "path": "diagrams/inline_93_19.tex",
+      "before": "55d72f7217826e7693c3e23dfb615323a33190e16cb3a48268fb1790df6dd664",
+      "after": "55d72f7217826e7693c3e23dfb615323a33190e16cb3a48268fb1790df6dd664",
+      "match": true
+    },
+    {
+      "path": "diagrams/inline_67_19.tex",
+      "before": "2998ec27e6be226dc953f61842b627ea260c1c613c3a1c6112b11584357515a6",
+      "after": "2998ec27e6be226dc953f61842b627ea260c1c613c3a1c6112b11584357515a6",
+      "match": true
+    },
+    {
+      "path": "diagrams/inline_36_19.tex",
+      "before": "d7c14e54a797e15999118eb38d0330cbcc47171c382b16f79fcee9477a7e2690",
+      "after": "d7c14e54a797e15999118eb38d0330cbcc47171c382b16f79fcee9477a7e2690",
+      "match": true
+    },
+    {
+      "path": "diagrams/inline_32_19.tex",
+      "before": "86427f85b96e8a34ff5ce454595466c9c1db2c12218473f172e53f65dc588896",
+      "after": "86427f85b96e8a34ff5ce454595466c9c1db2c12218473f172e53f65dc588896",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/edits17_P.tsv",
+      "before": "bb6fcaabe716129481375304fb935f2e01202cf1c50825b639f8049e580546cc",
+      "after": "bb6fcaabe716129481375304fb935f2e01202cf1c50825b639f8049e580546cc",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/edits17_A.tsv",
+      "before": "7d89748c4a36436573b6ad9f432232b09295f6b49807af285ec49f19a7310d6b",
+      "after": "7d89748c4a36436573b6ad9f432232b09295f6b49807af285ec49f19a7310d6b",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/edits17_E1.tsv",
+      "before": "6ff2756f585980240cc8660aee511c0b52936501e61ca7afabe3197e4b243773",
+      "after": "6ff2756f585980240cc8660aee511c0b52936501e61ca7afabe3197e4b243773",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/edits17_B.tsv",
+      "before": "4a0d224f72297491fad5c982f467b7262af120d82a2f12c61254ddb319aea533",
+      "after": "4a0d224f72297491fad5c982f467b7262af120d82a2f12c61254ddb319aea533",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/edits17_E4.tsv",
+      "before": "4ddc802475dad8c5482d319ae9d2ca3aa20083a3c10c80f32510d0699b6fb5b3",
+      "after": "4ddc802475dad8c5482d319ae9d2ca3aa20083a3c10c80f32510d0699b6fb5b3",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/ctx.py",
+      "before": "91868fd02ae72e6b5ede95e7e707eb295f0d03f7ea3a810dc35360f432c22ae8",
+      "after": "91868fd02ae72e6b5ede95e7e707eb295f0d03f7ea3a810dc35360f432c22ae8",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/check17.py",
+      "before": "2b7811db35cc557c3c161dc862b515477328b5da1a8b924a0b5c9fa328e82344",
+      "after": "2b7811db35cc557c3c161dc862b515477328b5da1a8b924a0b5c9fa328e82344",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/apply17.py",
+      "before": "29dbe520d4fb0bc79b94a68a779170d47d8624782fd65997719298bb287522ae",
+      "after": "29dbe520d4fb0bc79b94a68a779170d47d8624782fd65997719298bb287522ae",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/edits17_E2.tsv",
+      "before": "dec544735e8f287580308da8dad41091fbe191de9e49fbb6347a9d861828a215",
+      "after": "dec544735e8f287580308da8dad41091fbe191de9e49fbb6347a9d861828a215",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/edits17_E5.tsv",
+      "before": "aa0d819d11067144112c068f406b60ef87048c02e0722d60819824ff4f6c2df2",
+      "after": "aa0d819d11067144112c068f406b60ef87048c02e0722d60819824ff4f6c2df2",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/edits17_D.tsv",
+      "before": "6e2e2c9192c2ebd82a14203a7a30c03fb0147f0b07f06aa654e40f935f47f363",
+      "after": "6e2e2c9192c2ebd82a14203a7a30c03fb0147f0b07f06aa654e40f935f47f363",
+      "match": true
+    },
+    {
+      "path": "claude_tools_17/edits17_E3.tsv",
+      "before": "2d37b83d978aac839dee96a5fac15e3a309d98d54d810bcbee020be2d217fc77",
+      "after": "2d37b83d978aac839dee96a5fac15e3a309d98d54d810bcbee020be2d217fc77",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/README.txt",
+      "before": "d496abe21a3f6b6d6636045006f906692464fa36e0a479d06132f0fdeed99f98",
+      "after": "d496abe21a3f6b6d6636045006f906692464fa36e0a479d06132f0fdeed99f98",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/split_formulas.tsv",
+      "before": "c184f8bb0ab5c15a6ddb143df24bf54d96a4f5fb61d518c3c0dfce5a0e927012",
+      "after": "c184f8bb0ab5c15a6ddb143df24bf54d96a4f5fb61d518c3c0dfce5a0e927012",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/mathcomma.tsv",
+      "before": "934f6e6d151e258ca8e0d4ffa10f301f24b9a3fbcb224b03230cf3b104dc4587",
+      "after": "934f6e6d151e258ca8e0d4ffa10f301f24b9a3fbcb224b03230cf3b104dc4587",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/test_build_19.py",
+      "before": "69b92012f1ff3cffc15a58ecacc9b29661e2230c4ebca0790399162afeefadf2",
+      "after": "69b92012f1ff3cffc15a58ecacc9b29661e2230c4ebca0790399162afeefadf2",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/planted.py",
+      "before": "f18677dfcee49cf6a738e4d86e76c493223f7c8756b1181f825e06c76320d3c0",
+      "after": "f18677dfcee49cf6a738e4d86e76c493223f7c8756b1181f825e06c76320d3c0",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/numlists.tsv",
+      "before": "9e3da947ee8e15ec4454962472b1fbb3136b72709c11389d7ceb93b58595f682",
+      "after": "9e3da947ee8e15ec4454962472b1fbb3136b72709c11389d7ceb93b58595f682",
+      "match": true
+    },
+    {
+      "path": "atlas/Atlas_of_Figures_19.json",
+      "before": "e1f04570c350f8a618ee042381e611f929c9a8ae78388e20791394de1e4815fd",
+      "after": "e1f04570c350f8a618ee042381e611f929c9a8ae78388e20791394de1e4815fd",
+      "match": true
+    },
+    {
+      "path": "atlas/Atlas_of_Figures_20.json",
+      "before": "a99b845e52aee3b53a7f3d95d71849ea7ad1a291ad389d0325138cf4a891ab13",
+      "after": "a99b845e52aee3b53a7f3d95d71849ea7ad1a291ad389d0325138cf4a891ab13",
+      "match": true
+    },
+    {
+      "path": "atlas/source_figures_15.json",
+      "before": "1bc0a6f6b58e91d6b78d1893e2a28f1e182d6fb523aa88a43ff29404c11a4409",
+      "after": "1bc0a6f6b58e91d6b78d1893e2a28f1e182d6fb523aa88a43ff29404c11a4409",
+      "match": true
+    },
+    {
+      "path": "atlas/Atlas_of_Figures_20.tsv",
+      "before": "9cfaa483fb3347f00006e599a4eccf8ee62858ef6f7b703104f049992b1fc3f5",
+      "after": "9cfaa483fb3347f00006e599a4eccf8ee62858ef6f7b703104f049992b1fc3f5",
+      "match": true
+    },
+    {
+      "path": "atlas/Atlas_of_Figures_19.tsv",
+      "before": "fd6e260f257937cf92eac5c5a83f0b43b2828b47a3ce78064c625ce2539ee6d2",
+      "after": "fd6e260f257937cf92eac5c5a83f0b43b2828b47a3ce78064c625ce2539ee6d2",
+      "match": true
+    },
+    {
+      "path": "atlas/figure_mapping_15.json",
+      "before": "3e31b583833c5a2b038fcfe202ab3f34d69baef5a7f814491895c9e616222fd7",
+      "after": "3e31b583833c5a2b038fcfe202ab3f34d69baef5a7f814491895c9e616222fd7",
+      "match": true
+    },
+    {
+      "path": "atlas/source_figures_19_snapshot.json",
+      "before": "5827372c44f8a89e47688e0de2cd85231ed42b8b5409083c014a2d5ebd50845c",
+      "after": "5827372c44f8a89e47688e0de2cd85231ed42b8b5409083c014a2d5ebd50845c",
+      "match": true
+    },
+    {
+      "path": "atlas/source_figures_18_snapshot.json",
+      "before": "63a3e5e6861a224d4cf3c5a5c51e8778edc7755713a53fa58c1b33382a935b46",
+      "after": "63a3e5e6861a224d4cf3c5a5c51e8778edc7755713a53fa58c1b33382a935b46",
+      "match": true
+    },
+    {
+      "path": "atlas/Atlas_of_Figures_18.tsv",
+      "before": "a86997faf8e953ff2626275908ed40277e128b726e355cc6eed00e70c7901c4f",
+      "after": "a86997faf8e953ff2626275908ed40277e128b726e355cc6eed00e70c7901c4f",
+      "match": true
+    },
+    {
+      "path": "atlas/Atlas_of_Figures_18.json",
+      "before": "451a9e50aa30aa36d8b91b7e96db2621778b9e3cc33fc2c5c5a70dd880653712",
+      "after": "451a9e50aa30aa36d8b91b7e96db2621778b9e3cc33fc2c5c5a70dd880653712",
+      "match": true
+    },
+    {
+      "path": "scans/splittables.tsv",
+      "before": "78a53cd58a806d8b0888b047065fcd79f7f35e71f97efff5a417b66b01ca5259",
+      "after": "78a53cd58a806d8b0888b047065fcd79f7f35e71f97efff5a417b66b01ca5259",
+      "match": true
+    },
+    {
+      "path": "scans/textclash.tsv",
+      "before": "d415cad4a8d1fc727990ce5f41dc23c47c3122ffbd1a09c3e3512a9eb6880c81",
+      "after": "d415cad4a8d1fc727990ce5f41dc23c47c3122ffbd1a09c3e3512a9eb6880c81",
+      "match": true
+    },
+    {
+      "path": "scans/platesections.tsv",
+      "before": "8270c0b06ad5b5a55dbd2cf26a9ffe6244c9b3a462bf45a3d43fddd63912ace0",
+      "after": "8270c0b06ad5b5a55dbd2cf26a9ffe6244c9b3a462bf45a3d43fddd63912ace0",
+      "match": true
+    },
+    {
+      "path": "scans/hiddenlines.tsv",
+      "before": "83fdf092fe8327312498138e935a6316ee42b11e332e94713fe7bb13d20cd18e",
+      "after": "83fdf092fe8327312498138e935a6316ee42b11e332e94713fe7bb13d20cd18e",
+      "match": true
+    },
+    {
+      "path": "scans/widows.txt",
+      "before": "60955c139714d9c8b24e3363cd4be160be07ef633a0c1eb0bca16f4cd142f3f1",
+      "after": "60955c139714d9c8b24e3363cd4be160be07ef633a0c1eb0bca16f4cd142f3f1",
+      "match": true
+    },
+    {
+      "path": "scans/inkhits20.tsv",
+      "before": "ee6602eea4d1585c5d84b0a8589f63172072d56694eb15245c4562b192572352",
+      "after": "ee6602eea4d1585c5d84b0a8589f63172072d56694eb15245c4562b192572352",
+      "match": true
+    },
+    {
+      "path": "scans/plaincaps.txt",
+      "before": "97260c4c7f8450c48f0fe7c6569c24e0d6211ee93f897be13141665bf7a69229",
+      "after": "97260c4c7f8450c48f0fe7c6569c24e0d6211ee93f897be13141665bf7a69229",
+      "match": true
+    },
+    {
+      "path": "scans/leadins.txt",
+      "before": "89af457cc992727cdfd5c06c22360b97e9d5a5ae9d873b9d9a7b18c0017f6a3e",
+      "after": "89af457cc992727cdfd5c06c22360b97e9d5a5ae9d873b9d9a7b18c0017f6a3e",
+      "match": true
+    },
+    {
+      "path": "scans/strayletters.tsv",
+      "before": "89b3e50d47742f0ac18803dea124362cc19ccbb21f954e00e18d7ef362756216",
+      "after": "89b3e50d47742f0ac18803dea124362cc19ccbb21f954e00e18d7ef362756216",
+      "match": true
+    },
+    {
+      "path": "claude_tools_16/edits16.tsv",
+      "before": "40af45174c5f3bd0d3f79505eb56d149df889a24647d72f7a31de4bbaa564dad",
+      "after": "40af45174c5f3bd0d3f79505eb56d149df889a24647d72f7a31de4bbaa564dad",
+      "match": true
+    },
+    {
+      "path": "claude_tools_16/paras.py",
+      "before": "ed897290c55003295ce6f9640e8247b9e73cc9677af2d5f9fe87b1113fe61e6a",
+      "after": "ed897290c55003295ce6f9640e8247b9e73cc9677af2d5f9fe87b1113fe61e6a",
+      "match": true
+    },
+    {
+      "path": "claude_tools_16/apply16.py",
+      "before": "5f4654248a2ba2c5949d24eed68edb728e8e3690c22a70d6ec447f08c381bca5",
+      "after": "5f4654248a2ba2c5949d24eed68edb728e8e3690c22a70d6ec447f08c381bca5",
+      "match": true
+    },
+    {
+      "path": "claude_tools_16/repairs16.tsv",
+      "before": "3825331c89e38612aa015b49f29a8e7631cd7fc78a7ee525510133b1ce92272c",
+      "after": "3825331c89e38612aa015b49f29a8e7631cd7fc78a7ee525510133b1ce92272c",
+      "match": true
+    },
+    {
+      "path": "claude_tools_16/decisions16.tsv",
+      "before": "c1a1abd619ff623e8594a2c47f0f948fa735899157597f97f7c6f5a71ca8c672",
+      "after": "c1a1abd619ff623e8594a2c47f0f948fa735899157597f97f7c6f5a71ca8c672",
+      "match": true
+    },
+    {
+      "path": "claude_tools_16/check16.py",
+      "before": "a21fc5410319bb26c95e60333b67000e62d7e8ce9aa801b64a85bf286d42475c",
+      "after": "a21fc5410319bb26c95e60333b67000e62d7e8ce9aa801b64a85bf286d42475c",
+      "match": true
+    },
+    {
+      "path": "tools/extract_plates_19.py",
+      "before": "3cd57d5e159bd1f66ba1090afe900b0b6943c31134f272466421925e8cfb42d3",
+      "after": "3cd57d5e159bd1f66ba1090afe900b0b6943c31134f272466421925e8cfb42d3",
+      "match": true
+    },
+    {
+      "path": "tools/plainpairs.py",
+      "before": "ba7b10c79c78f9a897dc222304e228a24bd0a558b6a675d0a1e915679573cc23",
+      "after": "ba7b10c79c78f9a897dc222304e228a24bd0a558b6a675d0a1e915679573cc23",
+      "match": true
+    },
+    {
+      "path": "tools/generate_digital_exports_20.py",
+      "before": "ce5648b103f10daa1b094008df2f0eca1c90564ace6bc942f700cca99936e8a3",
+      "after": "ce5648b103f10daa1b094008df2f0eca1c90564ace6bc942f700cca99936e8a3",
+      "match": true
+    },
+    {
+      "path": "tools/verify_short_tables_19.py",
+      "before": "19af8cb29937a0017cd220ba29029c23635ee259950837bb609bef794caf772c",
+      "after": "19af8cb29937a0017cd220ba29029c23635ee259950837bb609bef794caf772c",
+      "match": true
+    },
+    {
+      "path": "tools/contlines.py",
+      "before": "b45d61c0f44f7768821a55338695ed1fc41d0ab53c20fe7be12ba6c5dd19ac37",
+      "after": "b45d61c0f44f7768821a55338695ed1fc41d0ab53c20fe7be12ba6c5dd19ac37",
+      "match": true
+    },
+    {
+      "path": "tools/mathcomma.py",
+      "before": "13f944b2a218de88273ccb4b64f646bea1e8986782ae6b6a46d94779feb17b17",
+      "after": "13f944b2a218de88273ccb4b64f646bea1e8986782ae6b6a46d94779feb17b17",
+      "match": true
+    },
+    {
+      "path": "tools/renumber_figures_20.py",
+      "before": "235aa145d0285b112cffb9614d8207c5d0ee0ca242081fc8a846b80231e95f82",
+      "after": "235aa145d0285b112cffb9614d8207c5d0ee0ca242081fc8a846b80231e95f82",
+      "match": true
+    },
+    {
+      "path": "tools/leadins.py",
+      "before": "d0510fdbb20ddfb4d97956a5966a3bde64c6649c0457f83b78ac45daf74a819b",
+      "after": "d0510fdbb20ddfb4d97956a5966a3bde64c6649c0457f83b78ac45daf74a819b",
+      "match": true
+    },
+    {
+      "path": "tools/verify_short_tables_20.py",
+      "before": "11407b9b733ab8930e79beebc3590c5228cf08bf822a1eeae4d9863e27b27b9b",
+      "after": "11407b9b733ab8930e79beebc3590c5228cf08bf822a1eeae4d9863e27b27b9b",
+      "match": true
+    },
+    {
+      "path": "tools/inkhits.py",
+      "before": "3e176ac3c67dbda3cb94ff3b142a53635854020d2d4c1272c988b30f100144f3",
+      "after": "3e176ac3c67dbda3cb94ff3b142a53635854020d2d4c1272c988b30f100144f3",
+      "match": true
+    },
+    {
+      "path": "tools/verify_source_layout_19.py",
+      "before": "1266db819d01f187125be50120cf536346afd5b55d07cb4eb667dfa671ee0b94",
+      "after": "1266db819d01f187125be50120cf536346afd5b55d07cb4eb667dfa671ee0b94",
+      "match": true
+    },
+    {
+      "path": "tools/verify_anchor_gaps_19.py",
+      "before": "a72e554401ab3948ab6148e3ca78e5ba9a2546f7048a1b564d10153034da36d3",
+      "after": "a72e554401ab3948ab6148e3ca78e5ba9a2546f7048a1b564d10153034da36d3",
+      "match": true
+    },
+    {
+      "path": "tools/run_production_checks_20.py",
+      "before": "746d4ddae6b95a5cb9d74ab8f458a0339e46cc1f7fa8fbfb0c1194cdb154393b",
+      "after": "746d4ddae6b95a5cb9d74ab8f458a0339e46cc1f7fa8fbfb0c1194cdb154393b",
+      "match": true
+    },
+    {
+      "path": "tools/digital_export_20.css",
+      "before": "ecf062d37dd63fcdeeb589edd7becf5b15a1133ed3b96a424fe056e255af18d0",
+      "after": "ecf062d37dd63fcdeeb589edd7becf5b15a1133ed3b96a424fe056e255af18d0",
+      "match": true
+    },
+    {
+      "path": "tools/linepages.py",
+      "before": "cda438f54d7e20a74fd650a4fbcf28316debe307e56b47ebe0865c8ab18fedaa",
+      "after": "cda438f54d7e20a74fd650a4fbcf28316debe307e56b47ebe0865c8ab18fedaa",
+      "match": true
+    },
+    {
+      "path": "tools/strayletters.py",
+      "before": "fedd2306719264b98d1bda066c24f91ecd4ffb879846d6b851e38eba34ff600e",
+      "after": "fedd2306719264b98d1bda066c24f91ecd4ffb879846d6b851e38eba34ff600e",
+      "match": true
+    },
+    {
+      "path": "tools/splittables.py",
+      "before": "c29713b7257e80132506f30846678e9a8c7f8be730a6a17858a8d17df227d0f2",
+      "after": "c29713b7257e80132506f30846678e9a8c7f8be730a6a17858a8d17df227d0f2",
+      "match": true
+    },
+    {
+      "path": "tools/verify_anchor_gaps_20.py",
+      "before": "47523f828c8519974882c53045711a64a606f1705335175ebf481722dbca7fe9",
+      "after": "47523f828c8519974882c53045711a64a606f1705335175ebf481722dbca7fe9",
+      "match": true
+    },
+    {
+      "path": "tools/synchronize_figure_records_19.py",
+      "before": "c65a36c7c6d2ed839ea973af639447bce8a8eccc425dc7631dfe6fea15a9299a",
+      "after": "c65a36c7c6d2ed839ea973af639447bce8a8eccc425dc7631dfe6fea15a9299a",
+      "match": true
+    },
+    {
+      "path": "tools/anchorgap.py",
+      "before": "6183c0d70ef8a1adf4501e7ced62fd0a0aab9ae932ffe03488cf78e1a523f305",
+      "after": "6183c0d70ef8a1adf4501e7ced62fd0a0aab9ae932ffe03488cf78e1a523f305",
+      "match": true
+    },
+    {
+      "path": "tools/monofont.py",
+      "before": "ebc1ebbb3ac5f533eacbff3a44bd65aa0952f91e6d07758673816b64b6671aa8",
+      "after": "ebc1ebbb3ac5f533eacbff3a44bd65aa0952f91e6d07758673816b64b6671aa8",
+      "match": true
+    },
+    {
+      "path": "tools/xrefnames.py",
+      "before": "6722caafe0d5da6dff946d9752d7877ada99930f9d0f9db689355e4ba3dbd053",
+      "after": "6722caafe0d5da6dff946d9752d7877ada99930f9d0f9db689355e4ba3dbd053",
+      "match": true
+    },
+    {
+      "path": "tools/verify_plate_sections_19.py",
+      "before": "1c3ce406038771673598598e08d1b9a64d813290a9ae0be85861cd7b3e04c5e9",
+      "after": "1c3ce406038771673598598e08d1b9a64d813290a9ae0be85861cd7b3e04c5e9",
+      "match": true
+    },
+    {
+      "path": "tools/textclash.py",
+      "before": "7288ae026704a8ba1b2ecae7f9bddbf9538199b8da1962e1dcd050f57777df98",
+      "after": "7288ae026704a8ba1b2ecae7f9bddbf9538199b8da1962e1dcd050f57777df98",
+      "match": true
+    },
+    {
+      "path": "tools/verify_plate_sections_20.py",
+      "before": "3c544d0e4f882d81ea82bf55b7bdabba9b0506267714003bdb83f30f6b13ed15",
+      "after": "3c544d0e4f882d81ea82bf55b7bdabba9b0506267714003bdb83f30f6b13ed15",
+      "match": true
+    },
+    {
+      "path": "tools/verify_source_layout_20.py",
+      "before": "580b1b6cff94d04e75ecab9f63ca88a1c5d76fc3edccaef79da438e0693dc674",
+      "after": "580b1b6cff94d04e75ecab9f63ca88a1c5d76fc3edccaef79da438e0693dc674",
+      "match": true
+    },
+    {
+      "path": "tools/atlas_writeback.py",
+      "before": "38b6e298ea7735ddd886ae3ac31c2de46a1a808b4ba92d3ba067b6930a38ea03",
+      "after": "38b6e298ea7735ddd886ae3ac31c2de46a1a808b4ba92d3ba067b6930a38ea03",
+      "match": true
+    },
+    {
+      "path": "tools/platepos.py",
+      "before": "8846c4014e6a4bd9f44af57aba04046870d82656f24e52d3b4a79962d28f5d02",
+      "after": "8846c4014e6a4bd9f44af57aba04046870d82656f24e52d3b4a79962d28f5d02",
+      "match": true
+    },
+    {
+      "path": "tools/folioclash.py",
+      "before": "2393801020a6a4412f1cba11a2adb346adeb4c88dba401258dd5a6e7cfd0587b",
+      "after": "2393801020a6a4412f1cba11a2adb346adeb4c88dba401258dd5a6e7cfd0587b",
+      "match": true
+    },
+    {
+      "path": "tools/run_production_checks_19.py",
+      "before": "da166aa8b02e4af611a48c77bf67a219584b365b29b8106d26e3ffeb2614721e",
+      "after": "da166aa8b02e4af611a48c77bf67a219584b365b29b8106d26e3ffeb2614721e",
+      "match": true
+    },
+    {
+      "path": "tools/numtuples.py",
+      "before": "cf7f992d04309800ef737b47845b9a9a13fb506d0ba399fabe767b488e5ff18e",
+      "after": "cf7f992d04309800ef737b47845b9a9a13fb506d0ba399fabe767b488e5ff18e",
+      "match": true
+    },
+    {
+      "path": "tools/platesections.py",
+      "before": "f9c0383121660949845f0e0a81ca6577549943f2e621a147f72c4a78c0e5f12c",
+      "after": "f9c0383121660949845f0e0a81ca6577549943f2e621a147f72c4a78c0e5f12c",
+      "match": true
+    },
+    {
+      "path": "tools/hiddenlines.py",
+      "before": "5826d2bc6d8608b7bd201b59a0a7fcd84b27395dabce6c9a5658e22a01560be5",
+      "after": "5826d2bc6d8608b7bd201b59a0a7fcd84b27395dabce6c9a5658e22a01560be5",
+      "match": true
+    },
+    {
+      "path": "tools/widows.py",
+      "before": "9df72cf6ac699c81b5d0e81c573c0cf6fa441d00d0f987688aaafb109bf52456",
+      "after": "9df72cf6ac699c81b5d0e81c573c0cf6fa441d00d0f987688aaafb109bf52456",
+      "match": true
+    },
+    {
+      "path": "tools/compare_figure_plates_18.py",
+      "before": "e5777d0db3363b66c63ca338c27300ea6ff1d12c9a6a56bb25b4846e2f94fa8b",
+      "after": "e5777d0db3363b66c63ca338c27300ea6ff1d12c9a6a56bb25b4846e2f94fa8b",
+      "match": true
+    },
+    {
+      "path": "tools/check19.py",
+      "before": "268a655ef38b62960bec26180f51d71c1b9655cd29d178ad5c2fa87f3e0365e6",
+      "after": "268a655ef38b62960bec26180f51d71c1b9655cd29d178ad5c2fa87f3e0365e6",
+      "match": true
+    },
+    {
+      "path": "tools/rowpages.py",
+      "before": "99cf165af85dce244cad3f08eec07880b28611b3193b88f14e603de8256d6cc1",
+      "after": "99cf165af85dce244cad3f08eec07880b28611b3193b88f14e603de8256d6cc1",
+      "match": true
+    },
+    {
+      "path": "tools/numlists.py",
+      "before": "1278a9f43511c983bebcf42427ef4f79186e941a48b4923f54be331f03e5c690",
+      "after": "1278a9f43511c983bebcf42427ef4f79186e941a48b4923f54be331f03e5c690",
+      "match": true
+    },
+    {
+      "path": "tools/synchronize_figure_records_20.py",
+      "before": "c4a2b345d84823e816ccfbc5e656ae17f212e767aa83c7ae0ef5a7faafa7c545",
+      "after": "c4a2b345d84823e816ccfbc5e656ae17f212e767aa83c7ae0ef5a7faafa7c545",
+      "match": true
+    },
+    {
+      "path": "tools/verify_inline_diagrams_19.py",
+      "before": "806b7c41455b52937537cd6261854fac66a362906923fe41ddb0523d598d0815",
+      "after": "806b7c41455b52937537cd6261854fac66a362906923fe41ddb0523d598d0815",
+      "match": true
+    },
+    {
+      "path": "tools/verify_reference_placement_18.py",
+      "before": "bf9400ccfc0babe1f55bea64309d79f83efca5e0cc456b8600af651e89530ae0",
+      "after": "bf9400ccfc0babe1f55bea64309d79f83efca5e0cc456b8600af651e89530ae0",
+      "match": true
+    },
+    {
+      "path": "tools/verify_inline_diagrams_20.py",
+      "before": "e75c62db22b0e538592903f0aab032c58a6987477742a04d2d7ca2e8defa1c2b",
+      "after": "e75c62db22b0e538592903f0aab032c58a6987477742a04d2d7ca2e8defa1c2b",
+      "match": true
+    },
+    {
+      "path": "tools/verify_digital_exports_20.py",
+      "before": "56e26ee43cfad15de7d67d7fe984db925bd521bd34f4f36cb8265e62f4343e66",
+      "after": "56e26ee43cfad15de7d67d7fe984db925bd521bd34f4f36cb8265e62f4343e66",
+      "match": true
+    },
+    {
+      "path": "figures/pilot_redraw_public_08.tex",
+      "before": "ff60b41a28f7e19bb7639d789ba0d4ba8f797bab3654d6a11a6da0be41b3e3eb",
+      "after": "ff60b41a28f7e19bb7639d789ba0d4ba8f797bab3654d6a11a6da0be41b3e3eb",
+      "match": true
+    },
+    {
+      "path": "figures/public_build_manifest_08.json",
+      "before": "4442c0f8dbb046d535d26c6dd5d9e6ebf29bfb41e0200250845d1df44ccf5b08",
+      "after": "4442c0f8dbb046d535d26c6dd5d9e6ebf29bfb41e0200250845d1df44ccf5b08",
+      "match": true
+    },
+    {
+      "path": "figures/reference_titles_19.py",
+      "before": "8a7dbd2357320d3d5c2093d329e5e5723a5c9f6c66df69bc78af45cd36956953",
+      "after": "8a7dbd2357320d3d5c2093d329e5e5723a5c9f6c66df69bc78af45cd36956953",
+      "match": true
+    },
+    {
+      "path": "figures/label_collision_audit_08.json",
+      "before": "d1fe8b81655f41409bc087a44f614d4294eed2e70c038db858178cd45a4bec54",
+      "after": "d1fe8b81655f41409bc087a44f614d4294eed2e70c038db858178cd45a4bec54",
+      "match": true
+    },
+    {
+      "path": "figures/rebuild_public_20.py",
+      "before": "1502c3d6205358ea6c5d3b03fc46aa22e1a11e32066ac1b0dcc9682e2c7b8ef0",
+      "after": "1502c3d6205358ea6c5d3b03fc46aa22e1a11e32066ac1b0dcc9682e2c7b8ef0",
+      "match": true
+    },
+    {
+      "path": "figures/rebuild_public_19.py",
+      "before": "264dff275990b626986ae29dda59d809921dc8a2461d9f11cf4588cc3a14c786",
+      "after": "264dff275990b626986ae29dda59d809921dc8a2461d9f11cf4588cc3a14c786",
+      "match": true
+    },
+    {
+      "path": "figures/label_collision_audit_08.csv",
+      "before": "1ad8d59c7448781b95d158dd51ff007b1691b63160987f0bf90da8783229201a",
+      "after": "1ad8d59c7448781b95d158dd51ff007b1691b63160987f0bf90da8783229201a",
+      "match": true
+    },
+    {
+      "path": "figures/pilot_redraw_1-4.tex",
+      "before": "3e3a42b3d51d5d16a2b7c97c7781b422be6bfb828192eb65f40a74aad952dc29",
+      "after": "3e3a42b3d51d5d16a2b7c97c7781b422be6bfb828192eb65f40a74aad952dc29",
+      "match": true
+    },
+    {
+      "path": "figures/rebuild_all_figures.py",
+      "before": "dbc21ea292b96b431b0f6734117b67e72ce9187b36dc947305509c95a2bece58",
+      "after": "dbc21ea292b96b431b0f6734117b67e72ce9187b36dc947305509c95a2bece58",
+      "match": true
+    },
+    {
+      "path": "figures/reading_order_concordance_08.csv",
+      "before": "b31e09e1c0acb7aa8afcb18d58f5e13f2cdae8f478fb197fc5fc8205e1b28d5f",
+      "after": "b31e09e1c0acb7aa8afcb18d58f5e13f2cdae8f478fb197fc5fc8205e1b28d5f",
+      "match": true
+    },
+    {
+      "path": "figures/reference_titles_20.py",
+      "before": "8a7dbd2357320d3d5c2093d329e5e5723a5c9f6c66df69bc78af45cd36956953",
+      "after": "8a7dbd2357320d3d5c2093d329e5e5723a5c9f6c66df69bc78af45cd36956953",
+      "match": true
+    },
+    {
+      "path": "figures/rebuild_public_08.py",
+      "before": "f398885b4fbf6145a09fd0dcae013c22ba04feac99fd612cf16d735febe30688",
+      "after": "f398885b4fbf6145a09fd0dcae013c22ba04feac99fd612cf16d735febe30688",
+      "match": true
+    },
+    {
+      "path": "figures/audit_labels_08.py",
+      "before": "45223ac9eea2bff6673c16b3ddf0d6a5e0ca47b6526d214f519a6b696b196733",
+      "after": "45223ac9eea2bff6673c16b3ddf0d6a5e0ca47b6526d214f519a6b696b196733",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/README.txt",
+      "before": "7b3a92602959ebb7a2f1583ddf1aee6c7ed7e04c2fb95fb3002dc9437c7a67ad",
+      "after": "7b3a92602959ebb7a2f1583ddf1aee6c7ed7e04c2fb95fb3002dc9437c7a67ad",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/decisions18_V.tsv",
+      "before": "5f468b76a5352f34ab0fdc0e2b9f4d8fc48f2782c537c089f845e7704dc74e38",
+      "after": "5f468b76a5352f34ab0fdc0e2b9f4d8fc48f2782c537c089f845e7704dc74e38",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/barebraces.py",
+      "before": "334235b1af9117f16a97ecbdc024bffe2580870e8ed2a159ff4cc763600d2276",
+      "after": "334235b1af9117f16a97ecbdc024bffe2580870e8ed2a159ff4cc763600d2276",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/edits18_S.tsv",
+      "before": "8f2a66953a3da6e1cefce582f5251e04669e0f4a41b77234318c56c60bb02521",
+      "after": "8f2a66953a3da6e1cefce582f5251e04669e0f4a41b77234318c56c60bb02521",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/proposals_frozen.tsv",
+      "before": "5a69bb3817368bda356918b389e1def31df5b5cded6a5837d3a5ae3bef82d7d3",
+      "after": "5a69bb3817368bda356918b389e1def31df5b5cded6a5837d3a5ae3bef82d7d3",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/mk18.py",
+      "before": "a677a059a69223a393306b634b3cc90816d25f0c27c0c3e970ef49a5f2f58bab",
+      "after": "a677a059a69223a393306b634b3cc90816d25f0c27c0c3e970ef49a5f2f58bab",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/propose.py",
+      "before": "02d41c35caaa4a329fddaff0394e0cef55967398422d4e126e046041c6505678",
+      "after": "02d41c35caaa4a329fddaff0394e0cef55967398422d4e126e046041c6505678",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/figscan.py",
+      "before": "29254780e0fd6168d5c92d9fea6d39be1e07e77758126df11864690c9d735c77",
+      "after": "29254780e0fd6168d5c92d9fea6d39be1e07e77758126df11864690c9d735c77",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/sweep2.py",
+      "before": "2de55336341107c06a0bacbff9ff27b6e03976abdf81864c2b7948dcd62e4c4c",
+      "after": "2de55336341107c06a0bacbff9ff27b6e03976abdf81864c2b7948dcd62e4c4c",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/edits18_N.tsv",
+      "before": "86ee6e3eaddb4ddc8c60e66baf1c06652820da6c0567d9f76ab9b69b4524553f",
+      "after": "86ee6e3eaddb4ddc8c60e66baf1c06652820da6c0567d9f76ab9b69b4524553f",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/apply18.py",
+      "before": "31d949b864e0ce6df679b636f8a04e779147babe526ded7169d4b5903e9547ee",
+      "after": "31d949b864e0ce6df679b636f8a04e779147babe526ded7169d4b5903e9547ee",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/edits18_B.tsv",
+      "before": "d7e78e144d656318da0666d0a6082bd571c496355c5e04d47b4ab879ad03bfe5",
+      "after": "d7e78e144d656318da0666d0a6082bd571c496355c5e04d47b4ab879ad03bfe5",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/edits18_V.tsv",
+      "before": "cb17c1c3c393c59918c7ab426ed4bf95e47bfaae6c08ffe801cbb50fbc7c9b43",
+      "after": "cb17c1c3c393c59918c7ab426ed4bf95e47bfaae6c08ffe801cbb50fbc7c9b43",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/extras18_V.tsv",
+      "before": "dd7b1a0325df50313280503ba219387b5536c5948d8f8e029b5c7e9c4574f7e3",
+      "after": "dd7b1a0325df50313280503ba219387b5536c5948d8f8e029b5c7e9c4574f7e3",
+      "match": true
+    },
+    {
+      "path": "claude_tools_18/check18.py",
+      "before": "6cec66f3d8a036455a8cb783191e88674f2e82d1782b07aa49384adf37f3980d",
+      "after": "6cec66f3d8a036455a8cb783191e88674f2e82d1782b07aa49384adf37f3980d",
+      "match": true
+    },
+    {
+      "path": "lean/check/AllAxioms.lean",
+      "before": "93120dcd73d3a478226307f52b6bb109c41d832893d6534493f8706d486012e0",
+      "after": "93120dcd73d3a478226307f52b6bb109c41d832893d6534493f8706d486012e0",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch28.lean",
+      "before": "9f0f29779fbe60fb902444b59e269d5a3711cdb8948edc6271389de8791790cf",
+      "after": "9f0f29779fbe60fb902444b59e269d5a3711cdb8948edc6271389de8791790cf",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch51.lean",
+      "before": "ef38f8add71d54cc5db1df67653fcbbb7bc829e034c2cc45b985064728715630",
+      "after": "ef38f8add71d54cc5db1df67653fcbbb7bc829e034c2cc45b985064728715630",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch56_58.lean",
+      "before": "262bb87089a6f411aa7360c005d25e5029a4983a4720c43ecf89d04030947401",
+      "after": "262bb87089a6f411aa7360c005d25e5029a4983a4720c43ecf89d04030947401",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch41_42.lean",
+      "before": "526265b3ad7de8f8a7e1f546ae1507e5d6f4cc62283a25b886645ccb435f374c",
+      "after": "526265b3ad7de8f8a7e1f546ae1507e5d6f4cc62283a25b886645ccb435f374c",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch23b.lean",
+      "before": "e27d6e492179ca21620e1a4e4a92262710929cc5c819139b6446f948bbc127dd",
+      "after": "e27d6e492179ca21620e1a4e4a92262710929cc5c819139b6446f948bbc127dd",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch21.lean",
+      "before": "7699dbf6e58193bd368ae12ee0f7a0e570781b7629738a52826b62bd9818f9e6",
+      "after": "7699dbf6e58193bd368ae12ee0f7a0e570781b7629738a52826b62bd9818f9e6",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch25b.lean",
+      "before": "a60ffce21e3f48897a6419e354b635d95f8e441247da8f3e3e39e85acda2b925",
+      "after": "a60ffce21e3f48897a6419e354b635d95f8e441247da8f3e3e39e85acda2b925",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch20c.lean",
+      "before": "f811261ef9110e09931c9586d6c2f8392431d0f3f73893de96523877d6470f03",
+      "after": "f811261ef9110e09931c9586d6c2f8392431d0f3f73893de96523877d6470f03",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch62_64.lean",
+      "before": "b27b498e5d20d95f39e840a6ca963828fa61cc9c79f2ba25591eeffeae1e4234",
+      "after": "b27b498e5d20d95f39e840a6ca963828fa61cc9c79f2ba25591eeffeae1e4234",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch35_38.lean",
+      "before": "fcd4aa922b75236f73667c6ee969e2044902c9cdbff82dae16c98cc2d40d005d",
+      "after": "fcd4aa922b75236f73667c6ee969e2044902c9cdbff82dae16c98cc2d40d005d",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch69.lean",
+      "before": "abc82b74d48e8662ef1ce025e5d48c0bf8ea603b5772b2ad1d273bb7f62972f6",
+      "after": "abc82b74d48e8662ef1ce025e5d48c0bf8ea603b5772b2ad1d273bb7f62972f6",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch59_60.lean",
+      "before": "42352d8526e4f0b94a54d455cf178c25f984356894f2a2e54b99a785be740dab",
+      "after": "42352d8526e4f0b94a54d455cf178c25f984356894f2a2e54b99a785be740dab",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch30_34.lean",
+      "before": "f2e807e0a374a57a9c9448943f7ec47f1e0603e9f07a645df56766adec490a34",
+      "after": "f2e807e0a374a57a9c9448943f7ec47f1e0603e9f07a645df56766adec490a34",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/PhaseLine.lean",
+      "before": "88e37ce672947a785c150c45bbdfa3809ebd9675662bcaa40a2e336517aff5ad",
+      "after": "88e37ce672947a785c150c45bbdfa3809ebd9675662bcaa40a2e336517aff5ad",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch44_45.lean",
+      "before": "5890f03e322d206f666d5c210a556681856ee7644511c1f8162ae20c53a8e0a6",
+      "after": "5890f03e322d206f666d5c210a556681856ee7644511c1f8162ae20c53a8e0a6",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Part1.lean",
+      "before": "181aae322922d33440fbb6549981ea644387d4d6d67e206c9230b6516dcf25ac",
+      "after": "181aae322922d33440fbb6549981ea644387d4d6d67e206c9230b6516dcf25ac",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch55.lean",
+      "before": "b8e78e6f5b2234fbaa6a656ef470c556d7bc9cc59bea0e9968d2338d82933743",
+      "after": "b8e78e6f5b2234fbaa6a656ef470c556d7bc9cc59bea0e9968d2338d82933743",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch15_17.lean",
+      "before": "9b0d5eba47dd6f59315648da63704208d68772c480873fa23d1172b9d279af06",
+      "after": "9b0d5eba47dd6f59315648da63704208d68772c480873fa23d1172b9d279af06",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch113_127.lean",
+      "before": "1429463350371de78bd37ee364debdb91b744d2c0caf5aa682c3d102861466b7",
+      "after": "1429463350371de78bd37ee364debdb91b744d2c0caf5aa682c3d102861466b7",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch72.lean",
+      "before": "caa86a6beb7e125bd6d9833258b0a0c45cf8a48e9f490eb15c0fb925e128ad9b",
+      "after": "caa86a6beb7e125bd6d9833258b0a0c45cf8a48e9f490eb15c0fb925e128ad9b",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch23a.lean",
+      "before": "d1b93b2688c6f5bb6532dfea6590c0d48bfed84b9f8ac9a142efa7e45cc00ac8",
+      "after": "d1b93b2688c6f5bb6532dfea6590c0d48bfed84b9f8ac9a142efa7e45cc00ac8",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch65_68.lean",
+      "before": "5e328aa2794d1eac7ee468e32b3648e438d170265656f994bca9970bd9ab0447",
+      "after": "5e328aa2794d1eac7ee468e32b3648e438d170265656f994bca9970bd9ab0447",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Axioms.lean",
+      "before": "1b19072a98e249a074e558ade498281d6171d466bf6ea3d7ca5348551c990ef0",
+      "after": "1b19072a98e249a074e558ade498281d6171d466bf6ea3d7ca5348551c990ef0",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch20.lean",
+      "before": "f9e1d8b7313f21f4b62818d6f9ae97271c251bd9e828ab850fe844294e4cdde3",
+      "after": "f9e1d8b7313f21f4b62818d6f9ae97271c251bd9e828ab850fe844294e4cdde3",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch82_93.lean",
+      "before": "55592608fb2f4bfbdf6e478adaacdb27fbf1508190e7fe93049af7d70b4bc2a4",
+      "after": "55592608fb2f4bfbdf6e478adaacdb27fbf1508190e7fe93049af7d70b4bc2a4",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch29.lean",
+      "before": "60040bec23cd6f9ac8fc298a175d465a8f3f70dcacfaf8c118e2552f2f46f2d7",
+      "after": "60040bec23cd6f9ac8fc298a175d465a8f3f70dcacfaf8c118e2552f2f46f2d7",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch20b.lean",
+      "before": "418e8e87950f1ff5b51e28cd2abe4aac1b58a2410eb54bc77a4e2309a13d53b8",
+      "after": "418e8e87950f1ff5b51e28cd2abe4aac1b58a2410eb54bc77a4e2309a13d53b8",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch78_80.lean",
+      "before": "3cde12ab2bcb16973cc2e5583f90585ab78cf6eb0659859296a2e6353e7cdef7",
+      "after": "3cde12ab2bcb16973cc2e5583f90585ab78cf6eb0659859296a2e6353e7cdef7",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch14.lean",
+      "before": "f502a8c09a39881098b45750ae62854903fed773cf382701a439b5166e17f9a8",
+      "after": "f502a8c09a39881098b45750ae62854903fed773cf382701a439b5166e17f9a8",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch68b_70.lean",
+      "before": "02c383c67c99a49ba1f9dceff0c85b475126d7ac5e030c9a8e1e2c5a36d439bf",
+      "after": "02c383c67c99a49ba1f9dceff0c85b475126d7ac5e030c9a8e1e2c5a36d439bf",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch75_77.lean",
+      "before": "74a824bfd9dfb41dadd0e033c245dd04534d25102d86b50d96296a6ce2b8925b",
+      "after": "74a824bfd9dfb41dadd0e033c245dd04534d25102d86b50d96296a6ce2b8925b",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch68c.lean",
+      "before": "1b85c7c125d4239bb726cd8897b532b84fdb76da1ae434af7f40f0d89d4872be",
+      "after": "1b85c7c125d4239bb726cd8897b532b84fdb76da1ae434af7f40f0d89d4872be",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch71_73.lean",
+      "before": "9ff779786f2aba9cc2e652a737dc7d2054b994f3776576cf8d2a29fc7e92fe72",
+      "after": "9ff779786f2aba9cc2e652a737dc7d2054b994f3776576cf8d2a29fc7e92fe72",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch25a.lean",
+      "before": "c96e81f14166a7d247aebf27fa02e42cf138633363f73809d556384c3d09ac17",
+      "after": "c96e81f14166a7d247aebf27fa02e42cf138633363f73809d556384c3d09ac17",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch69b.lean",
+      "before": "b41216449c0eeb061f0102ad9556067b7859c92f6c46f4e2f4763b0a3e0f69d9",
+      "after": "b41216449c0eeb061f0102ad9556067b7859c92f6c46f4e2f4763b0a3e0f69d9",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch53_54.lean",
+      "before": "256108a2a1a399b36c36b93e918f584b558aef55e205a4b76e72eba59aa5b145",
+      "after": "256108a2a1a399b36c36b93e918f584b558aef55e205a4b76e72eba59aa5b145",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Axioms2.lean",
+      "before": "f17deefb7e3086f6b79a7aa7b0ef96fca2605902b70c6d9a60174d24e87b7427",
+      "after": "f17deefb7e3086f6b79a7aa7b0ef96fca2605902b70c6d9a60174d24e87b7427",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch22.lean",
+      "before": "737c65e8eabbb15564631f2a968b36e9ebc68c2a4dc29c7a7f30e8f45235756c",
+      "after": "737c65e8eabbb15564631f2a968b36e9ebc68c2a4dc29c7a7f30e8f45235756c",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch43.lean",
+      "before": "c92b7845c014c40b4fc6a80ef55d005d3a4aebaafeaf8e2a6a40e870e7959f63",
+      "after": "c92b7845c014c40b4fc6a80ef55d005d3a4aebaafeaf8e2a6a40e870e7959f63",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch18.lean",
+      "before": "a9926bb9d7b11ce9267c9cd6b669f39070f1b308c1795f208d9c6cd7c684033c",
+      "after": "a9926bb9d7b11ce9267c9cd6b669f39070f1b308c1795f208d9c6cd7c684033c",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch45_49.lean",
+      "before": "7ec73c9f79d2256f9bc9c2354958391e1935a6ba93f6f8d39524c25d4c17c5d5",
+      "after": "7ec73c9f79d2256f9bc9c2354958391e1935a6ba93f6f8d39524c25d4c17c5d5",
+      "match": true
+    },
+    {
+      "path": "lean/AMTO/Ch27.lean",
+      "before": "6a0457962483918b294bf8ed87bba7dab577066ba3d9479060120e7ac8f20d3b",
+      "after": "6a0457962483918b294bf8ed87bba7dab577066ba3d9479060120e7ac8f20d3b",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/patch/edits_b.py",
+      "before": "a4f114c850ee378918827195845a9d58184d65a6d00c6f647c6c81f85692934e",
+      "after": "a4f114c850ee378918827195845a9d58184d65a6d00c6f647c6c81f85692934e",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/patch/renumber_figures_20.py",
+      "before": "274e547688ddc49b28c28d48076d981eabe98de6571dc04939bd83bd7026df11",
+      "after": "274e547688ddc49b28c28d48076d981eabe98de6571dc04939bd83bd7026df11",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/patch/edits_a.py",
+      "before": "682ce1a245536acdea946e2c7e5536b1815fae3d141c5f1f02f091638faedbe2",
+      "after": "682ce1a245536acdea946e2c7e5536b1815fae3d141c5f1f02f091638faedbe2",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/patch/edits_d.py",
+      "before": "79b788530504c23e86f6ae92727b9a986068b915e94164a623e17fe6c42ea629",
+      "after": "79b788530504c23e86f6ae92727b9a986068b915e94164a623e17fe6c42ea629",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/patch/make20.py",
+      "before": "3f1f723dcc18ec7c05e84a32589668415ff5a5f93fa620d3fa87b16ba804c876",
+      "after": "3f1f723dcc18ec7c05e84a32589668415ff5a5f93fa620d3fa87b16ba804c876",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/patch/edits_c.py",
+      "before": "ed7a30f9cf828f336cab54888589eb52dc5abc42b2a648caa6dd35cb9c357d53",
+      "after": "ed7a30f9cf828f336cab54888589eb52dc5abc42b2a648caa6dd35cb9c357d53",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/prose.py",
+      "before": "8ac7d46569ac8be1036e0cbdd07e3208161b5ee50375f49dc0cc941dcf80637b",
+      "after": "8ac7d46569ac8be1036e0cbdd07e3208161b5ee50375f49dc0cc941dcf80637b",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/hexgroup.py",
+      "before": "c6a0bbc68788aeb881c0beaa48b13e800826a4edb69757ffdb667ebd63a0c61a",
+      "after": "c6a0bbc68788aeb881c0beaa48b13e800826a4edb69757ffdb667ebd63a0c61a",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/notes.py",
+      "before": "31ac2d56abd364611c83fef2f5c41bc529763ff2b85cc87eccc4e2dcad94f590",
+      "after": "31ac2d56abd364611c83fef2f5c41bc529763ff2b85cc87eccc4e2dcad94f590",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/numeq.py",
+      "before": "cefe533e0dee66bcd123ba2959fbccc0f7db09890f0377c20644657594e9898d",
+      "after": "cefe533e0dee66bcd123ba2959fbccc0f7db09890f0377c20644657594e9898d",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/ctx.py",
+      "before": "0e292d795ab30d06c3643cacf70fdc58cbd84f8e83367dbace8fa0fe426ebb6f",
+      "after": "0e292d795ab30d06c3643cacf70fdc58cbd84f8e83367dbace8fa0fe426ebb6f",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/substyle.py",
+      "before": "82a1447d4fdc591dc2151d1f75823ad2ad2d3ab88375ad3088de1a8efd1e50e6",
+      "after": "82a1447d4fdc591dc2151d1f75823ad2ad2d3ab88375ad3088de1a8efd1e50e6",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/show.py",
+      "before": "b5fda57221870c2f6e357cbb91142c3e4c850ae3e9fb871755cff4f06a320e8b",
+      "after": "b5fda57221870c2f6e357cbb91142c3e4c850ae3e9fb871755cff4f06a320e8b",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/pdfscan.py",
+      "before": "5686058efbf35c05e3873316b81fb904de99d6d465d114300a390e4900c4a6d9",
+      "after": "5686058efbf35c05e3873316b81fb904de99d6d465d114300a390e4900c4a6d9",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/calplain.py",
+      "before": "2bfea4769ff1d2e27b02bf864221c49595e04d3caf209c25e6a84192d09b9100",
+      "after": "2bfea4769ff1d2e27b02bf864221c49595e04d3caf209c25e6a84192d09b9100",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/linediff.py",
+      "before": "74cc1bf2ae688a2b6c014c1abe17751bd0308a58f7596fb0aa44727e42db6d97",
+      "after": "74cc1bf2ae688a2b6c014c1abe17751bd0308a58f7596fb0aa44727e42db6d97",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/pagetexts.py",
+      "before": "7ef3f4fdcefc472f65ac4002b73929f79060bc5a1753ff543a76d55547196d6a",
+      "after": "7ef3f4fdcefc472f65ac4002b73929f79060bc5a1753ff543a76d55547196d6a",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/xrefs.py",
+      "before": "6c49bfdd091ec9c106987acbaf899e725f479032b90fd04b4ccf30014ac5b7a9",
+      "after": "6c49bfdd091ec9c106987acbaf899e725f479032b90fd04b4ccf30014ac5b7a9",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/spell.py",
+      "before": "de4c9efb7cfc93831c8dddb648aa0ba231ae775f9df7c29da508c5ff22cdc1c3",
+      "after": "de4c9efb7cfc93831c8dddb648aa0ba231ae775f9df7c29da508c5ff22cdc1c3",
+      "match": true
+    },
+    {
+      "path": "claude_tools_20/read/structure.py",
+      "before": "0b9a5ba69c9903550612b5aa46cd3361b4807b4bc3f45efdc79dbc0b5d85299c",
+      "after": "0b9a5ba69c9903550612b5aa46cd3361b4807b4bc3f45efdc79dbc0b5d85299c",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/patch/edits_b.py",
+      "before": "c9a5f6598311b43adb51ee7cc654cd410fb6023333a791412e9d9425746338aa",
+      "after": "c9a5f6598311b43adb51ee7cc654cd410fb6023333a791412e9d9425746338aa",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/patch/edits_a.py",
+      "before": "f5aa8f9e4fdcfd10b42dc14886fdb8793b0587746696338c58ef49346bdfead4",
+      "after": "f5aa8f9e4fdcfd10b42dc14886fdb8793b0587746696338c58ef49346bdfead4",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/patch/edits_e.py",
+      "before": "422a63f75856f4fc48c2c7ed7f43a454d236f28a8b13317f5f023ddad4fee47b",
+      "after": "422a63f75856f4fc48c2c7ed7f43a454d236f28a8b13317f5f023ddad4fee47b",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/patch/edits_d.py",
+      "before": "03250c0883724a9ed29c46d6846fa268ffae8e1ff35150a3af2e3237fd0c112d",
+      "after": "03250c0883724a9ed29c46d6846fa268ffae8e1ff35150a3af2e3237fd0c112d",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/patch/make19.py",
+      "before": "9e4dec4d7d8a49183787e17ba1e59ad09676e322b34e6a47948bb5c0b9740d0d",
+      "after": "9e4dec4d7d8a49183787e17ba1e59ad09676e322b34e6a47948bb5c0b9740d0d",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/patch/edits_c.py",
+      "before": "167d9611073ca45db4f86a076f0bb204663bf5428a33671d8602b18d995c9212",
+      "after": "167d9611073ca45db4f86a076f0bb204663bf5428a33671d8602b18d995c9212",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/patch/atlas_writeback.py",
+      "before": "38b6e298ea7735ddd886ae3ac31c2de46a1a808b4ba92d3ba067b6930a38ea03",
+      "after": "38b6e298ea7735ddd886ae3ac31c2de46a1a808b4ba92d3ba067b6930a38ea03",
+      "match": true
+    },
+    {
+      "path": "claude_tools_19/patch/plainmath.py",
+      "before": "3d28c4663569804c5aea450d1e2470d00a8f6ddd882a5f55f1e8498b8aaf63d5",
+      "after": "3d28c4663569804c5aea450d1e2470d00a8f6ddd882a5f55f1e8498b8aaf63d5",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_33-36.tex",
+      "before": "a1d092cd34284cf0d6ccd177cfa90995cf058ffa5d2b08a7d8720e64d8af7ad8",
+      "after": "a1d092cd34284cf0d6ccd177cfa90995cf058ffa5d2b08a7d8720e64d8af7ad8",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_89-92.tex",
+      "before": "76e0d3c19c8c8614231473a4dee1b5f1dd45bd73397196bf9d103118c2079e59",
+      "after": "76e0d3c19c8c8614231473a4dee1b5f1dd45bd73397196bf9d103118c2079e59",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_17-20.tex",
+      "before": "d9c8c6138090f551c62cb4e642f89d5493568e5e69a8ce6de96fec2078edff2a",
+      "after": "d9c8c6138090f551c62cb4e642f89d5493568e5e69a8ce6de96fec2078edff2a",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_77-80.tex",
+      "before": "e3e9876b733ab36dcda6b7a646f328ad115169cd608830b734daa01c8032fecd",
+      "after": "e3e9876b733ab36dcda6b7a646f328ad115169cd608830b734daa01c8032fecd",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_25-28.tex",
+      "before": "5c9f2b86ea5f4cc4ce2e6c1f8367d56ce131602d3883914038272660bbd210c9",
+      "after": "5c9f2b86ea5f4cc4ce2e6c1f8367d56ce131602d3883914038272660bbd210c9",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_45-48.tex",
+      "before": "269ea7e1d3482a2d6a904617fd0921bf8b78aeb5b4b13bd6f317de2c0aa29bf6",
+      "after": "269ea7e1d3482a2d6a904617fd0921bf8b78aeb5b4b13bd6f317de2c0aa29bf6",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_57-60.tex",
+      "before": "00353b86fa495df02e071f9d56ec8e3e314e45a9d2516612106ecd39c2dfd8b9",
+      "after": "00353b86fa495df02e071f9d56ec8e3e314e45a9d2516612106ecd39c2dfd8b9",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_29-32.tex",
+      "before": "85504f51087b2c89fb7750511dbd20e0e89616d5a4dc9455ecd2ab7b8dc64ced",
+      "after": "85504f51087b2c89fb7750511dbd20e0e89616d5a4dc9455ecd2ab7b8dc64ced",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_61-64.tex",
+      "before": "08dfccdb92c4a1d17df434ad73acec8cf45c07338ed803f7de10b8af45075815",
+      "after": "08dfccdb92c4a1d17df434ad73acec8cf45c07338ed803f7de10b8af45075815",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_105-108.tex",
+      "before": "557d5aa8ec2949ad0817db2986b1188dc11f7f9187255f90d681f2eb9c8acf41",
+      "after": "557d5aa8ec2949ad0817db2986b1188dc11f7f9187255f90d681f2eb9c8acf41",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_49-52.tex",
+      "before": "82728c9b84059ede13e58afcd5045b6c9331cde893411a0f32d29f0d1b2b7b08",
+      "after": "82728c9b84059ede13e58afcd5045b6c9331cde893411a0f32d29f0d1b2b7b08",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_97-100.tex",
+      "before": "b211f696a8050938c59b005f7b6d7e986c0cfc6d4e8de884827b1e6d0218622a",
+      "after": "b211f696a8050938c59b005f7b6d7e986c0cfc6d4e8de884827b1e6d0218622a",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_13-16.tex",
+      "before": "ca8740bbeb38881e2a06597a059e13feb269591640613e84ebcab0639231453f",
+      "after": "ca8740bbeb38881e2a06597a059e13feb269591640613e84ebcab0639231453f",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_81-84.tex",
+      "before": "93f01f42de24b109b21ec5a027fe191cfab0fe2b5d85406dcfeb98ebc6514c8b",
+      "after": "93f01f42de24b109b21ec5a027fe191cfab0fe2b5d85406dcfeb98ebc6514c8b",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_109-112.tex",
+      "before": "8b59913c4eb4f91150f1354b68d6ac952ca4b43b464661d63a850e2722e6b39c",
+      "after": "8b59913c4eb4f91150f1354b68d6ac952ca4b43b464661d63a850e2722e6b39c",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_21-24.tex",
+      "before": "e1be1234d32854c4de5354855e47295d93186aef4981a80d0b2998f4eb58f242",
+      "after": "e1be1234d32854c4de5354855e47295d93186aef4981a80d0b2998f4eb58f242",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_93-96.tex",
+      "before": "1c90a1f497978b349f2f8bf7f53eb1752d43445dc57b6456dded367d2132cf0e",
+      "after": "1c90a1f497978b349f2f8bf7f53eb1752d43445dc57b6456dded367d2132cf0e",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_121-124.tex",
+      "before": "21a8b36685600125079161e925d2183f01eaf5509466957f11d2c5857efe96f5",
+      "after": "21a8b36685600125079161e925d2183f01eaf5509466957f11d2c5857efe96f5",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_113-116.tex",
+      "before": "e49d16264874af23488f481dc43339ad5ddb1a6f182b026b9c880aa22ee421ec",
+      "after": "e49d16264874af23488f481dc43339ad5ddb1a6f182b026b9c880aa22ee421ec",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_73-76.tex",
+      "before": "61c34f7077c0ccfbf90074a99e477eef426892fec408b29e0992921fe1c5b807",
+      "after": "61c34f7077c0ccfbf90074a99e477eef426892fec408b29e0992921fe1c5b807",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_41-44.tex",
+      "before": "4655893f57625cc31843e927df3ce4c8bc0fd3f2960dac22b37cdb12af98257c",
+      "after": "4655893f57625cc31843e927df3ce4c8bc0fd3f2960dac22b37cdb12af98257c",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_69-72.tex",
+      "before": "b7ecabb4a94e20b8a8e9178d8989ef05079712b758394da59edfebda666fbc73",
+      "after": "b7ecabb4a94e20b8a8e9178d8989ef05079712b758394da59edfebda666fbc73",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_117-120.tex",
+      "before": "e9dda0e920c16715bf64cd9512b6a756382dd98539a42abe09f19d206d6aab02",
+      "after": "e9dda0e920c16715bf64cd9512b6a756382dd98539a42abe09f19d206d6aab02",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_53-56.tex",
+      "before": "11b49364a21137da38bba6c862b711783e7d62eba9c86bcd00a572d507288ec4",
+      "after": "11b49364a21137da38bba6c862b711783e7d62eba9c86bcd00a572d507288ec4",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_37-40.tex",
+      "before": "0c9a03bb6faf7531e7f9c280a1957322c8f492c3e40d6a428a2ae71c3086bb6b",
+      "after": "0c9a03bb6faf7531e7f9c280a1957322c8f492c3e40d6a428a2ae71c3086bb6b",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_65-68.tex",
+      "before": "f3188e8171f8ec2005a301ffa1d71a601d41b973b75a0634b4bbce097a0fea2b",
+      "after": "f3188e8171f8ec2005a301ffa1d71a601d41b973b75a0634b4bbce097a0fea2b",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_85-88.tex",
+      "before": "b065a2e13019917311628b6eb09a1db38d190f24882e4c84f55501c47fb49761",
+      "after": "b065a2e13019917311628b6eb09a1db38d190f24882e4c84f55501c47fb49761",
+      "match": true
+    },
+    {
+      "path": "figures/groups/TOO_monochrome_figures_101-104.tex",
+      "before": "66c6da6da1a6e6138011fe3d33a7871151e46d69af9a94511e7ac5e3a42d2482",
+      "after": "66c6da6da1a6e6138011fe3d33a7871151e46d69af9a94511e7ac5e3a42d2482",
+      "match": true
+    },
+    {
+      "path": "figures/style/too_figure_style.tex",
+      "before": "16ffe234d060e3937a8eb796a6a5b36e0c7f3dcd1ffb6130e84133d0b753a99a",
+      "after": "16ffe234d060e3937a8eb796a6a5b36e0c7f3dcd1ffb6130e84133d0b753a99a",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_33-36.tex",
+      "before": "b4141e1bccee4cd53a5a976011e38f944ac16aef86b6b31cac397248b3365641",
+      "after": "b4141e1bccee4cd53a5a976011e38f944ac16aef86b6b31cac397248b3365641",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_89-92.tex",
+      "before": "a8d05281618943d8ffffa3bb6e459fee7203cd0c2a32c7020e2f32160c642cf7",
+      "after": "a8d05281618943d8ffffa3bb6e459fee7203cd0c2a32c7020e2f32160c642cf7",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/pilot_redraw_public_08.tex",
+      "before": "6194c43ea93e66b2b3e2cd37e5f7f5adad26ff7164dda4ea40ab6d5ac1ed5045",
+      "after": "6194c43ea93e66b2b3e2cd37e5f7f5adad26ff7164dda4ea40ab6d5ac1ed5045",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_17-20.tex",
+      "before": "d8a83df64a241b9f0a6c5c0189e74b9dd9b2b5e8ec0b74c24b3b4835e1734a9f",
+      "after": "d8a83df64a241b9f0a6c5c0189e74b9dd9b2b5e8ec0b74c24b3b4835e1734a9f",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_77-80.tex",
+      "before": "ae194b71bb274fa50d649e081bdf26db6ee732216b8cf7d25d3ee8e103d9e685",
+      "after": "ae194b71bb274fa50d649e081bdf26db6ee732216b8cf7d25d3ee8e103d9e685",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_25-28.tex",
+      "before": "5a9243e6c4161bc19c47094990dc4743449d43cf5cd4523e952e6a9da7472758",
+      "after": "5a9243e6c4161bc19c47094990dc4743449d43cf5cd4523e952e6a9da7472758",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_45-48.tex",
+      "before": "2cbce29f70cf48742ac3b2fe6529e2741c70ac678ef61b7afcfa3318feb0f58f",
+      "after": "2cbce29f70cf48742ac3b2fe6529e2741c70ac678ef61b7afcfa3318feb0f58f",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_57-60.tex",
+      "before": "2978fb4d33f8f9166af3ec70586b1cb42e6179225e72cb9eada8a7fd0b6180f6",
+      "after": "2978fb4d33f8f9166af3ec70586b1cb42e6179225e72cb9eada8a7fd0b6180f6",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_29-32.tex",
+      "before": "ae2319501aa6e6ba0c4eb4a132f18e685ea11ce858d92a8cb15cf72b1cbed561",
+      "after": "ae2319501aa6e6ba0c4eb4a132f18e685ea11ce858d92a8cb15cf72b1cbed561",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_61-64.tex",
+      "before": "5a56c0a138636c1df20256be8f6591318a0864e814f0381496769b7a39b43873",
+      "after": "5a56c0a138636c1df20256be8f6591318a0864e814f0381496769b7a39b43873",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_105-108.tex",
+      "before": "7d92424de8c29c95fcbf0d8572fc58afa7962d5fbd620661efcc642a413d62db",
+      "after": "7d92424de8c29c95fcbf0d8572fc58afa7962d5fbd620661efcc642a413d62db",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_49-52.tex",
+      "before": "c64fb3ffc307b3b911fabcac5ae10dfbe9fd431294b951116da8322f4c9fd1ce",
+      "after": "c64fb3ffc307b3b911fabcac5ae10dfbe9fd431294b951116da8322f4c9fd1ce",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_97-100.tex",
+      "before": "b554050ea12f2bd1775b32329bd34211692f7b2a0bbc3153ab84b0d7ef80ff19",
+      "after": "b554050ea12f2bd1775b32329bd34211692f7b2a0bbc3153ab84b0d7ef80ff19",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_13-16.tex",
+      "before": "1ba1b6ade119c802a42a2eb19eecb91323fb86869c874286e4ee1b796ba8162c",
+      "after": "1ba1b6ade119c802a42a2eb19eecb91323fb86869c874286e4ee1b796ba8162c",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_81-84.tex",
+      "before": "b174aefe152852b920de1d7f1d79481f3775844639fd6af826e39e7ac944e022",
+      "after": "b174aefe152852b920de1d7f1d79481f3775844639fd6af826e39e7ac944e022",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_109-112.tex",
+      "before": "0966badab85517aa50e415ce7dbf23df3892df18ae5d85dcf5155a13f91bd736",
+      "after": "0966badab85517aa50e415ce7dbf23df3892df18ae5d85dcf5155a13f91bd736",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_21-24.tex",
+      "before": "40e59be3cc5c538fd05128bfc83b2a37007106e54196c82ca1d36986afcb5468",
+      "after": "40e59be3cc5c538fd05128bfc83b2a37007106e54196c82ca1d36986afcb5468",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_93-96.tex",
+      "before": "dbe3c164f33d31315177c93f379a0bb813f3a9cbccac83dffaa44d5cdc589ca0",
+      "after": "dbe3c164f33d31315177c93f379a0bb813f3a9cbccac83dffaa44d5cdc589ca0",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_121-124.tex",
+      "before": "33bd5a12687a95a88b4a043a894182f0bb1e7cdf0ba1370e43c0f55122abb8f2",
+      "after": "33bd5a12687a95a88b4a043a894182f0bb1e7cdf0ba1370e43c0f55122abb8f2",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_113-116.tex",
+      "before": "adae84a331dee404c6670c528c0b07d6d4092b046bf941f7f6223762c1b59492",
+      "after": "adae84a331dee404c6670c528c0b07d6d4092b046bf941f7f6223762c1b59492",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_73-76.tex",
+      "before": "8a32f39f5c5984c955263348288c5c91894b25357b0df387cf3745f12826aedc",
+      "after": "8a32f39f5c5984c955263348288c5c91894b25357b0df387cf3745f12826aedc",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_41-44.tex",
+      "before": "1770ab4f69d8e30ddde782b9073b7fa47aadefcc20b95cc0fbd9f1ccedcbf70f",
+      "after": "1770ab4f69d8e30ddde782b9073b7fa47aadefcc20b95cc0fbd9f1ccedcbf70f",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_69-72.tex",
+      "before": "6860696dc675eb771e05c7a173b0ce246b19d10c8ef3471c549c88398eac7f21",
+      "after": "6860696dc675eb771e05c7a173b0ce246b19d10c8ef3471c549c88398eac7f21",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_117-120.tex",
+      "before": "21b1c3b7e14e295a5701fc684af471a243cfdc909f7b11717ab5c7d286f9f158",
+      "after": "21b1c3b7e14e295a5701fc684af471a243cfdc909f7b11717ab5c7d286f9f158",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_53-56.tex",
+      "before": "27341f1e786b90ee88b1e9e778d34810421d28fe41a373fcc84b3cce588fa1ff",
+      "after": "27341f1e786b90ee88b1e9e778d34810421d28fe41a373fcc84b3cce588fa1ff",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_37-40.tex",
+      "before": "aa2a899e0a05bd01fce4901f6daf78f31a343ec0edbdd211ba42239690c71d4f",
+      "after": "aa2a899e0a05bd01fce4901f6daf78f31a343ec0edbdd211ba42239690c71d4f",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_65-68.tex",
+      "before": "1321177edc8dc94d4c43bbc7c1db09283ec0b695f6fa4a45c3605c549733e595",
+      "after": "1321177edc8dc94d4c43bbc7c1db09283ec0b695f6fa4a45c3605c549733e595",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_85-88.tex",
+      "before": "4904f6a50d5daf1adfca0fc1ab3e8b0ea21c435dc72838761d0ce9fb03518992",
+      "after": "4904f6a50d5daf1adfca0fc1ab3e8b0ea21c435dc72838761d0ce9fb03518992",
+      "match": true
+    },
+    {
+      "path": "figures/groups_print/TOO_monochrome_figures_101-104.tex",
+      "before": "c6afe0a312678adfe5908eadf3ce8fdb344f08228fd58ea75b12331e0bb4a7d2",
+      "after": "c6afe0a312678adfe5908eadf3ce8fdb344f08228fd58ea75b12331e0bb4a7d2",
+      "match": true
+    }
+  ],
+  "build_environment_activation": "source BUILD_ROOT/rev18/texruntime/env.sh",
+  "build_command": "AMTO_BUILD_JOBS=4 bash build_from_source_20.sh all",
+  "console_success": true,
+  "final_master_mode": true,
+  "zero_locator_changes": true,
+  "qc_pass": true,
+  "postbuild_additions": "Digital-export, review rendering and release-document helpers may be added after this build; existing PDF build inputs remain covered by the before/after manifest.",
+  "pass": true,
+  "scope_note": "Original totals refer to the production build. Entries for omitted correspondence and transfer archives are excluded from this public copy."
+}

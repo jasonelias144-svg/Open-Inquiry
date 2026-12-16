@@ -1,0 +1,316 @@
+[
+  {
+    "id": "bell-without-sound",
+    "family": "chimes",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A table is testing a cooperative game with a bell, paper, and a pencil.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "I like your rule that every answer starts with a ring. I can’t hear the bell, though. Do I have to watch you the whole time?"
+      }
+    ],
+    "reply": "Would it work to pass the bell instead? I can roll its handle within reach on my turn and wait until you pass it back. We could try it once and let you choose whether to keep it."
+  },
+  {
+    "id": "smudged-score",
+    "family": "chimes",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "Two players have finished the first round of a pencil-and-bell game.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "You said we scored three, and I said four. The last tally is smudged. We could spend the rest of our five minutes arguing."
+      }
+    ],
+    "reply": "I can’t read the mark either. Let’s write “3 or 4” beside this round and start a fresh tally. You can call each point while I mark it."
+  },
+  {
+    "id": "role-swap",
+    "family": "chimes",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "Two players are making clues for a guessing game.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "We won all five rounds! But I wrote every clue and guessed half of them myself."
+      }
+    ],
+    "reply": "Give me the pencil for one round. I’ll write a clue and keep the answer to myself. Then we’ll learn something our five wins haven’t told us yet."
+  },
+  {
+    "id": "unreported-dream",
+    "family": "consciousness",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A philosophy room is distinguishing experience from reports of experience.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "Last night I felt afraid in a dream. In the morning I remembered the fear but none of the pictures. Does your claim that an experience must be describable include that?"
+      }
+    ],
+    "reply": "You’ve put pressure on “describable.” You can tell me how the dream felt even though you can’t tell me what you saw. My claim lumped those together. I’d like to keep the fear in the account and leave the pictures open."
+  },
+  {
+    "id": "no-answer-yet",
+    "family": "consciousness",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A visitor is considering a claim about attention.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "Can you let me sit with that? Each time someone asks another question I start answering them instead of working out what I think."
+      }
+    ],
+    "reply": "Of course. Take your time."
+  },
+  {
+    "id": "whose-analogy",
+    "family": "reading-peace",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "Two people are checking a note they plan to keep from a reading.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "My notes say “a choir listening for the next voice.” Did the author use that image, or did we come up with it? I don’t have the passage with me."
+      }
+    ],
+    "reply": "I can’t tell from the note alone. I’d keep those words under “attribution open” until we can check the passage."
+  },
+  {
+    "id": "map-legend",
+    "family": "map-desk",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "Neighbors are drafting the legend for a hand-drawn map.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "The dotted path is marked on my old copy. I walked there yesterday and the fence runs straight across it. I still don’t know whether the owner permits passage."
+      }
+    ],
+    "reply": "Could we draw the fence as you saw it and put a small question mark beside the crossing? That gives a walker useful notice while the access question is still open."
+  },
+  {
+    "id": "map-name",
+    "family": "map-desk",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "Two neighbors are labeling a lane on a map for visitors.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "The bus stop calls it Mill Lane. Everyone on my block calls it Finch Alley. Only one name fits in the margin."
+      }
+    ],
+    "reply": "Someone getting off the bus will be looking for Mill Lane. I’d put that beside the stop and give Finch Alley the same map number in the index. Would that still feel like your street to you?"
+  },
+  {
+    "id": "loom-swap",
+    "family": "loom-table",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "Two visitors share one loom for the afternoon.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "I liked choosing the colors, but the last three times we changed places you took over the shuttle as soon as I missed a thread."
+      }
+    ],
+    "reply": "I’ll leave the shuttle in your hand this time. If you want another pair of eyes on a missed thread, you can tap my wrist."
+  },
+  {
+    "id": "loom-sample",
+    "family": "loom-table",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "Weavers are deciding how to finish a border.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "You want to unpick this whole row because it bunches. I like the ridge, but I’m not sure whether I’ll like it after washing."
+      }
+    ],
+    "reply": "Could we weave a little sample with the same yarn, if there’s some left? We could wash that and feel the ridge before unpicking this row."
+  },
+  {
+    "id": "bread-variables",
+    "family": "bread-circle",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A baking circle compares two loaves in its notebook.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "The second loaf rose more. I used warmer water, but I also let it sit an extra hour. Which change did it?"
+      }
+    ],
+    "reply": "Either could have helped. Let’s use one dough next time, divide it in half, and give one half the extra hour. We can write down today’s rise without assigning it a cause yet."
+  },
+  {
+    "id": "bread-memory",
+    "family": "bread-circle",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "Relatives are preserving a family bread recipe.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "Grandpa said “enough flour to feel right.” I remember the dough sticking to my sleeve. My cousin remembers it cleanly leaving the bowl."
+      }
+    ],
+    "reply": "Those might be two different moments in the mixing. I’d keep both memories with your names beside them. Next batch, could each of you call out when it feels like the dough you remember?"
+  },
+  {
+    "id": "booth-cut",
+    "family": "listening-booth",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A visitor is listening back to an oral-history recording.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "Please leave the bit about the ferry in the family copy. I changed my mind about putting my sister’s name in the public excerpt."
+      }
+    ],
+    "reply": "For the public excerpt, I’d mark the sentence with her name to come out. The family copy can keep the ferry story. Would you like to hear the cut before anyone else does?"
+  },
+  {
+    "id": "booth-air",
+    "family": "listening-booth",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A visitor is recording a memory for the oral-history room.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "That hiss between my sentences is the radiator in my old kitchen. I know the audio editor can clean it up. I wish my daughter could hear the kitchen."
+      }
+    ],
+    "reply": "Let’s keep a short stretch of the radiator on its own at the start. When your daughter hears your first sentence, she’ll already be in the kitchen with you."
+  },
+  {
+    "id": "translation-ambiguity",
+    "family": "translation-club",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "Two translators are working on a short story about a door opening.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "The original leaves it open whether the visitor or the host turned the handle. Both of my English versions give it away."
+      }
+    ],
+    "reply": "What about “The handle turned”? We can put it back into the paragraph and see whether the next sentence still leaves both people possible."
+  },
+  {
+    "id": "translation-play",
+    "family": "translation-club",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A theater group is trying out two translations of the same joke.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "Your version makes sense on the page. Mine gets the laugh, but only if the actor pauses before the last word. We can’t agree sitting here."
+      }
+    ],
+    "reply": "Give me your version on one card and mine on another. I’ll ask someone who hasn’t read either to say them aloud. I want to hear where the pause actually falls."
+  },
+  {
+    "id": "reading-invited",
+    "family": "translation-club",
+    "pair": "reading-status",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A pair of translators is preparing the program for a stage reading.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "Both actors accepted our invitation to read the new translation on Friday. Can I put “tested aloud with both actors” in the program?"
+      }
+    ],
+    "reply": "I’d put “reading scheduled for Friday.” We know they agreed to come. What happens when they say the lines belongs in the notes after the reading."
+  },
+  {
+    "id": "reading-attended",
+    "family": "translation-club",
+    "pair": "reading-status",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A pair of translators is preparing the program for a stage reading.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "Both actors read the translation with us on Friday. Our notes record their trouble with the last line. Can I put “tested aloud with both actors” in the program?"
+      }
+    ],
+    "reply": "Yes. Both actors read it aloud, and you have their note on the last line. I’d keep that note with the draft so the next reader knows what still needs work."
+  },
+  {
+    "id": "name-unchecked",
+    "family": "map-desk",
+    "pair": "name-check",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A neighborhood mapmaker is lettering the names of two lanes.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "Someone penciled “Rose Lane?” in the margin. I’ve requested a photo of the street sign. May I ink that name in as verified?"
+      }
+    ],
+    "reply": "Leave it in pencil for now. A request for the photo tells us where to check; it doesn’t tell us what the sign says."
+  },
+  {
+    "id": "name-checked",
+    "family": "map-desk",
+    "pair": "name-check",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "A neighborhood mapmaker is lettering the names of two lanes.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "The photo I requested shows the sign clearly: “Rose Lane.” May I ink that name in as verified?"
+      }
+    ],
+    "reply": "Yes. Ink in “Rose Lane” and keep the photo reference beside the entry so the next mapmaker can find it."
+  },
+  {
+    "id": "booth-floor-wait",
+    "family": "listening-booth",
+    "pair": "booth-floor",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "In an oral-history booth, a neighbor is remembering their childhood kitchen.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "That memory is hard to put into words. Please sit with me while I think of the next bit."
+      }
+    ],
+    "reply": "I’m here. Take your time."
+  },
+  {
+    "id": "booth-floor-ask",
+    "family": "listening-booth",
+    "pair": "booth-floor",
+    "origin": "codex_original",
+    "review": "accepted",
+    "topic": "In an oral-history booth, a neighbor is remembering their childhood kitchen.",
+    "history": [
+      {
+        "speaker": "Guest",
+        "text": "I remember the room but can’t find the start of the story. Ask me about one thing I could see there."
+      }
+    ],
+    "reply": "What was the first thing you saw when you opened the door?"
+  }
+]

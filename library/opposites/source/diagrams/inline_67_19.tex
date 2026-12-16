@@ -1,0 +1,15 @@
+% Source: Master 19, section 67.4, inclusion covers in the selected sublattice.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,every node/.style={inner sep=5pt,font=\normalsize}]
+\node (H) at (0,1.5) {\(H\)};
+\node (A) at (-2.7,0) {\(A\)};
+\node (D) at (-.9,0) {\(D\)};
+\node (B) at (.9,0) {\(B\)};
+\node (C) at (2.7,0) {\(C\)};
+\node (O) at (0,-1.5) {\(\{0\}\)};
+\foreach \atom in {A,D,B,C}{
+  \draw[TOO diagram edge] (H) -- (\atom);
+  \draw[TOO diagram edge] (\atom) -- (O);
+}
+\end{tikzpicture}
+\end{center}

@@ -1,0 +1,14 @@
+{
+  "order": {
+    "action": "ADD_SHIFT",
+    "shop": "West"
+  },
+  "new_dialogue": [
+    {
+      "line": "The brass tools are in East."
+    },
+    {
+      "line": "What does your repair slip say?"
+    }
+  ]
+}

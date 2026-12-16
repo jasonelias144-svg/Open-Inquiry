@@ -1,0 +1,30 @@
+--- a/postprocess_layout_19.py	2026-11-19 22:57:42.000000000 +0000
++++ b/postprocess_layout_19.py	2026-11-20 11:46:26.699594353 +0000
+@@ -134,6 +134,15 @@
+         counts['long_url_path_' + size] += 1
+         return '{\\' + size + r'\url{' + url + '}}'
+     text = re.sub(r'\\url\{([^}]+)\}', long_url, text)
++    # Revision 20 (READ_LOG_20 row 1): a source note that prints a web address is set ragged
++    # right, so its lines are not stretched to the measure. A fil right skip is used rather than
++    # \raggedright, which would also set \parindent to zero and so unindent these notes beside
++    # the others. Other notes, and all other paragraphs, stay justified; too_layout_19.tex also
++    # sets \Urlmuskip to 0mu, so no address stretches inside a justified line either.
++    def ragged_note(match):
++        counts['source_notes_with_url_ragged_right'] += 1
++        return r'\begingroup\rightskip=0pt plus 1fil\relax' + '\n' + match.group(1) + r'\par\endgroup' + '\n\n'
++    text = re.sub(r'(?m)^(\{\[\}\d+\{\]\}(?:(?!\n\n).)*?\\url\{(?:(?!\n\n).)*?)\n\n', ragged_note, text, flags=re.S)
+     leftovers = re.findall(r'\\TOO(?:ShortTableBegin|ShortTableEnd|joinbefore|joinafter|tablelead|url)\b', text)
+     # A macro definition in the header is harmless; actual pending annotations
+     # always have an immediate argument, and must all have been consumed.
+--- a/too_layout_19.tex	2026-11-19 22:57:42.000000000 +0000
++++ b/too_layout_19.tex	2026-11-20 11:46:26.703912800 +0000
+@@ -81,6 +81,9 @@
+     \do\)\do\,\do\?\do\&\do\'\do+\do\=\do\#}%
+   \def\UrlBreaks{\do\/}%
+   \def\UrlBigBreaks{}%
++  % Revision 20 (READ_LOG_20 row 1): xurl lets \Urlmuskip stretch (0mu plus 1mu), so a
++  % justified line could open visible gaps inside an address. An address never stretches.
++  \Urlmuskip=0mu\relax
+   \urlstyle{same}}
+ \newcommand{\TOOurl}[1]{\par\noindent{\raggedright\url{#1}\par}}
+ 

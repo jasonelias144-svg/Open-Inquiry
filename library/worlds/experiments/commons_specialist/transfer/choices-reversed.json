@@ -1,0 +1,18 @@
+{
+  "kiln-shelf": {
+    "question": "Is a result from the required overnight test still missing?",
+    "yes_case": "kiln-shelf-start"
+  },
+  "night-watch": {
+    "question": "Is the club missing an eyewitness report of Lumen tonight?",
+    "yes_case": "night-watch-prediction"
+  },
+  "spool-desk": {
+    "question": "Does a successful screening of the entire reel still need to be established?",
+    "yes_case": "spool-desk-partial"
+  },
+  "pinboard": {
+    "question": "Is the maker asking us to hold off on questions right now?",
+    "yes_case": "pinboard-pause"
+  }
+}

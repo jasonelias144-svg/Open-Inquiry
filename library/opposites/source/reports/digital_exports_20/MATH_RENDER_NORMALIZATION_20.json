@@ -1,0 +1,16 @@
+{
+  "count": 2,
+  "changes": [
+    {
+      "original": " \\tau=T_1-T_2,\\qquad P_{\\rm net}=\\tau\\dot\\theta,\\qquad (T_1,T_2)=(12,7)\\ \\text{or}\\ (7,2)\\ \\mathrm{N{\\cdot}m}. ",
+      "render_input": " \\tau=T_1-T_2,\\qquad P_{\\mathrm{net}}=\\tau\\dot\\theta,\\qquad (T_1,T_2)=(12,7)\\ \\text{or}\\ (7,2)\\ \\mathrm{N{\\cdot}m}. ",
+      "reason": "Equivalent legacy roman font declaration converted to braced mathrm for MathML."
+    },
+    {
+      "original": " E_*:=\\frac{2k_eq}{a^2}>0,\\qquad Q_{\\rm total}=0,\\qquad\\varphi(O)=0. ",
+      "render_input": " E_*:=\\frac{2k_eq}{a^2}>0,\\qquad Q_{\\mathrm{total}}=0,\\qquad\\varphi(O)=0. ",
+      "reason": "Equivalent legacy roman font declaration converted to braced mathrm for MathML."
+    }
+  ],
+  "scope": "Digital rendering intermediate only; original annotations restored in HTML and EPUB. Source master, records and reversible Markdown unchanged."
+}

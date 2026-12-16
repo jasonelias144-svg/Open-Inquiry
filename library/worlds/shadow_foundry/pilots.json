@@ -1,0 +1,261 @@
+{
+  "target_unique_fraction": 0.5,
+  "calibration": [
+    {
+      "rules": {
+        "extra": 0,
+        "lit": 4
+      },
+      "seeds": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156
+      ],
+      "shifts": 288,
+      "unique": 0,
+      "changed": 273,
+      "observed_ranges": {
+        "changed": [
+          44,
+          48
+        ],
+        "unique": [
+          0,
+          0
+        ]
+      },
+      "changed_without_witness": 0
+    },
+    {
+      "rules": {
+        "extra": 1,
+        "lit": 4
+      },
+      "seeds": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156
+      ],
+      "shifts": 288,
+      "unique": 0,
+      "changed": 219,
+      "observed_ranges": {
+        "changed": [
+          32,
+          41
+        ],
+        "unique": [
+          0,
+          0
+        ]
+      },
+      "changed_without_witness": 0
+    },
+    {
+      "rules": {
+        "extra": 2,
+        "lit": 3
+      },
+      "seeds": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156
+      ],
+      "shifts": 288,
+      "unique": 50,
+      "changed": 152,
+      "observed_ranges": {
+        "changed": [
+          23,
+          27
+        ],
+        "unique": [
+          6,
+          10
+        ]
+      },
+      "changed_without_witness": 0
+    },
+    {
+      "rules": {
+        "extra": 2,
+        "lit": 4
+      },
+      "seeds": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156
+      ],
+      "shifts": 288,
+      "unique": 110,
+      "changed": 101,
+      "observed_ranges": {
+        "changed": [
+          15,
+          18
+        ],
+        "unique": [
+          14,
+          25
+        ]
+      },
+      "changed_without_witness": 0
+    },
+    {
+      "rules": {
+        "extra": 2,
+        "lit": 5
+      },
+      "seeds": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156
+      ],
+      "shifts": 288,
+      "unique": 166,
+      "changed": 65,
+      "observed_ranges": {
+        "changed": [
+          7,
+          16
+        ],
+        "unique": [
+          15,
+          35
+        ]
+      },
+      "changed_without_witness": 0
+    },
+    {
+      "rules": {
+        "extra": 2,
+        "lit": 6
+      },
+      "seeds": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156
+      ],
+      "shifts": 288,
+      "unique": 227,
+      "changed": 33,
+      "observed_ranges": {
+        "changed": [
+          3,
+          12
+        ],
+        "unique": [
+          33,
+          41
+        ]
+      },
+      "changed_without_witness": 0
+    },
+    {
+      "rules": {
+        "extra": 3,
+        "lit": 6
+      },
+      "seeds": [
+        151,
+        152,
+        153,
+        154,
+        155,
+        156
+      ],
+      "shifts": 288,
+      "unique": 288,
+      "changed": 0,
+      "observed_ranges": {
+        "changed": [
+          0,
+          0
+        ],
+        "unique": [
+          48,
+          48
+        ]
+      },
+      "changed_without_witness": 0
+    }
+  ],
+  "chosen": {
+    "extra": 2,
+    "lit": 5
+  },
+  "holdout": {
+    "rules": {
+      "extra": 2,
+      "lit": 5
+    },
+    "seeds": [
+      901,
+      902,
+      903,
+      904,
+      905,
+      906
+    ],
+    "shifts": 288,
+    "unique": 157,
+    "changed": 70,
+    "observed_ranges": {
+      "changed": [
+        9,
+        15
+      ],
+      "unique": [
+        22,
+        33
+      ]
+    },
+    "changed_without_witness": 0
+  },
+  "random_lamps_holdout": {
+    "rules": {
+      "extra": 2,
+      "lit": 5
+    },
+    "seeds": [
+      901,
+      902,
+      903,
+      904,
+      905,
+      906
+    ],
+    "shifts": 288,
+    "unique": 10,
+    "changed": 181,
+    "observed_ranges": {
+      "changed": [
+        26,
+        37
+      ],
+      "unique": [
+        0,
+        3
+      ]
+    },
+    "changed_without_witness": 0
+  }
+}

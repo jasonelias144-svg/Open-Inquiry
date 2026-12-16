@@ -1,0 +1,242 @@
+category	line_master16	old	new	why
+E4 configuration	214	Part IV concerns arrangements containing	Part IV concerns configurations containing	E4 configuration: the analytic unit of Definition 1.2.1
+E4 configuration	412	the relevant arrangement may instead involve	the relevant configuration may instead involve	E4 configuration: the analytic unit of Definition 1.2.1
+E3 restriction/constraint	2800	 the declared positional restrictions.	 the declared positional constraints.	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	2978	path restrictions, and releva	path constraints, and releva	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	4758	Those additional restrictions	Those additional constraints	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	5319	to vary without further restrictions,	to vary without further constraints,	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	6328	Additional restrictions can exclude	Additional constraints can exclude	E3 restriction (limiting condition) -> constraint
+E2 state carrier	7300	state set without being attainable	state carrier without being attainable	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+E1 fixed point	7797	 positive fixed value is \	 positive fixed point is \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	7799	d add the fixed value \(-1	d add the fixed point \(-1	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	7803	for positive dimensionless \(a,b\), define	for positive dimensionless \(a,b\), put \(K=ab\) and define	B2 reciprocal map: R_K, K=ab
+B notation	7806	R_{a,b}(x)=\frac{ab}{x}.	R_K(x)=\frac{K}{x}.	B2
+B notation	7813	R_{a,b}(R_{a,b}(x))=\frac{ab}{ab/x}=x.	R_K(R_K(x))=\frac{K}{K/x}=x.	B2
+E1 fixed point	7816	 positive fixed value solv	 positive fixed point solv	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	7824	=8\), the fixed value is \	=8\), the fixed point is \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	7861	numerical fixed value belo	numerical fixed point belo	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+A repeated definition	8559	**Definition 21.2.1.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (converse; first: 15.4.1)
+A repeated definition	8560	be a binary relation. Define its converse by	be a binary relation. Its converse, as in Definition 15.4.1, is	A: one definition per concept; the later one recalls the first
+B notation	8563	R^{\mathrm{op}}	R^{\smile}	B1 converse: R^\smile, the notation of Definition 15.4.1
+B notation	8573	)\in(R^{\mathrm{op}})^{\ma	)\in(R^{\smile})^{\ma	B1 converse: R^\smile, the notation of Definition 15.4.1
+B notation	8573	{op}})^{\mathrm{op}}	{op}})^{\smile}	B1 converse: R^\smile, the notation of Definition 15.4.1
+B notation	8575	)\in R^{\mathrm{op}}	)\in R^{\smile}	B1 converse: R^\smile, the notation of Definition 15.4.1
+B notation	8580	s \((R^{\mathrm{op}})^{\ma	s \((R^{\smile})^{\ma	B1 converse: R^\smile, the notation of Definition 15.4.1
+B notation	8580	{op}})^{\mathrm{op}}=R\). 	{op}})^{\smile}=R\). 	B1 converse: R^\smile, the notation of Definition 15.4.1
+B notation	8582	c, \(R^{\mathrm{op}}=R\). 	c, \(R^{\smile}=R\). 	B1 converse: R^\smile, the notation of Definition 15.4.1
+E1 fixed point	8688	b}\). Its fixed input is n	b}\). Its fixed point is n	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	8702	 positive fixed value is 4	 positive fixed point is 4	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	8767	| \((R^{\mathrm{op}})^{\ma	| \((R^{\smile})^{\ma	B1 converse: R^\smile, the notation of Definition 15.4.1
+B notation	8767	{op}})^{\mathrm{op}}=R\) |	{op}})^{\smile}=R\) |	B1 converse: R^\smile, the notation of Definition 15.4.1
+E1 fixed point	8966	 periods, fixed states, and	 periods, fixed points, and	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9157	pplies no fixed word in t	pplies no fixed point in t	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9162	 \(U\). A fixed input of s	 \(U\). A fixed point of s	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9174	tion. Its fixed words sati	tion. Its fixed points sati	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9180	2^{3}=8\) fixed words. The	2^{3}=8\) fixed points. The	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9182	n \(H\) | Fixed words | Ex	n \(H\) | Fixed points | Ex	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9209	 positive fixed input is \	 positive fixed point is \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9213	an remove fixed inputs whil	an remove fixed points whil	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9262	 types; a fixed-input comp	 types; a fixed-point comp	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9266	}(X)\), a fixed input of \	}(X)\), a fixed point of \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9277	The fixed inputs of m	The fixed points of m	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9279	\) has no fixed word. On 	\) has no fixed point. On 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9279	(C\) is a fixed input of \	(C\) is a fixed point of \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9281	 count of fixed states does	 count of fixed points does	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9341	ates. One fixed state does	ates. One fixed point does	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9341	dentify a fixed state when	dentify a fixed point when	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9393	=8\), the fixed value is 4	=8\), the fixed point is 4	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9397	to 4. The fixed value rema	to 4. The fixed point rema	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9399	A fixed value is n	A fixed point is n	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	9496	h \(r^{*}\) m	h \(r_{*}\) m	B6 stationary radius: r_{*}, the first and most used form
+B notation	9498	s \(r^{*}/2\)	s \(r_{*}/2\)	B6 stationary radius: r_{*}, the first and most used form
+B notation	9500	|z|=r^{*}\}\)	|z|=r_{*}\}\)	B6 stationary radius: r_{*}, the first and most used form
+B notation	9510	|z|-r^{*}|\).	|z|-r_{*}|\).	B6 stationary radius: r_{*}, the first and most used form
+B notation	9510	lon,r^{*}/2)\	lon,r_{*}/2)\	B6 stationary radius: r_{*}, the first and most used form
+B notation	9512	s \(r^{*}\), 	s \(r_{*}\), 	B6 stationary radius: r_{*}, the first and most used form
+B notation	9516	, \(r^{*}\) i	, \(r_{*}\) i	B6 stationary radius: r_{*}, the first and most used form
+E2 state carrier	9516	In that reduced state space,	In that reduced state carrier,	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+E1 fixed point	9532	| Fixed state | A 	| Fixed point | A 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	9538	s \(r^{*}\) |	s \(r_{*}\) |	B6 stationary radius: r_{*}, the first and most used form
+E1 fixed point	9749	| Fixed words | 64	| Fixed points | 64	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9781	 \(H\). A fixed input and 	 \(H\). A fixed point and 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9897	A fixed word must	A fixed point must	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9907	 giving 8 fixed words.	 giving 8 fixed points.	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9909	its and 8 fixed words.	its and 8 fixed points.	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9917	 giving 8 fixed words. For	 giving 8 fixed points. For	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9929	Its fixed words requ	Its fixed points requ	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9929	\) has no fixed word, bec	\) has no fixed point, bec	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9931	ith \(k\) fixed words on \	ith \(k\) fixed points on \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	9933	| Map | Fixed words | Ex	| Map | Fixed points | Ex	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	10006	cycles. A fixed word of \	cycles. A fixed point of \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	10006	 cycle. A fixed word of \	 cycle. A fixed point of \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	10100	ions. The fixed-state equa	ions. The fixed-point equa	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	10109	 value, a fixed value, and	 value, a fixed point, and	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	10144	e between fixed values: \(x	e between fixed points: \(x	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+A repeated definition	10152	**Definition 27.3.1.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (reciprocal map; first: 18.5.1)
+A repeated definition	10153	For positive dimensionless \(a\) and \(b\), put \(K=ab\) and define	For positive dimensionless \(a\) and \(b\), put \(K=ab\). The reciprocal map of Definition 18.5.1 is	A: one definition per concept; the later one recalls the first
+A repeated definition	10161	**Result 27.3.2.**	**Result 27.3.1.**	A: renumbered after the recall
+E1 fixed point	10252	tructural fixed value and 	tructural fixed point and 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E2 state carrier	10942	In a metric state space, let	On a state carrier with a declared metric, let	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+B notation	10978	s \(r^{*}=\sq	s \(r_{*}=\sq	B6 stationary radius: r_{*}, the first and most used form
+E4 configuration	11029	describe those arrangements.	describe those configurations.	E4 configuration: the analytic unit of Definition 1.2.1
+E4 configuration	11031	examine what an arrangement permits	examine what a configuration permits	E4 configuration: the analytic unit of Definition 1.2.1
+E4 configuration	11040	31.1 A Selected Relation Within an Arrangement	31.1 A Selected Relation Within a Configuration	E4 configuration: the analytic unit of Definition 1.2.1 (heading)
+E4 configuration	11046	make the simultaneous arrangement the unit	make the simultaneous configuration the unit	E4 configuration: the analytic unit of Definition 1.2.1
+E4 configuration	11080	31.4 The Same Charge Pair in Different Arrangements	31.4 The Same Charge Pair in Different Configurations	E4 configuration: the analytic unit of Definition 1.2.1 (heading)
+E4 configuration	11082	Compare a second fixed arrangement with	Compare a second fixed configuration with	E4 configuration: the analytic unit of Definition 1.2.1
+E4 configuration	11148	The surrounding arrangement can alter	The surrounding configuration can alter	E4 configuration: the analytic unit of Definition 1.2.1
+E1 fixed point	11440	, since a fixed state woul	, since a fixed point woul	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	11500	(f'(r^{*})=-2	(f'(r_{*})=-2	B6 stationary radius: r_{*}, the first and most used form
+B notation	11500	r<r*\)	r<r_{*}\)	B6
+B notation	11500	r>r*\)	r>r_{*}\)	B6
+E3 restriction/constraint	11517	s can still omit a joint restriction. Every pair	s can still omit a joint constraint. Every pair	E3 restriction (limiting condition) -> constraint
+B notation	12868	Define exclusion \(E\) and coverage Cov by	Define exclusion \(E\) and coverage \(\mathrm{Cov}\) by (Definitions 13.1.1 and 13.1.2, applied to these indicators; in this chapter \(C\) names the complement)	C1 and A: Cov written as math, the reason it is not C stated, and the definitions it applies named
+B notation	12953	retains only (E,Cov).	retains only \((E,\mathrm{Cov})\).	C1
+E1 fixed point	13270	s are not fixed states.	s are not fixed points.	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+A repeated definition	13391	**Definition 43.2.1.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (entropy; first: 34.7.1)
+A repeated definition	13392	For a finite variable, define Shannon entropy in bits by	For a finite variable, entropy in bits (Definition 34.7.1; also called Shannon entropy) is	A: one definition per concept; the later one recalls the first
+E1 fixed point	13414	Probability one on one fixed word	Probability one on a single word	"E1: ""fixed"" here means held fixed, not a fixed point"
+A repeated definition	13613	**Definition 44.2.1.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (fiber; first: 20.5.1)
+A repeated definition	13614	The fiber over \(y\) is	The fiber over \(y\) (Definition 20.5.1) is	A: one definition per concept; the later one recalls the first
+A repeated definition	13622	**Definition 44.2.2.**	**Definition 44.2.1.**	A: renumbered after the recall
+A repeated definition	13625	**Result 44.2.3.**	**Result 44.2.2.**	A: renumbered after the recall
+E3 restriction/constraint	14393	ucture, measurements, or restrictions can be deci	ucture, measurements, or constraints can be deci	E3 restriction (limiting condition) -> constraint
+E1 fixed point	14569	unlimited information in one fixed word remain	unlimited information in one word of fixed length remain	"E1: ""fixed"" here means held fixed, not a fixed point"
+E1 fixed point	15055	ence is a fixed state for 	ence is a fixed point for 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	15241	corded. A fixed-state clai	corded. A fixed-point clai	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+A repeated definition	15250	**Definition 52.2.2.**	<DELETE-LINE>	A: one definition per concept; the later one recalls the first (Lyapunov stability; first: 24.7.1)
+A repeated definition	15251	An equilibrium \(p\) is Lyapunov stable when	Recall from Definition 24.7.1 that an equilibrium \(p\) is Lyapunov stable when	A: one definition per concept; the later one recalls the first
+A repeated definition	15279	Call \(p\) locally attracting when its basin contains a neighborhood of \(p\). Call it asymptotically stable when it is both Lyapunov stable and locally attracting. With the stated forward-existence assumptions, global asymptotic stability additionally requires its basin to be all of \(X\).	As in Definition 24.7.2, \(p\) is locally attracting when its basin contains a neighborhood of \(p\), and asymptotically stable when it is both Lyapunov stable and locally attracting. With the stated forward-existence assumptions, call \(p\) globally asymptotically stable when, in addition, its basin is all of \(X\).	A: one definition per concept; the later one recalls the first (52.3.2 keeps its label for global asymptotic stability, the new notion)
+E2 state carrier	15404	in the two-dimensional state space.	in the two-dimensional state carrier.	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+E2 state carrier	15473	53.3 EX07 in the Full State Space	53.3 EX07 in the Full State Carrier	E2 state carrier: the set of a model's states (Chapter 52 used both names) (heading)
+E1 fixed point	15712	es such a fixed value.	es such a fixed point.	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E2 state carrier	15844	within this phase-only state space.	within this phase-only state carrier.	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+E3 restriction/constraint	16340	 without a corresponding restriction on angular-	 without a corresponding constraint on angular-	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	16603	ation, or rate-of-change restriction is imposed.	ation, or rate-of-change constraint is imposed.	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	16625	 boundary gives the same restriction. Define	 boundary gives the same constraint. Define	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	16706	rough duration or energy restrictions, this argum	rough duration or energy constraints, this argum	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	17081	are different restrictions.	are different kinds of limit.	E3: a preference is not a constraint; the sentence names both
+E3 restriction/constraint	17119	get. No rate or duration restriction is imposed 	get. No rate or duration constraint is imposed 	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	17206	hile ceilings and action restrictions determine w	hile ceilings and action constraints determine w	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	17346	tered record, or binding restriction on later ac	tered record, or binding constraint on later ac	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	20062	For the quantum restriction,	For the quantum lower bound,	E3: the restriction meant here is the query lower bound
+Proof audit note (72.6.1)	20070	the event “output \(w\)” implies	the event “output \(w\)” implies, since outcome probabilities of two unit vectors differ by at most their distance,	Proof audit note 1 (Result 72.6.1): the implicit fact stated (the founder, 2026-11-19); proved in Lean as prob_diff_le
+B notation	21679	\boldsymbol\sigma=-pI+2\mu D,	\boldsymbol\sigma=-p\mathbf I+2\mu\mathsf D,	B4 stress law: as written in 80.1 (D also names the material derivative here)
+B notation	21681	D=\frac12\left(	\mathsf D=\frac12\left(	B4
+E3 restriction/constraint	21974	uld impose an additional restriction.	uld impose an additional constraint.	E3 restriction (limiting condition) -> constraint
+E1 fixed point	25029	A fixed word expr	A fixed point expr	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E3 restriction/constraint	25263	bout the incoming cue or restrictions excluding o	bout the incoming cue or constraints excluding o	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	25681	the restriction to the same kind	the same-kind constraint	E3
+E3 restriction/constraint	25703	The Same-Kind Restriction	The Same-Kind Constraint	E3 (heading 98.3)
+E3 restriction/constraint	25705	makes a significant restriction:	imposes a significant constraint:	E3
+E2 state carrier	25707	a family of state spaces.	a family of state carriers.	E2 state carrier (plural)
+E3 restriction/constraint	25719	The same-kind restriction also differ	The same-kind constraint also differ	E3 restriction (limiting condition) -> constraint
+E1 fixed point	25762	(s\). Its fixed states lie 	(s\). Its fixed points lie 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E3 restriction/constraint	25883	rmability. Its same-kind restriction asks what r	rmability. Its same-kind constraint asks what r	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	26437	t empty. It identifies a restriction on the rout	t empty. It identifies a constraint on the rout	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	27003	xed commitment, physical restriction, lack of au	xed commitment, physical constraint, lack of au	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	28320	The constraint, rather than a property	The restriction, rather than a property	E3: the complementary-pair restriction is sense (a); the next sentence named it differently
+E3 restriction/constraint	28530	r own terms. A numerical restriction, an unavail	r own terms. A numerical constraint, an unavail	E3 restriction (limiting condition) -> constraint
+E1 fixed point	28750	at each fixed input can fail	at each input held fixed can fail	"E1: ""fixed"" here means held fixed, not a fixed point"
+E1 fixed point	28785	inguish a fixed value: the	inguish a fixed point: the	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	29230	sensitivity persists at every fixed value of the other input.	sensitivity persists whatever value the other input is held at.	"E1: ""fixed"" here means held fixed, not a fixed point"
+E1 fixed point	29326	under fixed-input comparisons.	under comparisons at specified inputs.	"E1: ""fixed"" here means held fixed, not a fixed point"
+E2 state carrier	29418	through an unchanged state space.	through an unchanged state carrier.	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+E1 fixed point	29639	ed not be fixed states. A u	ed not be fixed points. A u	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E2 state carrier	29672	on a metric state space, let	on a state carrier with a declared metric, let	E2 state carrier: the set of a model's states (Chapter 52 used both names)
+E1 fixed point	30115	or only at each fixed input?	or only at each input held fixed?	"E1: ""fixed"" here means held fixed, not a fixed point"
+E3 restriction/constraint	30591	Some restrictions concern com	Some constraints concern com	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	30602	patibility. It loses the restriction selecting t	patibility. It loses the constraint selecting t	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	30612	, with no single-speaker restriction imposed on 	, with no single-speaker constraint imposed on 	E3 restriction (limiting condition) -> constraint
+E3 restriction/constraint	31385	additional amplitude restriction	additional amplitude constraint	E3
+E3 restriction/constraint	31385	Solving the restricted optimization requires a new argument or a corresponding restriction and	Solving the constrained optimization requires a new argument or a corresponding constraint and	E3
+A repeated definition	31636	Exclusion means that the restricted sets have no common member. Coverage means that their union equals the new carrier.	Exclusion (Definition 13.1.1) means that the restricted sets have no common member. Coverage (Definition 13.1.2) means that their union equals the new carrier.	A: one definition per concept; the later one recalls the first (129.3 applies 13.1.1-13.1.2)
+E3 restriction/constraint	31692	ne, omit a consequential restriction.	ne, omit a consequential constraint.	E3 restriction (limiting condition) -> constraint
+E1 fixed point	32084	er it has fixed states. A r	er it has fixed points. A r	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32109	te. Their fixed states diff	te. Their fixed points diff	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32117	\) has no fixed state. The	\) has no fixed point. The	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32121	n without fixed states” ide	n without fixed points” ide	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32121	clude the fixed states from	clude the fixed points from	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32125	ution and fixed states; the	ution and fixed points; the	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32197	bsence of fixed states. The	bsence of fixed points. The	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32296	ications; fixed states rema	ications; fixed points rema	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32303	X03 makes fixed-state qual	X03 makes fixed-point qual	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32310	\) has no fixed word and 	\) has no fixed point and 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32310	has eight fixed words and 	has eight fixed points and 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32321	 from the fixed value 1, w	 from the fixed point 1, w	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	32329	); \(R^{\mathrm{op}}(y,x)\	); \(R^{\smile}(y,x)\	B1 converse: R^\smile, the notation of Definition 15.4.1
+B notation	32334	s \((R^{\mathrm{op}})^{\ma	s \((R^{\smile})^{\ma	B1 converse: R^\smile, the notation of Definition 15.4.1
+B notation	32334	{op}})^{\mathrm{op}}=R\), 	{op}})^{\smile}=R\), 	B1 converse: R^\smile, the notation of Definition 15.4.1
+E1 fixed point	32403	 (2,1), a fixed word, a b	 (2,1), a fixed point, a b	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+D glossary and Appendix B	32615	| \(R\) | Relation; line reversal; resource bound | A shared letter supplies no shared mathematical role |	| \(R\) | Relation; line reversal; resource bound; with a subscript, the reciprocal map \(R_K\) | A shared letter supplies no shared mathematical role |	B/D Appendix B: symbols with more than one declared role
+D glossary and Appendix B	32619	| \(P\) | Predicate; probability notation; projector | An event, a truth-valued expression, and a linear operator require different arguments |	"| \(P\) | Predicate; probability notation; projector | An event, a truth-valued expression, and a linear operator require different arguments |
+| \(C\) | Coverage flag; six-bit complement map | A truth value and an operation on words are different objects |
+| \(\mathrm{Cov}\) | Coverage flag in Section 40.5, where \(C\) names the complement; covariance in Chapter 85 | A truth value and a statistic of two variables are different objects |"	B/D Appendix B: symbols with more than one declared role
+E3 restriction/constraint	32621	 types, units, parameter restrictions, and the or	 types, units, parameter constraints, and the or	E3 restriction (limiting condition) -> constraint
+E1 fixed point	32867	A fixed state alon	A fixed point alon	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32966	and their fixed-state test	and their fixed-point test	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	32989	and \(f\) fixed states, the	and \(f\) fixed points, the	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	33001	\(\rho_{K}(x)=K/x\)	\(R_K(x)=K/x\)	B2: the appendix used rho_K for the same family
+B notation	33002	 | \(R^{\mathrm{op}}(y,x)\	 | \(R^{\smile}(y,x)\	B1 converse: R^\smile, the notation of Definition 15.4.1
+E1 fixed point	33025	Its fixed inputs sati	Its fixed points sati	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33037	 types. A fixed-input comp	 types. A fixed-point comp	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33085	A fixed-state clai	A fixed-point clai	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33095	| Fixed state | \(	| Fixed point | \(	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33099	 the only fixed state on \	 the only fixed point on \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33099	on has no fixed state.	on has no fixed point.	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33107	and their fixed words	and their fixed points	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33122	n \(H\) | Fixed words | Or	n \(H\) | Fixed points | Or	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33129	\(2^{3}\) fixed words. \(C	\(2^{3}\) fixed points. \(C	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	33139	define \(\rho_{K}(x)=K/x\). Then \(\rho_{K}^{2}=\mathrm{id}\)	define \(R_K(x)=K/x\). Then \(R_K^{2}=\mathrm{id}\)	B2
+E1 fixed point	33139	 positive fixed value is \	 positive fixed point is \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	33144	(L\circ\rho_K\circ L^{-1})(y)	(L\circ R_K\circ L^{-1})(y)	B2
+E1 fixed point	33147	es 4. Its fixed value is t	es 4. Its fixed point is t	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	33152	(\rho_K\circ\rho_J)(x)	(R_K\circ R_J)(x)	B2
+B notation	33154	(\rho_J\circ\rho_K)(x)	(R_J\circ R_K)(x)	B2
+E1 fixed point	33198	h^{-1}\). Fixed states and 	h^{-1}\). Fixed points and 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33337	E.4 Fixed states and 	E.4 Fixed points and 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33341	| Map | Fixed words | Ex	| Map | Fixed points | Ex	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33356	ves eight fixed words.	ves eight fixed points.	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33364	\) has no fixed word: the	\) has no fixed point: the	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33388	cycles. A fixed word is c	cycles. A fixed point is c	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33402	number of fixed states is t	number of fixed points is t	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33420	cycles, a fixed word of i	cycles, a fixed point of i	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33420	 cycle. A fixed word of \	 cycle. A fixed point of \	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33431	resulting fixed-word coun	resulting fixed-point coun	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33500	For a fixed-state clai	For a fixed-point clai	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33500	bsence of fixed states. For	bsence of fixed points. For	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33515	target: a fixed state, a p	target: a fixed point, a p	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	33635	s \(r^{*}\). 	s \(r_{*}\). 	B6 stationary radius: r_{*}, the first and most used form
+B notation	33635	|z|=r^{*}\}\)	|z|=r_{*}\}\)	B6 stationary radius: r_{*}, the first and most used form
+B notation	33635	|z|-r^{*}|\).	|z|-r_{*}|\).	B6 stationary radius: r_{*}, the first and most used form
+B notation	33637	(t)=r^{*}\exp	(t)=r_{*}\exp	B6 stationary radius: r_{*}, the first and most used form
+E1 fixed point	33895	\) has no fixed input when	\) has no fixed point when	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33897	ver has a fixed input is t	ver has a fixed point is t	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+E1 fixed point	33975	d}\). Its fixed inputs are 	d}\). Its fixed points are 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+B notation	34080	t \(r^{*}=\sq	t \(r_{*}=\sq	B6 stationary radius: r_{*}, the first and most used form
+B notation	34080	u=r/r^{*}\), 	u=r/r_{*}\), 	B6 stationary radius: r_{*}, the first and most used form
+E1 fixed point	34327	enter and fixed value foll	enter and fixed point foll	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+D glossary and Appendix B	34365	rather than imposing one definition on every discipline.	rather than imposing one definition on every discipline. Where the book once used several names for one idea, the entry also gives the names the text now avoids.	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34375	can separate. [17.1–17.3; 101.3]	"can separate. [17.1–17.3; 101.3]
+
+Admissible — Admitted and satisfying the stated constraints of a problem, as in an admissible input, signal, or control. Admission declares membership in a carrier; admissibility adds the problem's constraints. [35.8; 47.2; 50.8]"	D glossary: the term used, the words the text avoids, and locators of the one definition (new entry)
+D glossary and Appendix B	34379	a bijective report only relabels them. [44.1–44.2]	a bijective report only relabels them. The atlas operation Aggregation and Thresholding uses this sense; the text avoids “coarse-graining”. [44.1–44.2]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34387	Attraction alone does not establish Lyapunov stability. [52.3; 52.5–52.7]	Attraction alone does not establish Lyapunov stability. [24.7; 52.3; 52.5–52.7]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34399	remain relative to that collection. [10.1–10.3]	remain relative to that collection. A state carrier is the carrier of a model's states, often called a state space elsewhere; the text keeps “state space” only for the quantum models of Chapters 67, 77, and 78. [10.1–10.3]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34413	A list of opposing values alone does not specify it. [31.1–31.2]	A list of opposing values alone does not specify it. The text uses “arrangement” only in its everyday sense; the analytic unit is a configuration. [1.2; 31.1–31.2]	D glossary: the term used, the words the text avoids, and locators of the one definition
+E1 fixed point	34415	preserves fixed states and 	preserves fixed points and 	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+D glossary and Appendix B	34419	does not by itself provide a route satisfying path constraints. [37.3–37.4; 50.4]	does not by itself provide a route satisfying path constraints. The text does not call a limiting condition a restriction; see Restriction. [37.3–37.4; 50.4]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34423	It is neither negation nor an action that reverses an event. [11.7–11.8; 126.7]	It is neither negation nor an action that reverses an event. Written \(R^{\smile}\). [11.7–11.8; 15.4; 21.2; 126.7]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34431	or adequate knowledge of every membership. [14.1; 126.5]	or adequate knowledge of every membership. [13.1; 14.1; 126.5]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34453	not an isolated symbol's intrinsic meaning or importance. [43.2–43.3; 43.10]	not an isolated symbol's intrinsic meaning or importance. Also called Shannon entropy. [34.7; 43.2–43.3; 43.10]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34459	both together give classical complementation. [14.1; 14.6]	both together give classical complementation. [13.1; 14.1; 14.6]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34465	An inverse image does not require an inverse function. [44.2; B.3]	An inverse image does not require an inverse function. [20.5; 44.2; B.3]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34473	each carrier creates a different fixed-object question. [D.1–D.3]	each carrier creates a different fixed-object question. The text uses this one term for states, words, values, and maps, not “fixed state”, “fixed word”, “fixed value”, or “fixed input”. [D.1–D.3]	D glossary: the term used, the words the text avoids, and locators of the one definition
+E1 fixed point	34485	hanged. A fixed state of a	hanged. A fixed point of a	E1 fixed point: the glossary's term (D.1-D.3); the text used five names
+D glossary and Appendix B	34559	it is not the general definition of a function inverse. [27.1–27.3; B.3]	it is not the general definition of a function inverse. The reciprocal map is written \(R_K(x)=K/x\). [18.5; 27.1–27.3; B.3]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34575	restriction does not require a rule sending every element of \(X\) into \(U\). [3.6; D.5]	restriction does not require a rule sending every element of \(X\) into \(U\). A condition limiting what is admitted is a constraint. [3.6; D.5]	D glossary: the term used, the words the text avoids, and locators of the one definition
+D glossary and Appendix B	34591	asymptotic stability adds local attraction. [52.2–52.3]	asymptotic stability adds local attraction. [24.7; 52.2–52.3]	D glossary: the term used, the words the text avoids, and locators of the one definition
+E5 aggregation	35158	Coarse-graining and Thresholding	Aggregation and Thresholding	E5 aggregation: the chapters' term (Chapter 44); the atlas named the same operation coarse-graining
+E5 aggregation	35174	Coarse-graining and Thresholding	Aggregation and Thresholding	E5 aggregation: the chapters' term (Chapter 44); the atlas named the same operation coarse-graining
+E5 aggregation	35178	Coarse-graining and Thresholding	Aggregation and Thresholding	E5 aggregation: the chapters' term (Chapter 44); the atlas named the same operation coarse-graining
+E5 aggregation	35376	Coarse-graining and Thresholding	Aggregation and Thresholding	E5 aggregation: the chapters' term (Chapter 44); the atlas named the same operation coarse-graining

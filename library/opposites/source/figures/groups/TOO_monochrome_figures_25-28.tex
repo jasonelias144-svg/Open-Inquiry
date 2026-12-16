@@ -1,0 +1,221 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\usepackage{pgfplots}
+\usepgfplotslibrary{fillbetween}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.43}
+\definecolor{palegray}{gray}{0.85}
+\definecolor{softgray}{gray}{0.925}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.27em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+
+% ------------------------------------------------------------
+\figurehead{25}{28}{The same matrix can lose its inverse}
+The expression of a transformation is not complete until its scalar arithmetic is declared. Consider the same written matrix in two fields:
+\[
+ M=\begin{pmatrix}1&1\\1&-1\end{pmatrix},\qquad
+ M\binom{x}{y}=\binom{x+y}{x-y}.
+\]
+\vspace{0.35cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\small}]
+ \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0,4.45) {OVER $\mathbb R$: TWO INPUTS REMAIN DISTINCT};
+ \node[draw,minimum width=2.55cm,minimum height=0.64cm] (r1) at (2.25,3.47) {$\binom10$};
+ \node[draw,minimum width=2.55cm,minimum height=0.64cm] (r2) at (2.25,2.57) {$\binom01$};
+ \node[draw,minimum width=2.55cm,minimum height=0.64cm] (s1) at (11.02,3.47) {$\binom11$};
+ \node[draw,minimum width=2.55cm,minimum height=0.64cm] (s2) at (11.02,2.57) {$\binom{1}{-1}$};
+ \draw[->,line width=1.05pt] (r1.east)--node[above] {$M$} (s1.west);
+ \draw[->,line width=1.05pt] (r2.east)--node[below] {$M$} (s2.west);
+ \node[font=\small,anchor=west] at (0.05,1.83) {$\det M=-2\ne0,\qquad M^{-1}=\frac12M.$};
+ \draw[palegray,line width=0.75pt] (0,1.22)--(13.25,1.22);
+ \node[font=\footnotesize\sffamily\bfseries,anchor=west] at (0,0.66) {OVER $\mathbb F_2$: TWO INPUTS COLLAPSE TO ONE OUTPUT};
+ \node[draw,minimum width=2.55cm,minimum height=0.64cm] (b1) at (2.25,-0.36) {$\binom10$};
+ \node[draw,minimum width=2.55cm,minimum height=0.64cm] (b2) at (2.25,-1.28) {$\binom01$};
+ \node[draw,minimum width=2.55cm,minimum height=0.76cm] (t1) at (11.02,-0.82) {$\binom11$};
+ \draw[->,line width=1.05pt] (b1.east)--node[above,pos=0.58] {$M_2$} (t1.west);
+ \draw[->,line width=1.05pt] (b2.east)--node[below,pos=0.58] {$M_2$} (t1.west);
+ \node[font=\small,anchor=west] at (0.05,-2.15) {$M_2=\begin{pmatrix}1&1\\1&1\end{pmatrix},\quad \det M_2=0,\quad M_2^2=0.$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.58cm}
+\begin{center}
+\fbox{\parbox{0.91\textwidth}{\small\centering
+ \textbf{Same notation, changed carrier:}\quad
+ $-1=1$ and $1+1=0$ in $\mathbb F_2$; therefore division by two cannot restore the two inputs.
+}}
+\end{center}
+\vspace{0.43cm}
+\capline{Reading the figure}\par
+Over the reals, the image of each basis vector is distinct and the map is invertible. Over the binary field, the two inputs have the same image. Restoring an input from the output is no longer possible for all inputs.
+\scope{These are two distinct linear maps defined by the stated scalar fields. The diagrams sample basis inputs; invertibility and singularity follow from the displayed determinants, not from the sample alone.}
+\xref{FIGURE 22: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 26: PRESERVATION IS NOT ALWAYS EQUIVALENCE}
+
+\newpage
+% ------------------------------------------------------------
+\figurehead{26}{29}{Preservation is not always equivalence}
+A bijection can preserve a chosen relation in the forward direction without reflecting all relations present in the target. Let $h$ be the identity bijection on two underlying labels, but change the order relation:
+\[
+ X=\{0,1\},\quad x\le_X y\iff x=y;\qquad
+ Y=\{0,1\},\quad 0<_Y 1.
+\]
+\vspace{0.38cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth]
+ \node[font=\footnotesize\sffamily\bfseries] at (2.73,4.2) {SOURCE: DISCRETE ORDER};
+ \node[font=\footnotesize\sffamily\bfseries] at (10.4,4.2) {TARGET: CHAIN ORDER};
+ \node[circle,draw=black,minimum size=0.98cm,font=\large] (x1) at (2.73,3.04) {$1$};
+ \node[circle,draw=black,minimum size=0.98cm,font=\large] (x0) at (2.73,0.72) {$0$};
+ \node[circle,draw=black,minimum size=0.98cm,font=\large] (y1) at (10.40,3.04) {$1$};
+ \node[circle,draw=black,minimum size=0.98cm,font=\large] (y0) at (10.40,0.72) {$0$};
+ \draw[->,line width=1.20pt] (y0.north)--node[right=0.25cm,fill=white] {$0<_Y1$} (y1.south);
+ \draw[->,line width=0.92pt,color=midgray] (x1.east) -- node[above,near start] {$h$} (y1.west);
+ \draw[->,line width=0.92pt,color=midgray] (x0.east) -- node[above,near start] {$h$} (y0.west);
+ \node[font=\small,align=center] at (2.73,-0.31) {$0$ and $1$ are\\incomparable};
+ \node[font=\small,align=center] at (10.4,-0.31) {The target has\\one additional comparison};
+\end{tikzpicture}
+\end{center}
+\vspace{0.48cm}
+\[
+ \underbrace{x\le_Xx'}_{\text{source relation}}
+ \Longrightarrow\underbrace{h(x)\le_Yh(x')}_{\text{target relation}}
+ \qquad\text{(preservation: true)},
+\]
+\[
+ \underbrace{h(0)\le_Yh(1)}_{\text{true}}
+ \not\Longrightarrow\underbrace{0\le_X1}_{\text{false}}
+ \qquad\text{(reflection: false)}.
+\]
+\vspace{0.45cm}
+\capline{Reading the figure}\par
+The gray horizontal arrows give a one-to-one correspondence between elements. The black vertical arrow is a relation available only in the target. Every source comparison survives, but the target admits a comparison that has no source counterpart.
+\scope{The absence of a vertical source edge denotes incomparability, not a failure of reflexivity. Diagrams use Hasse-cover conventions, omitting reflexive loops. An inverse bijection exists as a function but is not an order isomorphism.}
+\xref{FIGURE 25: THE SAME MATRIX CAN LOSE ITS INVERSE}
+\xref{CHAPTER 127: TRANSFERRING PATTERNS BETWEEN DOMAINS}
+
+\newpage
+% ------------------------------------------------------------
+\figurehead{27}{37}{The available repair depends on the boundary}
+Retain the Chapter 37 counterweight model. The \emph{budget} defines admission; the \emph{target ratio} defines success:
+\[
+ B_R=\{(a,b):a\ge1,\ b\ge1,\ a+b\le R\},\qquad
+ F_R=\{(a,b)\in B_R:a\le2b\}.
+\]
+\vspace{0.18cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ at={(0cm,0cm)},anchor=south west,
+ width=7.45cm,height=7.45cm,
+ xmin=0.8,xmax=4.30,ymin=0.8,ymax=4.30,
+ xtick={1,2,3,4},ytick={1,2,3,4},
+ axis lines=left,xlabel={$a$},ylabel={$b$},
+ tick label style={font=\footnotesize},label style={font=\small},
+ grid=major,major grid style={palegray},clip=false]
+ \addplot[fill=softgray,draw=none] coordinates {(1,1)(2,1)(2.666667,1.333333)(1,3)}\closedcycle;
+ \addplot[black,densely dashed,line width=0.92pt] coordinates {(1,1)(3,1)(1,3)}\closedcycle;
+ \addplot[black,line width=1.10pt] coordinates {(2,1)(2.666667,1.333333)};
+ \addplot[only marks,mark=*,black,mark size=2.0pt] coordinates {(3,1)};
+ \addplot[only marks,mark=square*,black,mark size=2.2pt] coordinates {(2,1)};
+ \draw[-{Stealth[length=2.6mm]},line width=1.45pt] (axis cs:2.91,1)--(axis cs:2.12,1);
+ \node[font=\scriptsize\sffamily,fill=white,inner sep=1pt] at (axis cs:1.52,2.05) {TARGET};
+ \node[font=\scriptsize,anchor=south west] at (axis cs:3.04,1.08) {start};
+ \node[font=\footnotesize\sffamily\bfseries] at (axis description cs:0.5,1.13) {$R=4$: REDUCE $a$};
+\end{axis}
+\begin{axis}[
+ at={(7.7cm,0cm)},anchor=south west,
+ width=7.45cm,height=7.45cm,
+ xmin=0.8,xmax=4.30,ymin=0.8,ymax=4.30,
+ xtick={1,2,3,4},ytick={1,2,3,4},
+ axis lines=left,xlabel={$a$},ylabel={$b$},
+ tick label style={font=\footnotesize},label style={font=\small},
+ grid=major,major grid style={palegray},clip=false]
+ \addplot[fill=softgray,draw=none] coordinates {(1,1)(2,1)(3.333333,1.666667)(1,4)}\closedcycle;
+ \addplot[black,densely dashed,line width=0.92pt] coordinates {(1,1)(4,1)(1,4)}\closedcycle;
+ \addplot[black,line width=1.10pt] coordinates {(2,1)(3.333333,1.666667)};
+ \addplot[only marks,mark=*,black,mark size=2.0pt] coordinates {(3,1)};
+ \addplot[only marks,mark=square*,black,mark size=2.2pt] coordinates {(3,1.5)};
+ \draw[-{Stealth[length=2.6mm]},line width=1.45pt] (axis cs:3,1.08)--(axis cs:3,1.41);
+ \node[font=\scriptsize\sffamily,fill=white,inner sep=1pt] at (axis cs:1.52,2.05) {TARGET};
+ \node[font=\scriptsize,anchor=south west] at (axis cs:3.04,1.03) {start};
+ \node[font=\footnotesize\sffamily\bfseries] at (axis description cs:0.5,1.13) {$R=5$: INCREASE $b$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{0.25cm}
+\begin{center}
+\fbox{\parbox{0.92\textwidth}{\small\centering
+ \textbf{Same starting state $(3,1)$; same target test $a\le2b$; different budgets.}\par
+ $R=4:\ (3,1)\to(2,1),\quad$ whereas $\quad R=5:\ (3,1)\to(3,\tfrac32)$.
+}}
+\end{center}
+\vspace{0.33cm}
+\capline{Reading the figure}\par
+The dashed triangles are budget-feasible configurations; the shaded portions also satisfy the target ratio. Both arrows remain within their respective budgets. Neither starts inside the target, so the repair condition is achieved at the endpoint, not at every intermediate state.
+\scope{Straight-line repairs are admitted under the stated coordinate-change repertoire. The panels use identical axes. A changed resource boundary alters available repairs without changing the target ratio.}
+\xref{FIGURE 21: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\xref{FIGURE 28: SEPARATE BOUNDS DO NOT GIVE JOINT REACHABILITY}
+
+\newpage
+% ------------------------------------------------------------
+\figurehead{28}{57}{Separate bounds do not give joint reachability}
+For Chapter 57's dimensionless double integrator, take $T=1$, $z(0)=v(0)=0$, and a measurable control $|u(t)|\le1$:
+\[
+ \dot z=v,\qquad \dot v=u,\qquad
+ V=v(1),\quad Z=z(1).
+\]
+The separate necessary bounds $|V|\le1$, $|Z|\le\tfrac12$ form the dashed rectangle. The exact reachable region is smaller:
+\[
+ |V|\le1,\qquad
+ \left|Z-\frac{V}{2}\right|\le\frac{1-V^2}{4}.
+\]
+\vspace{0.10cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ width=0.86\textwidth,height=9.0cm,
+ xmin=-1.25,xmax=1.25,ymin=-0.66,ymax=0.66,
+ xlabel={$V=v(1)$},ylabel={$Z=z(1)$},
+ xtick={-1,-0.5,0,0.5,1},ytick={-0.5,-0.25,0,0.25,0.5},
+ tick label style={font=\small},label style={font=\small},
+ axis lines=left,
+ grid=major,major grid style={palegray},clip=false,
+ every axis x label/.style={at={(axis description cs:0.56,-0.075)},anchor=north},
+ every axis y label/.style={at={(axis description cs:-0.065,0.56)},rotate=90,anchor=south}]
+ \addplot[name path=upper,draw=none,domain=-1:1,samples=101] {x/2+(1-x^2)/4};
+ \addplot[name path=lower,draw=none,domain=-1:1,samples=101] {x/2-(1-x^2)/4};
+ \addplot[softgray] fill between[of=upper and lower];
+ \addplot[black,line width=1.35pt,domain=-1:1,samples=101] {x/2+(1-x^2)/4};
+ \addplot[black,line width=1.35pt,domain=-1:1,samples=101] {x/2-(1-x^2)/4};
+ \addplot[midgray,densely dashed,line width=1.0pt] coordinates {(-1,-0.5)(1,-0.5)(1,0.5)(-1,0.5)(-1,-0.5)};
+ \addplot[only marks,mark=*,black,mark size=2.5pt] coordinates {(0,0.25)};
+ \addplot[only marks,mark=x,black,mark size=3.8pt,mark options={line width=1.3pt}] coordinates {(0,0.5)};
+ \node[font=\small,anchor=west,fill=white,inner sep=2.2pt] at (axis cs:0.12,0.56) {unreachable $(0,\frac12)$};
+ \node[font=\small,anchor=east,fill=white,inner sep=2.2pt] at (axis cs:-0.065,0.31) {reachable $(0,\frac14)$};
+ \node[font=\footnotesize\sffamily,align=center] at (axis cs:0.43,0.18) {EXACT\\REGION};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{0.13cm}
+\capline{Reading the figure}\par
+Each terminal coordinate separately lies inside its marginal bound. But that does not mean every combination of admissible coordinate values can be attained by one control history. At zero terminal velocity, the maximum position is $1/4$, not $1/2$.
+\scope{Exact finite-horizon terminal reachability for the specified double integrator with $T=1$, zero initial conditions, and controls $|u|\le1$. The dashed rectangle records necessary marginal bounds; the shaded region records jointly attainable pairs $(V,Z)$.}
+\xref{FIGURE 27: THE AVAILABLE REPAIR DEPENDS ON THE BOUNDARY}
+\xref{FIGURE 21: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\end{document}

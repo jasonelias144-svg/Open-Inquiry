@@ -1,0 +1,14 @@
+{
+  "precision_bits": 6,
+  "inputs": 16,
+  "adjacent_pairs": 15,
+  "min_adjacent_gap_units": 2,
+  "min_pair": [
+    15,
+    16
+  ],
+  "circular_seam_gap_units": 944,
+  "units_per_turn": 4096,
+  "intervals": "closed",
+  "every_interval_disjoint": true
+}

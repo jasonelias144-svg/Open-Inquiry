@@ -1,0 +1,29 @@
+Paper Boats
+A pipeline test book
+
+PART I — The pond
+
+The first afternoon is still.
+
+CHAPTER 1
+The launch
+
+1.1 Two boats
+
+The first boat travels twice as far as the second, so \(a=2b\).
+
+\[
+a+b=3b
+\]
+
+```mermaid
+flowchart TD
+  Dock --> Pond
+```
+
+APPENDIX A
+Notes
+
+A.1 Record
+
+The dock was the starting point for both boats.

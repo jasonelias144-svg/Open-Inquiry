@@ -1,0 +1,9 @@
+/usr/local/lib/python3.11/dist-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+Complete_Master: 1131 pages, 116 plates, all fonts embedded=True, minimum word inset=35.892pt
+Volume_I: 345 pages, 18 plates, all fonts embedded=True, minimum word inset=37.828pt
+Volume_II: 409 pages, 52 plates, all fonts embedded=True, minimum word inset=35.892pt
+Volume_III: 391 pages, 46 plates, all fonts embedded=True, minimum word inset=35.892pt
+FAIL: Complete_Master: words lie outside the 36-point inset
+FAIL: Volume_II: words lie outside the 36-point inset
+FAIL: Volume_III: words lie outside the 36-point inset

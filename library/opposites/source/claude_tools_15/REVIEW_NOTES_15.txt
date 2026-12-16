@@ -1,0 +1,97 @@
+Revision 15 review notes (Claude), letter proposals read in line order.
+- 1224: "A records red-marked cards" -> A is the set (rule: A before a verb in -s).
+- 8337: table cell "a" is a state, mark it (rule: a single-letter table cell is a letter).
+- 8976: "\(f:X\to X a\) total map" -> markup swallowed the article; repair.
+- 2225: "C remains the middle setting" -> check context.
+- Measure hole: 18 formulas in Master 13 swallowed the article that follows them ("\(f:X\to Y a\) total function",
+  "\(k=3, a\) start"); Revision 14 repaired one (10432) and missed 18. All remain in Master 14 draft. Repair.
+- Measure hole: words swallowed: 9779 \(xi=x_{i+3}\) (x_i), 18944 \(is1^n\), \(to2^n\), "1 \(0^n\)", 19000 \(by2^i\).
+- Measure hole: 13196 \(... log_{2}m\): my Revision 14 raw-word check ran only on changed lines. Run all checks book-wide.
+- Unicode √ inside formulas (\omega_{0}=√9.81, √(G/h)): prints without the bar; measure and replace with \sqrt.
+- Lost letter subscripts: 12065/12078/12092/12485 BR -> B_R, 12088 FR -> F_R; 12036/12042 xi, ci -> x_i, c_i;
+  12623 xi -> x_i; 11722 zj -> z_j; 12023 rn, In, Cn -> r_n, I_n, C_n.
+- Broken markup: 21697 μ∫U'η' \(dy=...\) dy; 21923 \(2\pi∫...\) dr; 24383 \(y_{A} = \mathcal F\)[mx] and \(...\)[x].
+- Compositions and products outside markup: CR CS RS SR RT TR CRS CP (hexagram operations), gh hk (group), ab cx ca kt iz mn uv LW AB.
+- Game choice labels C, D and profiles CC CD DC DD (EX20, 11985-12557, 27507-27511): labels, stay text.
+- 10402 "−i z̄" -> one formula \(-i\bar{z}\); 10471 "A Fourier construction" is the article.
+- 27634 "How am I meeting": pronoun I.
+- Convention: numbers, and lists, pairs and sets made only of numbers, stay text; anything with a letter is a formula.
+Reading review_other.txt (formulas, sets, predicates), lines 1-250:
+- Rule fix: a marked letter followed by -word or 's ("\(P\)-membership", "\(P\)'s") is already right: leave it.
+- Rule fix: entry labels R20.01 stay text; DOI strings stay text.
+- Rule fix: "~" means \sim in a formula (a~Aε^α); a lone symbol is its command (\dagger, \sim, \oplus).
+- Rule fix: m-by-n, y-to-next-x: mark both letters.
+- Rule fix: join a formula ending in a function name with its argument (−log 4, −ln \(t\geq1-t\)).
+- 13540 "sequence\(0\to1\to2\)": lost space. Measure words glued to markup.
+- 10561 "\to R\)" and 12991 "X=R^{2}": R for the reals inside markup. Measure R^{n}, "\to R", "over R".
+- 10447 R⁶ -> \mathbb{R}^{6}; 10469 F2[t], F2⁶ -> \mathbb{F}_{2}[t], \mathbb{F}_{2}^{6}.
+- 11576 Ci∩Cj -> C_{i}\cap C_{j}; 11591 C12,C23,C31 -> C_{12}... (and table cells 11595-11597).
+- 12623 "xi by 1−xi" -> x_{i}, 1-x_{i}.
+- 9624 "pairs([k],x)" -> "pairs \(([k],x)\)".
+- 10341 |⟨u,v⟩|/(||u|| ||v||) -> one formula.
+- 8520/8522 predicate arguments: names as \text{Sol}, events as \text{e1} (as the book's \text{Mira}).
+review_other.txt lines 251-560:
+- Rule: units in brackets "(m)", "(m/s)" and bare units "m/s" are units: test units before the letters-with-numbers class.
+- Rule: lists of signed numbers "+1,−1" stay text.
+- Rule: "\(Q_{N}\)'s", "\(T_{L}\)-transitivity", "\(h_{1}\)-fiber": leave.
+- Hand: 16803 "EX09'\(s |p|\leq b\)" -> "EX09's \(|p|\leq b\)"; 14915 "sqrt\((k)<1\)" -> "\(\sqrt{k}<1\)";
+  15329 "d(log \(r)/dt=...\)" -> one formula; 15530 "phase−π/2" -> "phase \(-\pi/2\)"; 15794 "Phases\((" -> "Phases \((";
+  16173 "point\((Z,V)" -> "point \((Z,V)"; 19053 "family{\(C_{n}\)}" -> "family \(\{C_{n}\}\)"; 16829 "length\(^{2}\cdot\)time" -> "length²·time";
+  17265 "modulo-2ⁿ" -> "modulo-\(2^{n}\)"; 17660 "√α-cut" -> "\(\sqrt{\alpha}\)-cut"; 17658 "(0,u]" -> "\((0,u]\)";
+  18800 "\(j=X\),Y,Z" -> "\(j=X,Y,Z\)"; 18963 q1q0, a1a0 -> q_{1}q_{0}, a_{1}a_{0}; 19007 "\(y_{n−1}\)…y0" -> "\(y_{n-1}\ldots y_{0}\)".
+review_other.txt lines 561-700:
+- Rule: a word glued to markup ("becomes\(...\)", "probability\(1/4\)", "use\(1/k\)", "classically:\(...\)") is a lost space: insert it.
+  Hand: 19523 "mixture(1/4)\(\sum_j...\)" -> "mixture \((1/4)\sum_j...\)"; 24390 "carrier'\(s -\pi/4\)" -> "carrier's \(-\pi/4\)";
+  19465 "basis(|w⟩,|r⟩)" -> "basis \((\lvert w\rangle,\lvert r\rangle)\)".
+- Rule: ⊄ is \not\subset; numbers with √ of a number ("1/√2", "(−1/√2,0,0)", "√2") are numbers: text.
+- Hand: 21156 "|↑>,|↓>" -> "\(\lvert\uparrow\rangle,\lvert\downarrow\rangle\)"; 21418 lone "=" between units stays.
+- Rule: a letter formula followed by a unit-vector formula joins: "−aF \(e_{z}\)" -> "\(-aF e_{z}\)" (book style "\(+a e_{x}\)").
+- Hand: 21614 "∫w \(dy=J\)" -> "\(\int w\,dy=J\)"; check 21587 result.
+review_other.txt lines 701-840:
+- Hand: 28055 "S∪{⊥}" -> "\(S\cup\{\bot\}\)", lone ⊥ there and 28058 -> \(\bot\) (the error marker).
+- Rule: a line opening with the blockquote marker ">" keeps it; lone < or > stays.
+- Hand: 30145/30146 "Person × Cue" -> "\(\mathrm{Person}\times\mathrm{Cue}\)"; 29835 "speaking\(/\)listening" -> "speaking/listening";
+  28955 "out\((u,\ell,w)\)" -> "\(\operatorname{out}(u,\ell,w)\)"; 29075 "whole\((a+b)\)" -> "\(\operatorname{whole}(a+b)\)";
+  30913 "∫U \(dy=J_{0}\)" -> "\(\int U\,dy=J_{0}\)".
+- Rule: bracketed note labels [A1], [F1], [C.3] stay text.
+review_other.txt lines 841-970:
+- Rule: 𝔽 is \mathbb{F}; half-open intervals "[0,∞)" keep both brackets.
+- Hand: 32143 "state\(/\)action" -> "state/action"; 32192 "2 m=200 cm" stays (units, Revision 14);
+  32296 "∃\(y\in X\) ∀\(x\in X:y=x\)" -> one formula; 32435 "∇\(q=...\), div \(u=0\), and curl \(u=...\)" -> \nabla q, \operatorname{div} u, \operatorname{curl} u.
+Letters from 10941 (review_letters2.txt):
+- EX20 choices C and D, and profiles CC, CD, DC, DD, are labels throughout (11985-12000, 12542-12560, 27500-27540): keep as text.
+- Rule: a citation mark ending a sentence (".[11] A polarizer") starts a sentence: 14055 A is the article.
+- Hand: 14795 "\(e_{n}=(-1)^n\) c" -> "\(e_{n}=(-1)^{n}c\)".
+- Hand: 15910 "into M \(\ddot{x} = R_{x}\)" -> "into \(M\ddot{x}=R_{x}\)"; 16077 A after ".[20]" is the article.
+- Hand: 17538 "A 1 means" is the article.
+- Rule: A at a sentence start before a capitalised word of three or more letters is the article (A Toffoli, A CNOT, A Fourier, A Cartesian).
+- Units named in tables and lists stay text: 20127-20132 "Coulomb, C", "Metre, m", "Newton, N", "N m²/C²"; 20363 "measured in C ... V ... N"; 20964 "| J |".
+- Broken formulas, letter beside markup: 20226 "\(a\varphi/(k_{e}\) q)", "\(a^{2}E/(k_{e}\) q)"; 20265 "Q \(E=...\)"; 20375 "\(-2k_e\) q \(e_{x}/a^{2}\)";
+  20825 "m \(\ddot{x}+kx=0\)"; 20868 "A \(\cos(...)+B \sin(...)\)"; 20702 "\(J=∫_(-h)^h\) U \(dy=2G_p\) \(h^{3}/(3\mu)\)".
+- Broken formulas, two markups side by side: 20273 "\(r_{i}'=R\) \(r_{i}+b\)"; 20375/20376 "\(2k_e\) \(q/a\)"; 20545 "\(+v\) \(e_{x}\)". Measure all "\) \(".
+- Check 20257 "[45]\)".
+- KEEP: "I Ching" (23037, 24510, 24523, 24525, 24740): I is part of the name.
+- KEEP: Contrapunctus labels I and IV in the music chapters (23917-24073, 25607): "In I, compare", "I's Alto", "I head".
+- KEEP: pronoun I in quoted questions (26381, 26403, 27478; also 27634).
+- KEEP: "Route A", "Route B" (24383-24390): labels.
+- Check: 25302/25303 table "| V |", "| X |" (Roman numerals of Parts?); 24023 "order of S".
+- Hand: 21577 "\(K=∫_V\) k dV" -> "\(K=\int_{V}k\,dV\)"; 22290 "\(N/m, c\) has units" -> "N/m, \(c\) has units";
+  22636 "\(k_{B}\) T times" -> "\(k_{B}T\) times"; 24357 "\(k_{f}\) t ṁ(t)" -> "\(k_{f}t\dot{m}(t)\)";
+  23479 "units \(N, N\cdot s, J\) and W" -> text units; 22796 "\(\beta/\nu=1, P\) has" -> "\(\beta/\nu=1\), \(P\) has".
+- Measures to add: ", X\)" (a letter swallowed after a comma), precomposed dotted letters outside markup (ṁ), "\) \(" adjacency, letter-space-markup.
+- KEEP: 25302 V, 25303 X (chapter numerals of the source).
+- KEEP pronoun I: 27670, 27743. KEEP 29778 "Part XII, A Living Method" (title), 29787 heading "A LIVING METHOD".
+- Hand: 30147 "Cue \(\times\) Cue" -> "\(\mathrm{Cue}\times\mathrm{Cue}\)" with 30145/30146.
+- KEEP 30465 "Chapter 125, A Worked", 30654 "Chapter 126, A Worked" (titles). Rule: closing quote after ? or . ends a sentence (31311, 31630).
+- Hand: 30885 "\(C_{X}(A)=X\setminus\) A" -> "\(C_{X}(A)=X\setminus A\)"; 32116 "v; Av" -> "\(v\); \(Av\)"; 32148 "\(\partial_t\) f; ḟ" -> "\(\partial_{t}f\); \(\dot{f}\)".
+Last part:
+- Hand: 32877 header "Cx | Rx | Sx | Tx" -> products; 32979 "Tᵈ" (superscript d); 33843 "\(N\cdot m^{2}/C^{2}\)" units in markup and "E has units \(N/C, \varphi\) has".
+- KEEP: appendix letters in the index tables 34264-34271 and 34358-34368; 34317 “A Mathematical Theory…” (title); 34333 "I's measure"; 34335 "I Ching"; 34417 "A GF(64)".
+Measures on the proposed file (m15a):
+- 70 formulas split by a space ("\(M\) \(\ddot{x}=...\)"): join them (one formula), with hand care at 20226, 20702, 20927, 21577, 21697, 22035, 22128, 32296.
+- Swallowed after a comma, new: 14968 "\(h=0, z\) remains" ; 34018 "\(g\circ f, f\) acts first".
+- Rule: a product of single letters with a Greek one (nπ, Δb, ρQ, λΔx, βk, ΔpQ) is a formula.
+- Lost blackboard letters: 10262, 10300, 10324 (x3), 10402, 10447, 10473 (x2), 10561, 11195, 12991: R and C are ℝ and ℂ.
+- Units typed as formulas (italic): 20131 "\(V=J/C\)", 20161 "\(N m/C=J/C\)", 20770/20906 "\(J\cdot s\)", 23439 "\((12,7) N\cdot m\)" x2,
+  23479, 30528/33843 "\(N\cdot m^{2}/C^{2}\)", 22290 -> upright text. (7882/7884 are already upright \mathrm: left.)
+- Hand: 12440 Kθ, vθ (check), 13911 "hatξ" -> \(\hat{\xi}\), 21772 "ω·n dA", 22035, 29348 "positive-μ".

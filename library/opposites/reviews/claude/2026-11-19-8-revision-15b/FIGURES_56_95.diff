@@ -1,0 +1,34 @@
+diff -ru orig/groups/TOO_monochrome_figures_101-104.tex new/groups/TOO_monochrome_figures_101-104.tex
+--- orig/groups/TOO_monochrome_figures_101-104.tex	2026-11-19 11:02:29.114522949 +0000
++++ new/groups/TOO_monochrome_figures_101-104.tex	2026-11-19 11:02:29.212105601 +0000
+@@ -158,7 +158,7 @@
+ \node[font=\footnotesize,gray] at (5.20,1.76) {$h=1$};
+ \node[font=\footnotesize,gray] at (6.80,.15) {$h=1$};
+ \node[font=\footnotesize,gray] at (9.13,.15) {$h=2$};
+-\draw[gray!65,densely dashed,line width=.8pt] (5.2,2.04)--(6.8,1.39);
++\draw[gray!65,densely dashed,line width=.8pt] (b.-30)--(c.150);
+ \node[font=\footnotesize,fill=white,inner sep=1pt] at (8.43,2.72) {same report $\ne$ same state};
+ \end{tikzpicture}
+ \end{center}
+diff -ru orig/groups/TOO_monochrome_figures_65-68.tex new/groups/TOO_monochrome_figures_65-68.tex
+--- orig/groups/TOO_monochrome_figures_65-68.tex	2026-11-19 11:02:29.114499967 +0000
++++ new/groups/TOO_monochrome_figures_65-68.tex	2026-11-19 11:03:47.682853721 +0000
+@@ -39,14 +39,14 @@
+   \draw[palegray,dashed] (\xx,4.53)--(\xx,1.69);
+   \fill (\xx,4.05) circle (2.6pt);
+   \draw[fill=white,line width=.9pt] (\xx,2.13) circle (2.6pt);
+-  \node[above=8pt] at (\xx,4.05) {$\p$};
+-  \node[below=5pt] at (\xx,4.05) {$\top$};
+-  \node[below=7pt] at (\xx,2.13) {$\bottom$};
++  \node[above=8pt,fill=white] at (\xx,4.05) {$\p$};
++  \node[below=5pt,fill=white] at (\xx,4.05) {$\top$};
++  \node[below=7pt,fill=white] at (\xx,2.13) {$\bottom$};
+  }
+  \node[anchor=west,font=\scriptsize\color{midgray}] at (1.15,.35) {Dots label the same positions in both descriptions.};
+  \draw[<->,line width=.8pt] (2.3,3.32)--node[fill=white,above,font=\scriptsize] {$x_1-x_0=1$} (5.4,3.32);
+  \draw[<->,line width=.8pt] (5.4,3.32)--node[fill=white,above,font=\scriptsize] {$x_2-x_1=1$} (8.5,3.32);
+- \draw[<->,line width=.8pt] (2.3,1.12)--node[fill=white,above,font=\scriptsize] {$x'_2-x'_0=2$} (8.5,1.12);
++ \draw[<->,line width=.8pt] (2.3,1.12)--node[fill=white,below,font=\scriptsize] {$x'_2-x'_0=2$} (8.5,1.12);
+ \end{tikzpicture}
+ \end{center}
+ \vspace{.03cm}

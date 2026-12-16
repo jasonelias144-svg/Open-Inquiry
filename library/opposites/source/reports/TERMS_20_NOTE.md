@@ -1,0 +1,3 @@
+SPDX-License-Identifier: CC0-1.0
+
+Method: extracted glossary headwords from Appendix I using the `Term — definition` convention. For each headword, counted its exact, case-insensitive phrase occurrences with word boundaries across the master; recorded up to three matching line numbers. Additional alternatives were taken from explicit `also called` forms, or from a small candidate lexicon based on recurring terms in the work. These candidates are **not** asserted to be interchangeable without editorial review: each alternative must retain the same carrier, intended sense and scope. The master was not changed by this audit.

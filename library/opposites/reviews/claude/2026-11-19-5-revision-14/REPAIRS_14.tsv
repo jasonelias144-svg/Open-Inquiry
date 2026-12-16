@@ -1,0 +1,104 @@
+line	reason	before (as the line read after the automatic steps)	after
+2614	a DOI set as mathematics	\(10.1016/S0019-9958(65)90241-X\)	10.1016/S0019-9958(65)90241-X
+8649	subscript lost	and s0, with codomain W0, is	and \(s_{0}\), with codomain \(W_{0}\), is
+9290	space lost	For example,16/x	For example, \(16/x\)
+9332	subscript lost	Solution from z0	Solution from \(z_{0}\)
+9335	subscript lost	\(e^t\) z0	\(e^{t}z_{0}\)
+9698	subscript lost	with x1 the bottom line and x6 the top line	with \(x_{1}\) the bottom line and \(x_{6}\) the top line
+9698	space lost	calculations,0 denotes	calculations, 0 denotes
+9700	subscript lost	(x1,x2,x3)	\((x_{1},x_{2},x_{3})\)
+9700	subscript lost	(x4,x5,x6)	\((x_{4},x_{5},x_{6})\)
+9789	space lost	For example,100001 is fixed by R;100100 is fixed by S;	For example, 100001 is fixed by R; 100100 is fixed by S;
+10236	blackboard letter lost; subscript lost	the real field R, the complex field C, and the binary field \(F2=\{0,1\}\). In F2,	the real field \(\mathbb{R}\), the complex field \(\mathbb{C}\), and the binary field \(\mathbb{F}_{2}=\{0,1\}\). In \(\mathbb{F}_{2}\),
+10240	subscript lost	vectors v1,…,vk	vectors \(v_{1},\ldots,v_{k}\)
+10345	blackboard letter lost	\(R^{2}\)	\(\mathbb{R}^{2}\)
+10349	subscript lost	| e1 and \(-e1\) |	| \(e_{1}\) and \(-e_{1}\) |
+10350	subscript lost	| e1 and e2 |	| \(e_{1}\) and \(e_{2}\) |
+10351	subscript lost	| e1 and \(e1+e2\) |	| \(e_{1}\) and \(e_{1}+e_{2}\) |
+10365	blackboard letter lost	\(C^{2}\)	\(\mathbb{C}^{2}\)
+10376	subscript lost	The pairs e0,e1 and \(e+\),\(e-\) are	The pairs \(e_{0},e_{1}\) and \(e_{+},e_{-}\) are
+10376	subscript lost	But ⟨e0,\(e+\rangle=1/\sqrt{2}\)	But \(\langle e_{0},e_{+}\rangle=1/\sqrt{2}\)
+10400	subscript lost	pair e1,e2 to (1,0),(1,1)	pair \(e_{1},e_{2}\) to \((1,0),(1,1)\)
+10412	subscript lost	basis e1,…,ek of E	basis \(e_{1},\ldots,e_{k}\) of E
+10412	v pulled into the subscript	\(v-P_{Ev}\)	\(v-P_{E}v\)
+10416	blackboard letter lost	\(R^{2}\)	\(\mathbb{R}^{2}\)
+10432	span broken in an earlier markup round; subscript and blackboard F lost	\(V2=F2^{6}, a\) six-dimensional	\(V_{2}=\mathbb{F}_{2}^{6}\), a six-dimensional
+10457	blackboard letter lost; subscript lost	\(x=110000, B(x,x)=1+1=0\) in F2.	\(x=110000\), \(B(x,x)=1+1=0\) in \(\mathbb{F}_{2}\).
+10463	subscript lost	\(B(C0,Ce1)=1\), since Ce1 has	\(B(C0,Ce_{1})=1\), since \(Ce_{1}\) has
+10471	blackboard letter lost	form \(C^{64}\)	form \(\mathbb{C}^{64}\)
+10471	blackboard letter lost	\to C\)	\to\mathbb{C}\)
+11256	blackboard letter lost	\(R^{2}\)	\(\mathbb{R}^{2}\)
+11358	subscript lost	the order x1,x2,x3.	the order \(x_{1},x_{2},x_{3}\).
+11378	subscript lost	fixing x1 and x2 requires	fixing \(x_{1}\) and \(x_{2}\) requires
+11493	subscript lost	scope {x1,x2,x3}.	scope \(\{x_{1},x_{2},x_{3}\}\).
+11501	subscript lost	coordinates w1,w2,w3.	coordinates \(w_{1},w_{2},w_{3}\).
+11533	subscript lost	Grouping (x1,x2,x3) as	Grouping \((x_{1},x_{2},x_{3})\) as
+11695	subscript lost	Rotate θ2 to zero.	Rotate \(\theta_{2}\) to zero.
+11892	subscript x lost	\(fx(a)=u\), \(fx(b)=v\), and \(fx(c)=t\)	\(f_{x}(a)=u\), \(f_{x}(b)=v\), and \(f_{x}(c)=t\)
+12153	blackboard letter lost	\(R^{2}\)	\(\mathbb{R}^{2}\)
+12347	subscript lost	initial e0,	initial \(e_{0}\),
+12386	subscript lost	sequence y0,...,yn,	sequence \(y_{0},\ldots,y_{n}\),
+12611	subscript lost	Write x1,...,x6 in	Write \(x_{1},\ldots,x_{6}\) in
+14200	space lost	Nature Neuroscience 14,217–223(2011),	Nature Neuroscience 14, 217–223 (2011),
+14458	kets written with >	\(|0>=(1,0)^T\) and \(|1>=(0,1)^T\), and write \(|ij>=|i>\otimes|j>\)	\(|0\rangle=(1,0)^{T}\) and \(|1\rangle=(0,1)^{T}\), and write \(|ij\rangle=|i\rangle\otimes|j\rangle\)
+14510	kets written with >	\(|00>\) and \(|11>\)	\(|00\rangle\) and \(|11\rangle\)
+14512	kets written with >	exchanges \(|00>\) with \(|11>\)	exchanges \(|00\rangle\) with \(|11\rangle\)
+14512	kets written with >	\(|\Phi+>\)	\(|\Phi^{+}\rangle\)
+14512	kets written with >	on \(|00>\) and \(|11>\)	on \(|00\rangle\) and \(|11\rangle\)
+14527	kets written with >; sqrt written as a word	\(|\Phi+>\) and \(|\Phi->=(|00>-|11>)/\operatorname{sqrt}(2)\)	\(|\Phi^{+}\rangle\) and \(|\Phi^{-}\rangle=(|00\rangle-|11\rangle)/\sqrt{2}\)
+15090	sqrt written as a word	\(r_{*}=sqrt(\mu/g)\)	\(r_{*}=\sqrt{\mu/g}\)
+15244	sqrt written as a word	\(r_{*}=sqrt(\mu/g)\)	\(r_{*}=\sqrt{\mu/g}\)
+17708	a DOI set as mathematics	\(10.1016/S0019-9958(65)90241-X\)	10.1016/S0019-9958(65)90241-X
+17914	space lost	\(a=0.2,b=0.8, U=0.6,V=0\),while	\(a=0.2\), \(b=0.8\), \(U=0.6\), \(V=0\), while
+18065	blackboard letter lost	In \(C^{3}\)	In \(\mathbb{C}^{3}\)
+18065	blackboard letter lost	Only in \(C^{2}\)	Only in \(\mathbb{C}^{2}\)
+18493	space lost	Mathematics 37(4)(1936),823–843.	Mathematics 37(4) (1936), 823–843.
+18493	space lost	here;no complete	here; no complete
+18495	space lost	Chapter 3,“Foundations II: Measurement and Evolution,”updated	Chapter 3, “Foundations II: Measurement and Evolution,” updated
+18986	subscript lost	b0,…,\(b_{n−1}\)	\(b_{0},\ldots,b_{n-1}\)
+19017	space lost	the interval\([-T,T]\). A window from\(-T-1\) through	the interval \([-T,T]\). A window from \(-T-1\) through
+19083	space lost	series 2,42(1936–37),230–265.	series 2, 42 (1936–37), 230–265.
+19319	a word set as mathematics; space lost	approximated \(within2^{−m}\) in time	approximated within \(2^{-m}\) in time
+19352	space lost	Development 17(6)(1973),525–532.	Development 17(6) (1973), 525–532.
+19354	space lost	Computing 26(5)(1997),1411–1473.	Computing 26(5) (1997), 1411–1473.
+19354	space lost	construction,63-page	construction, 63-page
+19505	a word set as mathematics; space lost	is 4, \(since2^4\)≡1 mod 15 and	is 4, since \(2^{4}\equiv1 \pmod{15}\) and
+19507	text set as mathematics; space lost	Use \(a16-s\)tate first register	Use a 16-state first register
+19567	space lost	because\(2^{2}\) \(mod15=4\)	because \(2^{2}\bmod 15=4\)
+19567	space lost	because\(2^{4}\) \(mod15=1\)	because \(2^{4}\bmod 15=1\)
+19571	a word set as mathematics; space lost	the \(value2^{r/2}=4\) is	the value \(2^{r/2}=4\) is
+19617	space lost	9605034v1,23 May 1996	9605034v1, 23 May 1996
+19619	space lost	9508027v2,25 January 1996	9508027v2, 25 January 1996
+19621	space lost	version 6,27 August 2026	version 6, 27 August 2026
+19785	a word set as mathematics; space lost	Schmidt \(rank2^m\).	Schmidt rank \(2^{m}\).
+19858	space lost	0804.3401v1,21 April	0804.3401v1, 21 April
+19860	space lost	0406196v5,18 June	0406196v5, 18 June
+19862	space lost	9701001v1,1 January	9701001v1, 1 January
+19864	space lost	§§13.2,20.2–20.3	§§13.2, 20.2–20.3
+20239	space lost	At\(+a\) \(e_{x}\),	At \(+a e_{x}\),
+20239	space lost	At\(-a\) \(e_{x}\),	At \(-a e_{x}\),
+20326	backslash of \parallel lost	\(F_{parallel} = F_{1←2}\cdot\hat{d} = k_{e}\) \(q_{1}q_{2}/r^{2}\)	\(F_{\parallel}=F_{1\leftarrow2}\cdot\hat{d}=k_{e}q_{1}q_{2}/r^{2}\)
+20326	backslash of \parallel lost	\(F_{x} = F_{parallel}(\hat{d})_x\)	\(F_{x}=F_{\parallel}(\hat{d})_{x}\)
+20772	plus sign pulled into the subscript	\(q_{\varepsilon} = q_{*+\varepsilon}\eta\)	\(q_{\varepsilon}=q_{*}+\varepsilon\eta\)
+21006	units set as mathematics	\(J\cdot m\)	J·m
+21035	blackboard letter lost	\(L^{2}(R^{3})\)	\(L^{2}(\mathbb{R}^{3})\)
+23727	space lost	notes 50,54 and 79–83	notes 50, 54 and 79–83
+23741	space lost	Härtel,1885	Härtel, 1885
+23915	space lost	Härtel,1885	Härtel, 1885
+24085	space lost	Härtel,1885	Härtel, 1885
+24120	space lost	Minor third,3 semitones	Minor third, 3 semitones
+24121	space lost	Minor tenth,15 semitones	Minor tenth, 15 semitones
+24122	space lost	Minor ninth,13 semitones	Minor ninth, 13 semitones
+24123	space lost	Major sixth,9 semitones	Major sixth, 9 semitones
+24124	space lost	Octave,12 semitones	Octave, 12 semitones
+24125	space lost	Major third,4 semitones	Major third, 4 semitones
+24141	span broken in an earlier markup round; space lost	The A3 begins at \(u=1, B3\) at \(u=1\)½ and C4 at \(u=2\). B3 occupies the interval[1½,2),	The A3 begins at \(u=1\), B3 at \(u=1\tfrac{1}{2}\) and C4 at \(u=2\). B3 occupies the interval \([1\tfrac{1}{2},2)\),
+24275	space lost	America 94(3),1218–1228(1993).	America 94(3), 1218–1228 (1993).
+24359	dot accent misplaced	\(\betȧ(t)\sin(\omega_m t)\)	\(\dot{\beta}(t)\sin(\omega_m t)\)
+24387	brackets under the root	\(0.5/\sqrt{[}1+(330/440)^{2}]=0.400\)	\(0.5/\sqrt{1+(330/440)^{2}}=0.400\)
+24388	brackets under the root	\(0.5/\sqrt{[}1+(550/440)^{2}]\approx0.312\)	\(0.5/\sqrt{1+(550/440)^{2}}\approx0.312\)
+24650	space lost	lengths 1,2,3,or 6.	lengths 1, 2, 3, or 6.
+24763	subscript joined to the marked name	\(F_{e}_{1}\)	\(F_{e_{1}}\)
+33646	subscript n+1 broken in an earlier markup round	\(e_{n+}_{1}=(1-k)e_{n}\) on ℝ,	\(e_{n+1}=(1-k)e_{n}\) on \(\mathbb{R}\),
+34378	the entry now has two authors and was revised on 19 May 2025	| Terence Parsons, “The Traditional Square of Opposition,” Stanford Encyclopedia of Philosophy |	| Terence Parsons and Graziana Ciola, “The Traditional Square of Opposition,” Stanford Encyclopedia of Philosophy (first published 1997; substantive revision 2025) |
+34380	the thesis has a DOI, which resolves to the same record	https://libra.unine.ch/entities/publication/e0a976e3-ed71-4c17-aeee-4370e4ea718c	https://doi.org/10.35662/unine-thesis-2116

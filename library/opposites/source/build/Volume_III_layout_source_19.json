@@ -1,0 +1,12 @@
+{
+  "revision": 19,
+  "edition": "Volume_III",
+  "counts": {
+    "short_tables_boxed": 107,
+    "display_leadins_joined": 235,
+    "table_leadins_kept": 71,
+    "display_continuations_joined": 10,
+    "long_tables_retained": 25
+  },
+  "generated_markdown_sha256": "3379e8937f686b0705f7ac0da34ca240ad3da6c553fe45198fc56a6d2db85060"
+}

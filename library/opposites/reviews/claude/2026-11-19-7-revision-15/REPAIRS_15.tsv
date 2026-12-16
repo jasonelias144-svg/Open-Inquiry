@@ -1,0 +1,139 @@
+line	before (after markup)	after	reason
+8530	\(f:X\to Y a\)	\(f:X\to Y\) a	an article swallowed into the formula before it (since Master 13)
+8976	\(f:X\to X a\)	\(f:X\to X\) a	an article swallowed into the formula before it (since Master 13)
+9624	pairs([k],x)	pairs \(([k],x)\)	a pair outside markup with a lost space
+9779	\(xi=x_{i+3}\)	\(x_{i}=x_{i+3}\)	a subscript lost as a plain letter (since Master 13)
+10262	over \(R\)	over \(\mathbb{R}\)	a blackboard letter lost: the reals or the complex numbers
+10300	Over \(R\)	Over \(\mathbb{R}\)	a blackboard letter lost: the reals or the complex numbers
+10324	In \(C\) viewed as a vector space over \(R\)	In \(\mathbb{C}\) viewed as a vector space over \(\mathbb{R}\)	a blackboard letter lost: the reals or the complex numbers
+10324	Viewed over \(C\)	Viewed over \(\mathbb{C}\)	a blackboard letter lost: the reals or the complex numbers
+10341	\(|\langle u,v\rangle|/(\|u\|\) \(\|v\|\))	\(|\langle u,v\rangle|/(\|u\|\,\|v\|)\)	one formula broken in pieces by earlier markup
+10402	involution on \(C\)	involution on \(\mathbb{C}\)	a blackboard letter lost: the reals or the complex numbers
+10447	\(R^{6}\)	\(\mathbb{R}^{6}\)	a blackboard letter lost: the reals or the complex numbers
+10469	\(F2[t]\)	\(\mathbb{F}_{2}[t]\)	the field with two elements
+10469	\(F2^{6}\)	\(\mathbb{F}_{2}^{6}\)	the field with two elements
+10473	completeness of \(R\) or \(C\)	completeness of \(\mathbb{R}\) or \(\mathbb{C}\)	a blackboard letter lost: the reals or the complex numbers
+10501	\(h:X\to Y a\)	\(h:X\to Y\) a	an article swallowed into the formula before it (since Master 13)
+10561	\to R\)	\to\mathbb{R}\)	a blackboard letter lost: the reals or the complex numbers
+10806	\(r*=√(\mu/g)\)	\(r^{*}=\sqrt{\mu/g}\)	the chapter writes r^{*}
+11195	\(y\in R\)	\(y\in\mathbb{R}\)	a blackboard letter lost: the reals or the complex numbers
+11288	\(\lambda\leq1, a\)	\(\lambda\leq1,\) a	an article swallowed into the formula before it (since Master 13)
+11576	\(Ci\cap Cj\)	\(C_{i}\cap C_{j}\)	a subscript lost as a plain letter (since Master 13)
+11591	\(C12,C23,C31\)	\(C_{12},C_{23},C_{31}\)	a subscript lost as a plain letter (since Master 13)
+11595	| C12 and C23 |	| \(C_{12}\) and \(C_{23}\) |	a subscript lost as a plain letter (since Master 13)
+11596	| C23 and C31 |	| \(C_{23}\) and \(C_{31}\) |	a subscript lost as a plain letter (since Master 13)
+11597	| C31 and C12 |	| \(C_{31}\) and \(C_{12}\) |	a subscript lost as a plain letter (since Master 13)
+11722	Each zj is	Each \(z_{j}\) is	a subscript lost as a plain letter (since Master 13)
+12023	stock rn and incoming amount In, with inflow available before withdrawal Cn.	stock \(r_{n}\) and incoming amount \(I_{n}\), with inflow available before withdrawal \(C_{n}\).	a subscript lost as a plain letter (since Master 13)
+12036	allocations xi with	allocations \(x_{i}\) with	a subscript lost as a plain letter (since Master 13)
+12036	costs ci,	costs \(c_{i}\),	a subscript lost as a plain letter (since Master 13)
+12042	terms ci xi must	terms \(c_{i}x_{i}\) must	a subscript lost as a plain letter (since Master 13)
+12065	belongs to BR exactly	belongs to \(B_{R}\) exactly	a subscript lost as a plain letter (since Master 13)
+12078	remain in BR.	remain in \(B_{R}\).	a subscript lost as a plain letter (since Master 13)
+12088	starts in FR,	starts in \(F_{R}\),	a subscript lost as a plain letter (since Master 13)
+12092	\(2\leq R<4, a\)	\(2\leq R<4,\) a	an article swallowed into the formula before it (since Master 13)
+12092	outside BR.	outside \(B_{R}\).	a subscript lost as a plain letter (since Master 13)
+12307	\(h:X\to Y a\)	\(h:X\to Y\) a	an article swallowed into the formula before it (since Master 13)
+12440	\(K\theta\)	\(K_{\theta}\)	a subscript lost as a plain letter (since Master 13)
+12440	\(v\theta\)	\(v_{\theta}\)	a subscript lost as a plain letter (since Master 13)
+12485	belong to BR.	belong to \(B_{R}\).	a subscript lost as a plain letter (since Master 13)
+12623	every bit xi by \(1-xi\)	every bit \(x_{i}\) by \(1-x_{i}\)	a subscript lost as a plain letter (since Master 13)
+12648	\(q:X\to V, a\)	\(q:X\to V,\) a	an article swallowed into the formula before it (since Master 13)
+12991	\(X=R^{2}\)	\(X=\mathbb{R}^{2}\)	a blackboard letter lost: the reals or the complex numbers
+13196	log_{2}m	\log_{2}m	a function name typed as letters inside a formula
+13200	\(B=(B_{1}\),...,\(B_{6}\))	\(B=(B_{1},\ldots,B_{6})\)	a tuple broken into pieces by earlier markup
+13283	(\(X_{1}\),\(X_{2}\))	\((X_{1},X_{2})\)	a tuple broken into pieces by earlier markup
+13811	\(q:X\to V, a\)	\(q:X\to V,\) a	an article swallowed into the formula before it (since Master 13)
+13911	centered at hatξ with	centered at \(\hat{\xi}\) with	an accent typed as a word
+14068	(\(Y_{c}\),\(Y_{s})=(A,0)\)	\((Y_{c},Y_{s})=(A,0)\)	a tuple broken into pieces by earlier markup
+14379	\(h:X\to Y a\)	\(h:X\to Y\) a	an article swallowed into the formula before it (since Master 13)
+14428	\(\varepsilon\geq0, a\)	\(\varepsilon\geq0,\) a	an article swallowed into the formula before it (since Master 13)
+14514	(\(I_{4}\pm\sigma_{x}\otimes\sigma_{x})/2\)	\((I_{4}\pm\sigma_{x}\otimes\sigma_{x})/2\)	one formula broken in pieces by earlier markup
+14795	\(e_{n}=(-1)^n\) \(c\)	\(e_{n}=(-1)^{n}c\)	one formula broken in pieces by earlier markup
+14839	\(k=3, a\)	\(k=3,\) a	an article swallowed into the formula before it (since Master 13)
+14903	\(s_{n}=(e_{n}\),\(e_{n−1}\))	\(s_{n}=(e_{n},e_{n-1})\)	a tuple broken into pieces by earlier markup
+14915	\(\mathrm{sqrt}(k)<1\)	\(\sqrt{k}<1\)	a function name typed as letters
+14917	\(k=0, a\)	\(k=0,\) a	an article swallowed into the formula before it (since Master 13)
+14968	\(h=0, z\) remains	\(h=0\), \(z\) remains	a letter swallowed into the formula before it
+15530	\(\mathrm{phase}-\pi/2\)	phase \(-\pi/2\)	a word glued to a formula
+15576	\(\Delta^{*}\)	\(\Delta_{*}\)	the chapter writes \Delta_{*}
+15585	\(\Delta^{*}\)	\(\Delta_{*}\)	the chapter writes \Delta_{*}
+15667	\(\theta=(\theta_{1}\),…,\(\theta_{N}\))	\(\theta=(\theta_{1},\ldots,\theta_{N})\)	a tuple broken into pieces by earlier markup
+15732	\(N\geq3, a\)	\(N\geq3,\) a	an article swallowed into the formula before it (since Master 13)
+16698	\(p_{0}=0, a\)	\(p_{0}=0,\) a	an article swallowed into the formula before it (since Master 13)
+16803	\(EX09's |p|\leq b\)	EX09's \(|p|\leq b\)	a word glued to a formula
+16829	\(\mathrm{length}^{2}\cdot\mathrm{time}\)	length²·time	units are upright text, as elsewhere in the book
+17265	\(\mathrm{modulo}-2^{n}\)	modulo-\(2^{n}\)	a word glued to a formula
+18759	(\(\rho_{A}\),\(\rho_{B}\))	\((\rho_{A},\rho_{B})\)	a tuple broken into pieces by earlier markup
+18944	the input \(is1^n\).	the input is \(1^{n}\).	a word swallowed into a formula (since Master 13)
+18944	produces 1 \(0^n\)	produces \(1\,0^{n}\)	the word 1 followed by n zeros, one formula
+18944	\(2^n-1\) \(to2^n\)	\(2^{n}-1\) to \(2^{n}\)	a word swallowed into a formula (since Master 13)
+18963	\(q1q0\)	\(q_{1}q_{0}\)	a subscript lost as a plain letter (since Master 13)
+18963	\(a1a0\)	\(a_{1}a_{0}\)	a subscript lost as a plain letter (since Master 13)
+19000	\(by2^i\)	by \(2^{i}\)	a word swallowed into a formula (since Master 13)
+19007	\(c_{n}\) \(y_{n−1}\ldots y0\)	\(c_{n}y_{n-1}\ldots y_{0}\)	one formula broken in pieces by earlier markup
+19053	\(\mathrm{family}\{C_{n}\}\)	family \(\{C_{n}\}\)	a word glued to a formula
+19418	\(a=(a_{00}\),\(a_{01}\),\(a_{10}\),\(a_{11}\))	\(a=(a_{00},a_{01},a_{10},a_{11})\)	a tuple broken into pieces by earlier markup
+19465	\(\operatorname{basis}(\lvert w\rangle,\lvert r\rangle)\)	basis \((\lvert w\rangle,\lvert r\rangle)\)	a word glued to a formula
+19523	\(\operatorname{mixture}(1/4)\sum_j|C_j\rangle\langle C_j|\)	mixture \((1/4)\sum_j|C_j\rangle\langle C_j|\)	a word glued to a formula
+19906	\(r({b})=	\(r(\{b\})=	set braces that do not print
+19906	\(r({b})\subseteq r(\varnothing\))	\(r(\{b\})\subseteq r(\varnothing)\)	set braces that do not print; a bracket outside its formula
+19993	E^{\perp}={0}	E^{\perp}=\{0\}	set braces that do not print
+20131	Volt, \(V=J/C\)	Volt, V = J/C	units are upright text, as elsewhere in the book
+20161	giving \(N m/C=J/C\)	giving N·m/C = J/C	units are upright text, as elsewhere in the book
+20226	\(a\varphi/(k_{e}\) \(q\))	\(a\varphi/(k_{e}q)\)	one formula broken in pieces by earlier markup
+20226	\(a^{2}E/(k_{e}\) \(q\))	\(a^{2}E/(k_{e}q)\)	one formula broken in pieces by earlier markup
+20702	\(J=∫_(-h)^h\) \(U\) \(dy=2G_p\) \(h^{3}/(3\mu)\)	\(J=\int_{-h}^{h}U\,dy=2G_{p}h^{3}/(3\mu)\)	one formula broken in pieces by earlier markup
+20770	units \(J\cdot s\)	units J·s	units are upright text, as elsewhere in the book
+20906	units \(J\cdot s\)	units J·s	units are upright text, as elsewhere in the book
+20927	\(\delta S+∫\sum_{a}\) \(Q_{a}\eta_{a}\) \(dt=0\)	\(\delta S+\int\sum_{a}Q_{a}\eta_{a}\,dt=0\)	one formula broken in pieces by earlier markup
+21315	div \(u=0\)	\(\operatorname{div} u=0\)	operator names outside the formula
+21364	div \(u_{0}=0\)	\(\operatorname{div} u_{0}=0\)	operator names outside the formula
+21577	\(K=∫_V\) \(k\) dV	\(K=\int_{V}k\,dV\)	one formula broken in pieces by earlier markup
+21589	ΔpQ	\(\Delta pQ\)	a product outside markup
+21610	ΔpQ	\(\Delta pQ\)	a product outside markup
+21614	\(\int w\) \(dy=J\)	\(\int w\,dy=J\)	one formula broken in pieces by earlier markup
+21673	\(\int W_{c}\) \(d\xi=4/3\)	\(\int W_{c}\,d\xi=4/3\)	one formula broken in pieces by earlier markup
+21697	\(\mu\int U'\eta'\) \(dy=G_{p}\int\eta\) dy.	\(\mu\int U'\eta'\,dy=G_{p}\int\eta\,dy\).	one formula broken in pieces by earlier markup
+21772	\(\Gamma_{C}=∫_S\) ω·n dA	\(\Gamma_{C}=\int_{S}\omega\cdot n\,dA\)	one formula broken in pieces by earlier markup
+21923	\(2\pi∫_{0}^\infty r\omega_z\) dr	\(2\pi\int_{0}^{\infty}r\omega_{z}\,dr\)	one formula broken in pieces by earlier markup
+21939	div \(u=-\alpha/2	\(\operatorname{div} u=-\alpha/2	operator names outside the formula
+22290	\(k\) has units \(N/m, c\) has units	\(k\) has units N/m, \(c\) has units	units are upright text, as elsewhere in the book
+22796	\(\beta/\nu=1, P\) has	\(\beta/\nu=1\), \(P\) has	a letter swallowed into the formula before it
+23439	\((12,7) N\cdot m\) and \((7,2) N\cdot m\)	(12,7) N·m and (7,2) N·m	units are upright text, as elsewhere in the book
+23479	have units \(N, N\cdot s, J\) and \(W\) respectively	have units N, N·s, J and W respectively	units are upright text, as elsewhere in the book
+24357	\(k_{f}\) \(t\) ṁ(t)	\(k_{f}t\dot{m}(t)\)	one formula broken in pieces by earlier markup
+24390	\(\mathrm{carrier}'s -\pi/4\)	carrier's \(-\pi/4\)	a word glued to a formula
+28055	\(S\cup\{^{\perp}\}\)	\(S\cup\{\bot\}\)	the error marker is \bot
+28055	| \(\perp\) |	| \(\bot\) |	the error marker is \bot
+28058	\(\perp\) otherwise	\(\bot\) otherwise	the error marker is \bot
+28955	records out \((u,\ell,w)\)	records \(\operatorname{out}(u,\ell,w)\)	a word glued to a formula
+29037	\(E\subseteq S a\)	\(E\subseteq S\) a	an article swallowed into the formula before it (since Master 13)
+29037	\(h:S\to Y a\)	\(h:S\to Y\) a	an article swallowed into the formula before it (since Master 13)
+29075	sum whole \((a+b)\)	sum \(\operatorname{whole}(a+b)\)	a word glued to a formula
+29348	positive-μ model	positive-\(\mu\) model	a letter outside markup
+29835	\(\mathrm{speaking}/\mathrm{listening}\)	speaking/listening	two words, not a formula
+30145	Person \(\times\) Cue	\(\mathrm{Person}\times\mathrm{Cue}\)	one formula broken in pieces by earlier markup
+30146	Person \(\times\) Cue	\(\mathrm{Person}\times\mathrm{Cue}\)	one formula broken in pieces by earlier markup
+30147	Cue \(\times\) Cue	\(\mathrm{Cue}\times\mathrm{Cue}\)	one formula broken in pieces by earlier markup
+30370	\(B\geq4, a\)	\(B\geq4,\) a	an article swallowed into the formula before it (since Master 13)
+30433	(1/2)eᵗ-1/4	(1/2)e^{t}-1/4	a Unicode superscript inside a formula
+30528	in \(N\cdot m^{2}/C^{2}\)	in N·m²/C²	units are upright text, as elsewhere in the book
+30913	\(\int U\) \(dy=J_{0}\)	\(\int U\,dy=J_{0}\)	one formula broken in pieces by earlier markup
+32059	| \(:=\); =; \(\neq\) |	| \(:=\); \(=\); \(\neq\) |	the sign table sets every sign as a formula
+32116	| \(v\); Av |	| \(v\); \(Av\) |	a product outside markup
+32143	\(\mathrm{state}/\mathrm{action}\)	state/action	two words, not a formula
+32148	| \(\partial_t\) \(f\); ḟ |	| \(\partial_{t}f\); \(\dot{f}\) |	one formula broken in pieces by earlier markup
+32296	\(\exists y\in X\) \(\forall x\in X:y=x\)	\(\exists y\in X\ \forall x\in X:y=x\)	one formula broken in pieces by earlier markup
+32415	\(u=(u_{x}\),\(u_{y}\),\(u_{z}\))	\(u=(u_{x},u_{y},u_{z})\)	a tuple broken into pieces by earlier markup
+32435	div \(u=0\), and curl \(u=0\). But div \(w=0\) while curl \(w=(0,0,2)\)	\(\operatorname{div} u=0\), and \(\operatorname{curl} u=0\). But \(\operatorname{div} w=0\) while \(\operatorname{curl} w=(0,0,2)\)	operator names outside the formula
+32877	| Cx | Rx | Sx | Tx |	| \(Cx\) | \(Rx\) | \(Sx\) | \(Tx\) |	products outside markup
+33246	=r*\exp(i\omega t)	=r^{*}\exp(i\omega t)	the appendix writes r^{*}
+33689	\(r*=√(\mu/g), u=r/r*\)	\(r^{*}=\sqrt{\mu/g}, u=r/r^{*}\)	the appendix writes r^{*}
+33843	\(k_{e}\) has units \(N\cdot m^{2}/C^{2}\). \(E\) has units \(N/C, \varphi\) has units J/C	\(k_{e}\) has units N·m²/C². \(E\) has units N/C, \(\varphi\) has units J/C	units are upright text, as elsewhere in the book
+34018	\(g\circ f, f\) acts	\(g\circ f\), \(f\) acts	a letter swallowed into the formula before it
+34106	\(f:X\to Y, a\)	\(f:X\to Y,\) a	an article swallowed into the formula before it (since Master 13)
+8607	sqrt(...)	\sqrt{...}	the square root written as the word sqrt
+8623	sqrt(...)	\sqrt{...}	the square root written as the word sqrt
+9108	sqrt(...)	\sqrt{...}	the square root written as the word sqrt
+15352	sqrt(...)	\sqrt{...}	the square root written as the word sqrt

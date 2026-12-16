@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-20",
+  "scope": "Four exact URLs still unconfirmed in Revision 19 reports/URL_RECHECK_19.tsv; not a recheck of every book URL.",
+  "rows": [
+    {
+      "url": "https://viva.pressbooks.pub/openmusictheory/chapter/species-counterpoint/",
+      "status": "not_confirmed",
+      "http_status": 403,
+      "web_reference": "turn746599367view0"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/216/216-h/216-h.htm",
+      "status": "not_confirmed",
+      "http_status": 503,
+      "web_reference": "turn746599367view1"
+    },
+    {
+      "url": "https://www.gutenberg.org/files/55108/55108-h/55108-h.htm",
+      "status": "not_confirmed",
+      "http_status": 503,
+      "web_reference": "turn746599367view2"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S001999586590241X",
+      "status": "not_confirmed",
+      "http_status": 403,
+      "web_reference": "turn746599367view3"
+    }
+  ],
+  "interpretation": "Retrieval errors do not establish broken links. No signed-in sessions or access-control workarounds were used.",
+  "follett": {
+    "url": "https://psychsafety.com/wp-content/uploads/2025/11/FollettConstructiveConflict.pdf",
+    "web_reference": "turn155514907view0",
+    "status": "primary_text_excerpt_retrieved_and_read",
+    "supports": "January 1925 conference attribution, 1973 Fox/Urwick collection metadata pp 1-20, library-window example.",
+    "limit": "Three-page excerpt only; full printed volume and its pagination were not independently audited."
+  }
+}

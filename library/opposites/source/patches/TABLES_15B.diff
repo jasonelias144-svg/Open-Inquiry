@@ -1,0 +1,28 @@
+--- TOO_retypeset_pipeline_15.py	2026-11-19 11:10:20.702517805 +0000
++++ TOO_retypeset_pipeline_15.py	2026-11-19 11:10:20.720689771 +0000
+@@ -258,7 +258,8 @@
+ \makeatother
+ \setlength{\parindent}{1.15em}
+ \setlength{\parskip}{0.16em}
+-\setlength{\tabcolsep}{2pt}
++\setlength{\tabcolsep}{6pt}
++\AddToHook{env/longtable/begin}{\small}
+ \renewcommand{\arraystretch}{1.1}
+ \setcounter{tocdepth}{0}
+ \setcounter{secnumdepth}{2}
+--- typeset_adjustments_15.py	2026-11-19 11:10:20.702544013 +0000
++++ typeset_adjustments_15.py	2026-11-19 11:10:20.720801810 +0000
+@@ -9,13 +9,5 @@
+  if n!=2 and p.name in ("Complete_Master.tex","Volume_II.tex"):
+   raise AssertionError((p,n))
+  s=s.replace(old,new)
+- # Convert the music entry overview to wrapped columns with visually distinct headings.
+- # No manuscript wording or contents are altered.
+- import re
+- pattern=r"\\begin\{longtable\}\[\]\{@\{\}llll@\{\}\}\n(?=\\toprule\\noalign\{\}\nMeasure of entry & Written voice & Starting pitch & Opening function)"
+- replacement=r"\begin{longtable}[]{@{}p{.22\linewidth}p{.17\linewidth}p{.18\linewidth}p{.33\linewidth}@{}}"+"\n"
+- s,n=re.subn(pattern,lambda m:replacement,s)
+- if p.name in ('Complete_Master.tex','Volume_II.tex') and n!=1:
+-  raise AssertionError(('music entry table not found',p,n))
+  p.write_text(s)
+  print(p.name,"measure headings divided:",n)

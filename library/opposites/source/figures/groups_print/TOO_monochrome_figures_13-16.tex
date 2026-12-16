@@ -1,0 +1,264 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.45}
+\definecolor{palegray}{gray}{0.87}
+\definecolor{softgray}{gray}{0.95}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\vspace{0.65em}\noindent\textit{Scope.} #1}
+\input{../style/too_figure_style.tex}
+\begin{document}
+
+% ------------------------------------------------------------
+\figurehead{23}{54}{Locking is not the same as stability}
+\noindent The two-oscillator phase model, with the chapter's assigned values $\omega_1=1.6$, $\omega_2=1.0$, and $K=0.5$, reduces to
+\[
+\dot\Delta=\delta-2K\sin\Delta=0.6-\sin\Delta,\qquad \Delta=\theta_1-\theta_2.
+\]
+\vspace{0.35cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ width=0.97\textwidth,height=8.2cm,
+ xmin=0,xmax=6.283185307, ymin=-0.58,ymax=2.10,
+ xlabel={$\Delta\quad\text{(radians)}$},
+ ylabel={$\dot\Delta$},
+ axis x line=bottom, axis y line=left,
+ xtick={0,0.6435011,1.5707963,2.4980915,3.1415927,4.712389,6.2831853},
+ xticklabels={$0$,$\Delta_s$,$\pi/2$,$\Delta_u$,$\pi$,$3\pi/2$,$2\pi$},
+ ytick={-0.4,0,0.6,1.6},
+ tick label style={font=\small},
+ major grid style={palegray},grid=major,
+ axis line style={black},
+ label style={font=\small},
+ clip=false,
+ ]
+ \addplot[black,very thick,domain=0:6.2831853,samples=440] {0.6-sin(deg(x))};
+ \addplot[only marks,mark=*,mark size=2.9pt,black] coordinates {(0.6435011,0)};
+ \addplot[only marks,mark=o,mark size=2.9pt,black,mark options={line width=1pt}] coordinates {(2.4980915,0)};
+ \draw[densely dashed,midgray] (axis cs:0.6435011,0)--(axis cs:0.6435011,1.72);
+ \draw[densely dashed,midgray] (axis cs:2.4980915,0)--(axis cs:2.4980915,1.72);
+ \node[font=\footnotesize,anchor=south west,align=left,fill=white,inner sep=2pt] at (axis cs:0.20,1.80) {\textbf{stable}\; $\Delta_s=\arcsin(0.6)$};
+ \node[font=\footnotesize,anchor=south west,align=left,fill=white,inner sep=2pt] at (axis cs:3.05,1.80) {\textbf{unstable}\; $\Delta_u=\pi-\Delta_s$};
+ \end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{0.1cm}
+\begin{center}
+\begin{tikzpicture}[x=1.15cm,y=1cm]
+ \node[font=\footnotesize\sffamily,anchor=east] at (-0.2,0) {relative-phase flow};
+ \draw[->,line width=0.9pt] (0,0)--(1.05,0);
+ \fill (1.28,0) circle (2.2pt);
+ \draw[<-,line width=0.9pt] (1.55,0)--(2.62,0);
+ \draw[line width=0.9pt,fill=white] (2.85,0) circle (2.2pt);
+ \draw[->,line width=0.9pt] (3.1,0)--(4.45,0);
+ \node[font=\scriptsize,anchor=north] at (1.28,-0.18) {$\Delta_s$};
+ \node[font=\scriptsize,anchor=north] at (2.85,-0.18) {$\Delta_u$};
+ \node[font=\scriptsize,anchor=west] at (4.65,0) {$\Delta$ increases};
+\end{tikzpicture}
+\end{center}
+\vspace{0.45cm}
+\capline{Reading the figure}\par
+The filled point attracts nearby relative phases. The open point is a fixed phase too, but nearby phases move away. At either exact fixed point both oscillators advance at the same instantaneous rate, even though their uncoupled natural frequencies differ. The common phase continues to advance.
+
+\scope{This is the chapter's sinusoidally coupled, phase-only model, not a universal law of coupled oscillators. Outside the plotted cycle the relative phase is periodic modulo $2\pi$.}
+
+\newpage
+% ------------------------------------------------------------
+\figurehead{50}{80}{One reflection, three different responses}
+\noindent In fully developed pressure-driven flow between stationary plates, let $\xi=y/h\in[-1,1]$. Normalize velocity, shear stress, and local dissipation by their positive reference magnitudes:
+\[
+\frac{U}{U_0}=1-\xi^2,\qquad
+\frac{\tau_{xy}}{G_ph}=-\xi,\qquad
+\frac{\varphi}{G_p^2h^2/\mu}=\xi^2.
+\]
+\vspace{0.5cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ at={(0cm,0cm)},anchor=south west,
+ width=5.05cm,height=7.0cm,
+ title={\sffamily\small Velocity},
+ xlabel={$\xi=y/h$},ylabel={$U/U_0$},
+ xmin=-1.08,xmax=1.08,ymin=-0.13,ymax=1.13,
+ xtick={-1,0,1},ytick={0,0.5,1},
+ axis lines=left,grid=major,major grid style={palegray},
+ tick label style={font=\scriptsize},title style={yshift=0.1cm},
+ ]
+ \addplot[black,very thick,domain=-1:1,samples=100] {1-x^2};
+ \end{axis}
+\begin{axis}[
+ at={(5.35cm,0cm)},anchor=south west,
+ width=5.05cm,height=7.0cm,
+ title={\sffamily\small Shear component},
+ xlabel={$\xi=y/h$},ylabel={$\tau_{xy}/(G_ph)$},
+ xmin=-1.08,xmax=1.08,ymin=-1.13,ymax=1.13,
+ xtick={-1,0,1},ytick={-1,0,1},
+ axis lines=left,grid=major,major grid style={palegray},
+ tick label style={font=\scriptsize},title style={yshift=0.1cm},
+ ]
+ \addplot[black,very thick,domain=-1:1,samples=100] {-x};
+ \end{axis}
+\begin{axis}[
+ at={(10.70cm,0cm)},anchor=south west,
+ width=5.05cm,height=7.0cm,
+ title={\sffamily\small Dissipation density},
+ xlabel={$\xi=y/h$},ylabel={$\varphi/(G_p^2h^2/\mu)$},
+ xmin=-1.08,xmax=1.08,ymin=-0.13,ymax=1.13,
+ xtick={-1,0,1},ytick={0,0.5,1},
+ axis lines=left,grid=major,major grid style={palegray},
+ tick label style={font=\scriptsize},title style={yshift=0.1cm},
+ ]
+ \addplot[black,very thick,domain=-1:1,samples=100] {x^2};
+ \end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{0.8cm}
+\begin{center}
+\fbox{\parbox{0.82\textwidth}{\centering
+\small Under $\xi\mapsto-\xi$: \quad $U$ is \emph{even}, \qquad $\tau_{xy}$ is \emph{odd}, \qquad $\varphi$ is \emph{even}.}}
+\end{center}
+\vspace{0.6cm}
+\capline{Reading the figure}\par
+At the center, speed is maximal, but shear and local dissipation vanish. At either wall, fluid speed vanishes, yet the magnitudes of shear and dissipation are maximal. The shear \emph{component} changes sign across the midplane; the tractions exerted by both stationary walls on the fluid oppose the streamwise flow.
+
+\scope{Exact profiles under the chapter's incompressible Newtonian, constant-viscosity, no-slip, fully developed plane-channel assumptions. The plots do not describe an entrance region or moving walls.}
+
+\newpage
+% ------------------------------------------------------------
+\figurehead{51}{81}{Reversal changes signs, not every observable}
+\noindent For the finite-core Rankine vortex, write $s=r/R_c\geq 0$ and $V=|U|>0$. Reverse the signed edge speed from $U=+V$ to $U=-V$ while retaining the same pressure boundary condition.
+\[
+\frac{v_\theta}{V}=\pm\begin{cases}s,&s\leq1\\s^{-1},&s\geq1,\end{cases}
+\qquad
+\frac{p-p_\infty}{\rho V^2}=\begin{cases}s^2/2-1,&s\leq1\\-1/(2s^2),&s\geq1.\end{cases}
+\]
+\vspace{0.45cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ at={(0,0)},anchor=south west,
+ width=7.5cm,height=8.0cm,
+ title={\sffamily\small Signed azimuthal velocity},
+ xlabel={$s=r/R_c$},ylabel={$v_\theta/V$},
+ xmin=0,xmax=3.1,ymin=-1.18,ymax=1.18,
+ xtick={0,1,2,3},ytick={-1,-0.5,0,0.5,1},
+ axis lines=left,grid=major,major grid style={palegray},
+ tick label style={font=\scriptsize},legend pos=north east,
+ legend style={font=\scriptsize,draw=none,fill=white},
+ ]
+ \addplot[black,very thick,domain=0:1,samples=80,forget plot] {x};
+ \addplot[black,very thick,domain=1:3.1,samples=100] {1/x};
+ \addlegendentry{$U=+V$}
+ \addplot[black,densely dashed,thick,domain=0:1,samples=80,forget plot] {-x};
+ \addplot[black,densely dashed,thick,domain=1:3.1,samples=100] {-1/x};
+ \addlegendentry{$U=-V$}
+ \draw[dotted,midgray] (axis cs:1,-1.17)--(axis cs:1,1.16);
+ \end{axis}
+\begin{axis}[
+ at={(8.0cm,0)},anchor=south west,
+ width=7.5cm,height=8.0cm,
+ title={\sffamily\small Pressure (both directions)},
+ xlabel={$s=r/R_c$},ylabel={$(p-p_\infty)/(\rho V^2)$},
+ xmin=0,xmax=3.1,ymin=-1.10,ymax=0.10,
+ xtick={0,1,2,3},ytick={-1,-0.5,0},
+ axis lines=left,grid=major,major grid style={palegray},
+ tick label style={font=\scriptsize},
+ ]
+ \addplot[black,very thick,domain=0:1,samples=100] {x^2/2-1};
+ \addplot[black,very thick,domain=1:3.1,samples=100] {-1/(2*x^2)};
+ \draw[dotted,midgray] (axis cs:1,-1.09)--(axis cs:1,0.08);
+ \end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{0.65cm}
+\begin{center}
+\fbox{\parbox{0.88\textwidth}{\centering
+\small $U\mapsto-U$ reverses $v_\theta$, $\omega_z$, and $\Gamma_C$; it preserves $p$ and the inward acceleration $-v_\theta^2\mathbf e_r/r$.}}
+\end{center}
+\vspace{0.55cm}
+\capline{Reading the figure}\par
+The vertical dotted lines mark the core boundary $s=1$. Solid and dashed velocity curves are opposite in sign; both rotation senses have the \emph{same} pressure curve. Neither the direction of rotation nor the sign of circulation can be inferred from this pressure profile alone.
+
+\scope{The sharp-core Rankine profile is an inviscid idealization. It is not an unforced, smooth stationary viscous solution across the core edge.}
+
+\newpage
+% ------------------------------------------------------------
+\figurehead{53}{82}{A vanishing displacement is not a node}
+\noindent A fixed-end string's second spatial mode is
+\[
+\frac{y(x,t)}{A}=\sin\!\left(\frac{2\pi x}{L_s}\right)\cos(\omega_2t),
+\qquad P_2=\frac{2\pi}{\omega_2}.
+\]
+\vspace{0.4cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[
+ at={(0cm,0cm)},anchor=south west,
+ width=5.05cm,height=7.0cm,
+ title={\sffamily\small $t=0$},
+ xlabel={$x/L_s$},ylabel={$y/A$},
+ xmin=-0.02,xmax=1.02,ymin=-1.18,ymax=1.18,
+ xtick={0,0.5,1},ytick={-1,0,1},
+ grid=major,major grid style={palegray},axis lines=left,
+ tick label style={font=\scriptsize},
+ ]
+ \addplot[black,very thick,domain=0:1,samples=120] {sin(deg(2*pi*x))};
+ \addplot[only marks,mark=*,mark size=2.1pt,black] coordinates {(0,0)(0.5,0)(1,0)};
+ \end{axis}
+\begin{axis}[
+ at={(5.35cm,0cm)},anchor=south west,
+ width=5.05cm,height=7.0cm,
+ title={\sffamily\small $t=P_2/4$},
+ xlabel={$x/L_s$},ylabel={$y/A$},
+ xmin=-0.02,xmax=1.02,ymin=-1.18,ymax=1.18,
+ xtick={0,0.5,1},ytick={-1,0,1},
+ grid=major,major grid style={palegray},axis lines=left,
+ tick label style={font=\scriptsize},
+ ]
+ \addplot[black,very thick,domain=0:1,samples=2] {0};
+ \addplot[only marks,mark=*,mark size=2.1pt,black] coordinates {(0,0)(0.5,0)(1,0)};
+ \end{axis}
+\begin{axis}[
+ at={(10.70cm,0cm)},anchor=south west,
+ width=5.05cm,height=7.0cm,
+ title={\sffamily\small $t=P_2/2$},
+ xlabel={$x/L_s$},ylabel={$y/A$},
+ xmin=-0.02,xmax=1.02,ymin=-1.18,ymax=1.18,
+ xtick={0,0.5,1},ytick={-1,0,1},
+ grid=major,major grid style={palegray},axis lines=left,
+ tick label style={font=\scriptsize},
+ ]
+ \addplot[black,very thick,domain=0:1,samples=120] {-sin(deg(2*pi*x))};
+ \addplot[only marks,mark=*,mark size=2.1pt,black] coordinates {(0,0)(0.5,0)(1,0)};
+ \end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{0.9cm}
+\begin{center}
+\fbox{\parbox{0.88\textwidth}{\centering
+\small Persistent spatial nodes: $x=0,\ L_s/2,\ L_s$.\quad At $t=P_2/4$, all points have $y=0$ \emph{at that instant}.}}
+\end{center}
+\vspace{0.65cm}
+\capline{Reading the figure}\par
+The same standing mode reverses its displacement profile after half a period. At a quarter period the entire string crosses the equilibrium line, but only the three marked positions remain at zero displacement for the complete motion. The zero-displacement instant instead has maximal total kinetic energy in the ideal mode.
+\[
+ A\sin(k_2x)\cos(\omega_2t)
+ =\frac A2\bigl[\sin(k_2x-\omega_2t)+\sin(k_2x+\omega_2t)\bigr].
+\]
+\scope{The identity decomposes the mode into counterpropagating components of a linear ideal string; those individual components do not separately obey both fixed-end conditions.}
+\end{document}

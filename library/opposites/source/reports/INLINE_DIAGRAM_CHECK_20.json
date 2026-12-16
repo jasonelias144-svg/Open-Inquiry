@@ -1,0 +1,141 @@
+{
+  "revision": 20,
+  "method": "Fixed section IDs by edition; generated and balanced-AUX boundary inventories; protected introductory paragraphs and drawings; compiled start/end page equality; actual PDF provenance search",
+  "editions": [
+    {
+      "edition": "Volume_I",
+      "expected_diagrams": [
+        "32.5",
+        "36.2"
+      ],
+      "compiled_boundary_count": 4,
+      "missing_generated_labels": [],
+      "extra_generated_labels": [],
+      "duplicate_generated_labels": [],
+      "missing_compiled_labels": [],
+      "extra_compiled_labels": [],
+      "duplicate_compiled_labels": [],
+      "split_diagrams": [],
+      "protected_block_inventory_matches": true,
+      "malformed_protected_blocks": [],
+      "escaped_or_visible_tex_provenance": false,
+      "visible_pdf_provenance": [],
+      "compiled_page_labels": {
+        "32.5": {
+          "start": "226",
+          "end": "226"
+        },
+        "36.2": {
+          "start": "250",
+          "end": "250"
+        }
+      },
+      "pdf_pages": 343,
+      "tex_sha256": "0c1abfba1c6a8479bf3d0210fc38869872ac09cb66d0f2f8c538439e8046f99c",
+      "aux_sha256": "21392dc52906ac73a4f5bc4402500bb05785864651ad01af6f41ae82a719eb01",
+      "pdf_sha256": "5b8a9e816dd96ce3d8db8d664b98329a24ca7b526358b3d1dd48acb5cf058744",
+      "pass": true
+    },
+    {
+      "edition": "Volume_II",
+      "expected_diagrams": [
+        "67.4",
+        "93.8"
+      ],
+      "compiled_boundary_count": 4,
+      "missing_generated_labels": [],
+      "extra_generated_labels": [],
+      "duplicate_generated_labels": [],
+      "missing_compiled_labels": [],
+      "extra_compiled_labels": [],
+      "duplicate_compiled_labels": [],
+      "split_diagrams": [],
+      "protected_block_inventory_matches": true,
+      "malformed_protected_blocks": [],
+      "escaped_or_visible_tex_provenance": false,
+      "visible_pdf_provenance": [],
+      "compiled_page_labels": {
+        "67.4": {
+          "start": "141",
+          "end": "141"
+        },
+        "93.8": {
+          "start": "355",
+          "end": "355"
+        }
+      },
+      "pdf_pages": 411,
+      "tex_sha256": "33994749f4e3f63ef78e1f61047902e002b33d99a0bd8b45c1680169173231fa",
+      "aux_sha256": "59fe18042bab47b6792421b75788794551e84ccb0e5fee8215329863f99a47e8",
+      "pdf_sha256": "4f27c2d07617a5582defb6d841b0d128f8e98924899ae0c3de64f293e13947ba",
+      "pass": true
+    },
+    {
+      "edition": "Volume_III",
+      "expected_diagrams": [],
+      "compiled_boundary_count": 0,
+      "missing_generated_labels": [],
+      "extra_generated_labels": [],
+      "duplicate_generated_labels": [],
+      "missing_compiled_labels": [],
+      "extra_compiled_labels": [],
+      "duplicate_compiled_labels": [],
+      "split_diagrams": [],
+      "protected_block_inventory_matches": true,
+      "malformed_protected_blocks": [],
+      "escaped_or_visible_tex_provenance": false,
+      "visible_pdf_provenance": [],
+      "compiled_page_labels": {},
+      "pdf_pages": 383,
+      "tex_sha256": "0d07023c6e9f40944fd2508b851cb92b0255078a9ae74c1df1adef90d4f0e2f4",
+      "aux_sha256": "bbe67aac03cf9c0cf5c3f5e16b20a90bc10e9797c4187ce8d9de5469b5762cf7",
+      "pdf_sha256": "fba3262f0a0a65c82244baaf2e3a952e82ffb0b420691e5f849e29791e19aed5",
+      "pass": true
+    },
+    {
+      "edition": "Complete_Master",
+      "expected_diagrams": [
+        "32.5",
+        "36.2",
+        "67.4",
+        "93.8"
+      ],
+      "compiled_boundary_count": 8,
+      "missing_generated_labels": [],
+      "extra_generated_labels": [],
+      "duplicate_generated_labels": [],
+      "missing_compiled_labels": [],
+      "extra_compiled_labels": [],
+      "duplicate_compiled_labels": [],
+      "split_diagrams": [],
+      "protected_block_inventory_matches": true,
+      "malformed_protected_blocks": [],
+      "escaped_or_visible_tex_provenance": false,
+      "visible_pdf_provenance": [],
+      "compiled_page_labels": {
+        "32.5": {
+          "start": "230",
+          "end": "230"
+        },
+        "36.2": {
+          "start": "254",
+          "end": "254"
+        },
+        "67.4": {
+          "start": "479",
+          "end": "479"
+        },
+        "93.8": {
+          "start": "693",
+          "end": "693"
+        }
+      },
+      "pdf_pages": 1123,
+      "tex_sha256": "0beeb2efd5887188cebe11eb14cf602b5c1085f7485157abd785d5f75822daeb",
+      "aux_sha256": "f8e4e291816e3c2c99116bfa3cae3e7cce7a3b201192a207555eca53ae42c8bb",
+      "pdf_sha256": "3e5e16f5940a1e92170330934db7e40b75555bc6de6840a436ab14de507b657d",
+      "pass": true
+    }
+  ],
+  "pass": true
+}

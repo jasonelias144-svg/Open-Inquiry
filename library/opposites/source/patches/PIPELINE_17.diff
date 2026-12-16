@@ -1,0 +1,36 @@
+diff -ru a/TOO_retypeset_pipeline_15.py b/TOO_retypeset_pipeline_15.py
+--- a/TOO_retypeset_pipeline_15.py	2026-11-19 18:33:59.252895530 +0000
++++ b/TOO_retypeset_pipeline_15.py	2026-11-19 18:33:59.265785556 +0000
+@@ -6,7 +6,7 @@
+ from pathlib import Path
+ import re, collections, subprocess, json, fitz, sys
+ ROOT=Path(__file__).resolve().parent
+-SRC=ROOT/'source/A_Mathematical_Theory_of_Opposites_Master_16.txt'
++SRC=ROOT/'source/A_Mathematical_Theory_of_Opposites_Master_17.txt'
+ OUT=ROOT/'build'
+ OUT.mkdir(exist_ok=True)
+ PLATES=ROOT/'assets/TOO_numbered_figures_public_08.pdf'
+diff -ru a/generate_machine_exports_15.py b/generate_machine_exports_15.py
+--- a/generate_machine_exports_15.py	2026-11-19 18:33:59.256415196 +0000
++++ b/generate_machine_exports_15.py	2026-11-19 18:33:59.266053648 +0000
+@@ -1,7 +1,7 @@
+ from pathlib import Path
+ import re,json,csv,collections,hashlib,difflib,statistics
+ R=Path(__file__).resolve().parent
+-master=(R/'source/A_Mathematical_Theory_of_Opposites_Master_16.txt').read_text()
++master=(R/'source/A_Mathematical_Theory_of_Opposites_Master_17.txt').read_text()
+ figs=json.loads((R/'atlas/source_figures_15.json').read_text())
+ figs.sort(key=lambda x:x['number'])
+ ops=json.loads((R/'atlas/figure_mapping_15.json').read_text())['operations']
+diff -ru a/qc_revision_15.py b/qc_revision_15.py
+--- a/qc_revision_15.py	2026-11-19 18:33:59.260361419 +0000
++++ b/qc_revision_15.py	2026-11-19 18:33:59.268281852 +0000
+@@ -3,7 +3,7 @@
+ import fitz,json,re,hashlib,subprocess
+ R=Path(__file__).resolve().parent
+ DOCS={'Complete':R/'build/Complete_Master.pdf','Volume_I':R/'build/Volume_I.pdf','Volume_II':R/'build/Volume_II.pdf','Volume_III':R/'build/Volume_III.pdf'}
+-report={'revision':16,'master_sha256':hashlib.sha256((R/'source/A_Mathematical_Theory_of_Opposites_Master_16.txt').read_bytes()).hexdigest(),'editions':{}}
++report={'revision':17,'master_sha256':hashlib.sha256((R/'source/A_Mathematical_Theory_of_Opposites_Master_17.txt').read_bytes()).hexdigest(),'editions':{}}
+ assert report['master_sha256']=='7ec9d6229daeac364e58dbd8f785496a57f060064b259cede76337e037c29ec7'
+ figloc={};figurepages=[]
+ for name,p in DOCS.items():

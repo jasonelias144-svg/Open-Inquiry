@@ -1,0 +1,184 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.80in]{geometry}
+\usepackage{amsmath,amssymb,mathtools,array}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{arrows.meta,calc,positioning,patterns}
+\pgfplotsset{compat=1.18}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.42}
+\definecolor{palegray}{gray}{0.80}
+\definecolor{softgray}{gray}{0.94}
+\definecolor{halfgray}{gray}{0.57}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.50em}
+\newcommand{\figurehead}[3]{{\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par\vspace{7pt}\hrule height 0.55pt\vspace{19pt}{\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.42em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.22em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% 85 ---------------------------------------------------------------
+\figurehead{76}{105}{Access does not extend an agreement}
+In the constructed Lina--Oren review, Oren can technically reach the requested excerpt \emph{and} wider notes. But the authorization covers comments on the excerpt only, within thirty minutes and without disclosure.
+\[
+T=\{E,N\},\qquad
+S=\{E\}\subsetneq T.
+\]
+\vspace{-0.08cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small}]
+  \fill[softgray] (1.05,0.75) rectangle (10.45,5.30);
+  \draw[black,line width=1.0pt] (1.05,0.75) rectangle (10.45,5.30);
+  \fill[white] (1.70,1.40) rectangle (5.65,4.60);
+  \draw[black,line width=1pt] (1.70,1.40) rectangle (5.65,4.60);
+  \node[font=\sffamily\bfseries\scriptsize] at (5.75,5.56) {TECHNICALLY REACHABLE $T$};
+  \node[font=\sffamily\bfseries\scriptsize] at (3.70,4.27) {AGREED MATERIAL $S$};
+  \node[draw=black,circle,minimum size=1.02cm,inner sep=0pt] at (3.68,2.89) {$E$};
+  \node[draw=midgray,dashed,circle,minimum size=1.02cm,inner sep=0pt] at (8.15,2.89) {$N$};
+  \node[font=\scriptsize,align=center] at (3.68,1.94) {$E$: two-page\\excerpt};
+  \node[font=\scriptsize,align=center] at (8.15,1.94) {$N$: wider notes};
+  \node[font=\scriptsize,align=center] at (8.15,4.04) {available access\\not permission};
+\end{tikzpicture}
+\end{center}
+\vspace{-0.10cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Agreement also constrains operations:} one review, at most thirty minutes; no disclosure; revision stays with Lina.}}\end{center}
+\capline{Reading the figure}\par
+The difference $T\setminus S=\{N\}$ captures a narrow fact: reachable material need not be material one is authorized to use. Rewriting wider notes, forwarding the excerpt, or extending the review would require separately justified terms rather than an automatic enlargement of $S$.
+\scope{Chapter 105.4--105.8, especially the stipulated Lina--Oren case. The sets represent document reachability and document authorization only; the separate time, use, and no-disclosure terms cannot be inferred from the inclusion diagram alone.}
+\xref{FIGURE 72: A REPRESENTED OPTION MAY NOT BE AVAILABLE}
+\xref{FIGURE 71: A TARGET CAN EXIST WITHOUT A PERMITTED REPAIR}
+\xref{FIGURE 19: A POSSIBLE STATE IS NOT YET A REACHABLE STATE}
+\newpage
+% 86 ---------------------------------------------------------------
+\figurehead{77}{106}{A rule can remove actions without changing payoffs}
+Retain the one-round payoff table, in participant order, while a stipulated coordinator changes which actions each participant can actually choose. A cell with a dashed outline is excluded by the rule, while its original payoff remains visible.
+\[
+P^r=A_1^r\times A_2^r;\quad
+A_i^0=\{C,D\},\quad A_1^1=\{C\},\ A_2^1=\{C,D\},\quad A_1^2=A_2^2=\{C\}.
+\]
+\vspace{-0.1cm}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\scriptsize}]
+\foreach \off/\nm/\sub in {0/{Original}/{four profiles},4.02/{Restrict 1}/{two profiles},8.04/{Restrict both}/{one profile}}{
+  \begin{scope}[shift={(\off,0)}]
+  \node[font=\sffamily\bfseries\small] at (1.70,4.65) {\nm};
+  \node[font=\scriptsize] at (1.70,4.28) {\sub};
+  \node at (1.3,3.94) {$C$};\node at (2.42,3.94) {$D$};
+  \node[font=\scriptsize] at (0.38,3.12) {$C$};\node[font=\scriptsize] at (0.38,2.02) {$D$};
+  \draw[black,line width=0.65pt] (0.77,1.52) rectangle (3.0,3.64);
+  \draw (0.77,2.58)--(3,2.58);\draw (1.885,1.52)--(1.885,3.64);
+  \node at (1.33,3.11) {$(3,3)$};\node at (2.44,3.11) {$(0,5)$};
+  \node at (1.33,2.05) {$(5,0)$};\node at (2.44,2.05) {$(1,1)$};
+  \end{scope}
+}
+% disallow row D for middle panel
+\draw[midgray,very thick,dashed] (4.80,1.54) rectangle (6.99,2.56);
+% disallow row D and col D final panel
+\draw[midgray,very thick,dashed] (8.82,1.54) rectangle (11.02,2.56);
+\draw[midgray,very thick,dashed] (9.94,2.60) rectangle (11.02,3.62);
+\node[font=\scriptsize,align=center] at (1.70,0.99) {$CC,CD,DC,DD$};
+\node[font=\scriptsize,align=center] at (5.72,0.99) {$CC,CD$};
+\node[font=\scriptsize,align=center] at (9.74,0.99) {$CC$};
+\draw[-{Stealth[length=2.5mm]},midgray,line width=1pt] (3.10,2.70)--(4.45,2.70);
+\draw[-{Stealth[length=2.5mm]},midgray,line width=1pt] (7.11,2.70)--(8.47,2.70);
+\end{tikzpicture}
+\end{center}
+\vspace{-0.14cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Restriction changes the feasible profile set, not the payoff table.} Only the third rule leaves $CC$ as an available outcome.}}\end{center}
+\capline{Reading the figure}\par
+Dashed outlines indicate excluded cells. Under the middle rule, participant 2 still prefers $D$ to $C$ when participant 1 is fixed at $C$ ($5>3$). Under the last rule neither modeled participant can select $D$. Even if an outcome benefits both relative to $DD$, that fact alone cannot authorize the coordinator's restriction.
+\scope{Chapter 106.6--106.8. The coordinator's power to enforce actual restrictions is an additional stipulation. The two payoffs omit who sets rules, enforces them, bears their costs, or has legitimate authority to do so.}
+\xref{CHAPTER 108.5: CONFLICTING INDIVIDUAL MAXIMA NEED A SHARED COMPARISON}
+\xref{FIGURE 73: FUTURE CONSEQUENCES CAN REVERSE AN INCENTIVE}
+\xref{FIGURE 76: ACCESS DOES NOT EXTEND AN AGREEMENT}
+\newpage
+% 87 ---------------------------------------------------------------
+\figurehead{78}{107}{An earlier arrival need not leave a larger reserve}
+At $R=5$, two stipulated repairs start from $(a,b)=(3,1)$. Plan $A$ adds to $b$; plan $B$ reduces $a$. They have different target-arrival times and different resource totals after arrival.
+\[
+A(t)=(3,1+\min(t,\tfrac12)),\qquad B(t)=(3-\min(t,1),1),\qquad
+q(t)=a(t)-2b(t)\le0\text{ at target.}
+\]
+\vspace{-0.32cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=12.3cm,height=5.5cm,xmin=0,xmax=1.17,ymin=-0.17,ymax=1.12,
+ xlabel={$t$ (model time)},ylabel={$q=a-2b$},
+ xtick={0,0.5,0.75,1},xticklabels={$0$,$1/2$,$3/4$,$1$},
+ ytick={0,0.5,1},axis lines=left,grid=major,grid style={draw=palegray,line width=0.35pt},
+ legend style={at={(0.5,1.08)},anchor=south,draw=none,fill=none,font=\scriptsize,legend columns=2},legend cell align=left,
+ ticklabel style={font=\scriptsize},label style={font=\small}]
+ \addplot[black,very thick] coordinates {(0,1) (0.5,0) (1.17,0)};
+ \addlegendentry{Plan $A$: arrival $t=1/2$}
+ \addplot[midgray,very thick,dashed] coordinates {(0,1) (1,0) (1.17,0)};
+ \addlegendentry{Plan $B$: arrival $t=1$}
+ \addplot[black,densely dotted,domain=0:1.17]{0};
+ \draw[black,densely dotted] (axis cs:0.75,-0.15)--(axis cs:0.75,1.12);
+ \node[font=\scriptsize,anchor=south west,fill=white] at (axis cs:0.76,0.30) {deadline $3/4$};
+\end{axis}
+\end{tikzpicture}
+\vspace{-0.25cm}
+\begin{tikzpicture}
+\begin{axis}[width=12.3cm,height=4.0cm,xmin=0,xmax=1.17,ymin=2.65,ymax=5.05,
+ xlabel={$t$ (model time)},ylabel={$a+b$},
+ xtick={0,0.5,0.75,1},xticklabels={$0$,$1/2$,$3/4$,$1$},
+ ytick={3,3.5,4,4.5},axis lines=left,grid=major,grid style={draw=palegray,line width=0.35pt},
+ ticklabel style={font=\scriptsize},label style={font=\small}]
+ \addplot[black,very thick,domain=0:0.5]{4+x};\addplot[black,very thick,domain=0.5:1.17]{4.5};
+ \addplot[midgray,very thick,dashed,domain=0:1]{4-x};\addplot[midgray,very thick,dashed,domain=1:1.17]{3};
+ \node[font=\scriptsize,anchor=south west] at (axis cs:0.63,4.65) {A: $9/2$};
+ \node[font=\scriptsize,anchor=west,fill=white,inner sep=2pt] at (axis cs:0.84,3.43) {B: $3$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.30cm}
+\capline{Reading the figure}\par
+At $t=3/4$, plan $A$ is already holding in the target while $B$ still violates the ratio. At $t=1$, both qualify, but $B$ uses fewer resources; $A$ retains $a=3$. The diagram compares these two routes, not every possible repair.
+\scope{Chapter 107.3--107.5. Assumes one unit of coordinate change per time unit, holding after arrival, $R=5$, and no disturbances or holding cost. The initial state violates the target ratio, so neither route satisfies the complete target throughout the transition.}
+\xref{FIGURE 9: THE AVAILABLE REPAIR DEPENDS ON THE BOUNDARY}
+\xref{FIGURE 27: ONE UNCERTAINTY GROWTH, TWO DIFFERENT DEADLINES}
+\xref{FIGURE 75: TWO RESERVES ARE NOT ONE MEASURE OF SUCCESS}
+\newpage
+% 88 ---------------------------------------------------------------
+\figurehead{79}{108}{Equal total shortfall does not allocate the same loss}
+Under the original requirements $a,b\ge1$, any arrangement has $a+b\ge2$. At $R=3/2$ no such arrangement exists. If the lower bounds are instead treated as \emph{unmet targets}, the revised partial-allocation problem admits several equal-sum shortfalls.
+\[
+d_a=\max(0,1-a),\quad d_b=\max(0,1-b),\quad
+d_a+d_b\ge2-(a+b)\ge\tfrac12.
+\]
+\vspace{-0.20cm}
+\begin{center}
+\begin{tikzpicture}
+\begin{axis}[width=11.4cm,height=9.3cm,xmin=-0.055,xmax=0.73,ymin=-0.055,ymax=0.73,
+ xlabel={$d_a$ (unmet amount of $a$)},ylabel={$d_b$ (unmet amount of $b$)},
+ xtick={0,0.25,0.5},xticklabels={$0$,$1/4$,$1/2$},
+ ytick={0,0.25,0.5},yticklabels={$0$,$1/4$,$1/2$},
+ grid=major,grid style={draw=palegray,line width=0.38pt},axis lines=left,
+ ticklabel style={font=\small},label style={font=\small},clip=false]
+ \addplot[black,very thick,domain=0:0.5]{0.5-x};
+ \addplot[only marks,mark=o,mark size=3pt,black,very thick] coordinates {(0,0)};
+ \node[font=\scriptsize,anchor=south west,align=left,fill=white,inner sep=2pt] at (axis cs:0.025,0.035) {zero loss:\\not possible at $R=3/2$};
+ \addplot[only marks,mark=*,mark size=2.7pt,black] coordinates {(0.5,0) (0,0.5)};
+ \addplot[only marks,mark=*,mark size=2.7pt,midgray] coordinates {(0.25,0.25)};
+ \node[font=\scriptsize,anchor=west,fill=white,inner sep=2pt,align=left] at (axis cs:0.525,0.115) {$(a,b)=(1/2,1)$};
+ \node[font=\scriptsize,anchor=south west,inner sep=2pt,align=left] at (axis cs:0.02,0.55) {$(a,b)=(1,1/2)$};
+ \node[font=\scriptsize,anchor=south west,fill=white,inner sep=2pt,align=left] at (axis cs:0.27,0.275) {$(a,b)=(3/4,3/4)$};
+ \node[font=\scriptsize,anchor=west,inner sep=2pt] at (axis cs:0.32,0.62) {$d_a+d_b=1/2$};
+\end{axis}
+\end{tikzpicture}
+\end{center}
+\vspace{-0.14cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{The same numerical sum records different distributions.} Each marked filled point reaches the smallest possible total shortfall $1/2$.}}\end{center}
+\capline{Reading the figure}\par
+All three marked partial allocations satisfy $a,b\ge0$, $a\le2b$, and $a+b\le3/2$, but none satisfies the original unit lower bounds. A shared numerical shortfall does not establish equal harm, permission to impose it, or agreement among affected participants.
+\scope{Chapter 108.2--108.4. This is a revised endpoint comparison, not a valid repair from $(3,1)$ at the smaller budget. The line is a necessary lower bound; only the three marked examples are asserted feasible here.}
+\xref{FIGURE 8: EVERY PAIR CAN WORK WHILE THE WHOLE CANNOT}
+\xref{FIGURE 71: A TARGET CAN EXIST WITHOUT A PERMITTED REPAIR}
+\xref{FIGURE 75: TWO RESERVES ARE NOT ONE MEASURE OF SUCCESS}
+\end{document}

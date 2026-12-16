@@ -1,0 +1,86 @@
+[
+  {
+    "id": "thread",
+    "family": "loom-table",
+    "topic": "A visitor takes the shuttle.",
+    "pause": "Let me try this row alone. I’ll call you if I lose the thread.",
+    "invite": "Would you ask me which thread I want to try first?"
+  },
+  {
+    "id": "street",
+    "family": "map-desk",
+    "topic": "A neighbor is looking over a drawing of their block.",
+    "pause": "I want a minute to trace the street in my head without talking.",
+    "invite": "I want to tell you about this street. Give me a question to get started."
+  },
+  {
+    "id": "knead",
+    "family": "bread-circle",
+    "topic": "A new baker is handling the dough.",
+    "pause": "Just watch for the next minute, please; talking puts me off my rhythm.",
+    "invite": "I’ve found my rhythm. Tell me one thing to pay attention to in the dough."
+  },
+  {
+    "id": "record",
+    "family": "listening-booth",
+    "topic": "An oral historian is listening to a family recording.",
+    "pause": "That voice takes me back. Could we just listen together for a while?",
+    "invite": "That voice takes me back. Ask me who was sitting at that table."
+  },
+  {
+    "id": "words",
+    "family": "translation-club",
+    "topic": "A visitor reads two translations.",
+    "pause": "Give me a little space to hear both versions in my head.",
+    "invite": "I’m ready to compare them with you. Which word would you start with?"
+  },
+  {
+    "id": "pencil",
+    "family": "chimes",
+    "topic": "Two players are choosing the next clue.",
+    "pause": "Hold your thought. I want to finish my clue before I hear another.",
+    "invite": "I’m stuck on my clue. Would you offer a word I could build from?"
+  },
+  {
+    "id": "direction",
+    "family": "map-desk",
+    "topic": "A visitor is finding a route through a neighborhood.",
+    "pause": "No hints just now. I want to work out where this goes myself.",
+    "invite": "A hint would help right now. Which landmark should I look for?"
+  },
+  {
+    "id": "bread-time",
+    "family": "bread-circle",
+    "topic": "A visitor is smelling a cooling loaf.",
+    "pause": "I don’t want questions right now. Let’s enjoy the smell.",
+    "invite": "I do want a question right now. Ask me about the smell."
+  },
+  {
+    "id": "warp",
+    "family": "loom-table",
+    "topic": "A guest has paused at the warp.",
+    "pause": "Please don’t answer for me. Leave the next turn with me.",
+    "invite": "Please take the next turn. How would you answer that?"
+  },
+  {
+    "id": "idiom",
+    "family": "translation-club",
+    "topic": "A reader is deciding how an idiom sounds.",
+    "pause": "I’m happy to have you nearby. For now I would rather read in peace.",
+    "invite": "I’m happy to have you nearby. Please read the line with me and say what stands out."
+  },
+  {
+    "id": "memory",
+    "family": "listening-booth",
+    "topic": "A visitor is considering a childhood memory.",
+    "pause": "Wait with me, please. I need time before another voice comes in.",
+    "invite": "I could use another voice now. How would you open this story?"
+  },
+  {
+    "id": "move",
+    "family": "chimes",
+    "topic": "Someone is deciding how to place a counter.",
+    "pause": "Let me make this move first. You can have the floor after that.",
+    "invite": "Over to you. Tell me which move you’d like to try."
+  }
+]

@@ -1,0 +1,20 @@
+::What is the area of a square?
+
+
+For side s, the area is s^2.
+
+
+::Check a square of side three.
+
+
+Its area is nine.
+
+
+::Write the diagonal formula.
+
+
+
+
+
+::
+

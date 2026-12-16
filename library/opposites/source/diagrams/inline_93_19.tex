@@ -1,0 +1,19 @@
+% Source: Master 19, section 93.8; the delayed branch returns to the sum.
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[TOO diagram node] (C) at (-2.8,.8) {Carrier \(x(t)\)};
+\node[TOO diagram node] (U) at (-2.8,-.8) {Control \(m(t)\)};
+\node[TOO diagram node] (M) at (0,0) {Multiply};
+\node[TOO diagram node] (F) at (2.5,0) {Filter \(\mathcal F\)};
+\node[TOO diagram node] (S) at (4.8,0) {Sum};
+\node[TOO diagram node] (Y) at (7.3,0) {Output \(y(t)\)};
+\node[TOO diagram node] (D) at (6.05,-1.9) {Delay \(T\)\\and gain \(g\)};
+\draw[TOO diagram arrow] (C) -- (M);
+\draw[TOO diagram arrow] (U) -- (M);
+\draw[TOO diagram arrow] (M) -- (F);
+\draw[TOO diagram arrow] (F) -- (S);
+\draw[TOO diagram arrow] (S) -- (Y);
+\draw[TOO diagram arrow] (Y.south) |- (D.east);
+\draw[TOO diagram arrow] (D.west) -| (S.south);
+\end{tikzpicture}
+\end{center}

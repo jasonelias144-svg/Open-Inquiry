@@ -1,0 +1,4 @@
+Volume_I: 18/18 anchors, 18/18 plates, 0 early plates; gaps {1: 18}; PASS
+Volume_II: 52/52 anchors, 52/52 plates, 0 early plates; gaps {1: 51, 2: 1}; PASS
+Volume_III: 46/46 anchors, 46/46 plates, 0 early plates; gaps {1: 41, 2: 3, 3: 2}; PASS
+Complete_Master: 116/116 anchors, 116/116 plates, 0 early plates; gaps {1: 110, 2: 4, 3: 2}; PASS

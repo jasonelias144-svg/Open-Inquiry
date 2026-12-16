@@ -1,0 +1,321 @@
+SOURCE Master20 lines 26905-26950
+26905: 
+26906: This inquiry does not guarantee that the requirements are compatible. It makes the problem more explicit. A counterweight can then be assessed by the relation it corrects, the resources it requires, and the conditions it preserves.
+26907: 
+26908: 104.1 Distinguish the Statement from What It Serves
+26909: 
+26910: Use three working descriptions.
+26911: 
+26912: | Description | What is being identified |
+26913: | --- | --- |
+26914: | Position | The arrangement, action, or limit a participant proposes or insists upon. |
+26915: | Need or requirement | Something claimed to be necessary for a person's well-being, an undertaking, or another stated purpose. |
+26916: | Function | The contribution a feature or action makes within the arrangement being considered. |
+26917: 
+26918: These descriptions can overlap without being interchangeable. A position can express a requirement directly. It can also select one means among several. A function can be necessary for an undertaking while the particular component performing it remains replaceable.
+26919: 
+26920: The word need therefore requires a context. Necessary for what, under which conditions, over which horizon, and according to whose account? A requirement for completing a task is not automatically a complete account of a person's welfare. A participant's statement deserves attention without becoming infallible through the word need.
+26921: 
+26922: Conversely, a requirement is not disproved merely because accommodating it is inconvenient. The inquiry needs grounds for treating a condition as necessary, flexible, replaceable, or uncertain.
+26923: 
+26924: 104.2 Investigate Without Inventing a Hidden Motive
+26925: 
+26926: Moving from a position to a need is an inquiry, not permission to replace another person's account with an interpretation of one's own.
+26927: 
+26928: Ask what the proposed arrangement protects, what would fail without it, and whether another arrangement could serve the same purpose. A participant may identify several concerns, including a practical requirement and a matter of recognition or trust. These need not collapse into one hidden cause.
+26929: 
+26930: Consider Mary Parker Follett's window example: opposed demands about opening and closing it are reconsidered through ventilation and warmth. The structural lesson is that incompatible proposals may leave other means unexamined. It does not establish that any particular alternative supplies adequate ventilation or warmth in an actual room. Its availability and effects still require examination.
+26931: 
+26932: Nor must every stated position conceal a different underlying need. A refusal can express the boundary itself. An inquiry that keeps searching until the participant abandons that refusal would undermine the agency it claims to understand.
+26933: 
+26934: Finding a different formulation can expose common ground. It can also reveal that two requirements remain incompatible. Both are useful findings when the account is accurate.
+26935: 
+26936: 104.3 What Makes an Adjustment a Counterweight?
+26937: 
+26938: Here a counterweight is an adjustment that addresses a specified deficiency, excess, or disproportion while preserving the conditions that matter to the undertaking.
+26939: 
+26940: It is identified by its effect within a relation. Verification can accompany trust; reflection can inform action; a boundary can qualify a demand for accommodation. Naming those pairs does not establish a universal proportion or prove that more of the second term is always better.
+26941: 
+26942: A counterweight's practical aim of preventing excess can therefore be examined through an explicit question: which excess, measured or judged against which requirement, and how would the proposed adjustment correct it?
+26943: 
+26944: Sometimes the adjustment adds a neglected contribution. Sometimes it reduces an existing demand, changes a route, or removes an obstruction. A functional counterweight need not be an equal quantity placed on the opposite side of a scale.
+26945: 
+26946: The correction also needs ethical admission. An adjustment could restore a project's output while imposing an unacceptable burden elsewhere. Technical fit and justified treatment of participants remain separate assessments.
+26947: 
+26948: 104.4 Declare the Constrained Repair Problem
+26949: 
+26950: Retain the target
+SOURCE Master20 lines 27080-27095
+27080: Begin with the stated position and the participant's account of what it serves. Separate required functions, preferred means, legitimate boundaries, and uncertain interpretations. Retain disagreement about which conditions are essential.
+27081: 
+27082: Declare the target, resources, repertoire, and path requirements. Compare addition, reduction, redistribution, changed methods, and changed resources only where those operations are actually available. If a requirement is revised, name the revision and its grounds.
+27083: 
+27084: For a candidate repair, check the entire conjunction of conditions. Record transition costs, retained reserves, future opportunities, and the people who bear the adjustment. Distinguish satisfaction of the target from reasons for preferring one satisfying arrangement.
+27085: 
+27086: This turns the counterweight from a general image of balance into an inspectable correction. Its adequacy lies in what it restores and preserves under the conditions of the particular undertaking.[104]
+27087: 
+27088: Chapter 105 turns to care, boundaries, and consent. A technically workable adjustment still involves choices and costs; the next inquiry asks how a proposed harmony can preserve particular participants and legitimate refusal.
+27089: 
+27090: SOURCE NOTE
+27091: 
+27092: [104] The counterweight conditions and repair witness come from the EX06 model. The additional \(a\ge3\) requirement, slack comparison, and planned-expansion interpretation are constructions, not measurements or universal ethical ratios. Proposed alternatives require feasibility and adequacy checks. No claim that every conflict admits a lossless solution is adopted. The window example is Mary Parker Follett's: “Constructive Conflict,” a paper presented at a Bureau of Personnel Administration conference, January 1925, in E. M. Fox and L. Urwick, eds., Dynamic Administration: The Collected Papers of Mary Parker Follett (London: Pitman, 1973), 1–20. The window passage was consulted in an excerpt from that edition; no full-paper audit is claimed.
+27093: 
+27094: 
+27095: 
+SOURCE Master20 lines 27128-27145
+27128: These concerns interact. A participant may welcome assistance while refusing a particular method. Someone offering help may agree to a limited contribution while declining a larger one. Neither agreement need cover every possible continuation.
+27129: 
+27130: 105.3 Limits Can Protect Either Participant
+27131: 
+27132: The person offering assistance has capacities, commitments, and a life beyond the helping role. A limit on the contribution can make its actual terms visible. Offering one hour does not establish an ability or obligation to provide every hour that someone else would find useful.
+27133: 
+27134: The person receiving assistance also has limits concerning exposure, access, and intervention. Accepting feedback does not automatically invite another person to take over the work or disclose private material. A helper's concern does not supply the recipient's agreement.
+27135: 
+27136: These roles need not belong permanently to different people. Participants can support one another in different respects. The inquiry should identify the particular contribution and limit rather than treating helper and recipient as fixed identities.
+27137: 
+27138: The phrase “Firm in boundary. Soft in heart.” proposes retaining a limit without making hostility its purpose. The legitimacy of a limit does not depend on the participant first achieving a prescribed warm or peaceful feeling.
+27139: 
+27140: A boundary also needs assessment. A demand does not become justified merely because its speaker names it a boundary. Examine what it governs, its grounds, existing responsibilities, and its effects on other people.
+27141: 
+27142: 105.4 Agreement Has a Scope
+27143: 
+27144: Consent needs an object: participation in what, by whom, using which material, for which purpose, and over what duration? A general expression of trust does not answer every later question.
+27145: 
+SOURCE Master20 lines 27657-27680
+27657: If instead \(a\) must remain at \(3\) and only additions to \(b\) are permitted, the ratio requires \(b\ge3/2\), hence a resource total of at least \(9/2\). That route is unavailable at \(R=4\), although the original target remains nonempty. At \(R=5\), the endpoint \((3,3/2)\) fits.
+27658: 
+27659: For \(R<2\), the original target itself is empty because its two lower bounds require a total of at least \(2\). The witness \((1,1)\) establishes nonemptiness for every \(R\ge2\).
+27660: 
+27661: These are different limits: a restricted repertoire, an insufficient budget for one route, and globally incompatible target requirements. Rates, transition conditions, and revisability can add further limits. In particular, when \(R<4\), the original start already exceeds the revised budget; it must not be described as an admissible starting state under that ceiling.
+27662: 
+27663: 108.3 Take Genuine Requirements Seriously
+27664: 
+27665: Suppose retaining \(a\ge3\) is itself an accepted requirement, rather than a preference for one repair method. Combined with \(a\le2b\), it requires \(b\ge3/2\). The total must then be at least \(9/2\), so no arrangement satisfies all these requirements at \(R=4\).
+27666: 
+27667: Reducing \(a\) to \(2\) now abandons a requirement. It is a change to the undertaking, and its acceptability needs its own grounds. Describing it as a solution to the unchanged problem would conceal what was relinquished.
+27668: 
+27669: The caution that goodwill alone cannot make incompatible requirements fit is exact within this construction. A willingness to cooperate can support a search for more resources, another method, or revised purposes. It does not supply the missing half-unit while every stated condition remains fixed.
+27670: 
+27671: A practical interpretation also requires checking whether the model has represented the real requirements and alternatives adequately. A proof about an impoverished model does not establish that every practical route has been exhausted. Neither should the possibility of an undiscovered route be reported as an available solution.
+27672: 
+27673: 108.4 Describe Partial Improvement Without Changing Its Name
+27674: 
+27675: Consider \(R=3/2\). The original \(G_R\) is empty. To compare partial allocations, explicitly change the description: allow \(a,b\ge0\), retain \(a\le2b\) and \(a+b\le3/2\), and record the original lower bounds as unmet targets rather than admission conditions.
+27676: 
+27677: Define the two shortfalls by
+27678: 
+27679: \[
+27680: d_a=\max(0,1-a),\qquad d_b=\max(0,1-b),\qquad
+SOURCE Master20 lines 27769-27791
+27769: The presence of loss does not alone establish that a choice was unjustified. It can show the cost of acting under a genuine limit. Conversely, calling a decision necessary does not establish that its burdens were unavoidable, fairly distributed, or fully acknowledged. Those claims require their own grounds.
+27770: 
+27771: 108.10 Acknowledgment and Repair Have Different Work
+27772: 
+27773: Acknowledgment makes a loss or objection explicit. Repair changes something relevant to it. Returning a resource, correcting a false statement, restoring an opportunity, and changing future conduct are different actions with different possible effects.
+27774: 
+27775: An acknowledgment can be warranted even when restoration is impossible. A correction can prevent recurrence while leaving an earlier cost unrecovered. Restitution, where appropriate and possible, can address a material burden without restoring trust or agreement.
+27776: 
+27777: The person who suffered a loss should not have to declare it erased for an improvement to count. Nor should forgiveness, renewed closeness, or continued participation be treated as automatic consequences of a corrective act.
+27778: 
+27779: Assessment therefore needs both questions: what has changed, and what remains? A declared intention to repair begins an inquiry into conduct and effects; it does not complete it.
+27780: 
+27781: 108.11 Read Non-Defeat as a Direction for Inquiry
+27782: 
+27783: A principle of non-defeat directs attention toward shared victory and the creation of paths beyond an inherited contest. It encourages inquiry into whether the apparent choice between defeating and being defeated can be transformed.
+27784: 
+27785: That direction can remain active alongside a demonstrated incompatibility. The counterweight problem invites a search for more resources or another legitimate undertaking. The game invites examination of the conditions of cooperation. Neither search is completed by announcing that a new path must exist.
+27786: 
+27787: The principle is adopted here as a practical commitment to seek such paths. A guarantee that every set of requirements can coexist would contradict the declared counterexamples. A guarantee that every transformation leaves everyone without loss would also require evidence beyond the aspiration itself.
+27788: 
+27789: Shared success consequently needs an account of what is shared, whose participation is involved, and what remains unsatisfied. A participant may refuse a settlement that others regard as advantageous. Preserving the search for improvement includes preserving the ability to say that the present proposal has not yet achieved it.
+27790: 
+27791: 108.12 A Response That Can State Its Remainder
+SOURCE Master20 lines 27963-27988
+27963: 109.10 Resume Reliance Within an Agreed Scope
+27964: 
+27965: Renewed cooperation need not begin with the former extent of exposure. Participants can agree to a smaller task, a clearer handover, a reversible step, or a limit on what depends on the next contribution.
+27966: 
+27967: Such an arrangement has a purpose: make a useful contribution possible under conditions the participants can presently accept. It should not quietly become an indefinite demand that one person continually prove their worth.
+27968: 
+27969: Specify the scope, review point, responsibilities, and grounds for changing the arrangement. The person asked to rely again should understand what remains uncertain and which alternatives are available. The person making the contribution should understand what they have undertaken and how performance will be assessed.
+27970: 
+27971: Sometimes the grounds support cooperation in one respect while a different form of access remains unavailable. Sometimes separation is the acceptable outcome. A repair can fulfill an obligation or reduce a burden without restoring the earlier relationship.
+27972: 
+27973: The relevant question is what further undertaking is justified and accepted now. Recreating every feature of the previous arrangement is not an independent measure of success.
+27974: 
+27975: 109.11 Retain Forgiveness and Unrecovered Loss in Their Own Terms
+27976: 
+27977: Forgiveness, where a participant chooses it, need not entail renewed access, automatic confidence, or reconciliation. Releasing hatred is distinct from abandoning boundaries or forgetting what occurred.
+27978: 
+27979: Similarly, a person can accept restitution and continue to dispute the original decision. They can acknowledge improved conduct while declining another shared undertaking. These responses do not make the improvement unreal.
+27980: 
+27981: Some losses admit no complete restoration. An elapsed deadline, effort already spent, or opportunity that has closed can remain part of the history even after present conditions improve. Record what has been restored and what has not.
+27982: 
+27983: The commitment to care applies to the person who suffered the loss and to the person answering for a failure. It supports truthful regard, proportionate requirements, and an opportunity for correction where justified. It supplies no automatic demand for either permanent condemnation or immediate reconciliation.
+27984: 
+27985: The remaining disagreement may itself concern the adequacy of the repair. Give it a definite place, with the relevant account of action, effects, and reasons. A continuing objection is not answered solely by pointing to the existence of a repair procedure.
+27986: 
+27987: 109.12 A Record for Cooperation and Repair
+27988: 
+SOURCE Master20 lines 28119-28140
+28119: | Self | Can I revise my plan in light of the identified limit and carry out the accepted contribution? |
+28120: | Others | Who depends on the original scope, and whose agreement or authorization does its revision require? |
+28121: | Life and circumstances | Which time, resource, and downstream conditions make the revised undertaking executable? |
+28122: 
+28123: The arithmetic establishes conditional fit. It does not establish that the reduced scope is acceptable to everyone affected or that the remaining resource will be adequate for later needs.
+28124: 
+28125: If all three expansion units are essential, that added requirement changes the finding. At least \(3/2\) verification units are then needed, for a minimum total of \(9/2\). The four-unit undertaking has no fitting arrangement under all those conditions. More resources, a justified revision of requirements, or acknowledgment of the limit becomes necessary.
+28126: 
+28127: This single case joins the three domains without treating them as one variable. An inner response can support revision; an agreement can authorize it; resources can make it executable. Each contributes something the others do not automatically supply.
+28128: 
+28129: 110.8 Return Through Experience and Correct the Account
+28130: 
+28131: The spiral of seeing, accepting, and loving offers a form for continuing practice. After acting, return to the situation with the evidence the action has made available.
+28132: 
+28133: What occurred? Which expectation was supported? Which assumption failed? What did the response change, and what remains? Does the next step require another action, a better representation, or reconsideration of the purpose?
+28134: 
+28135: Keep successes available for examination too. A favorable outcome can depend on conditions omitted from the first account. Understanding those conditions can matter more to the next undertaking than repeating the outward action.
+28136: 
+28137: A return is constructive when something learned becomes available to alter judgment or conduct. Repeating the same assurance in a new vocabulary supplies no such change. The relevant difference might be small: a corrected term, an earlier warning, an additional participant, or a narrower promise.
+28138: 
+28139: Nor does the spiral guarantee improvement by being repeated. The observation can be mistaken, the correction irrelevant, or the chosen criterion inadequate. Preserve the possibility of revising the practice itself.
+28140: 
+SOURCE Master20 lines 30330-30338
+30330: 
+30331: Chapter 122, Choosing the Question and Reading the Subject, begins with the first consequential choices: what is being investigated, which sources and circumstances define it, and what kind of answer would make progress possible.
+30332: 
+30333: SOURCE NOTE
+30334: 
+30335: [121] The method returns to Chapter 1's five questions and to the explicitly constructed EX19 and ideal-model EX13 cases in Chapter 31. The equal-report argument applies the recovery criterion of Chapters 49 and 116; the path requirement recalls Chapter 117. The two transfer extensions concern the activity-only record, preserving the distinction from Chapter 31's additional completed-transfer stipulation. The eight kinds of work are an organizing proposal for inquiry. This chapter reports no new empirical study and derives no account of an actual conversation from its constructed example.
+30336: 
+30337: 
+30338: 
+SOURCE Master20 lines 30481-30491
+30481: Each discovery can alter what should happen next. The record should retain what prompted the change and which earlier claims remain supported. A revised question earns its place through a clearer relation to the subject and the intended work.[122]
+30482: 
+30483: With that beginning established, the inquiry can construct a map whose participants, relations, and constraints have explicit meanings. Chapter 123, Constructing and Testing the Relational Map, develops that next task and the tests that keep the map answerable to its subject.
+30484: 
+30485: SOURCE NOTE
+30486: 
+30487: [122] The EX13 model and EX19 activity assignments return to Chapter 31; the distinction between participant and cue readings returns to Chapter 95. The speaking and sole-speaker counts are direct consequences of the four stipulated speaking sets. The incomplete-copy example is a new construction with explicitly unknown membership, distinct from the original complete record. The guidance on reading and question selection is methodological; the chapter introduces no new empirical findings about conversation, physical apparatus, or textual traditions.
+30488: 
+30489: 
+30490: 
+30491: CHAPTER 123
+SOURCE Master20 lines 31219-31230
+31219: 
+31220: The physical case required signed charge values, geometry, and a physical law. This case requires predicates, participants, contexts, and a specification of their interpretation. Both benefit from explicit conditions and checkable inferences; that shared method does not make their mechanisms or evidence interchangeable.[126]
+31221: 
+31222: Chapter 127, Transferring Patterns between Domains, examines such proposed correspondences directly. It will identify the source structure, receiving question, interpretation map, preserved relations, and tests that distinguish a useful analogy from a demonstrated receiving-domain result.
+31223: 
+31224: SOURCE NOTE
+31225: 
+31226: [126] EX19 is the constructed passage and complete membership specification of Chapter 31, used there and in later representation cases. The region partition and exclusion/coverage table follow directly from those assignments. The first-sentence comparison considers only its two positive assertions and explicitly suspends the additional complete-table premises. The completed-transfer converse reuses Chapter 31's separate stipulation; the compatibility rules and Rao extension retain their declared scopes. The chapter reports no observed conversation, physiological test, corpus study, or universal lexical classification.
+31227: 
+31228: 
+31229: 
+31230: CHAPTER 127
+SOURCE Master20 lines 31300-31356
+31300: 
+31301: \[
+31302: U_*(y)=\frac{3J_0}{4h^3}(h^2-y^2),\qquad
+31303: \mathcal D[U]-\mathcal D[U_*]
+31304: =\mu\int_{-h}^{h}(U'-U_*')^2\,dy\ge0,
+31305: \]
+31306: 
+31307: where \(\mathcal D[U]=\mu\int(U')^{2}\,dy\). The identity follows by expanding the square and integrating the cross term by parts. Zero endpoint variations and zero change in total flux eliminate that term.
+31308: 
+31309: Equality forces \(U-U_{*}\) to be a constant with zero endpoint values, hence zero. This proves the global minimum in the stated class.
+31310: 
+31311: The transferable theorem concerns that constrained quadratic comparison. It does not assert that every fluid trajectory minimizes every possible cost.
+31312: 
+31313: 127.6 Construct a Receiving Control Problem
+31314: 
+31315: Declare a separate mathematical system \(\dot{z}=v\) on \(0\leq t\leq T\), with \(T>0\), \(z(0)=0\), and desired total change \(z(T)=W>0\). The input \(v\) is absolutely continuous, has square-integrable derivative, and satisfies \(v(0)=v(T)=0\).
+31316: 
+31317: There is no amplitude or input-rate bound in this first receiving problem. Signed inputs are allowed. Minimize the assigned input-change cost \(\mathcal J[v]=\int_{0}^{T}\dot{v}^{2}\,dt\). This is a definition of the receiving comparison, not a physical energy law inherited from the fluid.
+31318: 
+31319: **Definition 127.6.1.**
+31320: Define the profile map by
+31321: 
+31322: \[
+31323: y(t)=\frac{2h}{T}t-h,\qquad
+31324: v(t)=A\,U(y(t)),\qquad
+31325: A=\frac{2hW}{TJ_0}>0.
+31326: \]
+31327: 
+31328: The constant \(A\) supplies the appropriate conversion between source velocity and receiving input units. The source's spatial coordinate becomes an index along receiving time; the map does not identify fluid evolution with the control system's dynamics.
+31329: 
+31330: The endpoint conditions correspond directly. Changing variables also gives
+31331: 
+31332: \[
+31333: \int_0^T v(t)\,dt=W,\qquad
+31334: \mathcal J[v]
+31335: =\int_0^T\dot v(t)^2\,dt
+31336: =\frac{2hA^2}{\mu T}\,\mathcal D[U].
+31337: \]
+31338: 
+31339: Thus admissibility is preserved and cost changes by a positive constant factor. The inverse is \(U(y)=v(T(y+h)/(2h))/A\). It returns every admitted receiving input to an admitted source profile with flux \(J_{0}\).
+31340: 
+31341: The correspondence covers the entire two declared comparison classes. It does more than map one attractive candidate to another.
+31342: 
+31343: 127.7 Carry the Minimum Through the Verified Map
+31344: 
+31345: **Result 127.7.1.**
+31346: The positive cost factor preserves every cost ranking. The bijection ensures that no receiving candidate lies outside the comparison. Consequently the image of \(U_{*}\) is the unique receiving minimizer:
+31347: 
+31348: \[
+31349: v_*(t)=\frac{6W}{T^3}t(T-t),\qquad
+31350: \mathcal J[v_*]=\frac{12W^2}{T^3}.
+31351: \]
+31352: 
+31353: Its integral is \(W\), and its endpoints vanish. The state trajectory is \(z_{*}(t)=W[3(t/T)^{2}-2(t/T)^{3}]\), which starts at zero and reaches \(W\) at time \(T\).
+31354: 
+31355: This is an exact mathematical transfer for the specified task. It relies on matching the admissible classes, boundary conditions, integral constraint, derivative regularity, and quadratic objective.
+31356: 
+SOURCE Master20 lines 31406-31416
+31406: These outcomes give different next tasks. One may restrict a correspondence, revise an interpretation, add a receiving constraint, or investigate the subject more closely. The useful result is the tested scope of the transfer.[127]
+31407: 
+31408: Chapter 128, Alternative Models and the Limits of the Lens, asks whether another representation explains or supports the task more effectively, and what would justify revising the oppositional account itself.
+31409: 
+31410: SOURCE NOTE
+31411: 
+31412: [127] The preservation tests return to Chapter 29. The sign values come from EX13; the cue-indexed complement tests use EX19 and Chapter 126. EX14 and Chapter 80 supply the proved fixed-flux minimum and its admissible function class. The affine spatial-to-temporal profile map, receiving integrator problem, resulting optimum, and amplitude-bound counterexample are explicit mathematical constructions developed here. No general fluid-to-behavior mechanism, actual actuator performance, or empirical effectiveness claim is inferred.
+31413: 
+31414: 
+31415: 
+31416: CHAPTER 128
+SOURCE Master20 lines 31915-31930
+31915: The record supports continuation when someone can recover why the current claim differs from the earlier one and what still requires attention. It need not preserve every conversational turn to perform that function.
+31916: 
+31917: The proposed method coordinates invention with resistance and repair. Its usefulness in a particular collaboration remains open to evaluation; the constructed mathematics establishes its own claims, not a general productivity advantage for the protocol.[130]
+31918: 
+31919: Chapter 131, Correction, Retention, and the Next Version, examines the further requirement: a correction must survive restatement, incorporation, and later reuse if the next version is actually to benefit from it.
+31920: 
+31921: SOURCE NOTE
+31922: 
+31923: [130] The shared-seed and branch-comparison protocol distinguishes common input, separate composition, and constructive comparison. The two-involution example, three-state counterexample, inverse calculation, commutation criterion, and binary-pair control are constructed here as an explicit mathematical demonstration. The chapter does not report a new external collaboration, establish empirical benefits of role rotation, or treat agreement among drafts as independent validation.
+31924: 
+31925: 
+31926: 
+31927: CHAPTER 131
+31928: Correction, Retention, and the Next Version
+31929: 
+31930: A correction can succeed in conversation and fail in the work that follows. Someone acknowledges an objection, but a summary strengthens the repaired claim. The original witness disappears. A later chapter then inherits the mistake in a more confident form.
+SOURCE Master20 lines 32050-32065
+32050: Those are specific improvements in what the text makes possible to understand and check. They are more informative than saying only that the next version is clearer or more complete.
+32051: 
+32052: The same criterion applies throughout the book. A repaired definition should support a distinction that was previously obscured. A corrected example should stop authorizing a false inference. A revised appendix should help a reader recover the applicable conditions.
+32053: 
+32054: Correction becomes part of the method when the reason for it survives into the next act of inquiry.[131]
+32055: 
+32056: Chapter 132, An Open Atlas and the Next Inquiry, gathers the resulting resources and outstanding questions, closing this sequence while keeping the next investigation available.
+32057: 
+32058: SOURCE NOTE
+32059: 
+32060: [131] EX06 and repair R4 supply the counterweight conditions, resource thresholds, and \((2,1)\) witness, developed in §100.8. This chapter reuses an already identified repair. The arithmetic and qualified comparisons are explicit checks of a constructed case. They establish no empirical guarantee of learning, recall, or successful practical intervention.
+32061: 
+32062: 
+32063: 
+32064: CHAPTER 132
+32065: An Open Atlas and the Next Inquiry

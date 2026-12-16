@@ -1,0 +1,325 @@
+SOURCE Master20 lines 18890-18941
+18890: \end{pmatrix},
+18891: \qquad
+18892: \rho_{\mathrm{mix}}=\frac12
+18893: \begin{pmatrix}
+18894: 1&0&0&0\\
+18895: 0&0&0&0\\
+18896: 0&0&0&0\\
+18897: 0&0&0&1
+18898: \end{pmatrix}.
+18899: \]
+18900: 
+18901: Both give \(\rho_{A} = \rho_{B} = I_{2}/2\). Yet \(\rho_{\Phi}\) has purity \(\operatorname{tr}(\rho_{\Phi}^{2})=1\), whereas \(\operatorname{tr}(\rho_{\mathrm{mix}}^{2})=1/2\). The Bell vector has \(ad-bc=1/2\) and is entangled; the mixture is separable by its displayed preparation.
+18902: 
+18903: The off-diagonal terms \(\lvert00\rangle\langle11\rvert\) and \(\lvert11\rangle\langle00\rvert\) distinguish coherent superposition from classical mixing in this basis.
+18904: 
+18905: For the pure Bell pair, each reduced entropy is \(-\operatorname{tr}(\rho_{A}\log_{2}\rho_{A})=1\) bit, the maximal two-qubit pure-state entanglement, conventionally one ebit. The separable mixture has the same local entropies. Reduced entropy is therefore an entanglement measure here only under the pure-joint-state premise.
+18906: 
+18907: 68.5 Complementary Correlations Expose the Difference
+18908: 
+18909: Recall \(Z=\operatorname{diag}(1,-1)\) and \(X|0\rangle=|1\rangle\), \(X|1\rangle=|0\rangle\). The \(X\) eigenstates are \(|\pm\rangle\). Expanding the Bell vector gives
+18910: 
+18911: \[
+18912: |\Phi^+\rangle=\frac{|++\rangle+|--\rangle}{\sqrt2}.
+18913: \]
+18914: 
+18915: For measurements on identically prepared pairs, the complete distributions are:
+18916: 
+18917: | Preparation and local tests | \(\Pr(+,+)\) | \(\Pr(+,-)\) | \(\Pr(-,+)\) | \(\Pr(-,-)\) | Mean product |
+18918: | --- | --- | --- | --- | --- | --- |
+18919: | Bell pair, \(Z\) and \(Z\) | 1/2 | 0 | 0 | 1/2 | 1 |
+18920: | Mixture, \(Z\) and \(Z\) | 1/2 | 0 | 0 | 1/2 | 1 |
+18921: | Bell pair, \(X\) and \(X\) | 1/2 | 0 | 0 | 1/2 | 1 |
+18922: | Mixture, \(X\) and \(X\) | 1/4 | 1/4 | 1/4 | 1/4 | 0 |
+18923: 
+18924: Each individual outcome remains unbiased. The difference appears when the two records are compared.
+18925: 
+18926: \(Z\otimes Z\) fixes both \(\lvert00\rangle\) and \(\lvert11\rangle\). \(X\otimes X\) exchanges them, preserving their coherent sum but giving zero expectation on either computational product term separately.
+18927: 
+18928: This distinguishes the two specified preparations statistically. A single matching \(X\) outcome does not identify the preparation with certainty, and the table alone does not imply that every possible source displaying some correlation is entangled.
+18929: 
+18930: 68.6 A Separability Bound Makes the Diagnosis Explicit
+18931: 
+18932: A stronger test can exclude every separable two-qubit state under trusted Pauli measurements.
+18933: 
+18934: Write a qubit density operator as \((I+r_{x}X+r_{y}Y+r_{z}Z)/2\). Positivity gives \(|r|\leq1\), since its eigenvalues are \((1\pm|r|)/2\). For a product state with local vectors \(r\) and \(s\),
+18935: 
+18936: \[
+18937: \left|\langle X\otimes X+Z\otimes Z\rangle\right|
+18938: =|r_xs_x+r_zs_z|
+18939: \leq\sqrt{r_x^2+r_z^2}\sqrt{s_x^2+s_z^2}
+18940: \leq1.
+18941: \]
+SOURCE Master20 lines 18950-19006
+18950: 
+18951: \[
+18952: Y=\begin{pmatrix}0&-i\\i&0\end{pmatrix},
+18953: \qquad
+18954: |\Phi^\pm\rangle=\frac{|00\rangle\pm|11\rangle}{\sqrt2},
+18955: \qquad
+18956: |\Psi^\pm\rangle=\frac{|01\rangle\pm|10\rangle}{\sqrt2}.
+18957: \]
+18958: 
+18959: These four orthonormal states all reduce locally to \(I_{2}/2\). Their joint signs differ:
+18960: 
+18961: | Bell state | \(\langle Z\otimes Z\rangle\) | \(\langle X\otimes X\rangle\) | \(\langle Y\otimes Y\rangle\) |
+18962: | --- | --- | --- | --- |
+18963: | \(\Phi^{+}\) | 1 | 1 | −1 |
+18964: | \(\Phi^{-}\) | 1 | −1 | 1 |
+18965: | \(\Psi^{+}\) | −1 | 1 | 1 |
+18966: | \(\Psi^{-}\) | −1 | −1 | −1 |
+18967: 
+18968: Locally, \(XZ=-ZX\). Jointly, the two minus signs cancel:
+18969: 
+18970: \[
+18971: (X\otimes X)(Z\otimes Z)
+18972: =(Z\otimes Z)(X\otimes X)=-Y\otimes Y.
+18973: \]
+18974: 
+18975: Thus the two commuting joint parity observables have a common Bell eigenbasis. Their eigenvalues label the four states; the \(Y\) parity is minus their product. This does not assign simultaneous definite values to local \(X\) and \(Z\). A joint parity measurement and separate local measurements can have different disturbance even when they reveal the same one parity.[34]
+18976: 
+18977: A local \(Z\) operation changes \(\Phi^{+}\) to \(\Phi^{-}\); a local \(X\) changes \(\Phi^{+}\) to \(\Psi^{+}\). Local unitaries preserve separability in both directions and preserve the Schmidt coefficients. A change from agreement to opposition in one named test therefore need not change the amount of entanglement.
+18978: 
+18979: 68.8 The Singlet and Geometric Opposition
+18980: 
+18981: For the singlet \(\Psi^{-}\), the table extends to arbitrary unit measurement axes \(a\) and \(b\). Let \(\sigma_{a}=a_{x}X+a_{y}Y+a_{z}Z\) and \(\Pi_{s}(a)=(I+s\sigma_a)/2\), with \(s=\pm1\). Its density operator is
+18982: 
+18983: \[
+18984: \rho_s=\frac14\left(I\otimes I-X\otimes X-Y\otimes Y-Z\otimes Z\right).
+18985: \]
+18986: 
+18987: Using \(\operatorname{tr}(\sigma_i\sigma_j)=2\delta_{ij}\) in \(\operatorname{tr}[\rho_s\Pi_s(a)\otimes\Pi_t(b)]\) gives
+18988: 
+18989: \[
+18990: \Pr(s,t\mid a,b)=\frac{1-st\,a\cdot b}{4},
+18991: \qquad
+18992: E(a,b)=\sum_{s,t}st\,\Pr(s,t\mid a,b)=-a\cdot b.
+18993: \]
+18994: 
+18995: Equal axes give opposite outcomes, perpendicular axes zero mean product, and reversed axes agreement. All marginals remain 1/2.
+18996: 
+18997: The separable mixture of \(\lvert01\rangle\) and \(\lvert10\rangle\) also gives perfect \(Z\) opposition, but its correlation is only \(-a_zb_z\). Rotating both tests away from \(Z\) distinguishes the preparations.
+18998: 
+18999: Even within pure states, opposition along one axis does not measure entanglement. The normalized family \(\cos\theta|01\rangle-\sin\theta|10\rangle\), \(0\leq\theta\leq\pi/2\), always gives \(Z\) opposition. Its endpoints are products, its interior is entangled, and its \(X\) and \(Y\) correlations are \(-\sin2\theta\).
+19000: 
+19001: The singlet's minus sign under exchanging \(A\) and \(B\) is a global phase, leaving its density state unchanged. Antisymmetry, negative correlation, vector negation, and entanglement remain distinct statements.
+19002: 
+19003: 68.9 No-Signaling Concerns Unconditioned Outcomes
+19004: 
+19005: **Result 68.9.1.**
+19006: Suppose Alice applies a local operation, keeps no selected outcome, and has no intervening interaction with Bob. Represent the operation by operators \(K_{k}\) on \(A\) satisfying \(\sum_k K_k^\dagger K_k=I_A\):
+SOURCE Master20 lines 19040-19122
+19040: \rho_B^{\,k}=\frac{\widetilde\rho_B^{\,k}}{p_k}\quad(p_k>0).
+19041: \]
+19042: 
+19043: The average \(\sum_k p_k\rho_B^k\) remains \(\rho_{B}\).
+19044: 
+19045: For \(\Phi^{+}\), Alice's ideal \(Z\) outcome + selects Bob's \(\lvert0\rangle\); outcome − selects \(\lvert1\rangle\). Her \(X\) outcomes select \(\lvert+\rangle\) or \(\lvert-\rangle\). Both outcome-forgotten ensembles average to \(I_{2}/2\).
+19046: 
+19047: For the classical 00/11 mixture, a \(Z\) outcome selects the same computational state on Bob's side. Conditioning is therefore not unique to entanglement. Its \(X\) outcomes, however, leave Bob's conditional state \(I_{2}/2\), unlike the coherent pair.
+19048: 
+19049: Alice cannot choose which random outcome occurs. Bob needs the setting and outcome record to identify the conditional subensemble. Communicating that record is an additional physical process; the selected description supplies no independent faster-than-light message.
+19050: 
+19051: 68.11 Which Operations Need the Joint Description
+19052: 
+19053: Local unitary changes can rearrange correlations while preserving entanglement. Independent local channels also update the reduced states locally. If their operators are \(K_{k}\) and \(L_{l}\), summing the unused side with its completeness relation gives \(\rho_A'=\sum_k K_k\rho_A K_k^\dagger\) and the corresponding formula for \(B\).
+19054: 
+19055: A joint interaction can require information absent from the two marginals. Define CNOT on basis vectors by
+19056: 
+19057: \[
+19058: U_{\mathrm{CNOT}}|a,b\rangle=|a,a\mathbin{\oplus}b\rangle,
+19059: \qquad a,b\in\{0,1\}.
+19060: \]
+19061: 
+19062: It is a basis permutation and is its own inverse. It sends \(|+\rangle|0\rangle\) to \(\Phi^{+}\), and sends \(\Phi^{+}\) and \(\Phi^{-}\) to \(|+\rangle|0\rangle\) and \(|-\rangle|0\rangle\) respectively.
+19063: 
+19064: The two Bell inputs had identical marginals; the output \(A\) states differ. Consequently, an encoding that retains only \((\rho_{A},\rho_{B})\) admits no exact deterministic update for this joint operation on all joint inputs. This repeats the earlier question of whether an operation descends through a proposed encoding.
+19065: 
+19066: By contrast, forgetting the outcome of a local computational-basis measurement on one half of \(\Phi^{+}\) sends \(\rho_{\Phi}\) to \(\rho_{\mathrm{mix}}\). It preserves both marginals while removing this pair's entanglement. CNOT is invertible on the joint state; this dephasing channel is many-to-one.
+19067: 
+19068: 68.12 Bell Inequalities Add a Different Set of Assumptions
+19069: 
+19070: Consider settings \(x,y\in\{0,1\}\), outcomes \(s,t\in\{\pm1\}\), and a local probabilistic model
+19071: 
+19072: \[
+19073: \Pr(s,t\mid x,y)
+19074: =\int d\lambda\,p(\lambda)\,
+19075: \Pr(s\mid x,\lambda)\,\Pr(t\mid y,\lambda).
+19076: \]
+19077: 
+19078: **Definition 68.12.1.**
+19079: The same \(p(\lambda)\) is assumed independent of the chosen settings. Define the correlation \(E_{xy}\) and \(S=E_{00} + E_{01} + E_{10} - E_{11}\).
+19080: 
+19081: For deterministic responses \(A_{0},A_{1},B_{0},B_{1}\in\{\pm1\}\), the expression \(A_{0}(B_{0} + B_{1})+A_{1}(B_{0} - B_{1})\) equals ±2: exactly one parenthesis vanishes. Stochastic responses are convex mixtures of deterministic ones, so \(|S|\leq2\). This is the CHSH bound under the stated factorization and setting-independence assumptions.[34]
+19082: 
+19083: For the singlet choose \(A_{0}=Z\), \(A_{1}=X\), \(B_{0}=(Z+X)/\sqrt{2}\), \(B_{1}=(Z-X)/\sqrt{2}\). The correlation formula gives
+19084: 
+19085: \[
+19086: (E_{00},E_{01},E_{10},E_{11})
+19087: =\frac{1}{\sqrt2}(-1,-1,-1,1),
+19088: \qquad S=-2\sqrt2.
+19089: \]
+19090: 
+19091: The quantum prediction violates that model's bound while each marginal stays unbiased. A violation and a signaling channel are different criteria.
+19092: 
+19093: These are ideal model predictions. An experimental inference additionally needs specified sampling, setting generation, detection, and statistical treatment; the calculation does not itself validate an apparatus.
+19094: 
+19095: 68.13 Entanglement and a Chosen Bell Test Have Different Thresholds
+19096: 
+19097: A useful controlled family is singlet mixed with white noise:
+19098: 
+19099: \[
+19100: \rho_v=v\rho_s+(1-v)\frac{I_4}{4},
+19101: \qquad 0\leq v\leq1.
+19102: \]
+19103: 
+19104: Every member has marginals \(I_{2}/2\) and correlation \(E_{v}(a,b)=-v a\cdot b\). Here \(v\) is the mixing weight; the singlet overlap is \((1+3v)/4\).
+19105: 
+19106: **Result 68.13.1.**
+19107: The separability boundary can be proved directly. At \(v=1/3\), uniformly mix the six product preparations \(|j+\rangle|j-\rangle\) and \(|j-\rangle|j+\rangle\) for \(j=X,Y,Z\). Their average is
+19108: 
+19109: \[
+19110: \rho_{1/3}=\frac14\left[
+19111: I\otimes I-\frac{X\otimes X+Y\otimes Y+Z\otimes Z}{3}\right].
+19112: \]
+19113: 
+19114: For \(v\leq1/3\), use \(\rho_{v}=3v\rho_{1/3}+(1-3v)I_{4}/4\), an explicit separable decomposition.
+19115: 
+19116: For \(v>1/3\), transpose only \(B\)'s matrix indices. This maps \(|a,b\rangle\langle c,d|\) to \(|a,d\rangle\langle c,b|\). The resulting eigenvalues are \((1-3v)/4\) once and \((1+v)/4\) three times. Every separable state's partial transpose is positive: it is a convex sum of \(\rho_A^{(k)}\otimes(\rho_B^{(k)})^T\), each positive. The negative eigenvalue therefore proves entanglement. No converse criterion in arbitrary dimensions is needed.
+19117: 
+19118: For this family, optimization over nontrivial projective Pauli-axis CHSH tests, without filtering or other preprocessing, gives
+19119: 
+19120: \[
+19121: |S|_{\max}=2\sqrt2\,v.
+19122: \]
+SOURCE Master20 lines 26382-26510
+26382: 
+26383: Timing cuts across all four conditions. Information received after a deadline does not create an earlier informed choice. Equipment promised for next month is not equipment available today.
+26384: 
+26385: 101.3 Choosing, Acting, and Obtaining an Outcome
+26386: 
+26387: For this inquiry, a choice is a participant's selection or commitment concerning a response. The ensuing action is its attempted or completed execution. The outcome includes what follows from the action together with surrounding conditions and other participants' responses.
+26388: 
+26389: These can separate. A person can choose to attempt a task and fail to complete it. A desired outcome can occur without the person having selected or caused it. An intention can change before execution. Selecting a plan that includes uncertainty is not equivalent to selecting its eventual result.
+26390: 
+26391: Agency will mean, provisionally, a participant's capacity to form, assess, initiate, and revise responses within a situation. That description directs attention to reasons, understanding, performance, and correction. It is more demanding than assigning an action label to a moving system.
+26392: 
+26393: A controller can select a command according to a rule. Whether that formal selection warrants attribution of understanding, consent, moral responsibility, or a will requires further grounds. Conversely, a human action can be habitual or delegated without every detail having been separately deliberated.
+26394: 
+26395: This working account leaves philosophical questions about the ultimate constitution of agency open. The existence of a choice set does not settle them, and the absence of a complete theory does not prevent careful examination of a particular opportunity.
+26396: 
+26397: 101.4 A Formal Record of Access
+26398: 
+26399: Retain Chapter 100's candidate plans \(A_H(s_0)\) and feasible plans \(K_H(s_0)\). When access differs among participants, add an index for the participant and state which conditions feasibility includes. A route requiring two people's cooperation is not automatically a unilateral option for either one.
+26400: 
+26401: Distinguish the plans an observer represents as available, \(\widehat A_H^{\,i}\), from those feasible for participant \(i\) under the model, \(K_H^{\,i}\). A mistaken representation can have both kinds of error:
+26402: 
+26403: \[
+26404: \widehat A_H^{\,i}\setminus K_H^{\,i}
+26405: \quad\text{and}\quad
+26406: K_H^{\,i}\setminus\widehat A_H^{\,i}.
+26407: \]
+26408: 
+26409: The first contains represented opportunities that the model does not support. The second contains modeled opportunities absent from the representation. Both sets are relative to the same description of plans; changing that description changes the comparison.
+26410: 
+26411: A model can itself omit a real obstruction or route. Its feasible set is therefore a conditional result, not an inventory guaranteed complete by notation. Record what is observed, assumed, uncertain, or deliberately excluded.
+26412: 
+26413: Under uncertainty, a plan may need to specify a policy: what the participant will do after different reports. A command requiring knowledge of the true state is not implementable merely because the state variable appears in an equation.
+26414: 
+26415: 101.5 A Target Can Exist Without an Available Repair
+26416: 
+26417: Return to the counterweight target
+26418: 
+26419: \[
+26420: G_R=\{(a,b):a\ge1,\ b\ge1,\ a\le2b,\ a+b\le R\},
+26421: \qquad (a_0,b_0)=(3,1).
+26422: \]
+26423: 
+26424: The starting ratio fails the target. Suppose the only permitted change is to increase \(b\), leaving \(a=3\). Reaching the target then requires \(b\ge3/2\), hence a final total of at least \(9/2\).
+26425: 
+26426: | Resource ceiling | Declared repertoire | Repair status |
+26427: | --- | --- | --- |
+26428: | \(R=5\) | Increase \(b\), keep \(a=3\) | \((3,3/2)\) is reachable if the necessary increment and time are available. |
+26429: | \(R=4\) | Increase \(b\), keep \(a=3\) | No target is reachable through this repertoire. |
+26430: | \(R=4\) | Also allow reduction of \(a\) | \((2,1)\) is reachable through the specified withdrawal. |
+26431: 
+26432: At \(R=4\), the failure of addition alone does not make the target set empty. It identifies a constraint on the route. For \(R<2\), by contrast, the target itself is empty because its two lower bounds require \(a+b\ge2\).
+26433: 
+26434: If the resource ceiling applies throughout the repair, the withdrawal path \((3-t,1)\), \(0\le t\le1\), respects the ceiling \(4\) and both lower bounds. The ratio becomes satisfied at the endpoint; it was not imposed as an invariant of a repair beginning outside it.
+26435: 
+26436: The path parameter here is not a measured duration. A rate limit or deadline would require another specification. Drawing a continuous route does not prove that a particular participant can traverse it in the allotted time.
+26437: 
+26438: 101.6 An Action Can Enable One Continuation and Close Another
+26439: 
+26440: Now stipulate that \(a\) can only decrease, \(b\) can only increase, and waiting is allowed. Keep the ceiling \(a+b\le4\).
+26441: 
+26442: At \((3,1)\), no positive immediate increase of \(b\) is admitted. After withdrawing one unit from \(a\), the state \((2,1)\) has room for an increase of \(b\) up to \(2\). The withdrawal changes the immediate action set.
+26443: 
+26444: It also removes a continuation: returning to \(a=3\) is impossible through this repertoire. A reversal would require a new operation that increases \(a\). Its name, permission, resources, and timing cannot be supplied by remembering the old state.
+26445: 
+26446: The complete withdrawal-and-addition route was already a possible plan from the initial state when both operations were admitted. The first action enables the second immediately; it does not create the whole route retrospectively from nothing.
+26447: 
+26448: This distinguishes immediate commands, complete plans, and later opportunities. A plan can be available now even though its final action becomes executable only after preparation. Preparation must be included in its time and resource account.
+26449: 
+26450: In this ideal example, holding a configuration can maintain it because waiting is stipulated and no disturbance is included. A real maintenance claim would need the relevant losses, disturbances, replenishment, and duration. Successful arrival alone supplies none of them.
+26451: 
+26452: 101.7 Executable Controls Can Have Different Continuation Effects
+26453: 
+26454: The support model supplies another distinction. Retain the ideal fixed-height planar model and its coordinate \(\xi=x+\dot x/\omega_0\), with \(\omega_0>0\). Write the preserved half-width as \(r\) here, distinguishing it from the resource ceiling \(R\) of §101.5. Under the declared disturbance class,
+26455: 
+26456: \[
+26457: \dot\xi=\omega_0(\xi-p)+d,\qquad
+26458: |p|\le b,\quad |d|\le D,\quad
+26459: 0\le D<\omega_0b,\qquad r=b-\frac{D}{\omega_0}>0.
+26460: \]
+26461: 
+26462: Here \(p\) is the support control, not a person's decision or will. With continuous exact state information and the previously declared instantaneous actuation, \(p=(b/r)\xi\) preserves \(K=[-r,r]\). At the upper boundary, its derivative is \(-D+d\le0\); at the lower boundary it is \(D+d\ge0\). Preservation does not establish attraction to the center.
+26463: 
+26464: An amplitude-admissible command need not preserve this set. At \(\xi=r\), demanding a nonpositive derivative for every admitted disturbance requires
+26465: 
+26466: \[
+26467: \omega_0(r-p)+D\le0
+26468: \quad\Longrightarrow\quad p\ge b.
+26469: \]
+26470: 
+26471: Together with \(|p|\le b\), this forces \(p=b\) at that boundary. The opposite boundary requires \(p=-b\). These are instantaneous boundary conditions for the declared guarantee; an isolated command value does not specify an entire policy.
+26472: 
+26473: Many commands satisfy the actuator's amplitude limit, while fewer support the particular continuation requirement. Executability and preservation answer different questions. Neither tells us whether preserving this set is the purpose that ought to govern a human situation.
+26474: 
+26475: 101.8 Information and Time Belong Inside the Guarantee
+26476: 
+26477: Suppose the initial information is only \(\xi(0)\in[\hat\xi-\varepsilon,\hat\xi+\varepsilon]\). During a gap before the next exact observation, specify holding \(p=\hat\xi\). The possible interval remains centered at \(\hat\xi\), with half-width
+26478: 
+26479: \[
+26480: w(t)=\varepsilon e^{\omega_0t}
+26481: +\frac{D}{\omega_0}\bigl(e^{\omega_0t}-1\bigr),
+26482: \qquad |\hat\xi|+w(\tau)\le r.
+26483: \]
+26484: 
+26485: The inequality certifies retention of \(K\) through the hold and handover at \(\tau\), provided continuous exact observation and the preserving feedback then become available immediately. It does not implement that feedback from a noisy report.
+26486: 
+26487: For a declared numerical example, let \(\omega_0=1\ \mathrm{s}^{-1}\), \(b=1\ \mathrm{m}\), \(D=0.2\ \mathrm{m/s}\), \(\hat\xi=0.4\ \mathrm{m}\), and \(\varepsilon=0.1\ \mathrm{m}\). Then \(r=0.8\ \mathrm{m}\). Writing \(T=t/(1\ \mathrm{s})\), the condition becomes
+26488: 
+26489: \[
+26490: w(t)=(0.3e^T-0.2)\ \mathrm{m},\qquad
+26491: 0.4+0.3e^T-0.2\le0.8
+26492: \quad\Longleftrightarrow\quad T\le\log2.
+26493: \]
+26494: 
+26495: Thus this holding contract permits a gap of approximately \(0.693\ \mathrm{s}\). The initial enclosure lies inside \(K\), but that fact alone does not certify an arbitrary observation gap.
+26496: 
+26497: Exceeding the bound loses this specified handover guarantee. It does not prove that every other policy fails or that a human being has a universal reaction-time limit. Different sensing, controls, contacts, or disturbances define a different problem.
+26498: 
+26499: The lesson for an agency inquiry is a question about implementation: what information, time, and means does the proposed response require? The mechanical example answers its own mathematical question; its transfer to a person needs an additional account.
+26500: 
+26501: 101.9 Influence, Constraint, and the Conditions of Refusal
+26502: 
+26503: A choice need not be untouched by influence to be meaningful. Information, advice, practice, commitments, and relationships can enter the reasons a person considers. Treating every influence as the abolition of agency would erase the distinction between helping someone understand and preventing them from responding otherwise.
+26504: 
+26505: The relevant differences need examination. Is information accurate and open to challenge? Are alternatives concealed? Can the person ask for time, decline, or propose a different response? What follows from refusal, and who arranged those consequences?
+26506: 
+26507: As a constructed contrast, one participant offers reasons and accepts a refusal. Another presents the same request while controlling access to a resource the recipient needs and making its withdrawal the price of refusal. Both situations can contain a nominal yes-or-no selection. Their conditions of choice differ.
+26508: 
+26509: This contrast is not a complete test of coercion or a claim about a particular law. It shows why recording two buttons or two action labels cannot establish voluntary agreement. Costly alternatives, dependency, and unequal control must remain visible.
+26510: 

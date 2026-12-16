@@ -1,0 +1,77 @@
+{
+  "check_master20": {
+    "command": [
+      "python",
+      "-I",
+      "-B",
+      "BUILD_ROOT/rev20/review_source/run_tools/check20.py",
+      "BUILD_ROOT/rev19/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt",
+      "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/A_Mathematical_Theory_of_Opposites_Master_20.txt",
+      "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/CHANGES_20.tsv",
+      "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/READ_LOG_20.tsv"
+    ],
+    "exit_code": 0,
+    "stdout": "PASS D1 changed lines = CHANGES_20.tsv\nPASS D2 every change names a read-log row\nPASS D3 formulas and emphasis well formed on changed lines\nPASS D4 whole-book notation rules\nPASS D5 no pointer to the group's own texts\nPASS D6 every note called out\nPASS D7 the variable a is never plain text in the listed places\nPASS D8 probability written \\Pr\nPASS D9 Appendix L consistent\nPASS D10 EX09 interval K and Chapter 101 half-width r\nchecks failed: 0\n",
+    "stderr": ""
+  },
+  "negative_control_master19": {
+    "command": [
+      "python",
+      "-I",
+      "-B",
+      "BUILD_ROOT/rev20/review_source/run_tools/check20.py",
+      "BUILD_ROOT/rev19/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt",
+      "BUILD_ROOT/rev19/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt",
+      "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/CHANGES_20.tsv",
+      "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/READ_LOG_20.tsv"
+    ],
+    "exit_code": 1,
+    "stdout": "FAIL D1 changed lines = CHANGES_20.tsv (221)\n      1430: listed but unchanged\n      1435: listed but unchanged\n      1447: listed but unchanged\n      7693: listed but unchanged\n      7703: listed but unchanged\n      7711: listed but unchanged\nPASS D2 every change names a read-log row\nPASS D3 formulas and emphasis well formed on changed lines\nFAIL D4 whole-book notation rules (58)\n      \\ln at 7693: Let \\(g(x)=\\ln x\\) on the positive real numbers. With \\(f(x)=1/x\\) as above,\n      \\ln at 7703: (g\\circ f)(x)=\\ln(1/x)=-\\ln x.\n      \\ln at 7711: (f\\circ g)(x)=\\frac1{\\ln x}.\n      \\ln at 7768: y=\\ln(Q/Q_0)\n      \\ln at 7779: \\ln(Q/Q_1)=\\ln(Q/Q_0)+\\ln(Q_0/Q_1).\n      \\ln at 7785: For a signed nonzero quantity, taking \\(\\ln(|Q|/Q_0)\\) records magnitude.\nFAIL D5 no pointer to the group's own texts (17)\n      the project's at 14401\n      The source's practical aim at 26942\n      Codex at 27138\n      strategic caution at 27669\n      Principle of Non-defeat at 27783\n      practical sources at 27977\nFAIL D6 every note called out (40)\n      [101] not called out\n      [102] not called out\n      [103] not called out\n      [104] not called out\n      [105] not called out\n      [106] not called out\nFAIL D7 the variable a is never plain text in the listed places (16)\n      Action a enables at 11378\n      disabling a concerns at 12144\n      violates a's at 12146\n      let a now at 12370\n      Doubling a reduces at 12380\n      keeping a fixed at 16498\nFAIL D8 probability written \\Pr (6)\n      11340: Both models give probability one half to \\((X,Y)=(0,0)\\) and one half to \\((1,1)\n      18917: | Preparation and local tests | \\(P(+,+)\\) | \\(P(+,-)\\) | \\(P(-,+)\\) | \\(P(-,-)\\\n      18990: P(s,t\\mid a,b)=\\frac{1-st\\,a\\cdot b}{4},\n      19073: P(s,t\\mid x,y)\n      19075: P_A(s\\mid x,\\lambda)P_B(t\\mid y,\\lambda).\n      32614: B.8 row still lists probability\nFAIL D9 Appendix L consistent (3)\n      register page drops at Figure 5\n      register page drops at Figure 15\n      register page drops at Figure 34\nFAIL D10 EX09 interval K and Chapter 101 half-width r (8)\n      Appendix F interval\n      26459: R in 101.7-101.8: 0\\le D<\\omega_0b,\\qquad R=b-\\frac{D}{\\omega_0}>0.\n      26462: R in 101.7-101.8: Here \\(p\\) is the support control, not a person's decision or will. Wi\n      26464: R in 101.7-101.8: An amplitude-admissible command need not preserve this set. At \\(\\xi=R\n      26467: R in 101.7-101.8: \\omega_0(R-p)+D\\le0\n      26482: R in 101.7-101.8: \\qquad |\\hat\\xi|+w(\\tau)\\le R.\nchecks failed: 8\n",
+    "stderr": ""
+  },
+  "planted_faults": {
+    "command": [
+      "python",
+      "-I",
+      "-B",
+      "BUILD_ROOT/rev20/review_source/run_tools/planted20.py",
+      "BUILD_ROOT/rev20/review_source/run_tools/check20.py",
+      "BUILD_ROOT/rev19/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt",
+      "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/A_Mathematical_Theory_of_Opposites_Master_20.txt",
+      "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/CHANGES_20.tsv",
+      "BUILD_ROOT/rev20/incoming/2026-11-20-4-revision-20/READ_LOG_20.tsv",
+      "BUILD_ROOT/rev20/review_source/planted"
+    ],
+    "exit_code": 0,
+    "stdout": "caught  01 unlisted change: intended D1; failing ['D1']\ncaught  02 unknown row: intended D2; failing ['D2']\ncaught  03 broken delimiter: intended D3; failing ['D1', 'D3']\ncaught  04 command run into a letter: intended D3; failing ['D1', 'D3']\ncaught  05 \\ln back: intended D4; failing ['D1', 'D4']\ncaught  06 doubled-bar norm: intended D4; failing ['D1', 'D4']\ncaught  07 raw \\emph: intended D4; failing ['D1', 'D4']\ncaught  08 \\mathcal H in Appendix L: intended D4; failing ['D1', 'D4']\ncaught  09 comma inside formula: intended D4; failing ['D1', 'D4']\ncaught  10 Codex back: intended D5; failing ['D1', 'D5']\ncaught  11 Method source back: intended D5; failing ['D1', 'D5']\ncaught  12 callout [107] removed: intended D6; failing ['D1', 'D6']\ncaught  13 callout [110] doubled: intended D6; failing ['D1', 'D6']\ncaught  14 plain a back: intended D7; failing ['D1', 'D7']\ncaught  15 plain P back: intended D8; failing ['D1', 'D8']\ncaught  16 B.8 probability back: intended D8; failing ['D1', 'D8']\ncaught  17 L.4 rows out of order: intended D9; failing ['D1', 'D9']\ncaught  18 L.2 page differs: intended D9; failing ['D1', 'D9']\ncaught  19 L.3 list unsorted: intended D9; failing ['D1', 'D9']\ncaught  20 L.3 wrong figure: intended D9; failing ['D1', 'D9']\ncaught  21 L.2 family out of order: intended D9; failing ['D1', 'D9']\ncaught  22 Chapter 101 R back: intended D10; failing ['D1', 'D10']\ncaught  23 Appendix F \\mathcal K back: intended D10; failing ['D1', 'D10']\n23/23 planted faults caught by their intended check\n",
+    "stderr": ""
+  },
+  "regeneration": {
+    "command": [
+      "python",
+      "-I",
+      "-B",
+      "BUILD_ROOT/rev20/review_source/run_tools/patch/make20.py",
+      "BUILD_ROOT/rev19/clean_release/source/A_Mathematical_Theory_of_Opposites_Master_19_final.txt",
+      "BUILD_ROOT/rev20/review_source/regenerated"
+    ],
+    "reported_stdout": "edits 238 {'explicit': 179, 'rule': 59} changed lines 221\nMaster 20 afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce\n",
+    "comparisons": {
+      "A_Mathematical_Theory_of_Opposites_Master_20.txt": {
+        "byte_equal": true,
+        "incoming_sha256": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce",
+        "regenerated_sha256": "afddc1c48f5ec8697e9535eee39527d2dc36128489921966effb5fedf2f6dbce"
+      },
+      "CHANGES_20.tsv": {
+        "byte_equal": true,
+        "incoming_sha256": "864223ff19b0a9af577c80c7f0f926ada9ef5877f86dc8309982589aeb497636",
+        "regenerated_sha256": "864223ff19b0a9af577c80c7f0f926ada9ef5877f86dc8309982589aeb497636"
+      },
+      "EDIT_LOG_20.tsv": {
+        "byte_equal": true,
+        "incoming_sha256": "26ddfe8cf83a5ef1b7882dcaffe15e0ca7c3bf871d9cb134069bdf67f7b4cb48",
+        "regenerated_sha256": "26ddfe8cf83a5ef1b7882dcaffe15e0ca7c3bf871d9cb134069bdf67f7b4cb48"
+      }
+    }
+  }
+}

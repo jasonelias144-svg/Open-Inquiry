@@ -1,0 +1,331 @@
+SOURCE Master20 lines 9224-9282
+9224: Invertibility alone is also weaker. Chapter 22's six-line rotation \(T\) is bijective, but \(T^{2}\) sends \((1,0,0,0,0,0)\) to \((0,0,1,0,0,0)\). It is not an involution.
+9225: 
+9226: Selected inputs can nevertheless return sooner: the all-zero word is fixed by \(T\). Its behavior does not establish \(T^{2}=\mathrm{id}_{H}\). The involution claim must hold throughout the declared carrier.
+9227: 
+9228: These controls separate three questions: whether each input changes, whether information is retained sufficiently for inversion, and whether repeating the same operation restores every input.
+9229: 
+9230: 23.8 Inversion as an Operation on Maps
+9231: 
+9232: **Definition 23.8.1.**
+9233: Fix a nonempty carrier \(X\), and let \(\operatorname{Bij}(X)\) be the carrier of all bijections \(X\to X\). Define
+9234: 
+9235: \[
+9236: \mathcal I:\operatorname{Bij}(X)\to\operatorname{Bij}(X),
+9237: \qquad
+9238: \mathcal I(f)=f^{-1}.
+9239: \]
+9240: 
+9241: Then
+9242: 
+9243: \[
+9244: \mathcal I(\mathcal I(f))
+9245: =
+9246: (f^{-1})^{-1}
+9247: =
+9248: f.
+9249: \]
+9250: 
+9251: **Result 23.8.2 (G12).**
+9252: The proof uses the inverse identities. If \(f^{-1}\) undoes \(f\), those same two equations say that \(f\) undoes \(f^{-1}\). Uniqueness of the inverse then gives the displayed equality. Therefore \(\mathcal I\) is an involution on its map carrier.
+9253: 
+9254: This holds even when \(f\) is not an involution on \(X\). For the six-line rotation, taking the inverse twice returns the original map \(T\). Applying \(T\) twice to a word need not return that word.
+9255: 
+9256: | Operation | Input | Result after two applications |
+9257: | --- | --- | --- |
+9258: | State involution \(f\) | \(x\in X\) | \(f(f(x))=x\), by the involution hypothesis |
+9259: | Map inversion \(\mathcal I\) | \(f\in\operatorname{Bij}(X)\) | \((f^{-1})^{-1}=f\), for every admitted bijection |
+9260: 
+9261: For a bijection \(f:X\to Y\) between different carriers, inversion has output type \(\operatorname{Bij}(Y,X)\). Applying inversion again returns type \(\operatorname{Bij}(X,Y)\). The double-inversion identity remains valid with those exchanged types; a fixed-point comparison additionally requires matching types or a declared identification.
+9262: 
+9263: 23.9 Which Maps Are Fixed by Inversion?
+9264: 
+9265: On \(\operatorname{Bij}(X)\), a fixed point of \(\mathcal I\) satisfies
+9266: 
+9267: \[
+9268: \mathcal I(f)=f
+9269: \quad\Longleftrightarrow\quad
+9270: f^{-1}=f
+9271: \quad\Longleftrightarrow\quad
+9272: f^2=\operatorname{id}_X.
+9273: \]
+9274: 
+9275: **Result 23.9.1.**
+9276: The fixed points of map inversion are therefore all involutions on \(X\), including nonidentity ones. Identity maps are only one part of this family.
+9277: 
+9278: The complement map \(C\) makes the levels especially clear. On \(H\), \(C\) has no fixed point. On \(\operatorname{Bij}(H)\), \(C\) is a fixed point of \(\mathcal I\) because \(C^{-1}=C\). Both statements hold: they concern different carriers and different operations.
+9279: 
+9280: Likewise, line reversal \(R\) is fixed by inversion as a map, while having eight fixed binary words under its own action. A count of fixed points does not count the fixed maps of an operation on maps.
+9281: 
+9282: 23.10 What Self-Pairing Establishes
+SOURCE Master20 lines 11168-11214
+11168: 
+11169: \[
+11170: D\subseteq N\times N,
+11171: \qquad
+11172: \tau:D\longrightarrow K,
+11173: \]
+11174: 
+11175: where \(K\) contains the primitive kinds sends-to and trusts. If \((\text{Mira},\text{Sol})\) belongs to \(D\), the function \(\tau\) assigns that pair one kind. It cannot assign both distinct primitive kinds as separate values at that input.
+11176: 
+11177: The intended case contains both a sends-to connection and a trusts connection from Mira to Sol. Selecting one omits the other. The problem lies in the declared edge identity and codomain, rather than in functions as such.
+11178: 
+11179: In particular, a structured value can retain several kinds. A set-valued assignment \(\kappa:N\times N\to\mathcal P(K)\) can assign \(\{\text{sends-to},\text{trusts}\}\) to the pair. A combined code also works if an explicit decoding recovers every intended kind. An opaque label supplies no such recovery condition by itself.
+11180: 
+11181: 32.3 Typed Triples and an Equivalent Set-Valued Record
+11182: 
+11183: Use a typed relation
+11184: 
+11185: \[
+11186: \mathcal R\subseteq N\times K\times N.
+11187: \]
+11188: 
+11189: The entries \((\text{Mira},\text{sends-to},\text{Sol})\) and \((\text{Mira},\text{trusts},\text{Sol})\) are different triples and may both belong to \(\mathcal R\). Several kinds now coexist between the same ordered participants.
+11190: 
+11191: **Result 32.3.1.**
+11192: This representation and the set-valued record are exactly interconvertible:
+11193: 
+11194: \[
+11195: \kappa(u,v)=\{k\in K:(u,k,v)\in\mathcal R\},
+11196: \qquad
+11197: \mathcal R=\{(u,k,v):k\in\kappa(u,v)\}.
+11198: \]
+11199: 
+11200: Each construction recovers the original when applied after the other. The empty set records no listed kind at that pair. The equivalence concerns which kinds hold between which nodes; neither representation yet distinguishes repeated occurrences sharing the same triple.
+11201: 
+11202: For each \(k\), one can also recover its binary relation \(R_{k}=\{(u,v):(u,k,v)\in\mathcal R\}\). A typed network therefore retains a family of relations on one node carrier. Different members can obey different laws: one may be symmetric, another directed, one transitive, another not.
+11203: 
+11204: 32.4 When the Edge Needs Its Own Identity
+11205: 
+11206: Two messages can pass from Mira to Sol at different cues. Both have the triple \((\text{Mira},\text{sends-to},\text{Sol})\). A set of triples contains that triple once and forgets how many distinct events supplied it.
+11207: 
+11208: To retain such distinctions, use a set \(E\) of edge identifiers with functions
+11209: 
+11210: \[
+11211: \operatorname{source}:E\to N,
+11212: \qquad
+11213: \operatorname{target}:E\to N,
+11214: \qquad
+SOURCE Master20 lines 21909-21934
+21909: =2\mu\mathsf D:\mathsf D\geq0,
+21910: \qquad
+21911: \mathsf D:\mathsf D=\sum_{i,j}D_{ij}^{\,2}.
+21912: \]
+21913: 
+21914: **Result 80.5.2.**
+21915: This has units W/m³. Positivity follows from \(\mu>0\) and the sum of squares. Zero dissipation requires zero strain, which permits rigid rotation as well as translation.[63]
+21916: 
+21917: For this channel the only nonzero strain components are \(D_{xy} = D_{yx}=U'/2\). Substitution yields \(\varphi=\mu(U')^{2}=G_{p}^{2}y^{2}/\mu\). Dissipation density is zero at the center and largest beside the walls, where the fluid velocity itself is zero. A speed alone does not determine the local energy conversion.
+21918: 
+21919: Define dissipation per unit streamwise length and spanwise width:
+21920: 
+21921: \[
+21922: \mathcal D[U]=\int_{-h}^{h}\varphi\,dy
+21923: =\mu\int_{-h}^{h}(U')^2\,dy
+21924: =\frac{2G_p^2h^3}{3\mu}
+21925: =G_pJ.
+21926: \]
+21927: 
+21928: The units of \(\mathcal D[U]\) are W/m². It is power divided by both a streamwise length and a spanwise width. Multiplying by \(LW\) restores total dissipated power. For a nonzero drive this channel has positive integrated dissipation, even though \(\varphi\) vanishes on its center plane.
+21929: 
+21930: 80.6 Account for the Supplied Energy
+21931: 
+21932: The mechanical budget follows directly from momentum balance. Set \(k=\rho|\mathbf u|^{2}/2\), the kinetic energy per volume, and \(K=\int_{V}k\,dV\) in a fixed control volume. Taking the scalar product of momentum balance with \(\mathbf u\) and integrating by parts gives
+21933: 
+21934: \[
+SOURCE Master20 lines 21988-22026
+21988: 
+21989: \[
+21990: \int_{-h}^{h}U'\eta'\,dy
+21991: =[U'\eta]_{-h}^{h}-\int_{-h}^{h}U''\eta\,dy
+21992: =\frac{G_p}{\mu}\int_{-h}^{h}\eta\,dy=0.
+21993: \]
+21994: 
+21995: The endpoint conditions eliminate the boundary term. The fixed-flux condition eliminates the remaining integral. Therefore
+21996: 
+21997: \[
+21998: \boxed{\mathcal D[w]-\mathcal D[U]
+21999: =\mu\int_{-h}^{h}(\eta')^2\,dy\geq0.}
+22000: \]
+22001: 
+22002: Equality requires \(\eta'=0\) almost everywhere. Absolute continuity makes \(\eta\) constant, and its zero endpoint values force that constant to vanish. The parabola is the unique minimizer in this class.
+22003: 
+22004: **Result 80.8.1.**
+22005: The minimum value is \(\mathcal D_{\min}=3\mu J^{2}/(2h^{3})\). The result is global within the declared one-dimensional class: the exact identity covers every admissible variation, not merely small perturbations. Finite examples can illustrate the result, but the integration-by-parts argument proves it.
+22006: 
+22007: Remove the throughput requirement and \(w=0\) minimizes dissipation among wall-zero profiles. That candidate stops the transport. Preserving the task is what gives the nonzero optimum its meaning.
+22008: 
+22009: 80.9 The Exact Orthogonality Behind the Minimum
+22010: 
+22011: On wall-zero profiles define the gradient inner product
+22012: 
+22013: \[
+22014: \langle f,g\rangle_{\mathcal D}
+22015: =\mu\int_{-h}^{h}f'g'\,dy.
+22016: \]
+22017: 
+22018: It is positive definite: zero squared norm requires a constant function, and the endpoint conditions make that constant zero. The fixed-flux candidates form an affine set; their zero-flux variations form a linear subspace. The proof establishes \(\langle U,\eta\rangle_{\mathcal D}=0\) for every such variation. Its cost identity is precisely the Pythagorean identity in this inner product.
+22019: 
+22020: This is a mathematical connection between fluid mechanics and orthogonal projection. The cost selects the inner product. There is no need to declare pressure and viscosity perpendicular vectors, or every opposition an orthogonality.
+22021: 
+22022: For an explicit family, let \(\xi=y/h\) and normalize speed by \(U_{0}\). Set
+22023: 
+22024: \[
+22025: W_c(\xi)=(1-\xi^2)\left[1+c\left(\xi^2-\frac15\right)\right],
+22026: \qquad -1\leq\xi\leq1.
+SOURCE Master20 lines 24544-24572
+24544: Suppose a proposed account admits only passages whose every sounding vertical interval is consonant. Let \(D(P,u)\) mark dissonance under a declared interval classification. Its admitted set is
+24545: 
+24546: \[
+24547: F_{\mathrm{instant}}
+24548: =\{P:D(P,u)=0\text{ at every sounding position }u\}.
+24549: \]
+24550: 
+24551: The actual passage fails that condition during the B3/C5 event. If the aim is to describe its standard passing-note treatment, the condition is too restrictive. It removes the very phenomenon the model should explain.
+24552: 
+24553: A process-based specification can instead organize requirements through
+24554: 
+24555: \[
+24556: F_S=\{P\in\mathcal K:
+24557: C_{\mathrm{line}}(P)\land C_{\mathrm{combination}}(P)
+24558: \land C_{\mathrm{rhythm}}(P)\land C_{\mathrm{continuation}}(P)\}.
+24559: \]
+24560: 
+24561: Here the candidate carrier \(\mathcal K\) and the tests must be supplied for the musical practice and task. The line condition can concern approach and departure; the combination condition concerns simultaneous parts; the rhythm condition retains durations and metrical placement; the continuation condition concerns what follows.
+24562: 
+24563: This is an organization of questions, not a completed recognizer of Bach's style. Its constructive point is that a permissible temporary relation can depend on a larger event pattern. It need not be made consonant at every instant to belong to a fitting process.
+24564: 
+24565: 92.7 A Scalar Reduction Can Reward Losing the Intended Figure
+24566: 
+24567: For this two-voice measure, adopt the introductory interval classification in which thirds, sixths and octaves are consonant, including their relevant compound forms.[85] The table then has one dissonant window: the half-quarter B3/C5 event.
+24568: 
+24569: Define a diagnostic that counts its notated duration:
+24570: 
+24571: \[
+24572: J_D(P)=\int_0^4D(P,u)\,du=\tfrac12.
+SOURCE Master20 lines 32540-32627
+32540: 
+32541: \[
+32542: \frac{Df}{Dt}=\frac{\partial f}{\partial t}+\mathbf u\cdot\nabla f.
+32543: \]
+32544: 
+32545: This is the material derivative used in the fluid chapters. A steady field can have a nonzero material derivative because motion samples spatial variation. Applying the identity componentwise gives the corresponding derivative of a vector field.
+32546: 
+32547: For total maps \(F:X\to X, h:X\to Y\), and \(T:Y\to Y\), the equality \(h\circ F=T\circ h\) states that the report has the declared exact one-step update. It does not assert that \(h\) is injective or that the report reconstructs the fine state.
+32548: 
+32549: See Chapters 20, 42–46, 50–53, 79, and 118.
+32550: 
+32551: B.6 Grades, probabilities, and amplitudes
+32552: 
+32553: | Object | Type and constraint | Interpretation retained |
+32554: | --- | --- | --- |
+32555: | Membership grade \(\mu_{A}(x)\) | A value in \([0,1]\) under a specified membership function | Its degree interpretation and combining operations |
+32556: | Probability \(\Pr(E)\) | A probability measure applied to an event | The event space, distribution, and conditioning information |
+32557: | Amplitude \(c_{j}\) | A complex coefficient in a specified basis | Phase and normalization, before conversion to a model's outcome probabilities |
+32558: 
+32559: A membership function need not sum to one over its carrier. Probabilities for a complete finite partition do sum to one. Complex amplitudes need not be nonnegative or real.
+32560: 
+32561: For a normalized state \(\psi\) in the specified finite quantum model and an orthonormal measurement basis \(\{e_{j}\}\),
+32562: 
+32563: \[
+32564: c_j=\langle e_j,\psi\rangle,\qquad
+32565: \sum_j|c_j|^2=1,\qquad p_j=|c_j|^2.
+32566: \]
+32567: 
+32568: The probability assignment is the model's measurement rule. It is not an identification of amplitudes with grades or probabilities. Relative phases can matter even when the individual squared magnitudes agree.
+32569: 
+32570: The label \(\lvert0\rangle\) denotes a nonzero unit basis vector in the qubit convention. The zero vector \(0_H\), scalar zero 0, and empty set \(\varnothing\) are different objects. A zero vector cannot serve as a normalized pure-state representative. Multiplication of a nonzero representative by a global phase leaves its ray unchanged in this model.
+32571: 
+32572: \(\Pr(E\mid F)\) requires a declared conditioning event and, in the elementary ratio definition, \(\Pr(F)>0\). An unknown probability is not automatically \(1/2\). Shannon entropy uses \(\log_{2}\) when measured in bits; elsewhere \(\log\) is the natural logarithm, as in the logarithmic coordinates of Chapters 18 and 27.
+32573: 
+32574: See Chapters 34, 43, and 64–68.
+32575: 
+32576: B.7 Physical quantities, units, and references
+32577: 
+32578: Distinguish a quantity from its numerical value in a selected unit. The equality \(2\,\mathrm{m}=200\,\mathrm{cm}\) describes one length. Its numerical representation changes with the unit.
+32579: 
+32580: The following are conventions of the constant-property fluid models, not global meanings for the letters:
+32581: 
+32582: | Symbol | Quantity | SI unit |
+32583: | --- | --- | --- |
+32584: | \(\mathbf u\) | Velocity field | m/s |
+32585: | \(\rho\) | Mass density | kg/m³ |
+32586: | \(\mu\) | Dynamic viscosity | Pa·s=kg/(m·s) |
+32587: | \(\nu=\mu/\rho\) | Kinematic viscosity | m²/s |
+32588: 
+32589: Physical dimension and vector-space dimension also need their respective interpretations. A velocity has dimension length divided by time. Multiplying it by a time gives a length; adding a length directly to a time has no common quantity interpretation here.
+32590: 
+32591: Before a real logarithm of a positive physical quantity \(Q\) is used, choose a positive reference \(Q_{0}\) of the same kind:
+32592: 
+32593: \[
+32594: x=Q/Q_0>0,\qquad y=\log(Q/Q_0).
+32595: \]
+32596: 
+32597: Expressing \(Q\) and \(Q_{0}\) in another common unit preserves their ratio. Changing the reference quantity changes the logarithmic coordinate. An origin, orientation, basis, or reference scale likewise belongs to its representation; changing one requires the corresponding formulas to be transported consistently.
+32598: 
+32599: Dimensional agreement is necessary for an ordinary quantity equation but does not establish that the equation models the process correctly.
+32600: 
+32601: See Chapters 18, 27, 74, 79, and 93.
+32602: 
+32603: B.8 Local symbol reuse and source conventions
+32604: 
+32605: | Symbol | Examples of local roles | Reading rule |
+32606: | --- | --- | --- |
+32607: | \(X\) | A state carrier; a random variable; a parcel coordinate | Read the declared type before applying an operation |
+32608: | \(A\), \(B\) | Subsets; matrices; operators | Set operations and operator products are not interchangeable |
+32609: | \(H\) | Hexagram carrier; entropy; a locally declared space or Hamiltonian | The surrounding domain and formula determine the object |
+32610: | \(R\) | Relation; line reversal; resource bound; support half-width (\(r\) in Chapters 101 and 107); with a subscript, the reciprocal map \(R_K\) | A shared letter supplies no shared mathematical role |
+32611: | \(T\) | Update map; time horizon; bit rotation; grade conjunction | Restore its signature and parameter convention |
+32612: | \(\mu\) | Membership function; viscosity; a model parameter | A shared numerical symbol does not identify the quantities |
+32613: | \(\rho\) | Mass density; a quantum density operator; reciprocal map in Appendix A | Retain type, units, and domain |
+32614: | \(P\) | Predicate; projector | A truth-valued expression and a linear operator require different arguments |
+32615: | \(C\) | Coverage flag; six-bit complement map | A truth value and an operation on words are different objects |
+32616: | \(\mathrm{Cov}\) | Coverage flag in Section 40.5, where \(C\) names the complement; covariance in Chapter 85 | A truth value and a statistic of two variables are different objects |
+32617: 
+32618: A source may use another symbol, composition order, or inner-product convention. Record the translation explicitly. Renaming must preserve types, units, parameter constraints, and the original statement's scope. A changed convention can require changed conjugations or operation order, not merely replacement of a letter.
+32619: 
+32620: A paired expression has no automatic universal operator behind it. “Converse,” “inverse,” “complement,” “reversal,” and “counteraction” retain the definitions and input types given in the relevant entry.
+32621: 
+32622: B.9 Claim status and readable formal expression
+32623: 
+32624: The status key from Chapter 20 is:
+32625: 
+32626: | Label | Contribution | Retained grounds or obligation |
+32627: | --- | --- | --- |
+SOURCE Master20 lines 32862-32897
+32862: Moreover, \(|x(t)|\leq|x_{0}|\) and \(x(t)\to0\). Given any tolerance \(\varepsilon>0\), an initial magnitude below \(\varepsilon\) remains below \(\varepsilon\). Every real initial state also converges to zero. These facts prove stability and global attraction of zero for this model.
+32863: 
+32864: A fixed point alone would not establish either conclusion. For the discrete map \(x_{n+1}=-2x_n\), zero is fixed while nonzero magnitudes double. Alternating signs do not establish return of the full state.
+32865: 
+32866: Use Chapters 45 and 50–53; EX05.
+32867: 
+32868: C.11 Constrained variation and a proved minimum
+32869: 
+32870: An optimization problem needs its objective and admissible class. As a small model, minimize
+32871: 
+32872: \[
+32873: \mathcal J[f]=\int_0^1(f'(t))^2\,dt
+32874: \]
+32875: 
+32876: among continuously differentiable real paths with \(f(0)=0\) and \(f(1)=1\).
+32877: 
+32878: The candidate \(f_{*}(t)=t\) has cost one. Write any competitor as \(f=t+w\). The endpoint conditions give \(w(0)=w(1)=0\), so
+32879: 
+32880: \[
+32881: \begin{aligned}
+32882: \mathcal J[t+w]
+32883: &=1+2\int_0^1w'\,dt+\int_0^1(w')^2\,dt\\
+32884: &=1+\int_0^1(w')^2\,dt\ge1.
+32885: \end{aligned}
+32886: \]
+32887: 
+32888: Equality requires \(w'=0\) throughout the interval: its square is continuous, nonnegative, and has zero integral. The endpoint condition then makes \(w=0\). Thus \(f_{*}=t\) is the unique global minimizer in this class.
+32889: 
+32890: The proof retains the task and covers every admissible competitor. Removing the endpoint difference would admit constant paths of zero cost and create a different problem.
+32891: 
+32892: EX14's fixed-flux channel minimum uses a related expansion, with wall conditions and a zero-flux variation eliminating the cross term. Its own admissible class and constraints remain part of that theorem. This does not turn every fluid motion into a universal minimum principle.
+32893: 
+32894: Use Chapters 80.8–80.9 and 127; EX14.
+32895: 
+32896: C.12 Probability, independence, and information
+32897: 

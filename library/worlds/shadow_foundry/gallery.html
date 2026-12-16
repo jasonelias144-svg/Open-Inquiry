@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>The Shadow Foundry</title>
+    <style>
+      :root {
+        font-family: system-ui, sans-serif;
+        color: #302921;
+        background: #f6f1e6;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        max-width: 920px;
+        margin: auto;
+        padding: clamp(15px, 4vw, 40px);
+      }
+      h1 {
+        font:
+          500 clamp(40px, 8vw, 78px) / 1 Georgia,
+          serif;
+        letter-spacing: -0.04em;
+        margin: 8px 0 16px;
+      }
+      header p {
+        font:
+          19px/1.4 Georgia,
+          serif;
+        max-width: 44em;
+      }
+      h2 {
+        font:
+          500 27px Georgia,
+          serif;
+        margin: 22px 0 8px;
+      }
+      p {
+        line-height: 1.45;
+      }
+      label,
+      select,
+      button,
+      input {
+        font: inherit;
+      }
+      select,
+      button {
+        min-height: 44px;
+        border: 1px solid #786a57;
+        border-radius: 4px;
+        padding: 8px;
+        background: #faf7ef;
+        color: #292519;
+      }
+      button {
+        background: #343b31;
+        color: #fbf8eb;
+        cursor: pointer;
+      }
+      label {
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+      }
+      input {
+        accent-color: #8c502a;
+      }
+      button:focus-visible,
+      input:focus-visible,
+      select:focus-visible {
+        outline: 3px solid #aa4f18;
+        outline-offset: 2px;
+      }
+      .plates,
+      .cases {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+        gap: 10px;
+      }
+      .plate {
+        border-top: 1px solid #b5a995;
+        padding-top: 7px;
+      }
+      .plate small {
+        display: block;
+        color: #595648;
+        margin-bottom: 5px;
+      }
+      .plate canvas {
+        width: 100%;
+        height: 105px;
+        background: #26332f;
+      }
+      .cases {
+        grid-template-columns: 1fr 1fr;
+      }
+      .case {
+        min-width: 0;
+        background: #e9e2d3;
+      }
+      .case canvas {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .case strong {
+        display: block;
+        margin: 10px 12px 0;
+      }
+      section[hidden] {
+        display: none;
+      }
+      .bar {
+        margin: 14px 0;
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      #turn {
+        max-width: 100%;
+      }
+      #audit {
+        max-width: 280px;
+      }
+      #summary {
+        color: #614333;
+      }
+      footer {
+        margin-top: 22px;
+        border-top: 1px solid #c5bca9;
+        padding-top: 12px;
+        font-size: 0.9em;
+      }
+      a {
+        color: #76411d;
+      }
+      figure {
+        margin: 0;
+      }
+      figcaption {
+        margin-top: 5px;
+        font-size: 0.9em;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>The Shadow Foundry</h1>
+    <p>Local replay. In the supplied demo, software policies make all choices. Model names label the seats.</p>
+      <p>
+        One sealed sculpture, a handful of shadows, and a new object for the
+        next shift to inherit.
+      </p>
+    </header>
+    <label
+      >Shift
+      <select id="turn"></select
+    ></label>
+    <h2>What the makers saw</h2>
+    <p id="people"></p>
+    <div id="plates" class="plates"></div>
+    <div class="bar">
+      <button
+        id="open"
+        type="button"
+        aria-expanded="false"
+        aria-controls="casebook"
+      >
+        Open both cases
+      </button>
+    </div>
+    <section id="casebook" hidden>
+      <h2>The cast and its source</h2>
+      <p id="summary" role="status"></p>
+      <div class="cases">
+        <div class="case">
+          <strong>Sealed source</strong
+          ><canvas
+            id="source"
+            width="360"
+            height="290"
+            aria-label="Rotatable source sculpture"
+          ></canvas>
+        </div>
+        <div class="case">
+          <strong>Successor</strong
+          ><canvas
+            id="cast"
+            width="360"
+            height="290"
+            aria-label="Rotatable cast sculpture"
+          ></canvas>
+        </div>
+      </div>
+      <div class="bar">
+        <label
+          >Rotate
+          <input
+            type="range"
+            id="angle"
+            aria-label="Rotate both sculptures"
+            min="-180"
+            max="180"
+            value="36" /></label
+        ><label
+          ><input type="checkbox" id="highlight" checked />Mark changed
+          material</label
+        >
+      </div>
+      <h2>Independent inspection</h2>
+      <figure id="audit"></figure>
+      <p id="next"></p>
+    </section>
+    <footer>
+      The foundry reads pinhole plates. A pale pin records a ray that
+      encountered material. The audit opens after the successor has been cast.
+    </footer>
+    <script>
+      const data = "__EXHIBIT_DATA__";
+      const el = (id) => document.getElementById(id),
+        turns = data.exhibits,
+        coords = (k) => [Math.floor(k / 64), Math.floor(k / 8) % 8, k % 8];
+      let row,
+        opened = false;
+      function pinCanvas(a, b = null, range = null) {
+        const c = document.createElement("canvas");
+        c.width = 240;
+        c.height = 154;
+        const g = c.getContext("2d");
+        g.fillStyle = "#26332f";
+        g.fillRect(0, 0, c.width, c.height);
+        const set1 = new Set(a.map((p) => p.join(","))),
+          set2 = new Set((b || a).map((p) => p.join(",")));
+        const pts = range || [...a, ...(b || [])];
+        const xs = pts.map((p) => p[0]),
+          ys = pts.map((p) => p[1]),
+          x0 = Math.min(...xs),
+          y0 = Math.min(...ys),
+          nx = Math.max(...xs) - x0 + 1,
+          ny = Math.max(...ys) - y0 + 1;
+        const step = Math.min(18, 218 / nx, 136 / ny);
+        for (let ix = 0; ix < nx; ix++)
+          for (let iy = 0; iy < ny; iy++) {
+            let k = [ix + x0, iy + y0].join(","),
+              l = set1.has(k),
+              r = set2.has(k);
+            g.fillStyle =
+              l && r ? "#e2d4ae" : l ? "#f39055" : r ? "#76d9cf" : "#3f4b44";
+            g.beginPath();
+            g.arc(
+              (240 - step * (nx - 1)) / 2 + ix * step,
+              (154 + step * (ny - 1)) / 2 - iy * step,
+              (l || r ? 0.32 : 0.11) * step,
+              0,
+              Math.PI * 2,
+            );
+            g.fill();
+          }
+        return c;
+      }
+      function plateOf(code, lamp) {
+        let points = new Map();
+        let dot = (p, n) => p.reduce((s, v, i) => s + v * n[i], 0);
+        for (let key of data.bodies[code]) {
+          const p = coords(key),
+            x = dot(p, lamp.u),
+            y = dot(p, lamp.v);
+          if (lamp.slit.length && (x < lamp.slit[0] || x > lamp.slit[1]))
+            continue;
+          points.set(x + "," + y, [x, y]);
+        }
+        return [...points.values()];
+      }
+      function object(id, code, other, accent) {
+        let c = el(id),
+          g = c.getContext("2d");
+        g.clearRect(0, 0, c.width, c.height);
+        const theta = (+el("angle").value * Math.PI) / 180,
+          co = Math.cos(theta),
+          si = Math.sin(theta),
+          cb = 0.85,
+          sb = 0.527;
+        const pos = ([x, y, z]) => [
+          180 + 20 * ((x - 3.5) * co - (y - 3.5) * si),
+          145 +
+            20 * ((x - 3.5) * si * sb + (y - 3.5) * co * sb - (z - 3.5) * cb),
+        ];
+        const vec = [-si * cb, -co * cb, sb],
+          faces = [];
+        const keys = new Set(data.bodies[code]),
+          rest = new Set(data.bodies[other]);
+        for (const k of keys) {
+          const p = coords(k);
+          for (let axis = 0; axis < 3; axis++) {
+            const sign = vec[axis] > 0 ? 1 : -1,
+              q = p.slice();
+            q[axis] += sign;
+            if (
+              q.every((v) => v >= 0 && v < 8) &&
+              keys.has(q[0] * 64 + q[1] * 8 + q[2])
+            )
+              continue;
+            let face = p.slice();
+            face[axis] += 0.5 * sign;
+            let corners = [];
+            for (let [a, b] of [
+              [-1, -1],
+              [1, -1],
+              [1, 1],
+              [-1, 1],
+            ]) {
+              let v = face.slice();
+              v[(axis + 1) % 3] += 0.5 * a;
+              v[(axis + 2) % 3] += 0.5 * b;
+              corners.push(pos(v));
+            }
+            faces.push({
+              z: face.reduce((s, v, i) => s + v * vec[i], 0),
+              corners,
+              col:
+                el("highlight").checked && !rest.has(k)
+                  ? accent[axis]
+                  : ["#858a75", "#b5b59a", "#dbd7b9"][axis],
+            });
+          }
+        }
+        faces.sort((a, b) => a.z - b.z);
+        for (let f of faces) {
+          g.fillStyle = f.col;
+          g.strokeStyle = "#655f4f";
+          g.lineWidth = 0.5;
+          g.beginPath();
+          f.corners.forEach(([x, y], i) =>
+            i ? g.lineTo(x, y) : g.moveTo(x, y),
+          );
+          g.closePath();
+          g.fill();
+          g.stroke();
+        }
+      }
+      function audit() {
+        if (!opened) return;
+        object("source", row.source, row.cast, [
+          "#ab633e",
+          "#d68b56",
+          "#eab382",
+        ]);
+        object("cast", row.cast, row.source, ["#338d82", "#63b8a6", "#99cfb8"]);
+        let lamp = data.lamps[row.audit.lamp],
+          pins = pinCanvas(plateOf(row.source, lamp), plateOf(row.cast, lamp));
+        pins.style.width = "100%";
+        let text = document.createElement("figcaption");
+        text.textContent =
+          row.audit.lamp +
+          " · orange pins belong only to the source, turquoise only to the successor.";
+        el("audit").replaceChildren(pins, text);
+      }
+      function reveal(on) {
+        opened = on;
+        el("casebook").hidden = !on;
+        el("open").textContent = on ? "Close the cases" : "Open both cases";
+        el("open").setAttribute("aria-expanded", String(on));
+        audit();
+      }
+      function select() {
+        row = turns[+el("turn").value];
+        reveal(false);
+        el("people").textContent =
+          row.reader +
+          " inspected the plates. " +
+          row.maker +
+          " handled the casting. " +
+          row.compatible +
+          " of 64 molds fit every measured plate.";
+        el("plates").replaceChildren(
+          ...row.plates.map((p, i) => {
+            let d = document.createElement("div");
+            d.className = "plate";
+            let title = document.createElement("strong");
+            title.textContent = p.lamp;
+            let small = document.createElement("small");
+            small.textContent = i ? "Fresh exposure" : "Inherited plate";
+            d.append(title, small, pinCanvas(p.pins));
+            return d;
+          }),
+        );
+        el("summary").textContent = row.changed_tabs.length
+          ? "The successor changed " +
+            row.changed_tabs.join(", ") +
+            ". Every measured plate still matched."
+          : "Every inset was reproduced exactly.";
+        el("next").textContent =
+          "The next " +
+          row.house +
+          " shift inherits the " +
+          row.carry_next +
+          " plate. This cast differs from its oldest ancestor at " +
+          row.from_first +
+          " of six insets.";
+      }
+      turns.forEach((r, i) =>
+        el("turn").add(
+          new Option(
+            r.shift + " · " + r.house + " · generation " + r.generation,
+            i,
+          ),
+        ),
+      );
+      el("turn").value = String(
+        Math.max(
+          0,
+          turns.findIndex((r) => r.changed_tabs.length),
+        ),
+      );
+      el("turn").onchange = select;
+      el("open").onclick = () => reveal(!opened);
+      el("angle").oninput = audit;
+      el("highlight").onchange = audit;
+      select();
+    </script>
+  </body>
+</html>

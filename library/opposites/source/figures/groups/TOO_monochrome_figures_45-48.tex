@@ -1,0 +1,188 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype}
+\usepackage[margin=0.8in]{geometry}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\usepackage{xcolor}
+\definecolor{midgray}{gray}{0.43}
+\definecolor{palegray}{gray}{0.85}
+\definecolor{softgray}{gray}{0.925}
+\definecolor{halfgray}{gray}{0.42}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\newcommand{\figurehead}[3]{%
+ {\sffamily\small\color{midgray}A MATHEMATICAL THEORY OF OPPOSITES \hfill FIGURE #1 \quad / \quad CHAPTER #2}\par
+ \vspace{7pt}\hrule height 0.55pt\vspace{19pt}
+ {\sffamily\bfseries\Large #3}\par\vspace{6pt}}
+\newcommand{\capline}[1]{{\footnotesize\sffamily\color{midgray}\MakeUppercase{#1}}}
+\newcommand{\scope}[1]{\par\vspace{0.55em}\noindent\textit{Scope.} #1\par}
+\newcommand{\xref}[1]{\par\vspace{0.27em}\noindent{\footnotesize\sffamily\color{midgray}CROSS-REFERENCE \quad #1}}
+\input{../style/too_figure_style.tex}
+\begin{document}
+% FIGURE 45
+\figurehead{45}{48}{A code does not carry its context for free}
+A six-bit message can name one of sixty-four alternatives. Two contexts double the number of source cases, but not the capacity of the unchanged message alone.
+\[
+ M=(c,j),\quad c\in\{0,1\},\quad 0\le j<64,\qquad Y=e(M)=j.
+\]
+\vspace{0.1cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+% source matrices c=0 c=1; destination j
+\foreach \x/\lbl in {0.8/{$c=0$},5.2/{$c=1$},9.6/{message $j$}} {
+  \node[font=\scriptsize\sffamily\bfseries] at (\x+1.40,4.65) {\lbl};
+  \foreach \r in {0,...,7} {
+    \foreach \k in {0,...,7} {
+      \pgfmathsetmacro{\xx}{\x+0.35*\k}
+      \pgfmathsetmacro{\yy}{4.03-0.35*\r}
+      \fill[white] (\xx,\yy) rectangle ++(0.35,0.35);
+      \draw[palegray,line width=0.45pt] (\xx,\yy) rectangle ++(0.35,0.35);
+    }
+  }
+}
+% highlighted same code j=19 = row2 col3
+\foreach \x in {0.8,5.2,9.6} {
+ \pgfmathsetmacro{\xx}{\x+3*0.35}
+ \pgfmathsetmacro{\yy}{4.03-2*0.35}
+ \fill[softgray] (\xx,\yy) rectangle ++(0.35,0.35);
+ \draw[black,line width=1pt] (\xx,\yy) rectangle ++(0.35,0.35);
+}
+\draw[->,thick] (3.87,1.40)--(9.23,1.40);
+\draw[->,thick] (8.24,1.97)--(9.23,1.97);
+\node[font=\scriptsize,color=midgray] at (6.95,1.14) {same message value};
+\node at (2.20,0.67) {$64$ source cases};
+\node at (6.60,0.67) {$64$ source cases};
+\node at (11.00,0.67) {$64$ message values};
+\node[font=\scriptsize,color=midgray] at (6.62,0.18) {the highlighted pair has the same $j$ but a different $c$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.25cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Transmitting $Y$ merges two cases for every $j$.}\quad
+Recovering $M$ requires the context too: $(C,Y)$ has 128 values when both contexts occur.
+}}\end{center}
+\vspace{0.20cm}
+\capline{Reading the figure}\par
+Each square represents one codeword, not one binary digit. The two source grids contain 128 distinct pairs; the destination grid contains the 64 six-bit messages. The outlined cells illustrate two cases whose codeword is identical.
+\scope{The stipulated finite model of Chapter 48.5. A known context can enable exact decoding of the source pair; an unknown or redundant label adds no new distinction. No equal-probability assumption is needed for the count.}
+\xref{FIGURE 22: ONE REPORT CAN HIDE A RELEVANT DIFFERENCE}
+\xref{FIGURE 34: A REVERSIBLE COMPUTATION RETAINS THE DISTINCTION}
+\newpage
+% FIGURE 46
+\figurehead{46}{49}{A report is sufficient only relative to its task}
+Two states can share a report yet admit a common successful action. Under a stricter task they can share the same report without admitting any common action.
+\[
+\pi(h(x))\in G(x)\ \forall x,\qquad
+\bigcap_{x\in h^{-1}(\{y\})}G(x)\ne\varnothing
+\ \text{for each reported }y.
+\]
+\vspace{0.28cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+\foreach \offset/\title/\id in {0/{ONE COMMON ACTION}/L,7.05/{NO COMMON ACTION}/R} {
+ \node[font=\scriptsize\sffamily\bfseries] at (\offset+3,5.15) {\title};
+ \draw[palegray] (\offset+0.6,0.7) rectangle (\offset+6.35,4.65);
+ \node[draw=black,circle,minimum size=8mm,fill=softgray] (u\id) at (\offset+1.78,3.86) {$u$};
+ \node[draw=black,circle,minimum size=8mm,fill=softgray] (v\id) at (\offset+5.17,3.86) {$v$};
+ \node[draw=halfgray,rounded corners=3pt,inner sep=5pt,fill=white] (h\id) at (\offset+3.48,4.30) {$h(u)=h(v)=y$};
+ \draw[->,halfgray] (u\id.north east)--(h\id.west);
+ \draw[->,halfgray] (v\id.north west)--(h\id.east);
+}
+% first: sets
+\node[draw=black,rounded corners=2pt,align=center,minimum width=4.1cm,minimum height=7mm] at (3.52,2.82) {$G(u)=\{\text{wait},\text{left}\}$};
+\node[draw=black,rounded corners=2pt,align=center,minimum width=4.1cm,minimum height=7mm] at (3.52,2.05) {$G(v)=\{\text{wait},\text{right}\}$};
+\node[draw=black,fill=softgray,rounded corners=2pt,inner sep=5pt] at (3.52,1.05) {$G(u)\cap G(v)=\{\text{wait}\}$};
+\node[draw=black,rounded corners=2pt,align=center,minimum width=4.1cm,minimum height=7mm] at (10.55,2.82) {$G(u)=\{\text{left}\}$};
+\node[draw=black,rounded corners=2pt,align=center,minimum width=4.1cm,minimum height=7mm] at (10.55,2.05) {$G(v)=\{\text{right}\}$};
+\node[draw=black,fill=softgray,rounded corners=2pt,inner sep=5pt] at (10.55,1.05) {$G(u)\cap G(v)=\varnothing$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.17cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{Same report, different success conditions.} Identical state reports need not prevent a safe choice, but the report cannot select different actions for indistinguishable cases.
+}}\end{center}
+\vspace{0.2cm}
+\capline{Reading the figure}\par
+The two panels preserve the states $u,v$ and their shared report. Only the acceptability sets change. The left task permits the common policy action \emph{wait}; the right task does not permit any report-only policy guaranteed to succeed for both states.
+\scope{The finite two-state, finite-action construction of Chapter 49.3, with $u,v$ being the whole fiber of $y$. These are stipulated task constraints, not empirical observations or a general theory of optimal choice.}
+\xref{FIGURE 45: A CODE DOES NOT CARRY ITS CONTEXT FOR FREE}
+\xref{FIGURE 28: SEPARATE BOUNDS DO NOT GIVE JOINT REACHABILITY}
+\newpage
+% FIGURE 47
+\figurehead{47}{50}{A possible state is not yet a reachable state}
+A transition model supplies both named states and admitted actions. Reachability depends on the starting state, available transitions, and the number of steps allowed.
+\[
+X=\{L,C,O\},\qquad R_{\le N}(L)=\{\text{states reachable in at most $N$ actions}\}.
+\]
+\vspace{0.27cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+ \node[font=\scriptsize\sffamily\bfseries] at (7.2,5.45) {ADMITTED ACTIONS};
+ \node[draw,circle,fill=softgray,minimum size=13mm,line width=1pt] (L) at (2.30,3.60) {$L$};
+ \node[draw,circle,fill=white,minimum size=13mm,line width=1pt] (C) at (7.02,3.60) {$C$};
+ \node[draw,circle,fill=white,minimum size=13mm,line width=1pt] (O) at (11.76,3.60) {$O$};
+ \draw[->,line width=1pt] (L.25) to[bend left=26] node[above] {unlock} (C.155);
+ \draw[->,line width=0.8pt,halfgray] (C.205) to[bend left=26] node[below] {lock} (L.335);
+ \draw[->,line width=1pt] (C.25) to[bend left=26] node[above] {open} (O.155);
+ \draw[->,line width=0.8pt,halfgray] (O.205) to[bend left=26] node[below] {close} (C.335);
+ \foreach \p in {L,C,O} {\draw[->,line width=0.7pt,halfgray] (\p.65) to[out=90,in=35,looseness=5] node[above,font=\tiny] {wait} (\p.25);}
+ \node[font=\scriptsize,color=midgray] at (7.02,1.94) {No admitted edge from $L$ directly to $O$};
+ \draw[palegray] (0.90,1.38)--(13.25,1.38);
+ \foreach \x/\n/\states in {2.8/0/{\{L\}},7.0/1/{\{L,C\}},11.1/2/{\{L,C,O\}}} {
+   \node[font=\scriptsize\sffamily] at (\x,0.94) {$N=\n$};
+   \node[font=\normalsize] at (\x,0.45) {$R_{\le\n}(L)=\states$};
+ }
+\end{tikzpicture}
+\end{center}
+\vspace{0.12cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{One additional permitted action changes the reachable set.} $O$ exists in $X$, but cannot be reached from $L$ in one step; it becomes reachable in two.
+}}\end{center}
+\vspace{0.17cm}
+\capline{Reading the figure}\par
+The same three nodes support different reachable sets as the allowed horizon increases. The loops represent an available \emph{wait} action, not a missing transition or a forced halt. Removing the unlock action would prevent reaching $O$ from $L$ at any horizon in this model.
+\scope{Chapter 50.3--50.4's stipulated door system, with actions as single discrete updates and no additional constraints. It is a finite transition model, not a claim about every physical door.}
+\xref{FIGURE 27: THE AVAILABLE REPAIR DEPENDS ON THE BOUNDARY}
+\xref{FIGURE 46: A REPORT IS SUFFICIENT ONLY RELATIVE TO ITS TASK}
+\newpage
+% FIGURE 48
+\figurehead{48}{51}{Reaching zero does not determine what happens next}
+Current-error correction and one-step-delayed correction can reach the same target at the same step, yet continue differently because the delayed controller retains an earlier error.
+\[
+\underbrace{e_{n+1}=(1-k)e_n}_{\text{current report}},\qquad
+\underbrace{e_{n+1}=e_n-ke_{n-1}}_{\text{one-step delay}},\qquad k=1.
+\]
+\vspace{0.22cm}
+\begin{center}
+\begin{tikzpicture}[>=Stealth,every node/.style={font=\scriptsize}]
+\node[font=\scriptsize\sffamily\bfseries] at (7.2,5.70) {TWO UPDATE RULES, SAME FIRST CORRECTION};
+\draw[->,line width=0.9pt] (1.25,2.70)--(13.75,2.70) node[anchor=west] {$n$};
+\draw[->,line width=0.9pt] (1.25,0.82)--(1.25,5.20) node[above] {$e_n$};
+\foreach \val in {-1,0,1} {\pgfmathsetmacro{\yy}{2.70+1.57*\val} \draw[palegray,dashed] (1.25,\yy)--(13.45,\yy); \node[anchor=east] at (1.08,\yy) {$\val$};}
+\foreach \n in {0,...,6} {\pgfmathsetmacro{\xx}{1.77+1.83*\n} \draw[palegray] (\xx,2.64)--(\xx,2.76); \node at (\xx,2.37) {$\n$};}
+% delayed points 1,0,-1,-1,0,1,1
+\draw[line width=1.5pt,black] (1.77,4.27)--(3.60,2.70)--(5.43,1.13)--(7.26,1.13)--(9.09,2.70)--(10.92,4.27)--(12.75,4.27);
+\foreach \x/\y in {1.77/4.27,3.60/2.70,5.43/1.13,7.26/1.13,9.09/2.70,10.92/4.27,12.75/4.27} {\fill[black] (\x,\y) circle (2.7pt);}
+% current 1,0,0,0,0 etc use slightly above baseline to distinguish lines and avoid invisible x-axis
+\draw[line width=1.35pt,color=halfgray,dashed,dash pattern=on 5pt off 2.5pt] (1.77,4.27)--(3.60,2.70)--(5.43,2.70)--(7.26,2.70)--(9.09,2.70)--(10.92,2.70)--(12.75,2.70);
+\foreach \x/\y in {3.60/2.70,5.43/2.70,7.26/2.70,9.09/2.70,10.92/2.70,12.75/2.70} {\draw[halfgray,line width=0.9pt,fill=white] (\x,\y) circle (3.2pt);}
+\node[anchor=west,font=\scriptsize] at (7.55,4.76) {solid: delayed};
+\node[anchor=west,font=\scriptsize,color=halfgray] at (7.55,4.39) {open markers: current};
+\draw[<-,halfgray] (3.6,3.0)--(4.6,3.55);
+\node[font=\scriptsize,anchor=west,color=midgray] at (4.58,3.72) {both reach $0$ at $n=1$};
+\end{tikzpicture}
+\end{center}
+\vspace{0.15cm}
+\begin{center}\fbox{\parbox{0.90\textwidth}{\small\centering
+\textbf{The delayed rule has a larger state.} It requires $(e_n,e_{n-1})$, not $e_n$ alone; the stored value changes its next action after the present error becomes zero.
+}}\end{center}
+\vspace{0.14cm}
+\capline{Reading the figure}\par
+Both systems start at $e_0=1$. The delayed system also starts with $e_{-1}=1$. For $k=1$, the immediate rule stays at zero; the delayed sequence is $1,0,-1,-1,0,1,1$, returning as an ordered pair after six steps.
+\scope{Exact discrete updates from Chapter 51.7--51.9; gain $k=1$, no disturbances, and the supplied previous-error initialization. The figure does not claim that any real delayed controller necessarily oscillates this way.}
+\xref{FIGURE 41: THE SAME POSITION, TWO RECOVERABLE VELOCITIES}
+\xref{FIGURE 18: STABILITY INCLUDES STATES THAT DO NOT ATTRACT}
+\end{document}

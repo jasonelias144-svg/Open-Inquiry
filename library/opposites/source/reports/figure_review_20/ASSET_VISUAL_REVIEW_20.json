@@ -1,0 +1,98 @@
+{
+  "pass": true,
+  "render_engine": "pdftoppm",
+  "resolution_dpi": 125,
+  "scope": "six renumbered public plate assets; not the complete book layout",
+  "plates": [
+    {
+      "number": 4,
+      "stable_id": 25,
+      "asset_page": 13,
+      "render": "BUILD_ROOT/rev20/review_figures/rendered_assets/figure_004_stable_025.png",
+      "visual_review": "pass",
+      "checked": [
+        "printed number and chapter",
+        "title",
+        "diagram and formulas present",
+        "reading and scope text",
+        "cross-reference numbers and titles",
+        "no new clipping or missing glyphs observed"
+      ]
+    },
+    {
+      "number": 5,
+      "stable_id": 29,
+      "asset_page": 17,
+      "render": "BUILD_ROOT/rev20/review_figures/rendered_assets/figure_005_stable_029.png",
+      "visual_review": "pass",
+      "checked": [
+        "printed number and chapter",
+        "title",
+        "diagram and formulas present",
+        "reading and scope text",
+        "cross-reference numbers and titles",
+        "no new clipping or missing glyphs observed"
+      ]
+    },
+    {
+      "number": 14,
+      "stable_id": 42,
+      "asset_page": 30,
+      "render": "BUILD_ROOT/rev20/review_figures/rendered_assets/figure_014_stable_042.png",
+      "visual_review": "pass",
+      "checked": [
+        "printed number and chapter",
+        "title",
+        "diagram and formulas present",
+        "reading and scope text",
+        "cross-reference numbers and titles",
+        "no new clipping or missing glyphs observed"
+      ]
+    },
+    {
+      "number": 15,
+      "stable_id": 43,
+      "asset_page": 31,
+      "render": "BUILD_ROOT/rev20/review_figures/rendered_assets/figure_015_stable_043.png",
+      "visual_review": "pass",
+      "checked": [
+        "printed number and chapter",
+        "title",
+        "diagram and formulas present",
+        "reading and scope text",
+        "cross-reference numbers and titles",
+        "no new clipping or missing glyphs observed"
+      ]
+    },
+    {
+      "number": 33,
+      "stable_id": 55,
+      "asset_page": 43,
+      "render": "BUILD_ROOT/rev20/review_figures/rendered_assets/figure_033_stable_055.png",
+      "visual_review": "pass",
+      "checked": [
+        "printed number and chapter",
+        "title",
+        "diagram and formulas present",
+        "reading and scope text",
+        "cross-reference numbers and titles",
+        "no new clipping or missing glyphs observed"
+      ]
+    },
+    {
+      "number": 34,
+      "stable_id": 56,
+      "asset_page": 44,
+      "render": "BUILD_ROOT/rev20/review_figures/rendered_assets/figure_034_stable_056.png",
+      "visual_review": "pass",
+      "checked": [
+        "printed number and chapter",
+        "title",
+        "diagram and formulas present",
+        "reading and scope text",
+        "cross-reference numbers and titles",
+        "no new clipping or missing glyphs observed"
+      ]
+    }
+  ]
+}
