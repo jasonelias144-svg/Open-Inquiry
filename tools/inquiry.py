@@ -24,7 +24,7 @@ INDEX = BASE / 'SHA256SUMS'
 KIT = BASE / 'Open-Inquiry-Starter.zip'
 HANDBOOK = 'https://github.com/jasonelias144-svg/policy-handbook/blob/main/'
 HERE = 'https://github.com/jasonelias144-svg/Open-Inquiry'
-# Handbook files with a copy here; links to them stay local.
+# Handbook files with an unchanged copy here; links to them stay local.
 LOCAL = {'LICENSE', 'CONTRIBUTING.md', 'SECURITY.md'}
 URLS = (
     (b'https://raw.githubusercontent.com/jasonelias144-svg/policy-handbook/main/open-inquiry/',
@@ -37,6 +37,9 @@ URLS = (
      (HERE + ')').encode()),
 )
 LINK = re.compile(rb'\]\(([^)\s#]*)(#[^)\s]*)?\)')
+# The 2026-12-16 build, byte for byte. Pinned so that a changed member that
+# is not a lesson file (SECURITY.md, the templates) cannot pass with --build.
+KIT_SHA256 = 'b67e5cd9f4be18223c1af14ad9fc9ee4f9d5b67fc8f9255f5fd4b087755bfbc3'
 KIT_MEMBERS = [
     'START-HERE.txt', 'LICENSE', 'open-inquiry/relay/README.md',
     'open-inquiry/relay/question.md', 'open-inquiry/relay/replay.py',
@@ -52,6 +55,12 @@ def from_handbook(data, path):
 
     path is the file's place in this repository, such as 'relay/README.md'.
     In the handbook it was at 'open-inquiry/' + path.
+
+    It was written for this one move and checked against this tree only. It
+    rewrites inside code fences and TeX too, does not handle link titles,
+    <...> targets, reference definitions or HTML href, and gives malformed
+    URLs for root-relative links (/x) or links that climb above the
+    handbook's root. Check its output before reusing it elsewhere.
     """
     if not path.endswith('.md'):
         return data
@@ -98,6 +107,8 @@ def inventory():
 
 
 def check():
+    if checksum(KIT) != KIT_SHA256:
+        raise ValueError("Starter kit differs from the 2026-12-16 build")
     with ZipFile(KIT) as archive:
         if archive.namelist() != KIT_MEMBERS:
             raise ValueError("Starter kit members differ from the 2026-12-16 build")

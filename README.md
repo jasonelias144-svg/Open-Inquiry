@@ -60,8 +60,9 @@ Open Inquiry is where the project says how its work was done, so that others
 can repeat it, test it and build on it
 ([handbook decision 0017](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0017-open-inquiry-is-the-public-record.md)). Every repository feeds it. The private
 originals stay in a private repository and in the project's private records.
-Each public edition of a private record is built from its original under
-written rules, with a change log that names what kind of thing was removed
-without repeating it. The project's rules are in the
+From now on, each public edition of a private record is built by a script
+from its original under written rules, with a change log that names what
+kind of thing was removed without repeating it. Codex's edition of
+2026-12-16 was prepared by hand and reviewed file by file. The project's rules are in the
 [policy handbook](https://github.com/jasonelias144-svg/policy-handbook). What
 is under way: [STATUS.md](STATUS.md).
