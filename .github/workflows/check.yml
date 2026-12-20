@@ -1,0 +1,15 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -B tools/check_links.py
+      - run: python3 -B tools/test_check_links.py
+      - run: sha256sum --quiet -c SHA256SUMS
+      - run: python3 -B relay/replay.py
+      - run: python3 -B relay/cue.py

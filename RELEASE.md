@@ -6,7 +6,9 @@
 
 Jason asked for the work in the private repositories to be available for
 others to learn from, repeat and develop, with private information protected.
-This edition lives in the public policy handbook. It preserves the original
+This edition began in the public policy handbook on 16 December and has had
+its own repository since 20 December ([handbook decision 0017](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0017-open-inquiry-is-the-public-record.md)).
+It preserves the original
 repositories, their permissions and their history. A repository can contain
 a publishable experiment and a private conversation in the same file.
 Where possible, this edition separates them.
@@ -66,9 +68,9 @@ From the root of a clean Git checkout on Linux, run
 git rev-parse HEAD
 python3 -B tools/check_links.py
 python3 -B tools/test_check_links.py
-(cd open-inquiry && sha256sum --quiet -c SHA256SUMS)
-python3 -B open-inquiry/relay/replay.py
-python3 -B open-inquiry/relay/cue.py
+sha256sum --quiet -c SHA256SUMS
+python3 -B relay/replay.py
+python3 -B relay/cue.py
 ```
 
 The first check tests local Markdown links, the starter ZIP contents and
@@ -98,14 +100,15 @@ paper procedure, an expected result, the observed result, a limit and a
 it exposes an assumption. Report a replay, a new application and a
 correction separately. A useful result can be that the analogy broke.
 
-For a contribution follow [the handbook](../CONTRIBUTING.md). Review
+For a contribution follow [the handbook](CONTRIBUTING.md). Review
 changes in a clean copy. Check embedded files and metadata as well as text.
 Keep private inputs outside the public checkout. Stage only reviewed paths.
-Rebuild the ZIP and inventory with `python3 -B tools/inquiry.py --build`,
-stage both outputs and run the checks again. Use the
-[private reporting route](../SECURITY.md) for sensitive issues.
+Rebuild the inventory with `python3 -B tools/inquiry.py --build`, stage it
+and run the checks again. The starter ZIP is the 16 December build;
+`tools/inquiry.py` says how to rebuild it. Use the
+[private reporting route](SECURITY.md) for sensitive issues.
 
-The [handbook dedication](../LICENSE) applies to its original work.
+The [handbook dedication](LICENSE) applies to its original work.
 Follow the individual guides and notices for other material. In particular
 the [adapted HYG star data](library/atlas/sky/provenance.md) retain
 CC BY-SA 4.0. Third-party quotations, dependencies and linked models retain
