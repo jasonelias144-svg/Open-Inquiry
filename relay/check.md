@@ -40,4 +40,4 @@ stand for two different next steps?
 
 Write your own pair. Compare at the same budget. Keep a short record of
 where the travel analogy failed. See [how the original Explorer proposed
-the control](../../standards/round-table.md#what-the-explorer-added).
+the control](https://github.com/jasonelias144-svg/policy-handbook/blob/main/standards/round-table.md#what-the-explorer-added).

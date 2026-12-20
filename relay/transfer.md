@@ -23,4 +23,4 @@ participant saves a first attempt. Use only inputs cleared for sharing.
 Mark each entry **replay**, **transfer** or **correction**. Link to a
 previous public note when available. Do not attach unedited chats, keys,
 personal data or private outputs. A local note is enough. To contribute
-publicly, follow the [contribution guide](../../CONTRIBUTING.md).
+publicly, follow the [contribution guide](../CONTRIBUTING.md).
