@@ -21,12 +21,13 @@
 
 ## Next
 
-1. Replace the handbook's `open-inquiry/` folder with a pointer here.
+1. Done: the handbook's `open-inquiry/` folder is a pointer here
+   ([policy-handbook #36](https://github.com/jasonelias144-svg/policy-handbook/pull/36)).
 2. Update links elsewhere that still use the old private address
-   (`Open-Inquiry`); those records are now in `open-inquiry-private`.
-3. Add a method page for each repository and link it from the portfolio map.
+   (`Open-Inquiry`); those records are now in `open-inquiry-private`. (OP-48)
+3. Add a method page for each repository and link it from the portfolio map. (OP-49)
 4. Build public editions of the private conversation records, one at a time,
-   by script, with change logs.
+   by script, with change logs. (OP-50)
 
 ## Open questions
 
@@ -46,6 +47,7 @@ None.
 
 ## Log
 
+- 2026-12-21 UTC · Claude (AI): the Next items name their task-board IDs (P11); the first is done (policy-handbook #36).
 - 2026-12-20 UTC · The founder created this repository and renamed the private
   one to `open-inquiry-private` (handbook decision 0017). Claude (AI) moved
   Codex's edition here with its history, then made it stand on its own
