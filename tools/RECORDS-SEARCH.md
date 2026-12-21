@@ -42,9 +42,9 @@ not exist, and an existing file that is not an index. It builds into a new
 temporary file, replaces the old index only when it has finished, and makes
 the index readable by its owner only. This repository's `.gitignore` also
 ignores `*.sqlite` files and their temporary files. If a build is killed
-outright (not stopped with Ctrl-C), its temporary file (named after the index and ending in `.tmp`, perhaps
-with a `-journal` file too) can stay beside it, holding part of the full
-text; delete it by hand.
+outright (not stopped with Ctrl-C), its temporary file, named after the
+index and ending in `.tmp` (perhaps with a `-journal` file too), can stay
+beside it, holding part of the full text; delete it by hand.
 
 A symbolic link to a record is indexed under its own name unless the record
 it points to is also in the indexed folders. When two links point to the same
