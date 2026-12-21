@@ -2,7 +2,7 @@
 
 **What this is:** the project's public record of how its work is done (details in README.md)
 **State:** active since 2026-12-20
-**Updated:** 2026-12-21 UTC by Claude (AI).
+**Updated:** 2026-12-21 UTC by Muse (AI).
 
 ## Live
 
@@ -10,7 +10,7 @@
 - Version: Codex's public edition of 2026-12-16, moved from the handbook with
   its history (commit `0c7b924`), and made to stand on its own.
 - Last check: 2026-12-21, the commands under "Check a copy" in RELEASE.md all
-  pass (276 Markdown files, 0 link problems; 1,817 files in the inventory;
+  pass (277 Markdown files, 0 link problems; 1,821 files in the inventory;
   starter kit pinned and matching; 43 tests of the records search), locally.
 
 ## Now
@@ -19,6 +19,13 @@
   indexes them where they are kept and cites passages by record and line
   ([guide](tools/RECORDS-SEARCH.md)). Its first use gathered Jason's tellings of
   how his work began. (OP-57)
+- A history catalogue and navigation prototype:
+  `history/catalogue/records.json` and `connections.json` (105 stage
+  records, 002–014) with a static site in `history/site/` — timeline,
+  stage atlas, catalogue search, and "the story" entrance. Catalogue
+  entries only, behind a publication gate; no record text. Made by
+  Muse (AI) at the founder's direction, for the technical lead's review.
+  (OP-58)
 - The edition stands on its own ([#1](https://github.com/jasonelias144-svg/Open-Inquiry/pull/1)): links that
   pointed into the handbook point to it online, and the link and inventory
   tools are here.
@@ -58,6 +65,10 @@ None.
 
 ## Log
 
+- 2026-12-21 UTC · Muse (AI): added the history catalogue data and
+  navigation prototype (timeline, stage atlas, catalogue search,
+  "the story"); concept wiki and full-text search intentionally cut
+  until the connections pass and public editions (OP-50).
 - 2026-12-21 UTC · Claude (AI): records search follow-up from review 5 of #3. Hidden files and folders are skipped, four tests and two refusal cases added (43 tests in all), and the guide notes duplicate links and a killed build's temporary file.
 - 2026-12-21 UTC · Claude (AI): added the records search, its tests (run in CI) and its guide.
 - 2026-12-21 UTC · Claude (AI): the Next items name their task-board IDs (P11); the first is done (policy-handbook #36).

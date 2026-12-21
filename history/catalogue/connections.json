@@ -1,0 +1,1834 @@
+{
+  "generated": "2026-12-21",
+  "made_by": "Muse (AI)",
+  "count": 166,
+  "note": "Typed links from catalogue led-to/version relations. citation.line is null where the catalogue gives no line; fill from records search in the connections pass.",
+  "connections": [
+    {
+      "from": "014-06-00-DPSK-Mycelium",
+      "to": "014-06-00-DPSK-Mycelia",
+      "type": "earlier-export-of",
+      "note": "matches first 26,209 lines; shorter is earlier export",
+      "citation": {
+        "record": "014-06-00-DPSK-Mycelium",
+        "line": null
+      },
+      "source": "claude-0052 review"
+    },
+    {
+      "from": "014-07-00-CODX-Open_Project",
+      "to": "014-07-00-CODX-Melopoetics",
+      "type": "earlier-export-of",
+      "note": "matches first 12,668 lines; shorter is earlier export",
+      "citation": {
+        "record": "014-07-00-CODX-Open_Project",
+        "line": null
+      },
+      "source": "claude-0052 review"
+    },
+    {
+      "from": "011-10-DS-On_Opposites_Dialogue_seed_02",
+      "to": "011-12-DS-On_Opposites_Dialogue_03",
+      "type": "shares-opening-with",
+      "note": "share first 11,614 lines",
+      "citation": {
+        "record": "011-10-DS-On_Opposites_Dialogue_seed_02",
+        "line": null
+      },
+      "source": "claude-0052 review"
+    },
+    {
+      "from": "002-The_Living_Codex-full",
+      "to": "003-CGPT-LRL_0",
+      "type": "led-to",
+      "note": "The Living Kernel specification in 003-CGPT-LRL_0, presented there as the structure beneath the Codex chapters.",
+      "citation": {
+        "record": "002-The_Living_Codex-full",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "003-CGPT-LRL_0",
+      "to": "003-CGPT-LRL_1",
+      "type": "led-to",
+      "note": "The LRL seed, generative grammar, and pruning work continued in 003-CGPT-LRL_1; the two records overlap substantially.",
+      "citation": {
+        "record": "003-CGPT-LRL_0",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "003-CGPT-LRL_1",
+      "to": "003-CGPT-LRL_2",
+      "type": "led-to",
+      "note": "The typed-relational-dynamics kernel opening 003-CGPT-LRL_2.",
+      "citation": {
+        "record": "003-CGPT-LRL_1",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "003-CGPT-LRL_2",
+      "to": "003-CGPT-LRL_3",
+      "type": "led-to",
+      "note": "Test T3 on recursive self-modification, which opens 003-CGPT-LRL_3.",
+      "citation": {
+        "record": "003-CGPT-LRL_2",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "003-CGPT-LRL_3",
+      "to": "003-CGPT-LRL_4",
+      "type": "led-to",
+      "note": "The Founder/Steward Adversarial Conformance Suite opening 003-CGPT-LRL_4.",
+      "citation": {
+        "record": "003-CGPT-LRL_3",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "003-CGPT-LRL_4",
+      "to": "003-CGPT-LRL_5",
+      "type": "led-to",
+      "note": "A methodological audit of Living Research and the subsequent pivot, in 003-CGPT-LRL_5, from further philosophical expansion toward applied problems.",
+      "citation": {
+        "record": "003-CGPT-LRL_4",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "003-CGPT-LRL_5",
+      "to": "003-CGPT-LRL_6",
+      "type": "led-to",
+      "note": "A proposed independent challenge to the LRL Core and, in sequence, the turn in 003-CGPT-LRL_6 toward organizing the accumulated corpus as a reference system; exact transition to verify.",
+      "citation": {
+        "record": "003-CGPT-LRL_5",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "004-CGPT-LI_0",
+      "to": "004-CGPT-LI_1",
+      "type": "led-to",
+      "note": "004-CGPT-LI_1: closes by proposing causal inference as the next movement, which LI_1 takes up.",
+      "citation": {
+        "record": "004-CGPT-LI_0",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "004-CGPT-LI_1",
+      "to": "004-CGPT-LI_2",
+      "type": "led-to",
+      "note": "004-CGPT-LI_2: Pattern 41 (Work Community) onward, with sociology as the next lens.",
+      "citation": {
+        "record": "004-CGPT-LI_1",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "004-CGPT-LI_2",
+      "to": "004-CGPT-LI_3",
+      "type": "led-to",
+      "note": "004-CGPT-LI_3: continuation of the pattern traversal from Pattern 192/193.",
+      "citation": {
+        "record": "004-CGPT-LI_2",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "004-CGPT-LI_3",
+      "to": "004-CGPT-LI_4",
+      "type": "led-to",
+      "note": "004-CGPT-LI_4: Pattern 223 (Deep Reveals) onward.",
+      "citation": {
+        "record": "004-CGPT-LI_3",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "004-CGPT-LI_4",
+      "to": "004-CGPT-LI_5",
+      "type": "led-to",
+      "note": "004-CGPT-LI_5: post-traversal retrospective synthesis of the complete LI corpus.",
+      "citation": {
+        "record": "004-CGPT-LI_4",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "004-CGPT-LI_5",
+      "to": "004-CGPT-LI_6",
+      "type": "led-to",
+      "note": "004-CGPT-LI_6 (to verify): LI_6 opens by recovering this stage's material via a “Memento Protocol”; internal citations suggest this record corresponds to the LI_7 stage.",
+      "citation": {
+        "record": "004-CGPT-LI_5",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-03-CGPT-Strategy",
+      "to": "009-04-CGPT-AWP",
+      "type": "led-to",
+      "note": "009-04-CGPT-AWP, which carries out the chapter-by-chapter excavation of The Art of War and Peace.",
+      "citation": {
+        "record": "009-03-CGPT-Strategy",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-04-CGPT-AWP",
+      "to": "009-05-CGPT-AWP-Strategic_Patterns",
+      "type": "led-to",
+      "note": "The recovered pattern index and ledger analysed in 009-05-CGPT-AWP-Strategic_Patterns.",
+      "citation": {
+        "record": "009-04-CGPT-AWP",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-05-CGPT-AWP-Strategic_Patterns",
+      "to": "009-06-CGPT-AWP-Strategic_Categories",
+      "type": "led-to",
+      "note": "009-06-CGPT-AWP-Strategic_Categories, which studies the twelve functional categories and relations among patterns.",
+      "citation": {
+        "record": "009-05-CGPT-AWP-Strategic_Patterns",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-06-CGPT-AWP-Strategic_Categories",
+      "to": "009-07-CGPT-Theoretical_Strategics",
+      "type": "led-to",
+      "note": "009-07-CGPT-Theoretical_Strategics, which formulates Theoretical Strategics and continues from Composition 228.",
+      "citation": {
+        "record": "009-06-CGPT-AWP-Strategic_Categories",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-07-CGPT-Theoretical_Strategics",
+      "to": "009-08-DS-Strategy_Compositions",
+      "type": "led-to",
+      "note": "009-08-DS-Strategy_Compositions, which continues at Composition 301 with DeepSeek.",
+      "citation": {
+        "record": "009-07-CGPT-Theoretical_Strategics",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-08-DS-Strategy_Compositions",
+      "to": "009-09-DS-Five-Elements",
+      "type": "led-to",
+      "note": "009-09-DS-Five-Elements, which spirals back over this material into a complete-architecture synthesis and Formless Way textbook outlines.",
+      "citation": {
+        "record": "009-08-DS-Strategy_Compositions",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-09-DS-Five-Elements",
+      "to": "010-02-DS-Formless_Way",
+      "type": "led-to",
+      "note": "The synthesized Formless Way outline of 010-02-DS-Formless_Way and the comparative work of 009-10; exact derivation to verify.",
+      "citation": {
+        "record": "009-09-DS-Five-Elements",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-11-CGPT-Strategy_Analysis",
+      "to": "009-13-CGPT-Peace_and_the_Strategist",
+      "type": "led-to",
+      "note": "009-12-CGPT-On_Peace and the two-work edition 009-13-CGPT-Peace_and_the_Strategist; its closing review addresses 010-03-DS-Lambs_War.",
+      "citation": {
+        "record": "009-11-CGPT-Strategy_Analysis",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-11-CGPT-Strategy_Analysis",
+      "to": "009-12-CGPT-On_Peace",
+      "type": "led-to",
+      "note": "009-12-CGPT-On_Peace and the two-work edition 009-13-CGPT-Peace_and_the_Strategist; its closing review addresses 010-03-DS-Lambs_War.",
+      "citation": {
+        "record": "009-11-CGPT-Strategy_Analysis",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "009-12-CGPT-On_Peace",
+      "to": "009-13-CGPT-Peace_and_the_Strategist",
+      "type": "led-to",
+      "note": "Part I of the combined edition 009-13-CGPT-Peace_and_the_Strategist.",
+      "citation": {
+        "record": "009-12-CGPT-On_Peace",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "010-01-DS-Middle_Way",
+      "to": "010-08-DS-Sovereign_Mind",
+      "type": "led-to",
+      "note": "A named source of 010-08-DS-Sovereign_Mind (its Appendix N); reviewed in 009-11.",
+      "citation": {
+        "record": "010-01-DS-Middle_Way",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "010-03-DS-Lambs_War",
+      "to": "009-11-CGPT-Strategy_Analysis",
+      "type": "led-to",
+      "note": "Reviewed at the close of 009-11-CGPT-Strategy_Analysis.",
+      "citation": {
+        "record": "010-03-DS-Lambs_War",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "010-07-DS-Cognitive_Warfare",
+      "to": "010-08-DS-Sovereign_Mind",
+      "type": "led-to",
+      "note": "A named source of 010-08-DS-Sovereign_Mind (its Appendix N: Middle Way practice plus Cognitive Warfare threat).",
+      "citation": {
+        "record": "010-07-DS-Cognitive_Warfare",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "011-00-CGPT-On_Opposites_Dialogue_00",
+      "to": "011-01-CGPT-A_Theory_of_Opposites_00",
+      "type": "led-to",
+      "note": "011-01-CGPT-A_Theory_of_Opposites_00 (the composed manuscript); its chapter outline was also given to DeepSeek for the independent parallel generation in 011-03/011-02, and the pair led to the comparison in 011-04.",
+      "citation": {
+        "record": "011-00-CGPT-On_Opposites_Dialogue_00",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "011-03-DS-On_Opposites_Dialogue_00",
+      "to": "011-02-DS-A_Theory_of_Opposites_00",
+      "type": "led-to",
+      "note": "011-02-DS-A_Theory_of_Opposites_00, whose content map closes this record; thence to the comparison in 011-04.",
+      "citation": {
+        "record": "011-03-DS-On_Opposites_Dialogue_00",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "011-04-CGPT-On_Opposites_Dialogue_01",
+      "to": "011-05-DS-On_Opposites_Dialogue_01",
+      "type": "led-to",
+      "note": "011-05-DS-On_Opposites_Dialogue_01, DeepSeek's response and counter-exploration; the exchange led to the Version Two shared specification in 011-06.",
+      "citation": {
+        "record": "011-04-CGPT-On_Opposites_Dialogue_01",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "011-05-DS-On_Opposites_Dialogue_01",
+      "to": "011-06-CGPT-On_Opposites_Dialogue_02",
+      "type": "led-to",
+      "note": "011-06-CGPT-On_Opposites_Dialogue_02, ChatGPT's review of this returned dialogue and assembly of the Version Two shared generation specification.",
+      "citation": {
+        "record": "011-05-DS-On_Opposites_Dialogue_01",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "011-08-CGPT-On_Opposites_Dialogue_03",
+      "to": "011-09-CGPT-A_Theory_of_Opposites_01",
+      "type": "led-to",
+      "note": "011-09-CGPT-A_Theory_of_Opposites_01, whose opening chapter closes this record.",
+      "citation": {
+        "record": "011-08-CGPT-On_Opposites_Dialogue_03",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "011-10-DS-On_Opposites_Dialogue_seed_02",
+      "to": "011-11-DS-A_Theory_of_Opposites_Ind_00",
+      "type": "led-to",
+      "note": "011-11-DS-A_Theory_of_Opposites_Ind_00, the independent textbook built on this survey and framework.",
+      "citation": {
+        "record": "011-10-DS-On_Opposites_Dialogue_seed_02",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "011-13-DS-On_Opposites_Dialogue_04",
+      "to": "011-14-DS-A_Theory_of_Opposites_Ind_01",
+      "type": "led-to",
+      "note": "011-14-DS-A_Theory_of_Opposites_Ind_01, the reserved edition; its domain applications anticipate later pattern/domain stages (to verify).",
+      "citation": {
+        "record": "011-13-DS-On_Opposites_Dialogue_04",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "012-00-00-DPSK-Patterns_and_the_Brain",
+      "to": "012-03-02-DPSK-Patterns_Texts_and_Inventions",
+      "type": "led-to",
+      "note": "The spiral-back synthesis opening 012-03-02-DPSK-Patterns_Texts_and_Inventions, which restates this record's opening questions and invariant.",
+      "citation": {
+        "record": "012-00-00-DPSK-Patterns_and_the_Brain",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "012-01-00-DPSK-Patterns_Texts_and_Inventions",
+      "to": "012-02-01-DPSK-Patterns_Texts_and_Inventions",
+      "type": "led-to",
+      "note": "012-02-01-DPSK-Patterns_Texts_and_Inventions, which explicitly begins a parallel Python-only iterative development process based on the preceding builds.",
+      "citation": {
+        "record": "012-01-00-DPSK-Patterns_Texts_and_Inventions",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "012-03-02-DPSK-Patterns_Texts_and_Inventions",
+      "to": "012-04-00-DPSK-Patterns_Multiverses",
+      "type": "led-to",
+      "note": "012-04-00-DPSK-Patterns_Multiverses, whose opening repeats this record's closing multiverse prompt.",
+      "citation": {
+        "record": "012-03-02-DPSK-Patterns_Texts_and_Inventions",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "012-04-00-DPSK-Patterns_Multiverses",
+      "to": "012-05-01-DPSK-Patterns_Multiverses",
+      "type": "led-to",
+      "note": "012-05-01-DPSK-Patterns_Multiverses, opening with the proposed Component 64 live-federation specification.",
+      "citation": {
+        "record": "012-04-00-DPSK-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "012-08-04-GMNI-Patterns_Multiverses",
+      "to": "012-09-05-CGPT-Patterns_Multiverses",
+      "type": "led-to",
+      "note": "012-09-05-CGPT-Patterns_Multiverses and 012-10-06-GMNI-Patterns_Multiverses, where TriNet/BicameralTriNet is developed and built; exact interleaving to verify.",
+      "citation": {
+        "record": "012-08-04-GMNI-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "012-08-04-GMNI-Patterns_Multiverses",
+      "to": "012-10-06-GMNI-Patterns_Multiverses",
+      "type": "led-to",
+      "note": "012-09-05-CGPT-Patterns_Multiverses and 012-10-06-GMNI-Patterns_Multiverses, where TriNet/BicameralTriNet is developed and built; exact interleaving to verify.",
+      "citation": {
+        "record": "012-08-04-GMNI-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "012-09-05-CGPT-Patterns_Multiverses",
+      "to": "012-10-06-GMNI-Patterns_Multiverses",
+      "type": "led-to",
+      "note": "012-10-06-GMNI-Patterns_Multiverses, the BicameralTriNet build following Claude's review; exact interleaving with 012-08 to verify.",
+      "citation": {
+        "record": "012-09-05-CGPT-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-00-00-CGPT-Quantum_AI",
+      "to": "013-03-03-CGPT-Quantum_AI",
+      "type": "led-to",
+      "note": "013-03-03-CGPT-Quantum_AI, a new ChatGPT window explicitly resuming this record; Gemini material is repeatedly brought in for comparison.",
+      "citation": {
+        "record": "013-00-00-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-01-01-GMNI-Quantum_AI",
+      "to": "013-04-04-GMNI-Quantum_AI",
+      "type": "led-to",
+      "note": "013-04-04-GMNI-Quantum_AI, which explicitly resumes this record's interrupted Theorem 22 response.",
+      "citation": {
+        "record": "013-01-01-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-05-05-DPSK-Quantum_AI",
+      "to": "013-06-06-GMNI-Quantum_AI",
+      "type": "led-to",
+      "note": "013-06-06-GMNI-Quantum_AI, which triages DeepSeek's critique attempts and completes parts of the brief.",
+      "citation": {
+        "record": "013-05-05-DPSK-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-07-07-CGPT-Quantum_AI",
+      "to": "013-09-09-GMNI-Quantum_AI",
+      "type": "led-to",
+      "note": "013-08-08-DPSK-Quantum_AI and 013-09-09-GMNI-Quantum_AI, which review and build from this record.",
+      "citation": {
+        "record": "013-07-07-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-07-07-CGPT-Quantum_AI",
+      "to": "013-08-08-DPSK-Quantum_AI",
+      "type": "led-to",
+      "note": "013-08-08-DPSK-Quantum_AI and 013-09-09-GMNI-Quantum_AI, which review and build from this record.",
+      "citation": {
+        "record": "013-07-07-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-08-08-DPSK-Quantum_AI",
+      "to": "013-09-09-GMNI-Quantum_AI",
+      "type": "led-to",
+      "note": "013-09-09-GMNI-Quantum_AI, where Gemini receives both the ChatGPT and DeepSeek records and builds experiments.",
+      "citation": {
+        "record": "013-08-08-DPSK-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-09-09-GMNI-Quantum_AI",
+      "to": "013-10-10-CGPT-Quantum_AI",
+      "type": "led-to",
+      "note": "013-10-10-CGPT-Quantum_AI, ChatGPT's audit and reproduction of the packaged experiments.",
+      "citation": {
+        "record": "013-09-09-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-10-10-CGPT-Quantum_AI",
+      "to": "013-11-11-GMNI-Quantum_AI",
+      "type": "led-to",
+      "note": "013-11-11-GMNI-Quantum_AI, Gemini's response to the audit and Stage 1 integration work.",
+      "citation": {
+        "record": "013-10-10-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-11-11-GMNI-Quantum_AI",
+      "to": "013-12-12-CGPT-Quantum_AI",
+      "type": "led-to",
+      "note": "013-12-12-CGPT-Quantum_AI, which explicitly reviews this record and its package.",
+      "citation": {
+        "record": "013-11-11-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-12-12-CGPT-Quantum_AI",
+      "to": "013-13-13-DPSK-Quantum_AI",
+      "type": "led-to",
+      "note": "013-13-13-DPSK-Quantum_AI for code sketches and 013-14-14-GMNI-Quantum_AI for Gemini's continuation.",
+      "citation": {
+        "record": "013-12-12-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-12-12-CGPT-Quantum_AI",
+      "to": "013-14-14-GMNI-Quantum_AI",
+      "type": "led-to",
+      "note": "013-13-13-DPSK-Quantum_AI for code sketches and 013-14-14-GMNI-Quantum_AI for Gemini's continuation.",
+      "citation": {
+        "record": "013-12-12-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-13-13-DPSK-Quantum_AI",
+      "to": "013-14-14-GMNI-Quantum_AI",
+      "type": "led-to",
+      "note": "013-14-14-GMNI-Quantum_AI, where Gemini reviews the ChatGPT and DeepSeek records and continues the build.",
+      "citation": {
+        "record": "013-13-13-DPSK-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "013-14-14-GMNI-Quantum_AI",
+      "to": "013-15-15-CGPT-Quantum_AI",
+      "type": "led-to",
+      "note": "013-15-15-CGPT-Quantum_AI, ChatGPT's review of the DeepSeek and Gemini records and the new listening direction.",
+      "citation": {
+        "record": "013-14-14-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-00-00-DPSK-Brain",
+      "to": "014-05-01-DPSK-Brain",
+      "type": "led-to",
+      "note": "014-05-01-DPSK-Brain, which opens by building the integration brick proposed at this record's close; the parallel Gemini line from the same opening prompt (014-04-00-GMNI-Glion) is cross-referenced in 014-05 — exact sequencing to verify.",
+      "citation": {
+        "record": "014-00-00-DPSK-Brain",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-00-00-DPSK-Brain",
+      "to": "014-04-00-GMNI-Glion",
+      "type": "shares-opening-with",
+      "note": "014-05-01-DPSK-Brain, which opens by building the integration brick proposed at this record's close; the parallel Gemini line from the same opening prompt (014-04-00-GMNI-Glion) is cross-referenced in 014-05 — exact sequencing to verify.",
+      "citation": {
+        "record": "014-00-00-DPSK-Brain",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-01-00-GMNI-NeuroMod",
+      "to": "014-02-01-GMNI-NeuroMod",
+      "type": "led-to",
+      "note": "The `NeuroMod` repository and NeuroMod v144.0.0 as a frozen milestone; directly continued by 014-02-01-GMNI-NeuroMod (post-v144 growth training) and audited package-by-package in 014-03-00-CGPT-NeuroModAnalysis.",
+      "citation": {
+        "record": "014-01-00-GMNI-NeuroMod",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-01-00-GMNI-NeuroMod",
+      "to": "014-03-00-CGPT-NeuroModAnalysis",
+      "type": "led-to",
+      "note": "The `NeuroMod` repository and NeuroMod v144.0.0 as a frozen milestone; directly continued by 014-02-01-GMNI-NeuroMod (post-v144 growth training) and audited package-by-package in 014-03-00-CGPT-NeuroModAnalysis.",
+      "citation": {
+        "record": "014-01-00-GMNI-NeuroMod",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-01-00-GMNI-NeuroMod",
+      "to": "repo:NeuroMod",
+      "type": "produced-or-fed",
+      "note": "The `NeuroMod` repository and NeuroMod v144.0.0 as a frozen milestone; directly continued by 014-02-01-GMNI-NeuroMod (post-v144 growth training) and audited package-by-package in 014-03-00-CGPT-NeuroModAnalysis.",
+      "citation": {
+        "record": "014-01-00-GMNI-NeuroMod",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-02-01-GMNI-NeuroMod",
+      "to": "repo:NeuroMod",
+      "type": "produced-or-fed",
+      "note": "Continuing NeuroMod growth rounds on the project-history curriculum (in-file next step: training round 7) and the `NeuroMod` repository; completion and repository state to verify.",
+      "citation": {
+        "record": "014-02-01-GMNI-NeuroMod",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-04-00-GMNI-Glion",
+      "to": "014-07-00-CODX-Wayfarer_Commons",
+      "type": "led-to",
+      "note": "The `Glion` repository (v9.5.0 reported merged in-file) and the Wayfarer Commons integration in 014-07-00-CODX-Wayfarer_Commons; also cross-fertilized with the DeepSeek Brain line via 014-05.",
+      "citation": {
+        "record": "014-04-00-GMNI-Glion",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-04-00-GMNI-Glion",
+      "to": "repo:Glion",
+      "type": "produced-or-fed",
+      "note": "The `Glion` repository (v9.5.0 reported merged in-file) and the Wayfarer Commons integration in 014-07-00-CODX-Wayfarer_Commons; also cross-fertilized with the DeepSeek Brain line via 014-05.",
+      "citation": {
+        "record": "014-04-00-GMNI-Glion",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-06-00-DPSK-Mycelia",
+      "to": "repo:Mycelia",
+      "type": "produced-or-fed",
+      "note": "The `Mycelia` repository, where the first run shows which Bricks held (`Mycelia/docs/WHAT_THE_FIRST_RUN_SHOWS.md`).",
+      "citation": {
+        "record": "014-06-00-DPSK-Mycelia",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-06-00-DPSK-Mycelium",
+      "to": "014-06-00-DPSK-Mycelia",
+      "type": "led-to",
+      "note": "The `Mycelia` repository (`Mycelia/docs/WHAT_THE_FIRST_RUN_SHOWS.md` for the first run), via the later export 014-06-00-DPSK-Mycelia.",
+      "citation": {
+        "record": "014-06-00-DPSK-Mycelium",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-06-00-DPSK-Mycelium",
+      "to": "repo:Mycelia",
+      "type": "produced-or-fed",
+      "note": "The `Mycelia` repository (`Mycelia/docs/WHAT_THE_FIRST_RUN_SHOWS.md` for the first run), via the later export 014-06-00-DPSK-Mycelia.",
+      "citation": {
+        "record": "014-06-00-DPSK-Mycelium",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-07-00-CODX-Melopoetics",
+      "to": "repo:Melopoetics",
+      "type": "produced-or-fed",
+      "note": "The `Melopoetics` and `Wayfarer-Commons` repositories.",
+      "citation": {
+        "record": "014-07-00-CODX-Melopoetics",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-07-00-CODX-Melopoetics",
+      "to": "repo:Wayfarer-Commons",
+      "type": "produced-or-fed",
+      "note": "The `Melopoetics` and `Wayfarer-Commons` repositories.",
+      "citation": {
+        "record": "014-07-00-CODX-Melopoetics",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-07-00-CODX-Open_Project",
+      "to": "014-07-00-CODX-Melopoetics",
+      "type": "led-to",
+      "note": "The `Melopoetics` and `Wayfarer-Commons` repositories, via the later export 014-07-00-CODX-Melopoetics.",
+      "citation": {
+        "record": "014-07-00-CODX-Open_Project",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-07-00-CODX-Open_Project",
+      "to": "repo:Melopoetics",
+      "type": "produced-or-fed",
+      "note": "The `Melopoetics` and `Wayfarer-Commons` repositories, via the later export 014-07-00-CODX-Melopoetics.",
+      "citation": {
+        "record": "014-07-00-CODX-Open_Project",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-07-00-CODX-Open_Project",
+      "to": "repo:Wayfarer-Commons",
+      "type": "produced-or-fed",
+      "note": "The `Melopoetics` and `Wayfarer-Commons` repositories, via the later export 014-07-00-CODX-Melopoetics.",
+      "citation": {
+        "record": "014-07-00-CODX-Open_Project",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-07-00-CODX-Wayfarer_Commons",
+      "to": "repo:Glion",
+      "type": "produced-or-fed",
+      "note": "The `Wayfarer-Commons` and `Glion` repositories, the live 72-hour Wayfarer Commons run, and direct Gemini–Codex communication through shared Drive/MCP protocols.",
+      "citation": {
+        "record": "014-07-00-CODX-Wayfarer_Commons",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "014-07-00-CODX-Wayfarer_Commons",
+      "to": "repo:Wayfarer-Commons",
+      "type": "produced-or-fed",
+      "note": "The `Wayfarer-Commons` and `Glion` repositories, the live 72-hour Wayfarer Commons run, and direct Gemini–Codex communication through shared Drive/MCP protocols.",
+      "citation": {
+        "record": "014-07-00-CODX-Wayfarer_Commons",
+        "line": null
+      },
+      "source": "catalogue led-to"
+    },
+    {
+      "from": "003-CGPT-LRL_0",
+      "to": "003-CGPT-LRL_1",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "003-CGPT-LRL_0",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "003-CGPT-LRL_1",
+      "to": "003-CGPT-LRL_2",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "003-CGPT-LRL_1",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "003-CGPT-LRL_2",
+      "to": "003-CGPT-LRL_3",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "003-CGPT-LRL_2",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "003-CGPT-LRL_3",
+      "to": "003-CGPT-LRL_4",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "003-CGPT-LRL_3",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "003-CGPT-LRL_4",
+      "to": "003-CGPT-LRL_5",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "003-CGPT-LRL_4",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "003-CGPT-LRL_5",
+      "to": "003-CGPT-LRL_6",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "003-CGPT-LRL_5",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "004-CGPT-LI_0",
+      "to": "004-CGPT-LI_1",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "004-CGPT-LI_0",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "004-CGPT-LI_1",
+      "to": "004-CGPT-LI_2",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "004-CGPT-LI_1",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "004-CGPT-LI_2",
+      "to": "004-CGPT-LI_3",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "004-CGPT-LI_2",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "004-CGPT-LI_3",
+      "to": "004-CGPT-LI_4",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "004-CGPT-LI_3",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "004-CGPT-LI_4",
+      "to": "004-CGPT-LI_5",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "004-CGPT-LI_4",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "004-CGPT-LI_5",
+      "to": "004-CGPT-LI_6",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "004-CGPT-LI_5",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "005-CGPT-OI_0",
+      "to": "005-CGPT-OI_1",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "005-CGPT-OI_0",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "005-CGPT-OI_1",
+      "to": "005-CGPT-OI_2",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "005-CGPT-OI_1",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "005-CGPT-OI_2",
+      "to": "005-CGPT-OI_3",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "005-CGPT-OI_2",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "005-CGPT-OI_3",
+      "to": "005-CGPT-OI_4",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "005-CGPT-OI_3",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "005-CGPT-OI_4",
+      "to": "005-CGPT-OI_5",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "005-CGPT-OI_4",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "005-CGPT-OI_5",
+      "to": "005-CGPT-OI_6",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "005-CGPT-OI_5",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-00-Notes_on_Strategy",
+      "to": "009-01-Strategy_Corpus",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-00-Notes_on_Strategy",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-01-Strategy_Corpus",
+      "to": "009-02-DS-Strategy",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-01-Strategy_Corpus",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-02-DS-Strategy",
+      "to": "009-03-CGPT-Strategy",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-02-DS-Strategy",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-03-CGPT-Strategy",
+      "to": "009-04-CGPT-AWP",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-03-CGPT-Strategy",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-04-CGPT-AWP",
+      "to": "009-05-CGPT-AWP-Strategic_Patterns",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-04-CGPT-AWP",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-05-CGPT-AWP-Strategic_Patterns",
+      "to": "009-06-CGPT-AWP-Strategic_Categories",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-05-CGPT-AWP-Strategic_Patterns",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-06-CGPT-AWP-Strategic_Categories",
+      "to": "009-07-CGPT-Theoretical_Strategics",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-06-CGPT-AWP-Strategic_Categories",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-07-CGPT-Theoretical_Strategics",
+      "to": "009-08-DS-Strategy_Compositions",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-07-CGPT-Theoretical_Strategics",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-08-DS-Strategy_Compositions",
+      "to": "009-09-DS-Five-Elements",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-08-DS-Strategy_Compositions",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-09-DS-Five-Elements",
+      "to": "009-10-DS-From_Notes_on_Strategy",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-09-DS-Five-Elements",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-10-DS-From_Notes_on_Strategy",
+      "to": "009-11-CGPT-Strategy_Analysis",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-10-DS-From_Notes_on_Strategy",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-11-CGPT-Strategy_Analysis",
+      "to": "009-12-CGPT-On_Peace",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-11-CGPT-Strategy_Analysis",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "009-12-CGPT-On_Peace",
+      "to": "009-13-CGPT-Peace_and_the_Strategist",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "009-12-CGPT-On_Peace",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "010-00-DS-Living_Way",
+      "to": "010-01-DS-Middle_Way",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "010-00-DS-Living_Way",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "010-01-DS-Middle_Way",
+      "to": "010-02-DS-Formless_Way",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "010-01-DS-Middle_Way",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "010-02-DS-Formless_Way",
+      "to": "010-03-DS-Lambs_War",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "010-02-DS-Formless_Way",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "010-03-DS-Lambs_War",
+      "to": "010-04-DS-Chariot_and_Spiral",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "010-03-DS-Lambs_War",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "010-04-DS-Chariot_and_Spiral",
+      "to": "010-05-DS-Spiral_and_Path",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "010-04-DS-Chariot_and_Spiral",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "010-05-DS-Spiral_and_Path",
+      "to": "010-06-DS-Music_of_Spheres",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "010-05-DS-Spiral_and_Path",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "010-06-DS-Music_of_Spheres",
+      "to": "010-07-DS-Cognitive_Warfare",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "010-06-DS-Music_of_Spheres",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "010-07-DS-Cognitive_Warfare",
+      "to": "010-08-DS-Sovereign_Mind",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "010-07-DS-Cognitive_Warfare",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-00-CGPT-On_Opposites_Dialogue_00",
+      "to": "011-01-CGPT-A_Theory_of_Opposites_00",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-00-CGPT-On_Opposites_Dialogue_00",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-01-CGPT-A_Theory_of_Opposites_00",
+      "to": "011-02-DS-A_Theory_of_Opposites_00",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-01-CGPT-A_Theory_of_Opposites_00",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-02-DS-A_Theory_of_Opposites_00",
+      "to": "011-03-DS-On_Opposites_Dialogue_00",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-02-DS-A_Theory_of_Opposites_00",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-03-DS-On_Opposites_Dialogue_00",
+      "to": "011-04-CGPT-On_Opposites_Dialogue_01",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-03-DS-On_Opposites_Dialogue_00",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-04-CGPT-On_Opposites_Dialogue_01",
+      "to": "011-05-DS-On_Opposites_Dialogue_01",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-04-CGPT-On_Opposites_Dialogue_01",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-05-DS-On_Opposites_Dialogue_01",
+      "to": "011-06-CGPT-On_Opposites_Dialogue_02",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-05-DS-On_Opposites_Dialogue_01",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-06-CGPT-On_Opposites_Dialogue_02",
+      "to": "011-07-DS-A_Theory_of_Opposites_01",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-06-CGPT-On_Opposites_Dialogue_02",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-07-DS-A_Theory_of_Opposites_01",
+      "to": "011-08-CGPT-On_Opposites_Dialogue_03",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-07-DS-A_Theory_of_Opposites_01",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-08-CGPT-On_Opposites_Dialogue_03",
+      "to": "011-09-CGPT-A_Theory_of_Opposites_01",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-08-CGPT-On_Opposites_Dialogue_03",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-09-CGPT-A_Theory_of_Opposites_01",
+      "to": "011-10-DS-On_Opposites_Dialogue_seed_02",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-09-CGPT-A_Theory_of_Opposites_01",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-10-DS-On_Opposites_Dialogue_seed_02",
+      "to": "011-11-DS-A_Theory_of_Opposites_Ind_00",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-10-DS-On_Opposites_Dialogue_seed_02",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-11-DS-A_Theory_of_Opposites_Ind_00",
+      "to": "011-12-DS-On_Opposites_Dialogue_03",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-11-DS-A_Theory_of_Opposites_Ind_00",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-12-DS-On_Opposites_Dialogue_03",
+      "to": "011-13-DS-On_Opposites_Dialogue_04",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-12-DS-On_Opposites_Dialogue_03",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-13-DS-On_Opposites_Dialogue_04",
+      "to": "011-14-DS-A_Theory_of_Opposites_Ind_01",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-13-DS-On_Opposites_Dialogue_04",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-14-DS-A_Theory_of_Opposites_Ind_01",
+      "to": "011-15-CGPT-On_Opposites_Dialogue_04",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-14-DS-A_Theory_of_Opposites_Ind_01",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "011-15-CGPT-On_Opposites_Dialogue_04",
+      "to": "011-16-CGPT-Opposites_Illustrated",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "011-15-CGPT-On_Opposites_Dialogue_04",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-00-00-DPSK-Patterns_and_the_Brain",
+      "to": "012-01-00-DPSK-Patterns_Texts_and_Inventions",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-00-00-DPSK-Patterns_and_the_Brain",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-01-00-DPSK-Patterns_Texts_and_Inventions",
+      "to": "012-02-01-DPSK-Patterns_Texts_and_Inventions",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-01-00-DPSK-Patterns_Texts_and_Inventions",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-02-01-DPSK-Patterns_Texts_and_Inventions",
+      "to": "012-03-02-DPSK-Patterns_Texts_and_Inventions",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-02-01-DPSK-Patterns_Texts_and_Inventions",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-03-02-DPSK-Patterns_Texts_and_Inventions",
+      "to": "012-04-00-DPSK-Patterns_Multiverses",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-03-02-DPSK-Patterns_Texts_and_Inventions",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-04-00-DPSK-Patterns_Multiverses",
+      "to": "012-05-01-DPSK-Patterns_Multiverses",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-04-00-DPSK-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-05-01-DPSK-Patterns_Multiverses",
+      "to": "012-06-02-DPSK-Patterns_Multiverses",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-05-01-DPSK-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-06-02-DPSK-Patterns_Multiverses",
+      "to": "012-07-03-DPSK-Patterns_Multiverses",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-06-02-DPSK-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-07-03-DPSK-Patterns_Multiverses",
+      "to": "012-08-04-GMNI-Patterns_Multiverses",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-07-03-DPSK-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-08-04-GMNI-Patterns_Multiverses",
+      "to": "012-09-05-CGPT-Patterns_Multiverses",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-08-04-GMNI-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "012-09-05-CGPT-Patterns_Multiverses",
+      "to": "012-10-06-GMNI-Patterns_Multiverses",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "012-09-05-CGPT-Patterns_Multiverses",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-00-00-CGPT-Quantum_AI",
+      "to": "013-01-01-GMNI-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-00-00-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-01-01-GMNI-Quantum_AI",
+      "to": "013-02–02-DPSK-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-01-01-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-02–02-DPSK-Quantum_AI",
+      "to": "013-03-03-CGPT-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-02–02-DPSK-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-03-03-CGPT-Quantum_AI",
+      "to": "013-04-04-GMNI-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-03-03-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-04-04-GMNI-Quantum_AI",
+      "to": "013-05-05-DPSK-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-04-04-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-05-05-DPSK-Quantum_AI",
+      "to": "013-06-06-GMNI-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-05-05-DPSK-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-06-06-GMNI-Quantum_AI",
+      "to": "013-07-07-CGPT-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-06-06-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-07-07-CGPT-Quantum_AI",
+      "to": "013-08-08-DPSK-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-07-07-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-08-08-DPSK-Quantum_AI",
+      "to": "013-09-09-GMNI-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-08-08-DPSK-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-09-09-GMNI-Quantum_AI",
+      "to": "013-10-10-CGPT-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-09-09-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-10-10-CGPT-Quantum_AI",
+      "to": "013-11-11-GMNI-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-10-10-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-11-11-GMNI-Quantum_AI",
+      "to": "013-12-12-CGPT-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-11-11-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-12-12-CGPT-Quantum_AI",
+      "to": "013-13-13-DPSK-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-12-12-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-13-13-DPSK-Quantum_AI",
+      "to": "013-14-14-GMNI-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-13-13-DPSK-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-14-14-GMNI-Quantum_AI",
+      "to": "013-15-15-CGPT-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-14-14-GMNI-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "013-15-15-CGPT-Quantum_AI",
+      "to": "013-16-16-DPSK-Quantum_AI",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "013-15-15-CGPT-Quantum_AI",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-00-00-DPSK-Brain",
+      "to": "014-01-00-GMNI-NeuroMod",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-00-00-DPSK-Brain",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-01-00-GMNI-NeuroMod",
+      "to": "014-02-01-GMNI-NeuroMod",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-01-00-GMNI-NeuroMod",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-02-01-GMNI-NeuroMod",
+      "to": "014-03-00-CGPT-NeuroModAnalysis",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-02-01-GMNI-NeuroMod",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-03-00-CGPT-NeuroModAnalysis",
+      "to": "014-04-00-GMNI-Glion",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-03-00-CGPT-NeuroModAnalysis",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-04-00-GMNI-Glion",
+      "to": "014-05-01-DPSK-Brain",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-04-00-GMNI-Glion",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-05-01-DPSK-Brain",
+      "to": "014-06-00-DPSK-Mycelia",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-05-01-DPSK-Brain",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-06-00-DPSK-Mycelia",
+      "to": "014-06-00-DPSK-Mycelium",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-06-00-DPSK-Mycelia",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-06-00-DPSK-Mycelium",
+      "to": "014-07-00-CODX-Melopoetics",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-06-00-DPSK-Mycelium",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-07-00-CODX-Melopoetics",
+      "to": "014-07-00-CODX-Open_Project",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-07-00-CODX-Melopoetics",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-07-00-CODX-Open_Project",
+      "to": "014-07-00-CODX-Wayfarer_Commons",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-07-00-CODX-Open_Project",
+        "line": null
+      },
+      "source": "catalogue order"
+    },
+    {
+      "from": "014-07-00-CODX-Wayfarer_Commons",
+      "to": "014-08-00-MUSE-Open-Project",
+      "type": "next-in-stage",
+      "note": "Catalogue order within stage; not necessarily chronological.",
+      "citation": {
+        "record": "014-07-00-CODX-Wayfarer_Commons",
+        "line": null
+      },
+      "source": "catalogue order"
+    }
+  ]
+}
