@@ -2,19 +2,23 @@
 
 **What this is:** the project's public record of how its work is done (details in README.md)
 **State:** active since 2026-12-20
-**Updated:** 2026-12-20 UTC by Claude (AI).
+**Updated:** 2026-12-21 UTC by Claude (AI).
 
 ## Live
 
 - Where: https://github.com/jasonelias144-svg/Open-Inquiry (public)
 - Version: Codex's public edition of 2026-12-16, moved from the handbook with
   its history (commit `0c7b924`), and made to stand on its own.
-- Last check: 2026-12-20, the commands under "Check a copy" in RELEASE.md all
-  pass (275 Markdown files, 0 link problems; 1,814 files in the inventory;
-  starter kit pinned and matching), locally and in CI.
+- Last check: 2026-12-21, the commands under "Check a copy" in RELEASE.md all
+  pass (276 Markdown files, 0 link problems; 1,817 files in the inventory;
+  starter kit pinned and matching; 39 tests of the records search), locally.
 
 ## Now
 
+- A search for the private conversation records: `tools/records_search.py`
+  indexes them where they are kept and cites passages by record and line
+  ([guide](tools/RECORDS-SEARCH.md)). Its first use gathered Jason's tellings of
+  how his work began. (OP-57)
 - The edition stands on its own ([#1](https://github.com/jasonelias144-svg/Open-Inquiry/pull/1)): links that
   pointed into the handbook point to it online, and the link and inventory
   tools are here.
@@ -27,7 +31,14 @@
    (`Open-Inquiry`); those records are now in `open-inquiry-private`. (OP-48)
 3. Add a method page for each repository and link it from the portfolio map. (OP-49)
 4. Build public editions of the private conversation records, one at a time,
-   by script, with change logs. (OP-50)
+   by script, with change logs. (OP-50) The founder, 2026-12-21: "Every record
+   officially marked with a project stage number up to 014 now, along with the
+   other file id markers should be considered official and ready to be
+   scrubbed of private information before making public." He also said "we do
+   want the project history index public". Claude's reading, for him to
+   confirm: the catalogue of the records, and a search over their public
+   editions, are public; a search index built from the originals holds their
+   full text and stays private.
 
 ## Open questions
 
@@ -47,6 +58,7 @@ None.
 
 ## Log
 
+- 2026-12-21 UTC · Claude (AI): added the records search, its tests (run in CI) and its guide.
 - 2026-12-21 UTC · Claude (AI): the Next items name their task-board IDs (P11); the first is done (policy-handbook #36).
 - 2026-12-20 UTC · The founder created this repository and renamed the private
   one to `open-inquiry-private` (handbook decision 0017). Claude (AI) moved
