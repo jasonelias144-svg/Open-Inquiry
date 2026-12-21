@@ -9,6 +9,8 @@ nav button[aria-current]{background:#1c1a17;color:#fff}
 .card{border:1px solid #ddd2bd;background:#fff;border-radius:.6rem;padding:1rem;margin:.7rem 0}
 .meta{color:#665;font-size:.9rem} code{font-size:.9em} input,select{font:inherit;padding:.4rem}
 a{color:#6b3fa0} .gate{border-left:4px solid #b58900;padding-left:.8rem}
+input,select{max-width:100%;box-sizing:border-box} .card,.card *{overflow-wrap:anywhere}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 </style></head><body>
 <header><h1>Open Project history</h1>
 <p>One store of records, many doors. This prototype navigates the
@@ -24,8 +26,9 @@ Concept wiki and full-text search are intentionally not in this prototype.</p></
 <script>
 const STAGES={"002":"The Living Codex handbook","003":"Living Relational Language formalized and stress-tested","004":"Living Institute; Alexander Patterns traversal","005":"Open Inquiry named; method and retrace chain","006":"Grok reads the Codex","007":"Claude reads the Codex","008":"Multi-agent audit record","009":"Strategy principles; Art of War and Peace","010":"The Living Way manuscripts","011":"A Theory of Opposites, parallel manuscripts","012":"Patterns to federated multiverse","013":"Quantum AI rotation; growing neural architecture","014":"Parallel builds: NeuroMod, Glion, Brain, Mycelia, Melopoetics"};
 const STORY=["002-The_Living_Codex-full","005-CGPT-OI_1","009-01-Strategy_Corpus","011-09-CGPT-A_Theory_of_Opposites_01","012-04-00-DPSK-Patterns_Multiverses","014-01-00-GMNI-NeuroMod","014-08-00-MUSE-Open-Project"];
-let R=[],C=[],byId={};
+let R=[],C=[],byId=new Map();
 const app=document.getElementById('app');
+// esc() does not escape ' : keep every attribute double-quoted, and pass IDs in links through encodeURIComponent.
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function card(r){return `<article class="card"><h3><a href="#record/${encodeURIComponent(r.id)}"><code>${esc(r.id)}</code></a></h3>
 <p class="meta">Stage ${esc(r.stage)}${r.with?' · with '+esc(r.with):''} · ${esc(r.dates_covered)}</p>
@@ -36,33 +39,35 @@ function atlas(){app.innerHTML='<h2>Stage atlas</h2>'+Object.keys(STAGES).map(s=
 return `<article class="card"><h3>Stage ${s} — ${esc(STAGES[s])}</h3><p class="meta">${rs.length} record(s)</p><ul>`+
 rs.map(r=>`<li><a href="#record/${encodeURIComponent(r.id)}"><code>${esc(r.id)}</code></a></li>`).join('')+'</ul></article>'}).join('')}
 function search(){app.innerHTML=`<h2>Search the catalogue</h2>
-<p><input id="q" size="40" placeholder="opposites, NeuroMod, strategy…">
-<select id="stage"><option value="">all stages</option>${Object.keys(STAGES).map(s=>`<option>${s}</option>`).join('')}</select></p>
+<p><label class="sr" for="q">Search the catalogue</label><input id="q" size="40" placeholder="opposites, NeuroMod, strategy…">
+<label class="sr" for="stage">Stage</label><select id="stage"><option value="">all stages</option>${Object.keys(STAGES).map(s=>`<option>${s}</option>`).join('')}</select></p>
 <div id="hits"></div>`;
 const run=()=>{const q=document.getElementById('q').value.toLowerCase(),st=document.getElementById('stage').value;
-const hits=R.filter(r=>(!st||r.stage===st)&&(!q||JSON.stringify(r).toLowerCase().includes(q)));
+const shown=r=>[r.id,r.stage,r.with,r.dates_covered,r.subject,r.led_to].join(' ').toLowerCase();
+const hits=R.filter(r=>(!st||r.stage===st)&&(!q||shown(r).includes(q)));
 document.getElementById('hits').innerHTML=`<p class="meta">${hits.length} result(s)</p>`+hits.map(card).join('')};
 document.getElementById('q').oninput=run;document.getElementById('stage').onchange=run;run()}
-function story(){app.innerHTML='<h2>The story, in seven records</h2><p>A guided entrance. The fuller trail of cited excerpts lives with the Theory of Opposites work; this is the catalogue-level path.</p>'+
-STORY.map(id=>byId[id]?card(byId[id]):'').join('')}
-function record(id){const r=byId[id];if(!r){app.innerHTML='<p>Unknown record.</p>';return}
+function story(){app.innerHTML='<h2>The story, in seven records</h2><p>A guided entrance. A fuller trail of cited excerpts exists with the Theory of Opposites work, which is not public yet; this is the catalogue-level path.</p>'+
+STORY.map(id=>byId.has(id)?card(byId.get(id)):'').join('')}
+function record(id){const r=byId.get(id);if(!r){app.innerHTML='<p>Unknown record.</p>';return}
 const out=C.filter(c=>c.from===id),inc=C.filter(c=>c.to===id);
-const link=c=>{const t=c.from===id?c.to:c.from;return byId[t]?`<a href="#record/${encodeURIComponent(t)}"><code>${esc(t)}</code></a>`:`<code>${esc(t)}</code>`};
+const link=c=>{const t=c.from===id?c.to:c.from;return byId.has(t)?`<a href="#record/${encodeURIComponent(t)}"><code>${esc(t)}</code></a>`:`<code>${esc(t)}</code>`};
 app.innerHTML=card(r)+`<section class="card gate"><h3>Publication gate</h3>
 <p>${r.public_edition?'Public edition: '+esc(r.public_edition):'No public edition yet. This page shows the catalogue entry alone; record text appears only after a scrubbed edition passes review, with line numbers preserved.'}</p></section>
 <section class="card"><h3>What was claimed / what was later checked</h3>
 <p class="meta">Structure in place; entries are added as audits are catalogued, each citing record and line.</p>
-<p>Claimed: ${r.claimed.length?esc(r.claimed.join('; ')):'—'}</p>
-<p>Checked: ${r.checked.length?esc(r.checked.join('; ')):'—'}</p></section>
+<p>Claimed: ${(r.claimed||[]).length?esc(r.claimed.join('; ')):'—'}</p>
+<p>Checked: ${(r.checked||[]).length?esc(r.checked.join('; ')):'—'}</p></section>
 <section class="card"><h3>Connections</h3><ul>${
 [...out.map(c=>`<li>${esc(c.type)} → ${link(c)}</li>`),...inc.map(c=>`<li>${link(c)} → ${esc(c.type)} (incoming)</li>`)].join('')||'<li>None catalogued yet.</li>'}</ul></section>`}
 const DOORS={timeline,atlas,search,story};
 document.getElementById('doors').innerHTML=Object.keys(DOORS).map(d=>`<button data-d="${d}">${d}</button>`).join('');
 document.getElementById('doors').onclick=e=>{if(e.target.dataset.d)location.hash=e.target.dataset.d};
 function route(){const h=location.hash.slice(1)||'story';
-document.querySelectorAll('nav button').forEach(b=>b.toggleAttribute('aria-current',b.dataset.d===h));
-if(h.startsWith('record/'))record(decodeURIComponent(h.slice(7)));else(DOORS[h]||story)()}
+document.querySelectorAll('nav button').forEach(b=>b.dataset.d===h?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+if(h.startsWith('record/')){let id;try{id=decodeURIComponent(h.slice(7))}catch(e){id=null}record(id)}
+else(Object.hasOwn(DOORS,h)?DOORS[h]:story)()}
 Promise.all([fetch('../catalogue/records.json').then(r=>r.json()),fetch('../catalogue/connections.json').then(r=>r.json())])
-.then(([a,b])=>{R=a.records;C=b.connections;byId=Object.fromEntries(R.map(r=>[r.id,r]));addEventListener('hashchange',route);route()})
+.then(([a,b])=>{R=a.records||[];C=b.connections||[];byId=new Map(R.map(r=>[r.id,r]));addEventListener('hashchange',route);route()})
 .catch(e=>app.textContent='Could not load catalogue data: '+e);
 </script></body></html>

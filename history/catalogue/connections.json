@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-21",
   "made_by": "Muse (AI)",
-  "count": 167,
+  "count": 166,
   "note": "Typed links from catalogue led-to/version relations. citation.line is null where the catalogue gives no line; fill from records search in the connections pass.",
   "connections": [
     {
@@ -271,17 +271,6 @@
     {
       "from": "009-11-CGPT-Strategy_Analysis",
       "to": "009-12-CGPT-On_Peace",
-      "type": "led-to",
-      "note": "009-12-CGPT-On_Peace and the two-work edition 009-13-CGPT-Peace_and_the_Strategist; its closing review addresses 010-03-DS-Lambs_War.",
-      "citation": {
-        "record": "009-11-CGPT-Strategy_Analysis",
-        "line": null
-      },
-      "source": "catalogue led-to"
-    },
-    {
-      "from": "009-11-CGPT-Strategy_Analysis",
-      "to": "010-03-DS-Lambs_War",
       "type": "led-to",
       "note": "009-12-CGPT-On_Peace and the two-work edition 009-13-CGPT-Peace_and_the_Strategist; its closing review addresses 010-03-DS-Lambs_War.",
       "citation": {
@@ -645,7 +634,7 @@
     {
       "from": "014-00-00-DPSK-Brain",
       "to": "014-04-00-GMNI-Glion",
-      "type": "led-to",
+      "type": "shares-opening-with",
       "note": "014-05-01-DPSK-Brain, which opens by building the integration brick proposed at this record's close; the parallel Gemini line from the same opening prompt (014-04-00-GMNI-Glion) is cross-referenced in 014-05 — exact sequencing to verify.",
       "citation": {
         "record": "014-00-00-DPSK-Brain",

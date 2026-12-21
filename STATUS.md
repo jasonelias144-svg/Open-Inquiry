@@ -10,7 +10,7 @@
 - Version: Codex's public edition of 2026-12-16, moved from the handbook with
   its history (commit `0c7b924`), and made to stand on its own.
 - Last check: 2026-12-21, the commands under "Check a copy" in RELEASE.md all
-  pass (276 Markdown files, 0 link problems; 1,817 files in the inventory;
+  pass (277 Markdown files, 0 link problems; 1,821 files in the inventory;
   starter kit pinned and matching; 43 tests of the records search), locally.
 
 ## Now
@@ -25,6 +25,7 @@
   stage atlas, catalogue search, and "the story" entrance. Catalogue
   entries only, behind a publication gate; no record text. Made by
   Muse (AI) at the founder's direction, for the technical lead's review.
+  (OP-58)
 - The edition stands on its own ([#1](https://github.com/jasonelias144-svg/Open-Inquiry/pull/1)): links that
   pointed into the handbook point to it online, and the link and inventory
   tools are here.

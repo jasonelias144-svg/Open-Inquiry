@@ -2,7 +2,7 @@
   "generated": "2026-12-21",
   "made_by": "Muse (AI)",
   "count": 105,
-  "note": "Catalogue entries only. No record text. Drive IDs and private locations omitted. public_edition is null until a scrubbed edition passes review (publication gate).",
+  "note": "Catalogue entries only. No record text, apart from a few words quoted in some entries as evidence for a date. Drive IDs and private locations omitted. public_edition is null until a scrubbed edition passes review (publication gate).",
   "id_rule": "Record name exactly, as the records search cites it.",
   "records": [
     {
@@ -19,7 +19,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "003-CGPT-LRL_0",
@@ -35,7 +35,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "003-CGPT-LRL_1",
@@ -51,7 +51,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "003-CGPT-LRL_2",
@@ -67,7 +67,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "003-CGPT-LRL_3",
@@ -83,7 +83,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "003-CGPT-LRL_4",
@@ -99,7 +99,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "003-CGPT-LRL_5",
@@ -115,7 +115,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "003-CGPT-LRL_6",
@@ -131,7 +131,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "004-CGPT-LI_0",
@@ -147,7 +147,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "004-CGPT-LI_1",
@@ -163,7 +163,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "004-CGPT-LI_2",
@@ -179,7 +179,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "004-CGPT-LI_3",
@@ -195,7 +195,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "004-CGPT-LI_4",
@@ -211,7 +211,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "004-CGPT-LI_5",
@@ -227,7 +227,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "004-CGPT-LI_6",
@@ -243,7 +243,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "005-CGPT-OI_0",
@@ -259,7 +259,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "005-CGPT-OI_1",
@@ -275,7 +275,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "005-CGPT-OI_2",
@@ -291,7 +291,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "005-CGPT-OI_3",
@@ -307,7 +307,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "005-CGPT-OI_4",
@@ -323,7 +323,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "005-CGPT-OI_5",
@@ -339,7 +339,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "005-CGPT-OI_6",
@@ -355,7 +355,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "006-Grok",
@@ -371,7 +371,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "007-Claude",
@@ -387,7 +387,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "008-Multi_Agent",
@@ -403,7 +403,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-00-Notes_on_Strategy",
@@ -419,7 +419,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-01-Strategy_Corpus",
@@ -435,7 +435,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-02-DS-Strategy",
@@ -451,7 +451,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-03-CGPT-Strategy",
@@ -467,7 +467,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-04-CGPT-AWP",
@@ -483,7 +483,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-05-CGPT-AWP-Strategic_Patterns",
@@ -499,7 +499,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-06-CGPT-AWP-Strategic_Categories",
@@ -515,7 +515,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-07-CGPT-Theoretical_Strategics",
@@ -531,7 +531,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-08-DS-Strategy_Compositions",
@@ -547,7 +547,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-09-DS-Five-Elements",
@@ -563,7 +563,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-10-DS-From_Notes_on_Strategy",
@@ -579,7 +579,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-11-CGPT-Strategy_Analysis",
@@ -595,7 +595,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-12-CGPT-On_Peace",
@@ -611,7 +611,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "009-13-CGPT-Peace_and_the_Strategist",
@@ -627,7 +627,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "010-00-DS-Living_Way",
@@ -643,7 +643,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "010-01-DS-Middle_Way",
@@ -659,7 +659,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "010-02-DS-Formless_Way",
@@ -675,7 +675,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "010-03-DS-Lambs_War",
@@ -691,7 +691,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "010-04-DS-Chariot_and_Spiral",
@@ -707,7 +707,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "010-05-DS-Spiral_and_Path",
@@ -723,7 +723,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "010-06-DS-Music_of_Spheres",
@@ -739,7 +739,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "010-07-DS-Cognitive_Warfare",
@@ -755,7 +755,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "010-08-DS-Sovereign_Mind",
@@ -771,7 +771,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-00-CGPT-On_Opposites_Dialogue_00",
@@ -787,7 +787,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-01-CGPT-A_Theory_of_Opposites_00",
@@ -803,7 +803,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-02-DS-A_Theory_of_Opposites_00",
@@ -819,7 +819,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-03-DS-On_Opposites_Dialogue_00",
@@ -835,7 +835,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-04-CGPT-On_Opposites_Dialogue_01",
@@ -845,13 +845,13 @@
       "director_turns": 28,
       "bytes": 204819,
       "sha256_prefix": "4b8f84da7de978de",
-      "dates_covered": "25–26 October 2026 (comparison packet dated 25 October 2026 America/Los_Angeles; a later item dated 26 October 2026 UTC)",
+      "dates_covered": "25–26 October 2026 (comparison packet dated 25 October 2026; a later item dated 26 October 2026 UTC)",
       "subject": "ChatGPT dialogue pivoting to collaboration between the two Version One manuscripts: a first comparison and review packet (OP-COLLAB-001) for DeepSeek, balancing creative, constructive, and critical functions, with excursions into fuzzy logic and quantum entanglement, early notebook material, and a closing spiral review before handoff.",
       "led_to": "011-05-DS-On_Opposites_Dialogue_01, DeepSeek's response and counter-exploration; the exchange led to the Version Two shared specification in 011-06.",
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-05-DS-On_Opposites_Dialogue_01",
@@ -867,7 +867,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-06-CGPT-On_Opposites_Dialogue_02",
@@ -877,13 +877,13 @@
       "director_turns": 26,
       "bytes": 505008,
       "sha256_prefix": "629716672adae0fc",
-      "dates_covered": "26 October 2026 (multiple embedded planning documents and the shared-plan baseline carry that date, America/Los_Angeles)",
+      "dates_covered": "26 October 2026 (multiple embedded planning documents and the shared-plan baseline carry that date)",
       "subject": "ChatGPT dialogue reviewing the returned DeepSeek exploration (vortices, superfluids, singularities, dynamic balance, vanishing/diverging quantities), correcting over-claimed results, and assembling the common generation specification and composition brief for Version Two of A Theory of Opposites.",
       "led_to": "The two parallel Version Two branches composed from the shared specification: DeepSeek's 011-07 and ChatGPT's 011-09 (via the generating dialogue 011-08).",
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-07-DS-A_Theory_of_Opposites_01",
@@ -893,13 +893,13 @@
       "director_turns": 0,
       "bytes": 1692314,
       "sha256_prefix": "a3c29d482283d84b",
-      "dates_covered": "Undated as a record; front matter gives the shared planning baseline as 26 October 2026 (America/Los_Angeles), so composition is that date or later; exact span to verify",
+      "dates_covered": "Undated as a record; front matter gives the shared planning baseline as 26 October 2026, so composition is that date or later; exact span to verify",
       "subject": "DeepSeek's Version Two manuscript of A Theory of Opposites, composed from the shared generation specification (reproduced as front matter): twelve parts running to Chapter 132, from kinds of opposition through relation language, transformation, networks, dynamics, and physical studies (motion, water, vortices, resonance) to evaluation and construction, with appendices and open problems.",
       "led_to": "Parallel counterpart to ChatGPT's Version Two (011-09) for comparison; later illustrated-edition and review work in 011-16 draws on the Version Two text (which branch, to verify).",
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-08-CGPT-On_Opposites_Dialogue_03",
@@ -915,7 +915,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-09-CGPT-A_Theory_of_Opposites_01",
@@ -931,7 +931,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-10-DS-On_Opposites_Dialogue_seed_02",
@@ -947,7 +947,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-11-DS-A_Theory_of_Opposites_Ind_00",
@@ -963,7 +963,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-12-DS-On_Opposites_Dialogue_03",
@@ -979,7 +979,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-13-DS-On_Opposites_Dialogue_04",
@@ -995,7 +995,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-14-DS-A_Theory_of_Opposites_Ind_01",
@@ -1011,7 +1011,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-15-CGPT-On_Opposites_Dialogue_04",
@@ -1027,7 +1027,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "011-16-CGPT-Opposites_Illustrated",
@@ -1043,7 +1043,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-00-00-DPSK-Patterns_and_the_Brain",
@@ -1059,7 +1059,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-01-00-DPSK-Patterns_Texts_and_Inventions",
@@ -1075,7 +1075,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-02-01-DPSK-Patterns_Texts_and_Inventions",
@@ -1091,7 +1091,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-03-02-DPSK-Patterns_Texts_and_Inventions",
@@ -1107,7 +1107,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-04-00-DPSK-Patterns_Multiverses",
@@ -1123,7 +1123,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-05-01-DPSK-Patterns_Multiverses",
@@ -1139,7 +1139,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-06-02-DPSK-Patterns_Multiverses",
@@ -1155,7 +1155,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-07-03-DPSK-Patterns_Multiverses",
@@ -1171,7 +1171,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-08-04-GMNI-Patterns_Multiverses",
@@ -1187,7 +1187,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-09-05-CGPT-Patterns_Multiverses",
@@ -1203,7 +1203,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "012-10-06-GMNI-Patterns_Multiverses",
@@ -1219,7 +1219,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-00-00-CGPT-Quantum_AI",
@@ -1235,7 +1235,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-01-01-GMNI-Quantum_AI",
@@ -1251,7 +1251,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-02–02-DPSK-Quantum_AI",
@@ -1267,7 +1267,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-03-03-CGPT-Quantum_AI",
@@ -1283,7 +1283,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-04-04-GMNI-Quantum_AI",
@@ -1299,7 +1299,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-05-05-DPSK-Quantum_AI",
@@ -1315,7 +1315,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-06-06-GMNI-Quantum_AI",
@@ -1331,7 +1331,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-07-07-CGPT-Quantum_AI",
@@ -1347,7 +1347,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-08-08-DPSK-Quantum_AI",
@@ -1363,7 +1363,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-09-09-GMNI-Quantum_AI",
@@ -1379,7 +1379,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-10-10-CGPT-Quantum_AI",
@@ -1395,7 +1395,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-11-11-GMNI-Quantum_AI",
@@ -1411,7 +1411,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-12-12-CGPT-Quantum_AI",
@@ -1427,7 +1427,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-13-13-DPSK-Quantum_AI",
@@ -1443,7 +1443,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-14-14-GMNI-Quantum_AI",
@@ -1459,7 +1459,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-15-15-CGPT-Quantum_AI",
@@ -1475,7 +1475,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "013-16-16-DPSK-Quantum_AI",
@@ -1491,7 +1491,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-00-00-DPSK-Brain",
@@ -1507,7 +1507,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-01-00-GMNI-NeuroMod",
@@ -1523,7 +1523,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-02-01-GMNI-NeuroMod",
@@ -1539,7 +1539,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-03-00-CGPT-NeuroModAnalysis",
@@ -1555,7 +1555,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-04-00-GMNI-Glion",
@@ -1571,7 +1571,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-05-01-DPSK-Brain",
@@ -1587,7 +1587,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-06-00-DPSK-Mycelia",
@@ -1603,7 +1603,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-06-00-DPSK-Mycelium",
@@ -1619,7 +1619,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-07-00-CODX-Melopoetics",
@@ -1635,7 +1635,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-07-00-CODX-Open_Project",
@@ -1651,7 +1651,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-07-00-CODX-Wayfarer_Commons",
@@ -1667,7 +1667,7 @@
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     },
     {
       "id": "014-08-00-MUSE-Open-Project",
@@ -1676,14 +1676,14 @@
       "lines": 913,
       "director_turns": 50,
       "bytes": 85343,
-      "sha256_prefix": "9119b221",
+      "sha256_prefix": "9119b2216b276199",
       "dates_covered": "December 2026",
       "subject": "Muse's conversation with Jason: Muse joining Open Project as chief of staff and continuity keeper (provisional), the daily collaborator digest, the task board, and this history catalogue.",
       "led_to": "The chief of staff role (decision 0020, amended by 0021), the daily collaborator digest, the task board (protocol P11, decision 0022), and this history catalogue (OP-58).",
       "public_edition": null,
       "claimed": [],
       "checked": [],
-      "source": "history catalogue first pass (OP-58), reviewed by Claude (AI) 2026-12-21"
+      "source": "history catalogue first pass by Muse (AI) (OP-58), reviewed by Claude (AI) 2026-12-21"
     }
   ]
 }
