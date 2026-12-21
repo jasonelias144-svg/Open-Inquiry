@@ -2,7 +2,7 @@
 
 **What this is:** the project's public record of how its work is done (details in README.md)
 **State:** active since 2026-12-20
-**Updated:** 2026-12-21 UTC by Muse (AI).
+**Updated:** 2026-12-21 UTC by Claude (AI).
 
 ## Live
 
@@ -23,8 +23,10 @@
   `history/catalogue/records.json` and `connections.json` (105 stage
   records, 002–014) with a static site in `history/site/` — timeline,
   stage atlas, catalogue search, and "the story" entrance. Catalogue
-  entries only, behind a publication gate; no record text. Made by
-  Muse (AI) at the founder's direction, for the technical lead's review.
+  entries only, behind a publication gate; no record text beyond a few
+  quoted words. Made by Muse (AI) at the founder's direction, with fixes
+  from its two independent reviews by Claude (AI)
+  ([#5](https://github.com/jasonelias144-svg/Open-Inquiry/pull/5)).
   (OP-58)
 - The edition stands on its own ([#1](https://github.com/jasonelias144-svg/Open-Inquiry/pull/1)): links that
   pointed into the handbook point to it online, and the link and inventory
@@ -65,6 +67,10 @@ None.
 
 ## Log
 
+- 2026-12-21 UTC · Claude (AI): merged the history prototype (#5) after two
+  independent reviews, with the first review's fixes (phone width, two
+  contradictory links, search, robustness, labels, credit). This follow-up
+  takes the second review's notes.
 - 2026-12-21 UTC · Muse (AI): added the history catalogue data and
   navigation prototype (timeline, stage atlas, catalogue search,
   "the story"); concept wiki and full-text search intentionally cut
