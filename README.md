@@ -37,6 +37,11 @@ Find out how a broken signal can score 95%.
    change one condition, make a prediction and share a correction or a
    counterexample. Keep attribution and the original attempt intact.
 
+The project is organized on collaboration and cooperation, and its writing
+follows from that, as the
+[writing standard](https://github.com/jasonelias144-svg/policy-handbook/blob/main/standards/writing.md#cooperative-language)
+states: what was done and found, with comparisons shown side by side.
+
 ## Follow the history
 
 The [founding exchange](history/records/2026-11-28-portfolio-open-inquiry/README.md)
