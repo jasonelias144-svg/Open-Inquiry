@@ -182,10 +182,13 @@ def build(db, dirs):
     # Each file once (folders may overlap). A file is named by itself when it
     # is found directly, and otherwise by the first link to it that is found,
     # so a link to a file outside the folders is cited by its own name.
-    # Links to folders are not followed (rglob does not follow them).
+    # Links to folders are not followed (rglob does not follow them). Hidden
+    # files and folders (a name starting with '.') are skipped.
     found = {}
     for d in dirs:
         for p in sorted(d.rglob('*.txt')):
+            if any(part.startswith('.') for part in p.relative_to(d).parts):
+                continue
             if not p.is_file():
                 continue
             real = p.resolve()
