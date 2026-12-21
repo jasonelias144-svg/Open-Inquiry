@@ -68,6 +68,7 @@ From the root of a clean Git checkout on Linux, run
 git rev-parse HEAD
 python3 -B tools/check_links.py
 python3 -B tools/test_check_links.py
+python3 -B tools/test_records_search.py
 sha256sum --quiet -c SHA256SUMS
 python3 -B relay/replay.py
 python3 -B relay/cue.py

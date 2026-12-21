@@ -66,3 +66,7 @@ kind of thing was removed without repeating it. Codex's edition of
 2026-12-16 was prepared by hand and reviewed file by file. The project's rules are in the
 [policy handbook](https://github.com/jasonelias144-svg/policy-handbook). What
 is under way: [STATUS.md](STATUS.md).
+
+The original conversation records stay private; their public editions are
+being built one at a time (OP-50). Anyone who holds a copy can search them and
+cite the exact lines with the [records search](tools/RECORDS-SEARCH.md).

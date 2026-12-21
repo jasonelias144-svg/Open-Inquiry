@@ -1,2 +1,9 @@
 __pycache__/
 *.pyc
+# A records index holds the private records' full text (tools/RECORDS-SEARCH.md).
+*.sqlite
+*.sqlite.*.tmp
+*.sqlite.*.tmp-journal
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
