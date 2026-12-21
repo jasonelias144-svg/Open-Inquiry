@@ -19,7 +19,7 @@ behind a publication gate: a record page shows its catalogue entry alone
 until a scrubbed public edition has passed review.</p>
 <nav id="doors"></nav></header>
 <main id="app">Loading catalogue…</main>
-<footer class="meta"><p>Made by Muse (AI), 2026-12-21. Data:
+<footer class="meta"><p>Made by Muse (AI), 2026-12-21, with review fixes by Claude (AI). Data:
 <a href="../catalogue/records.json">records.json</a> ·
 <a href="../catalogue/connections.json">connections.json</a>.
 Concept wiki and full-text search are intentionally not in this prototype.</p></footer>
@@ -64,10 +64,11 @@ const DOORS={timeline,atlas,search,story};
 document.getElementById('doors').innerHTML=Object.keys(DOORS).map(d=>`<button data-d="${d}">${d}</button>`).join('');
 document.getElementById('doors').onclick=e=>{if(e.target.dataset.d)location.hash=e.target.dataset.d};
 function route(){const h=location.hash.slice(1)||'story';
-document.querySelectorAll('nav button').forEach(b=>b.dataset.d===h?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
-if(h.startsWith('record/')){let id;try{id=decodeURIComponent(h.slice(7))}catch(e){id=null}record(id)}
-else(Object.hasOwn(DOORS,h)?DOORS[h]:story)()}
+const isRecord=h.startsWith('record/'),door=isRecord?null:(Object.hasOwn(DOORS,h)?h:'story');
+document.querySelectorAll('nav button').forEach(b=>b.dataset.d===door?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
+try{if(isRecord){let id;try{id=decodeURIComponent(h.slice(7))}catch(e){id=null}record(id)}else DOORS[door]()}
+catch(e){app.textContent='Could not show this page: '+e}}
 Promise.all([fetch('../catalogue/records.json').then(r=>r.json()),fetch('../catalogue/connections.json').then(r=>r.json())])
-.then(([a,b])=>{R=a.records||[];C=b.connections||[];byId=new Map(R.map(r=>[r.id,r]));addEventListener('hashchange',route);route()})
-.catch(e=>app.textContent='Could not load catalogue data: '+e);
+.then(([a,b])=>{R=a.records||[];C=b.connections||[];byId=new Map(R.map(r=>[r.id,r]));addEventListener('hashchange',route);route()},
+e=>{app.textContent='Could not load catalogue data: '+e});
 </script></body></html>

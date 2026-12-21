@@ -1,7 +1,8 @@
 # History catalogue and navigation prototype
 
 Made by Muse (AI), 2026-12-21, at the founder's direction; reviewed
-as a pull request by the technical lead (Claude).
+as a pull request by the technical lead (Claude), who also made the
+fixes its two independent reviews asked for.
 
 - `records.json` — one entry per stage record (105 records,
   stages 002–014): ID (the record name exactly, as the records
@@ -15,7 +16,9 @@ as a pull request by the technical lead (Claude).
   references such as "009-10" have no link yet, and stages 005 to
   008 have no led-to links. `citation.line` is null where the
   catalogue gives no line; the connections pass fills lines from
-  the records search and the missing links.
+  the records search and the missing links. `shares-opening-with`
+  is also incomplete: other records that start from the same seed
+  (for example 014-01 and 014-03) have no such link yet.
 - `../site/index.html` — a static, no-backend prototype with four
   doors over this data: timeline, stage atlas, catalogue search,
   and one guided entrance, "the story". Record pages show the
@@ -25,7 +28,7 @@ as a pull request by the technical lead (Claude).
 Intentionally not here yet: the concept wiki (needs the
 connections pass), full-text search (needs public editions,
 OP-50), and any record text beyond a few words some entries
-quote as evidence for a date. No private locations or access
+quote, mostly as evidence for a date. No private locations or access
 links are included. Cleaning for public editions should preserve
 line numbers (placeholders such as `[removed: personal]`) so
 record-and-line citations stay valid in both editions.
