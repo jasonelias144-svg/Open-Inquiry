@@ -11,7 +11,7 @@
   its history (commit `0c7b924`), and made to stand on its own.
 - Last check: 2026-12-21, the commands under "Check a copy" in RELEASE.md all
   pass (276 Markdown files, 0 link problems; 1,817 files in the inventory;
-  starter kit pinned and matching; 39 tests of the records search), locally.
+  starter kit pinned and matching; 43 tests of the records search), locally.
 
 ## Now
 
@@ -58,6 +58,7 @@ None.
 
 ## Log
 
+- 2026-12-21 UTC · Claude (AI): records search follow-up from review 5 of #3. Hidden files and folders are skipped, four tests and two refusal cases added (43 tests in all), and the guide notes duplicate links and a killed build's temporary file.
 - 2026-12-21 UTC · Claude (AI): added the records search, its tests (run in CI) and its guide.
 - 2026-12-21 UTC · Claude (AI): the Next items name their task-board IDs (P11); the first is done (policy-handbook #36).
 - 2026-12-20 UTC · The founder created this repository and renamed the private

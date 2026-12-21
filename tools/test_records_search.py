@@ -294,6 +294,18 @@ class Index(unittest.TestCase):
         con.commit()
         con.close()
         cases.append((almost, 'not a records index'))
+        noschema = base / 'noschema.sqlite'   # all three tables, no schema row
+        con = sqlite3.connect(noschema)
+        con.execute('CREATE TABLE meta (key TEXT, value TEXT)')
+        con.execute('CREATE TABLE files (record TEXT)')
+        con.execute('CREATE TABLE passages (text TEXT)')
+        con.commit()
+        con.close()
+        cases.append((noschema, 'not a records index'))
+        worktree = base / 'worktree' / 'a'   # a .git file, as in a worktree or submodule
+        worktree.mkdir(parents=True)
+        (base / 'worktree' / '.git').write_text('gitdir: elsewhere\n', encoding='utf-8')
+        cases.append((worktree / 'i.sqlite', 'Git checkout'))
         for db, why in cases:
             with self.assertRaises(SystemExit, msg=str(db)) as e:
                 run('build', '--db', str(db), str(self.recs))
@@ -323,6 +335,25 @@ class Index(unittest.TestCase):
         self.assertIn('4 files', out)
         self.assertEqual([r[0] for r in self.search('Heidegger')], ['011-04-Test_Dialogue'])
 
+    def test_link_that_sorts_after_the_record_does_not_take_its_name(self):
+        (self.recs / 'zz-Alias.txt').symlink_to('011-04-Test_Dialogue.txt')
+        out = run('build', '--db', self.db, str(self.recs))
+        self.assertIn('4 files', out)
+        self.assertEqual([r[0] for r in self.search('Heidegger')], ['011-04-Test_Dialogue'])
+
+    def test_hidden_files_and_folders_are_skipped(self):
+        (self.recs / '.Trash').mkdir()
+        (self.recs / '.Trash' / '099-Deleted.txt').write_text('::Odyssey\n', encoding='utf-8')
+        (self.recs / '._011-04-Test_Dialogue.txt').write_text('::Odyssey\n', encoding='utf-8')
+        out = run('build', '--db', self.db, str(self.recs))
+        self.assertIn('4 files', out)
+
+    def test_grep_reads_the_whole_passage(self):
+        (self.recs / '007-Wide.txt').write_text(
+            '::Alpha ' + 'word ' * 100 + 'zebra.\n', encoding='utf-8')
+        run('build', '--db', self.db, str(self.recs))
+        self.assertEqual([r[0] for r in self.search('Alpha', None, None, 'zebra')], ['007-Wide'])
+
     def test_one_line_preface_before_a_mark(self):
         self.assertEqual(rs.turns(['A preface.', '::A turn.', '', 'A reply.']),
                          [('unmarked', 1, 1), ('jason', 2, 2), ('reply', 4, 4)])
@@ -332,6 +363,10 @@ class Index(unittest.TestCase):
         with redirect_stdout(out):
             rs.search(self.db, 'reply')
         self.assertIn('-- 4 passage(s) in 3 record(s)', out.getvalue())
+
+    def test_multi_line_turn_runs_to_the_next_mark_or_the_end(self):
+        self.assertEqual(rs.turns(['::a', 'b', '::c', 'd']),
+                         [('jason', 1, 2), ('jason', 3, 4)])
 
     def test_second_half_starts_at_line_31_of_the_piece(self):
         def cuts(*blanks):
