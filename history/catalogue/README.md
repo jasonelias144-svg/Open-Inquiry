@@ -25,6 +25,31 @@ fixes its two independent reviews asked for.
   catalogue entry alone behind a publication gate, with a
   claimed-vs-checked structure ready for audit entries.
 
+## Where the official records begin
+
+The catalogue starts at stage 002, *The Living Codex*, because that is where
+the founder places the start of the official records. In his words, in his
+conversation with Muse on 2026-12-21 (record `014-08-00-MUSE-Open-Project`):
+
+> "Yes, and that is why I consider the official project records to begin with
+> The Living Codex, which was generated over the course of a few hours, but was
+> a turning point, as that was when I began keeping the conversation records.
+> First with just the responses, but eventually with my prompts as well. But
+> The Living Codex has been a part of all the following project stages and is
+> almost a project operating system."
+
+And on what the Codex is:
+
+> "The Living Codex is what you get when you strip away the metaphysics, remove
+> the speculation, and integrate self-criticism and self-correction into the
+> methodology. The Living Codex is what you get when you take all of these
+> ideas, and try to make them into a practical way of living or "operating",
+> without depending upon beliefs that cannot be challenged."
+
+The earliest records hold the responses only; later ones hold his prompts as
+well. The [history](../HISTORY.md) also lists stages 000 and 001, numbered
+before the Codex; the catalogue doesn't include them.
+
 Intentionally not here yet: the concept wiki (needs the
 connections pass), full-text search (needs public editions,
 OP-50), and any record text beyond a few words some entries
