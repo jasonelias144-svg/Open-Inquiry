@@ -67,6 +67,9 @@ None.
 
 ## Log
 
+- 2026-12-22 UTC · Claude (AI): recorded, in the catalogue's README, the
+  founder's words on where the official records begin: with *The Living
+  Codex*, stage 002.
 - 2026-12-21 UTC · Claude (AI): merged the history prototype (#5) after two
   independent reviews, with the first review's fixes (phone width, two
   contradictory links, search, robustness, labels, credit). This follow-up
