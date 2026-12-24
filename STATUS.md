@@ -36,8 +36,11 @@
 
 1. Done: the handbook's `open-inquiry/` folder is a pointer here
    ([policy-handbook #36](https://github.com/jasonelias144-svg/policy-handbook/pull/36)).
-2. Update links elsewhere that still use the old private address
-   (`Open-Inquiry`); those records are now in `open-inquiry-private`. (OP-48)
+2. Done (2026-12-24): links elsewhere that still used the old private
+   address (`Open-Inquiry`) for records now in `open-inquiry-private` use
+   its current name: eleven in Open-Inquiry-Private itself (its #10) and
+   three in Meetings (its #21). Every other project link to `Open-Inquiry`
+   already pointed here. (OP-48)
 3. Add a method page for each repository and link it from the portfolio map. (OP-49)
 4. Build public editions of the private conversation records, one at a time,
    by script, with change logs. (OP-50) The founder, 2026-12-21: "Every record
@@ -67,6 +70,9 @@ None.
 
 ## Log
 
+- 2026-12-24 UTC · Claude (AI): OP-48 done. Of every project link to
+  `Open-Inquiry`, fourteen meant `open-inquiry-private` and now use its
+  name (Open-Inquiry-Private #10, Meetings #21); the rest already pointed here.
 - 2026-12-22 UTC · Claude (AI): recorded, in the catalogue's README, the
   founder's words on where the official records begin: with *The Living
   Codex*, stage 002.
