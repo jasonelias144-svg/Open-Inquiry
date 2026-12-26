@@ -2,7 +2,7 @@
 
 **What this is:** the project's public record of how its work is done (details in README.md)
 **State:** active since 2026-12-20
-**Updated:** 2026-12-21 UTC by Claude (AI).
+**Updated:** 2026-12-26 UTC by Claude (AI).
 
 ## Live
 
@@ -15,6 +15,14 @@
 
 ## Now
 
+- Brick programming, cycle 1 (`library/bricks/`): DeepSeek's method paper
+  v0.1 and five Bricks, built unchanged by script from record 014-13; Claude's
+  run and review (181 of 188 tests pass; one contract defect; the central claim
+  C0 fails in all five seeds); a working draft v0.2 with nine proposed changes
+  for DeepSeek to answer in cycle 2; and a comparison with the earlier Rungs,
+  Bricks and Blocks of NeuroMod, Glion and Mycelia. CI reruns the round's tests
+  and compares every outcome with the record. At the founder's direction,
+  2026-12-26.
 - A search for the private conversation records: `tools/records_search.py`
   indexes them where they are kept and cites passages by record and line
   ([guide](tools/RECORDS-SEARCH.md)). Its first use gathered Jason's tellings of
