@@ -1,0 +1,65 @@
+name: tokens
+version: 0.1.0
+status: draft
+owner: "typed-transformer-experiment"
+
+provides:
+  - TokenKind
+  - Token
+  - Vocab
+  - Tokenizer
+
+requires: []
+
+api_surface:
+  - TokenKind.CONTENT
+  - TokenKind.CONTROL
+  - TokenKind.SPECIAL
+  - Token.token_id
+  - Token.kind
+  - Token.surface
+  - Token.lang_id
+  - Token.content_id
+  - Token.control_lang
+  - Vocab.size
+  - Vocab.lookup
+  - Vocab.contains
+  - Vocab.tokens
+  - Tokenizer.vocab
+  - Tokenizer.encode
+  - Tokenizer.decode
+
+invariants:
+  - "decode(encode(seq)) == seq for all valid sequences"
+  - "encode(seq) returns list[int] with each element in [0, vocab.size())"
+  - "encode is injective: encode(s1) == encode(s2) implies s1 == s2"
+  - "Vocab is bijective: token_id <-> Token"
+  - "Vocab.contains(t) iff t is registered in the vocab (full equality)"
+  - "Token metadata is consistent with its kind (validated at construction)"
+
+falsifiable_claims: []   # structural Brick: no empirical claim
+
+known_limitations:
+  - "Flat vocab only; no BPE, no subword tokenization"
+  - "Two-language experiment support only (lang_id in {0, 1} by convention, not enforced)"
+  - "No attention-mask or routing semantics; that is Brick 3's job"
+
+open_questions:
+  - "Should special tokens like <bos> carry a lang_id for language-conditioned bos?"
+  - "Should Vocab be an immutable dataclass instead of a builder-style class?"
+
+test_command: "python -m pytest tests/ -v"
+build_command: "python -m pip install -e ."
+hermetic: true
+
+test_categories_present:
+  - unit
+  - contract
+  - property
+  - composition
+  - claims
+
+non_functional:
+  latency_budget_ms: 5
+  memory_order: "O(vocab_size)"
+  permissions: []

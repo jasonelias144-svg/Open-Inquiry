@@ -1,0 +1,16 @@
+{
+  "seed": 0,
+  "n_train": 800,
+  "n_test": 200,
+  "n_epochs": 30,
+  "accuracies": {
+    "typed_gated|0|0": 1.0,
+    "typed_gated|1|0": 0.0,
+    "typed_gated|1|1": 1.0,
+    "typed_gated|0|1": 0.0,
+    "untyped|0|0": 1.0,
+    "untyped|1|0": 0.3508771929824561,
+    "untyped|1|1": 1.0,
+    "untyped|0|1": 0.36
+  }
+}

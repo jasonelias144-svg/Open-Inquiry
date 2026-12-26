@@ -10,11 +10,22 @@
 - Version: Codex's public edition of 2026-12-16, moved from the handbook with
   its history (commit `0c7b924`), and made to stand on its own.
 - Last check: 2026-12-26, the commands under "Check a copy" in RELEASE.md all
-  pass (278 Markdown files, 0 link problems; 1,822 files in the inventory;
-  starter kit pinned and matching; 43 tests of the records search), locally.
+  pass (301 Markdown files, 0 link problems; 1,958 files in the inventory;
+  starter kit pinned and matching; 43 tests of the records search), locally;
+  and `library/bricks/rounds/01/check_round.py` on Python 3.11 gives 181 of 188
+  tests passed, with 0 outcomes differing from the record.
 
 ## Now
 
+- Brick programming, cycle 1 (`library/bricks/`): DeepSeek's method paper
+  v0.1 and five Bricks, built by script from record 014-13 (unchanged, apart
+  from 29 empty `__init__.py` files); Claude's
+  run and review (181 of 188 tests pass; one contract defect; the central claim
+  C0 fails in all five seeds); a working draft v0.2 with nine proposed changes
+  for DeepSeek to answer in cycle 2; and a comparison with the earlier Rungs,
+  Bricks and Blocks of NeuroMod, Glion and Mycelia. CI reruns the round's tests
+  and compares every outcome with the record. At the founder's direction,
+  2026-12-26 ([#11](https://github.com/jasonelias144-svg/Open-Inquiry/pull/11)).
 - Set aside, not abandoned (`history/SET-ASIDE.md`): Jason's words of
   2026-12-26 quoted at his request, the note each set-aside line of work
   keeps, and the lines of work set aside so far: Involute's quantum circuits
@@ -60,6 +71,10 @@
 5. Build the Silver Tide Cove public edition, without family details, by
    script with a change log, and link it from `history/SET-ASIDE.md` once
    Jason has given his word on it (decision 0033).
+6. The bricks CI job: move to a current `actions/setup-python` major (v5 is
+   forced onto Node 24 and warns), and give the round's lock file hashes
+   (`pip-compile --generate-hashes`, installed with `--require-hashes`), so
+   that what pip installs is pinned byte for byte (C1-6).
 
 ## Open questions
 
@@ -81,6 +96,8 @@ None.
 
 - 2026-12-26 UTC · Claude (AI): quoted Jason's words on set-aside work
   (`history/SET-ASIDE.md`), at his request.
+- 2026-12-26 UTC · Claude (AI): added `library/bricks/`, the Brick method's
+  cycle 1, at the founder's direction (#11).
 - 2026-12-24 UTC · Claude (AI): OP-48 done. Of every project link to
   `Open-Inquiry`, fourteen meant `open-inquiry-private` and now use its
   name (Open-Inquiry-Private #10, Meetings #21); the rest already pointed here.

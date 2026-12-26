@@ -13,6 +13,7 @@ projects that need their own software environments.
 | Which model files are the same across editions? | [NeuroMod v144 and seven Judan packages](models/PUBLIC-GUIDE.md) | Restore two stages. Compare the inventories before explaining a change in behavior. |
 | How do rules change what a group creates? | [Open Worlds laboratory](worlds/PUBLIC-GUIDE.md) | Replay a reference example before varying a rule or a seed. Keep both outputs. |
 | Which parts of a world can be reconstructed from a map? | [Wayfarer preview atlas](atlas/PUBLIC-GUIDE.md) | Compare the map and the illustrated overlay. Identify what each contributes. |
+| Can a written method catch its own faults before anyone trusts the result? | [Brick programming: method paper, first cycle and review](bricks/PUBLIC-GUIDE.md) | Pick a proposed change in the working draft and predict what it would have caught in cycle 1. |
 
 ## A path through the collection
 

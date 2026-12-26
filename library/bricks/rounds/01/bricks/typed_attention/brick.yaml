@@ -1,0 +1,72 @@
+name: typed_attention
+version: 0.1.0
+status: draft
+owner: "typed-transformer-experiment"
+
+provides:
+  - Wiring
+  - AttentionSchema
+  - SchemaRegistry
+  - TypedKind
+  - build_mask
+  - normalize_kind
+  - TypedAttention
+
+requires:
+  - name: torch
+    version: ">=2.0.0"
+
+api_surface:
+  - Wiring.CONTENT_STREAM
+  - Wiring.CONTROL_STREAM
+  - Wiring.BOTH
+  - AttentionSchema.name
+  - AttentionSchema.content_attends_control
+  - AttentionSchema.causal
+  - AttentionSchema.wiring
+  - SchemaRegistry.get
+  - SchemaRegistry.names
+  - SchemaRegistry.all
+  - TypedKind.CONTENT
+  - TypedKind.CONTROL
+  - normalize_kind
+  - build_mask
+  - TypedAttention.forward
+
+invariants:
+  - "build_mask(kind, schema) is symmetric only when causal=False and content_attends_control=True"
+  - "For CONTROL i, mask[i, j] is True only if kind[j] == CONTROL (firewall)"
+  - "Mask diagonal is always True (self-attention always allowed)"
+  - "TypedAttention.forward output shape is (batch, seq_len, d_model) float32"
+  - "Softmax weights sum to 1 over valid (masked-in) positions per query"
+  - "Masked-out positions have attention weight exactly 0"
+
+falsifiable_claims:
+  - "CONTROL-typed output is invariant to content-token perturbation when control tokens are held fixed (the firewall property)"
+
+known_limitations:
+  - "Assumes fixed seq_len per forward; no padding mask"
+  - "kind is shared across all batch items (not per-batch)"
+  - "No rope, no relative position; positional info comes from Brick 2"
+  - "Wiring metadata is declared but not enforced; enforcement is Brick 4's job"
+
+open_questions:
+  - "Should wiring be enforced here (only control-wired schemas can feed the output head)?"
+  - "Should per-batch kind masks be supported?"
+  - "Should causal be a per-position thing (like decoder-masking) rather than per-schema?"
+
+test_command: "python -m pytest tests/ -v"
+build_command: "python -m pip install -e ."
+hermetic: true
+
+test_categories_present:
+  - unit
+  - contract
+  - property
+  - composition
+  - claims
+
+non_functional:
+  latency_budget_ms: 30
+  memory_order: "O(batch * heads * seq_len^2)"
+  permissions: []

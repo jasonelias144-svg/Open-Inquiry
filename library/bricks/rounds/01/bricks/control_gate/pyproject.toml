@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bricks-control-gate"
+version = "0.1.0"
+description = "Control-gated schema routing for typed attention."
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "../tokens/src", "../embeddings/src",
+              "../typed_attention/src"]
