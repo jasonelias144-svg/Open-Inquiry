@@ -2,19 +2,25 @@
 
 **What this is:** the project's public record of how its work is done (details in README.md)
 **State:** active since 2026-12-20
-**Updated:** 2026-12-21 UTC by Claude (AI).
+**Updated:** 2026-12-26 UTC by Claude (AI).
 
 ## Live
 
 - Where: https://github.com/jasonelias144-svg/Open-Inquiry (public)
 - Version: Codex's public edition of 2026-12-16, moved from the handbook with
   its history (commit `0c7b924`), and made to stand on its own.
-- Last check: 2026-12-21, the commands under "Check a copy" in RELEASE.md all
-  pass (277 Markdown files, 0 link problems; 1,821 files in the inventory;
+- Last check: 2026-12-26, the commands under "Check a copy" in RELEASE.md all
+  pass (278 Markdown files, 0 link problems; 1,822 files in the inventory;
   starter kit pinned and matching; 43 tests of the records search), locally.
 
 ## Now
 
+- Set aside, not abandoned (`history/SET-ASIDE.md`): Jason's words of
+  2026-12-26 quoted at his request, the note each set-aside line of work
+  keeps, and the lines of work set aside so far: Involute's quantum circuits
+  work, and Silver Tide Cove, whose public edition, without family details, is
+  to be built by script with a change log; Jason sees it and gives his word
+  before anything is published (decision 0033).
 - A search for the private conversation records: `tools/records_search.py`
   indexes them where they are kept and cites passages by record and line
   ([guide](tools/RECORDS-SEARCH.md)). Its first use gathered Jason's tellings of
@@ -51,6 +57,9 @@
    confirm: the catalogue of the records, and a search over their public
    editions, are public; a search index built from the originals holds their
    full text and stays private.
+5. Build the Silver Tide Cove public edition, without family details, by
+   script with a change log, and link it from `history/SET-ASIDE.md` once
+   Jason has given his word on it (decision 0033).
 
 ## Open questions
 
@@ -70,6 +79,8 @@ None.
 
 ## Log
 
+- 2026-12-26 UTC · Claude (AI): quoted Jason's words on set-aside work
+  (`history/SET-ASIDE.md`), at his request.
 - 2026-12-24 UTC · Claude (AI): OP-48 done. Of every project link to
   `Open-Inquiry`, fourteen meant `open-inquiry-private` and now use its
   name (Open-Inquiry-Private #10, Meetings #21); the rest already pointed here.
