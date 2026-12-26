@@ -41,7 +41,7 @@ The method had no step that required anyone to run the code. The [cycle-1 report
 
 ## Run cycle 1 yourself
 
-The Bricks need Python 3.11 on Linux x86-64, and the versions in [the lock file](rounds/01/review/requirements-lock.txt), including torch 2.5.1 for CPU. If your system has no Python 3.11, `uv venv --python 3.11 /tmp/bricks-env` fetches one and makes the same environment. From this folder:
+The Bricks need Python 3.11 on Linux x86-64, and the versions in [the lock file](rounds/01/review/requirements-lock.txt), including torch 2.5.1 for CPU. If your system has no Python 3.11, run `uv venv --seed --python 3.11 /tmp/bricks-env` in place of the first command below; it fetches Python 3.11 and installs pip in the environment. From this folder:
 
 ```sh
 python3.11 -m venv /tmp/bricks-env

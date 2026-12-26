@@ -31,7 +31,7 @@ The source is conversation 014-13 between Jason and DeepSeek, kept in the projec
 
 ## Jason's words
 
-The quotations of Jason in the cycle-1 report (§1), the working draft (§0), the comparison page and the guide are from his messages to Claude (AI) on 2026-12-26 asking for this section and for the documents sent back to DeepSeek. That conversation is not published.
+Jason's description of the method and of the review, quoted in the cycle-1 report (§1), the working draft (§0), the opening of the comparison page and the guide's sections "Where the method comes from" and "One cycle", is from his messages to Claude (AI) on 2026-12-26 asking for this section and for the documents sent back to DeepSeek. That conversation is not published. His request for "a single Brick-based Programming methodology paper" is from record 014-13 (line 875). The comparison page's other quotations of him are from his turns in the earlier records, and each cites its record and line.
 
 ## The records the comparison reads
 
