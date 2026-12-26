@@ -26,7 +26,9 @@ the founder (P5).
   ([handbook decision 0017](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0017-open-inquiry-is-the-public-record.md)).
   It began as Codex's public edition in the handbook (2026-12-16).
 - **Test:** the commands under "Check a copy" in `RELEASE.md`; CI runs them
-  (`.github/workflows/check.yml`).
+  (`.github/workflows/check.yml`). CI also reruns the Brick method's round 1
+  (`library/bricks/rounds/01/check_round.py`) on Python 3.11 with torch; see
+  `library/bricks/PUBLIC-GUIDE.md`.
 - **Merge method:** merge commit.
 
 ## Rules specific to this repository

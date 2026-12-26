@@ -10,14 +10,20 @@ Rules, the same every time:
 2. Each file is a run of whole record lines (first and last line given,
    counted from 1), written as they are with a newline after each line.
 3. Nothing else from the record is used: not Jason's messages, not the
-   discussion before line 878 (a paper on consciousness that is not
-   the project's to publish), not DeepSeek's remarks between files.
+   discussion before line 878 (lines 1-877: a discussion of a paper on
+   consciousness that is not the project's, then the conversation on
+   Transformers, typed attention, control gating and Brick programming that
+   led to the method paper; it holds Jason's messages), not DeepSeek's
+   remarks between files.
 4. The record marks a file by a label line and a code fence. Two helper files
    were introduced under a shared label (record lines 3352 and 4448), so their
    ranges were set by hand to the lines between the fences. Every other range
    was found by tools/extract.py (in review/tools), and matches it.
-5. The record asks for empty __init__.py files in each test folder (line
-   3751) without giving them; the script creates them, empty.
+5. Line 3751, in Brick 2, asks for empty __init__.py files in each test
+   subdirectory, and lines 3352 and 4448 name tests/__init__.py for Bricks 2
+   and 3. The other Bricks' tests import tests._helpers the same way, but the
+   record gives no __init__.py for them. The script creates all 29, empty:
+   7 asked for, 22 by the same convention.
 
 Usage: python3 -B build_from_record.py <record.txt> <output folder>
 """

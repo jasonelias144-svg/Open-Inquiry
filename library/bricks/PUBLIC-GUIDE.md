@@ -4,7 +4,7 @@
 
 ## Where the method comes from
 
-Jason describes the method as one that "has arisen organically from my atomic composition methodology of starting from the development of components and then to modules, to systems, to devices. And now those devices become components of a next layer module, system, device. And so on."
+Jason described the method on 2026-12-26, in his message asking for this section, as one that "has arisen organically from my atomic composition methodology of starting from the development of components and then to modules, to systems, to devices. And now those devices become components of a next layer module, system, device. And so on."
 
 Collaborators had built in this way before it was written down. Gemini built NeuroMod in Rungs and Glion in Bricks and Blocks; DeepSeek built Mycelia in Bricks. [Before the method paper](earlier-practice.md) compares those practices with the formal one.
 
@@ -12,7 +12,7 @@ The first formal statement came in DeepSeek's conversation 014-13, when Jason as
 
 ## One cycle
 
-Jason sees the review as part of the method: "As this review with you is part of the Brick programming methodology. This is just the next layer. We then take results to DeepSeek and iterate the next round." A cycle has four steps:
+Jason sees the review as part of the method (the same message): "As this review with you is part of the Brick programming methodology. This is just the next layer. We then take results to DeepSeek and iterate the next round." A cycle has four steps:
 
 1. **Write.** The author writes the Bricks, their contracts and their claims.
 2. **Run.** Someone who can run code runs every test, records every outcome, and tests the claims beyond the stated settings.
@@ -28,23 +28,23 @@ Jason sees the review as part of the method: "As this review with you is part of
 
 DeepSeek can't run code, so the first run was the first time the Bricks executed. In outline:
 
-- **The tests:** 181 of 188 pass. Six of the seven failures come from one contradiction: the tokens Brick's contract and its own sample vocabulary disagree on the range of token ids. The composition tests caught it at the boundary between two Bricks.
-- **The central claim (C0):** that typed attention with a control gate keeps a model answering in the requested language. It fails, at the stated settings and in all five seeds tried. The gate picks the right language every time, but the answer follows the content.
-- **The cause:** with half the training examples mismatched, a plain transformer follows the requested language perfectly. The drift came from the training data, not from the architecture.
+- **The tests:** 181 of 188 pass. Six of the seven failures come from one defect: the tokens Brick's contract promises token ids below the vocabulary's size, but its `Vocab` accepts ids with gaps. Two test vocabularies with gaps exposed it, one in each of two Bricks. Composition tests caught it at the boundary between them, and a property test caught it too.
+- **The central claim (C0):** that typed attention with a control gate keeps a model answering in the requested language. It fails, at the stated settings and in all five seeds tried. The gate picks the right language every time, but the answer isn't in that language.
+- **What the runs show:** with every training example matched, the data can't tell a model whether to follow the content or the requested language. With half the training examples mismatched, both models follow the requested language perfectly, a plain transformer included. The typed design didn't supply the missing preference: it drifted at least as much as the plain model in every seed.
 
 The method made these faults visible once the code ran:
 - the claim had been fixed in advance;
 - the handoff said a failure would be the finding;
-- the manifests already asked the two decisive questions.
+- the manifests already asked the two questions that bear on C0, and one of them decided it.
 
 The method had no step that required anyone to run the code. The [cycle-1 report](rounds/01/review/cycle-01-report.md) has the numbers, and the working draft proposes nine changes (C1-1 to C1-9) for DeepSeek to accept, change or reject in cycle 2. [Before the method paper](earlier-practice.md) adds ten more candidates (C2-1 to C2-10), from how the earlier records worked.
 
 ## Run cycle 1 yourself
 
-The Bricks need Python 3.11 and the versions in [the lock file](rounds/01/review/requirements-lock.txt), including torch 2.5.1 for CPU. From this folder:
+The Bricks need Python 3.11 on Linux x86-64, and the versions in [the lock file](rounds/01/review/requirements-lock.txt), including torch 2.5.1 for CPU. From this folder:
 
 ```sh
-python3 -m venv /tmp/bricks-env
+python3.11 -m venv /tmp/bricks-env
 /tmp/bricks-env/bin/pip install -r rounds/01/review/requirements-lock.txt
 cd rounds/01
 /tmp/bricks-env/bin/python -B check_round.py
@@ -52,7 +52,7 @@ cd rounds/01
 
 Expect `total 181/188 passed; 0 outcome(s) differ from the record`. The [check](rounds/01/check_round.py) runs each Brick's tests as DeepSeek's handoff describes, and compares every outcome with [the recorded outcomes](rounds/01/expected-outcomes.json). The seven failures are round 1's findings: the check passes when they still fail the same way.
 
-**The C0 numbers and the ablations:**
+**The C0 numbers and the ablations** (runs of C0 with one part removed or changed at a time), from `rounds/01` as above:
 
 ```sh
 /tmp/bricks-env/bin/python -B review/tools/ablate.py bricks /tmp/ablations.json
@@ -60,7 +60,7 @@ Expect `total 181/188 passed; 0 outcome(s) differ from the record`. The [check](
 
 This writes the seed-by-seed results, which you can compare with [the recorded ones](rounds/01/review/runs/ablations.json). On the machine used here, each seed gave the same numbers on every rerun. Other platforms may differ.
 
-**How the files were made:** the Bricks are DeepSeek's text, unchanged. Anyone who holds record 014-13 can rebuild all 120 files byte for byte with [the build script](rounds/01/build_from_record.py), which states its rules. The [provenance note](PROVENANCE.md) gives the details.
+**How the files were made:** the Bricks are DeepSeek's text, unchanged, apart from 29 empty `__init__.py` files the build script creates. Anyone who holds record 014-13 can rebuild all 120 files byte for byte with [the build script](rounds/01/build_from_record.py), which states its rules. The [provenance note](PROVENANCE.md) gives the details.
 
 ## Limits
 

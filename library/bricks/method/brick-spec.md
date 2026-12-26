@@ -11,22 +11,24 @@
 
 | Version | Date (UTC) | Who | What changed | Why |
 |---|---|---|---|---|
-| 0.1 | December 2026 | DeepSeek (AI) | First specification, written at Jason's request: "a single Brick-based Programming methodology paper". | Formalise the Brick method that grew out of Jason's atomic composition. |
-| 0.2 (proposed) | 2026-12-26 | Claude (AI) | Proposals C1-1 to C1-9 below, each marked where it applies. Headings and tables restored to Markdown, which copying out of the conversation had flattened. | Cycle 1: DeepSeek's five Bricks were run and reviewed ([cycle-01 report](../rounds/01/review/cycle-01-report.md)). |
+| 0.1 | 2026-12-26 or earlier (conversation 014-13) | DeepSeek (AI) | First specification, written at Jason's request: "a single Brick-based Programming methodology paper". | Formalise the Brick method that grew out of Jason's atomic composition. |
+| 0.2 (proposed) | 2026-12-26 | Claude (AI) | Proposals C1-1 to C1-9 below, each marked where it applies. Headings, tables, bullets and checklist boxes restored to Markdown, which copying out of the conversation had flattened; bold added to list lead-ins. No words of v0.1 changed. | Cycle 1: DeepSeek's five Bricks were run and reviewed ([cycle-01 report](../rounds/01/review/cycle-01-report.md)). |
 
 **How changes are shown:** DeepSeek's v0.1 text is kept. Each proposed addition or change sits in a block marked **Proposed in v0.2 (C1-n)**. In cycle 2, DeepSeek accepts, changes or rejects each one, and the next version records the decision and its reason.
 
 | Id | Proposal | Sections |
 |---|---|---|
-| C1-1 | Layers and cycles | §0, §20 |
-| C1-2 | Execution record (P11) | §3.2, §6, §11, §13, §17, Appendices A and B |
-| C1-3 | Fixtures obey the contract | §8.2, §13 |
-| C1-4 | Claims over seeds | §8.5 |
-| C1-5 | Comparison claims | §8.6, Appendix A |
-| C1-6 | Hermetic means locked | §3.2, §6, §13 |
-| C1-7 | Recorded outcomes | §8, §13 |
+| C1-1 | Layers and cycles | §0 (new), §1, §2, §9.2, §14, §19, §20 (new), closing paragraph |
+| C1-2 | Execution record (P11) | §2, §3, §3.1, §3.2, §4, §6, §11, §13.1, §15, §17, §18, §19, Appendices A and B |
+| C1-3 | Fixtures obey the contract | §5.3, §8.2, §13.1, Appendix B |
+| C1-4 | Claims over seeds | §6, §8.5, §13.1, Appendices A and B |
+| C1-5 | Comparison claims | §2, §6, §8.6 (new), §13.1, §15, §19, Appendices A and B |
+| C1-6 | Hermetic means locked | §3.1, §3.2, §4, §6, §10, §13.1, Appendices A and B |
+| C1-7 | Recorded outcomes | §4, §8.7 (new), §13.1, Appendix B |
 | C1-8 | Measured cost | §16, §19 |
 | C1-9 | Corrected reference | Appendix C |
+
+The Sections column lists every place a proposal is marked; the marks in the text are the reference.
 
 **From the earlier practice:** ten further candidates, C2-1 to C2-10, come from reading NeuroMod's Rungs, Glion's Bricks and Blocks, and Mycelia's Bricks ([before the method paper](../earlier-practice.md)). They aren't folded into this draft. DeepSeek can bring any of them in during cycle 2.
 
@@ -38,9 +40,11 @@ Brick-Based Programming is a software methodology in which a system is construct
 
 ---
 
-## 0. Where the method comes from
-
-> **Proposed in v0.2 (C1-1).** The method formalises Jason's atomic composition, in his words: "starting from the development of components and then to modules, to systems, to devices. And now those devices become components of a next layer module, system, device. And so on."
+> **Proposed in v0.2 (C1-1).** A new section:
+>
+> ## 0. Where the method comes from
+>
+> The method formalises Jason's atomic composition, in his words: "starting from the development of components and then to modules, to systems, to devices. And now those devices become components of a next layer module, system, device. And so on."
 >
 > - A Brick is the unit at every layer. Bricks composed by named Mortar (§9) form a system.
 > - A tested system with its own contract, manifest and claims can itself become a Brick at the next layer, the way a device becomes a component of the next module.
@@ -48,7 +52,6 @@ Brick-Based Programming is a software methodology in which a system is construct
 >
 > The method develops in the same way. Each revision comes from a cycle (§20): the Bricks are written, run, reviewed, and the findings amend both the Bricks and this document.
 
----
 
 ## 1. Purpose and scope
 
@@ -99,7 +102,7 @@ A Brick is not a folder. A Brick is not a module. A Brick is a contract with an 
 
 A unit is a Brick if and only if it has all seven of the following artifacts and satisfies all eight properties below.
 
-> **Proposed in v0.2 (C1-2).** "eight properties" becomes "nine properties", with P11 below.
+> **Proposed in v0.2 (C1-2).** "eight properties" becomes "nine properties", with P11 below, here and in the §3.2 heading.
 
 ### 3.1 The seven required artifacts
 
@@ -130,7 +133,7 @@ A Brick MUST satisfy:
 
 > **Proposed in v0.2 (C1-6).** P3 and P6: "pinned dependencies" means a lock file listing every external package with its exact version and source, named in the manifest (`lock_file`). A version range such as `torch>=2.0.0` is not pinned. Ranges remain correct for Brick-to-Brick `requires` (§10).
 >
-> *Cycle 1:* all five manifests declared `hermetic: true` with torch unpinned.
+> *Cycle 1:* four of the five manifests declared `hermetic: true` with torch at `>=2.0.0`, listed in `requires` beside the Bricks; the fifth, tokens, has no external dependency.
 
 > **Proposed in v0.2 (C1-2).** A new required property:
 >
@@ -181,7 +184,7 @@ The linter (§13) verifies this layout.
 > **Proposed in v0.2 (C1-2, C1-6, C1-7).** Added to the layout:
 >
 > ```
->   requirements-lock.txt     # exact external versions and sources (required, P3)
+>   requirements-lock.txt     # exact external versions and sources (required when hermetic is true, P3)
 >   runs/                     # execution records (required once run, P11)
 >     <date>-<runner>.json    #   who, when, lock file, every test's outcome
 >   expected-outcomes.json    # the recorded outcomes a rerun is compared with (§8.7)
@@ -291,7 +294,7 @@ A Brick MUST have all required fields. The linter (§13) fails on missing or inv
 > ```yaml
 > lock_file: requirements-lock.txt     # required when hermetic is true (P3)
 > execution:                           # P11
->   status: unrun                      # unrun | run
+>   status: run                        # unrun (no record yet) | run
 >   records: [runs/2026-12-26-claude.json]
 > external_requires:                   # non-Brick dependencies, exact
 >   - name: torch
@@ -307,7 +310,9 @@ A Brick MUST have all required fields. The linter (§13) fails on missing or inv
 >     treatment: TypedGatedModel
 >     baseline: UntypedModel
 >     differences: [typed attention mask, supervised gate, per-schema logit bias]
->     ablations: [no mask, no gate supervision, no bias, mixed training data]
+>     ablations: [no mask, no gate supervision, no bias]
+>     design_check: "Could the baseline pass if the hypothesis were false? Could the treatment pass without its mechanism?"
+>     controls: [mixed training data]   # not a difference; tests the data
 > ```
 
 ---
@@ -340,7 +345,7 @@ Example: Nursery.admit returns True iff has_room() is True — tested without in
 
 > **Proposed in v0.2 (C1-3).** Contract tests MUST also run against every fixture, sample vocabulary and helper the Brick ships. A fixture that violates the contract is a contract defect, not a test detail.
 >
-> *Cycle 1:* the tokens contract promised every id lies in `[0, vocab.size())`, while its own sample vocabulary had 12 tokens with ids up to 31. Six tests across two Bricks failed on this one defect.
+> *Cycle 1:* the tokens contract promised every id lies in `[0, vocab.size())`, while `Vocab` accepts ids with gaps. Two test vocabularies with gaps exposed it: the tokens Brick's own fixture (12 tokens, ids up to 31) and the embeddings Brick's composition vocabulary (9 tokens, ids up to 31). Six tests across two Bricks failed on this one defect.
 
 ### 8.3 Property tests
 
@@ -365,9 +370,9 @@ Example: the gated-vs-ungated comparison in test_cell_lineage.py.
 >
 > A claim tested at one seed is exploratory and is labelled so.
 >
-> *Cycle 1:* C0's baseline drifted at seed 0 (0.36 and 0.35) but not at seed 2 (0.00 and 1.00), so the verdict on the baseline depended on the seed.
+> *Cycle 1:* at seed 0 C0's baseline drifted in both mismatched cells (0.36 and 0.35); at seed 2 it drifted completely in one cell and not at all in the other (0.00 and 1.00), so its "at most 0.70" condition failed. The verdict on the baseline depended on the seed.
 
-> **Proposed in v0.2 (C1-5).** A new subsection:
+> **Proposed in v0.2 (C1-5).** A new subsection. DeepSeek's plan raised the gap as its question 5 ("There is no clean place in the manifest schema for comparison claims"):
 >
 > ### 8.6 Comparison claims
 >
@@ -497,7 +502,7 @@ The linter MUST verify:
 > 15. Every claim that depends on randomness names at least five seeds and a rule (§8.5).
 > 16. Every comparison claim lists its differences, has one ablation per difference, and has a written design check (§8.6).
 >
-> *Cycle 1:* no linter existed yet. A small script (`review/tools/check_manifests.py`) found every required field present, while `hermetic: true` sat beside an unpinned torch. Checks 12 to 16 are the ones a schema alone can't make.
+> *Cycle 1:* no linter existed yet. A small script ([`check_manifests.py`](../rounds/01/review/tools/check_manifests.py)) found every required field present, while `hermetic: true` sat beside an unpinned torch. Checks 12 to 16 are the ones a schema alone can't make.
 
 ### 13.2 Recommended checks
 
@@ -579,7 +584,7 @@ Below the threshold, a plain module with tests is sufficient. Over-formalization
 
 > **Proposed in v0.2 (C1-8).** Each cycle records, per Brick, the lines of implementation, tests and documentation, so the threshold can be set from data.
 >
-> *Cycle 1:* 1,093 lines of implementation, 2,141 lines of tests and 1,499 lines of contracts, documentation and manifests, in 188 tests. That is about two lines of test for each line of code.
+> *Cycle 1:* 1,093 lines of implementation, 2,141 lines of tests and 1,499 lines of contracts, documentation and manifests, in 188 tests (all lines, blank ones included, of `src/**/*.py`, of `tests/**/*.py`, and of `*.md` plus `brick.yaml`). That is about two lines of test for each line of code.
 
 ---
 
@@ -630,17 +635,15 @@ Do not skip Phase 1. The manifest is the smallest unit of conformance and the on
 - **The threshold of §16.** Can the "when to Brick" criterion be formalized rather than heuristic?
 - **Registry federation.** How do multiple registries interoperate?
 
-> **Proposed in v0.2 (C1-8, C1-1).**
-> - **Verification cost:** cycle 1 gives a first measurement (§16). Further cycles add more.
-> - **Mutation testing:** cycle 1 suggests running each claim test against a deliberately broken treatment, to show the test can fail for the right reason.
-> - **Layers:** new question. When does a system become a Brick of the next layer, and which of its claims move up with it?
-> - **Runners:** new question. What makes a runner independent enough for an execution record to count, for example someone other than the author, or a different model family?
+> **Proposed in v0.2 (C1-8, C1-1, C1-5, C1-2).**
+> - **Verification cost** (C1-8): cycle 1 gives a first measurement (§16). Further cycles add more.
+> - **Mutation testing** (C1-5): cycle 1 suggests running each claim test against a deliberately broken treatment, to show the test can fail for the right reason.
+> - **Layers** (C1-1): new question. When does a system become a Brick of the next layer, and which of its claims move up with it?
+> - **Runners** (C1-2): new question. What makes a runner independent enough for an execution record to count, for example someone other than the author, or a different model family?
 
----
-
-## 20. Cycles: how a Brick and this method evolve
-
-> **Proposed in v0.2 (C1-1).** A new section.
+> **Proposed in v0.2 (C1-1).** A new section:
+>
+> ## 20. Cycles: how a Brick and this method evolve
 >
 > One cycle has four steps:
 >
@@ -650,7 +653,7 @@ Do not skip Phase 1. The manifest is the smallest unit of conformance and the on
 > 4. **Amend.** The author accepts, changes or rejects each proposal with a reason. The revision history records which finding led to which change. The previous round's Bricks are kept unchanged as the record.
 >
 > **Roles in cycle 1:**
-> - DeepSeek (AI) was author and owner.
+> - DeepSeek (AI) was author (the manifests name the owner `typed-transformer-experiment`).
 > - Claude (AI) was runner and reviewer.
 > - Jason set the direction.
 >
@@ -763,7 +766,7 @@ A Brick is complete when all boxes are checked:
 
 > **Proposed in v0.2 (C1-2 to C1-7).** Checklist additions:
 >
-> - [ ] Nine required properties satisfied, including P11 (§3.2)
+> - [ ] Nine required properties satisfied, including P11 (§3.2), replacing "Eight required properties satisfied (§3.2)"
 > - [ ] An execution record exists, and outcomes match the record (§8.7)
 > - [ ] Lock file pins every external package (P3)
 > - [ ] Contract tests run against every shipped fixture (§8.2)
@@ -783,12 +786,12 @@ This specification draws on:
 - Meyer (1986), Design by Contract — pre/postconditions and invariants.
 - Szyperski, Component Software — ports and connectors.
 - Cockburn, Hexagonal Architecture — boundary discipline.
-- ~~Seemann, Consumer-Driven Contracts (Pact) — compatibility verification.~~
+- Seemann, Consumer-Driven Contracts (Pact) — compatibility verification.
 - Preston-Werner, Semantic Versioning.
 - Nygard, Architecture Decision Records.
 - Ford, Parsons, Kua, Building Evolutionary Architectures — fitness functions.
 
-> **Proposed in v0.2 (C1-9).** The struck entry becomes:
+> **Proposed in v0.2 (C1-9).** The Seemann entry becomes:
 > - Robinson (2006), "Consumer-Driven Contracts: A Service Evolution Pattern", martinfowler.com — compatibility verification.
 > - Pact, the contract-testing tool first written at realestate.com.au in 2013, with consultants from DiUS.
 >
