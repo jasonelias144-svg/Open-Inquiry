@@ -15,7 +15,12 @@
 
 ## Now
 
-- Set aside, not abandoned (`history/SET-ASIDE.md`): Jason's words of 2026-12-26 quoted at his request, the note each set-aside line of work keeps, and the lines of work set aside so far: Involute's quantum circuits work, and Silver Tide Cove, whose public edition, without family details, is to be built by script with a change log; Jason sees it and gives his word before anything is published (decision 0033).
+- Set aside, not abandoned (`history/SET-ASIDE.md`): Jason's words of
+  2026-12-26 quoted at his request, the note each set-aside line of work
+  keeps, and the lines of work set aside so far: Involute's quantum circuits
+  work, and Silver Tide Cove, whose public edition, without family details, is
+  to be built by script with a change log; Jason sees it and gives his word
+  before anything is published (decision 0033).
 - A search for the private conversation records: `tools/records_search.py`
   indexes them where they are kept and cites passages by record and line
   ([guide](tools/RECORDS-SEARCH.md)). Its first use gathered Jason's tellings of
