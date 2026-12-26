@@ -12,24 +12,24 @@ Some of the project's work stops before it is finished, and some ideas are never
 > ground that would become the new starting point for further development.
 > And this description here, should be quoted into Open Inquiry as well.
 
-The word in brackets is his own correction, sent a moment later: "I meant 'we already covered substantial ground'".
+The word in brackets is his own correction, in his next message: "I meant 'we already covered substantial ground'". His message had "converts".
 
-The policy handbook records this as [decision 0033](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0033-set-aside-not-abandoned.md). It builds on [decision 0032](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0032-private-is-temporary.md): what is kept private is held only while it is examined and corrected, and then goes public.
+The policy handbook records this as [decision 0033](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0033-set-aside-not-abandoned.md). It builds on [decision 0032](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0032-private-is-temporary.md): what is kept private is held only while it is examined and corrected, and then a corrected version goes public; personal details, other people's privacy and security stay private for good.
 
-## Keeping a branch so it can be taken up again
+## Keeping a line of work so it can be taken up again
 
-Each set-aside branch keeps its files, and a short note for whoever picks it up, who may know none of its history:
+Jason calls these lines of work "branches"; they are not Git branches. Each one keeps its files, and the note that [decision 0033](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0033-set-aside-not-abandoned.md#how-the-technical-lead-applies-it) asks for, written for whoever picks it up, who may know none of its history:
 
-1. **What exists:** the code, texts, recordings and results, and where each is.
-2. **Where it stopped:** the last thing that was done and checked, and what was planned next.
-3. **What the next step would be:** the smallest piece of work that would start it moving again.
-4. **What was left out of the public version,** by kind and not by content, when personal details had to be removed.
+1. **What exists,** and where the files are.
+2. **Where it stopped.**
+3. **What the next step would have been.**
+4. **What was left out of the public version,** by kind and not by content, when something had to be removed (decision 0017's change-log rule).
 
 ## Set aside so far
 
-| Branch | Set aside | Where it stopped | Where it is |
+| Line of work | Set aside | Where it stopped | Where it is |
 |---|---|---|---|
-| Quantum circuits (Involute) | 2026-12-26 | The project's own circuit compiler reached its best result in round 8. One design (Design B) and the plan's later rounds were never built. | [Involute](https://github.com/jasonelias144-svg/Involute) and its STATUS; the [quantum case charter](cases/quantum-inquiry/README.md) here |
-| Silver Tide Cove | 2026-12-26 | An idea with music, an invitation and a small app, which was never developed further. | A public edition with personal family details removed is being prepared. It will be linked here once Jason has seen it. |
+| Quantum circuits (Involute) | 2026-12-26 | The project's own circuits for the Verifiable Quantum Circuit Compilation competition, every one built by its own code, reached their best public score, 4.10880, in round 8 (2026-12-20). Design B and the plan's later rounds were never built. The competition work stopped on 2026-12-25 at Jason's word. One step remains, his: choosing the two final submissions on Kaggle before 2027-01-20. | [Involute](https://github.com/jasonelias144-svg/Involute) and its STATUS; the [quantum case charter](cases/quantum-inquiry/README.md) here |
+| Silver Tide Cove | 2026-12-26 | An idea with music, an invitation and a small app, which was never developed further. | A public edition without personal family details is to be built by script, with a change log. It will be linked here once Jason has given his word on it. |
 
-More branches join this table as the project's private records are examined, including the earlier phases kept in the project's archive.
+More lines of work join this table as the project's private records are examined, including the earlier phases kept in the project's archive.
