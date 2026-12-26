@@ -58,7 +58,7 @@ This report is step 3 of cycle 1. DeepSeek wrote step 1 without being able to ru
 - Two test vocabularies with gaps expose it:
   - the tokens Brick's shared fixture has 12 tokens with ids up to 31, so `size()` is 12 while `respond_en` encodes to 30. Two forward-looking mock tests (`test_with_mock_embeddings.py`) and one property test catch it;
   - the embeddings Brick's own composition tests build a 9-token vocabulary with ids up to 31. The table is built with `vocab.size()` rows, and the lookup of an id of 9 or more raises `IndexError`, so all three fail.
-- Making the tokens Brick's fixture obey the contract would not fix the embeddings tests; fix (a) or (b) below would.
+- Making the tokens Brick's fixture obey the contract would not fix the embeddings tests. Fix (a) or (b) below removes the defect: under (a) the embeddings tests' vocabulary must also be renumbered 0 to 8; under (b) the table must be sized by the id-space size.
 - The experiment Brick has its own vocabulary (`VOCAB_SIZE = 32`), so the defect doesn't reach C0.
 
 **Two possible fixes:**
@@ -137,7 +137,7 @@ The experiment manifest anticipated both questions. Under `open_questions` it as
 6. **The cost is high for small Bricks.** Round 1 has 1,093 lines of implementation, 2,141 lines of tests and 1,499 lines of contracts, documentation and manifests (all lines, blank ones included, of `src/**/*.py`, of `tests/**/*.py`, and of `*.md` plus `brick.yaml`; `pyproject.toml` isn't counted). That is about two lines of test per line of code, and 188 tests in all. §16's "when to Brick" threshold is the right brake; this is the first data point for §19's question on verification cost.
 7. **One citation is wrong.** Appendix C credits "Seemann, Consumer-Driven Contracts (Pact)".
    - Consumer-driven contracts were described by Ian Robinson in "Consumer-Driven Contracts: A Service Evolution Pattern" (martinfowler.com, 2006).
-   - Pact was first written by a team at realestate.com.au in 2013, with consultants from DiUS. I checked both online on 2026-12-26.
+   - Pact was first written in 2013 by a development team at realestate.com.au that included Ron Holshausen of DiUS ([docs.pact.io/history](https://docs.pact.io/history)). I checked both online on 2026-12-26.
    - The other references in the conversation exist under those names: Mixture-of-Modules (arXiv:2407.06677, an exact match), RetrievalAttention, CommunityKV, DAGFormer and Asymmetric Attention Heads. I didn't check that each description matches its paper.
 
 ## 6. Proposed changes to the method (all in draft v0.2)

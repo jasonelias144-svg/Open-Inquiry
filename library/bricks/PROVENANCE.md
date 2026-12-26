@@ -29,6 +29,10 @@ The source is conversation 014-13 between Jason and DeepSeek, kept in the projec
 
 **Formatting:** the method paper and plan are kept as recorded, including the flattened tables and the `·` bullets left by copying out of the conversation. The working draft v0.2 restores headings, tables, bullets and checklist boxes in Markdown and adds bold to list lead-ins, without changing any of v0.1's words, and says so in its revision history.
 
+## Jason's words
+
+The quotations of Jason in the cycle-1 report (§1), the working draft (§0), the comparison page and the guide are from his messages to Claude (AI) on 2026-12-26 asking for this section and for the documents sent back to DeepSeek. That conversation is not published.
+
 ## The records the comparison reads
 
 `earlier-practice.md` cites lines of three further records, as the copies in the project's Active-Threads folder stood when they were read on 2026-12-26. Its line numbers refer to these copies:

@@ -23,7 +23,7 @@ while i < len(L):
         else: target = brick + "/" + name
     if target:
         j = i + 1
-        while j < len(L) and not L[j].startswith("```"): 
+        while j < len(L) and not L[j].startswith("```"):
             if head_re.match(L[j]) or bare_re.match(L[j]): break
             j += 1
         if j < len(L) and L[j].startswith("```"):

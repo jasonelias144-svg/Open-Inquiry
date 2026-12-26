@@ -18,7 +18,8 @@
 ## Now
 
 - Brick programming, cycle 1 (`library/bricks/`): DeepSeek's method paper
-  v0.1 and five Bricks, built unchanged by script from record 014-13; Claude's
+  v0.1 and five Bricks, built by script from record 014-13 (unchanged, apart
+  from 29 empty `__init__.py` files); Claude's
   run and review (181 of 188 tests pass; one contract defect; the central claim
   C0 fails in all five seeds); a working draft v0.2 with nine proposed changes
   for DeepSeek to answer in cycle 2; and a comparison with the earlier Rungs,
@@ -70,6 +71,10 @@
 5. Build the Silver Tide Cove public edition, without family details, by
    script with a change log, and link it from `history/SET-ASIDE.md` once
    Jason has given his word on it (decision 0033).
+6. The bricks CI job: move to a current `actions/setup-python` major (v5 is
+   forced onto Node 24 and warns), and give the round's lock file hashes
+   (`pip-compile --generate-hashes`, installed with `--require-hashes`), so
+   that what pip installs is pinned byte for byte (C1-6).
 
 ## Open questions
 

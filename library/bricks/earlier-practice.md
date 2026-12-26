@@ -10,7 +10,7 @@ Jason describes the Brick method as grown from his atomic composition: "starting
 
 The method was in use well before the paper. Three earlier records built software one unit at a time: NeuroMod with Gemini (Rungs), Glion with Gemini (Bricks and Blocks), and Mycelia with DeepSeek (Bricks). This page records how those practices worked, sets them beside v0.1 and v0.2, and proposes further changes for cycle 2.
 
-**Citations.** "Glion" below means record 014-04, which also holds some later work beside Glion's own Bricks. (014-04:162) means record 014-04, line 162; (014-04:162, 25196) cites two lines of the same record. The 014-13 record is private for now, so its results are cited from the cycle-1 report. Where a cited line is in a collaborator's working notes, rather than their answer, the page says so.
+**Citations.** "Glion" below means record 014-04, which also holds some later work beside Glion's own Bricks. (014-04:162) means record 014-04, line 162; (014-04:162, 25196) cites two lines of the same record. All four records are private for now; line numbers refer to the copies listed in [PROVENANCE.md](PROVENANCE.md), and 014-13's results are cited from the cycle-1 report. Where a cited line is in a collaborator's working notes, rather than their answer, the page says so.
 
 ## NeuroMod: Rungs (014-01, with Gemini)
 
@@ -70,7 +70,7 @@ The method was in use well before the paper. Three earlier records built softwar
 | C1-5 Comparison claims | A comparison scored its two sides asymmetrically (014-04:27500). One-difference controls existed (014-06:6415, 6431; 014-01:23403). One state swap did nothing: it "was a no-op" (014-04:27816). | Supports, and adds an independent answer key and a check that each ablation changes something. |
 | C1-6 Hermetic means locked | "Zero External Dependencies" (014-01:16115) and "dependencies = []" (014-04:5227), so a lock file would be nearly empty; yet code used tomllib (014-04:22864) and bit_count (014-01:85011), which need newer Python versions. Mycelia gave only minimum versions (014-06:11080). | Partly contradicts as written: a lock of external packages would miss the interpreter version. |
 | C1-7 Recorded outcomes | An assertion edited after a run (014-04:12785); within v13, margins ranged from 0.15 to 0.20 (014-01:57705), and across the record from 0.10 to 0.50; Rung 72's 0.15 sits below its measured +0.180, which a 0.20 margin would have failed (014-01:55415, 55955); predicted values cited as evidence (014-06:90150). Pre-registration worked in Glion (014-04:27694, 28087). | Supports; Glion gives a working form. |
-| C1-8 Measured cost | Files, tests and bytes counted at each freeze; lines counted only late (014-01:100420, 101632); hand-kept totals drifted (014-06:3459, 11079); delivery became a cost (014-01:99324). | Supports, and adds delivery and generated counts. |
+| C1-8 Measured cost | Files, tests and bytes counted at each freeze; lines counted only late (014-01:100420, 101632); hand-kept totals drifted: 67, then 76, then 51 tests for overlapping sets of Bricks (014-06:9043, 10567, 11079); delivery became a cost (014-01:99324). | Supports, and adds delivery and generated counts. |
 | C1-9 Corrected reference | A phrase DeepSeek first wrote without attribution (014-06:17549) later appears in quotation marks as a paper's words (014-06:23014); whether the paper says it was not checked. Glion's registry matched anchors against the source (014-04:26229). | Supports, and adds a check that quoted text is in the source. |
 
 ## Candidates for cycle 2

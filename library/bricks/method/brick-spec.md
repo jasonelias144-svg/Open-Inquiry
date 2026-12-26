@@ -133,7 +133,7 @@ A Brick MUST satisfy:
 
 > **Proposed in v0.2 (C1-6).** P3 and P6: "pinned dependencies" means a lock file listing every external package with its exact version and source, named in the manifest (`lock_file`). A version range such as `torch>=2.0.0` is not pinned. Ranges remain correct for Brick-to-Brick `requires` (§10).
 >
-> *Cycle 1:* four of the five manifests declared `hermetic: true` with torch at `>=2.0.0`, listed in `requires` beside the Bricks; the fifth, tokens, has no external dependency.
+> *Cycle 1:* all five manifests declare `hermetic: true`; the four that use torch require `torch>=2.0.0`, listed in `requires` beside the Bricks, and tokens has no external dependency.
 
 > **Proposed in v0.2 (C1-2).** A new required property:
 >
@@ -372,7 +372,7 @@ Example: the gated-vs-ungated comparison in test_cell_lineage.py.
 >
 > *Cycle 1:* at seed 0 C0's baseline drifted in both mismatched cells (0.36 and 0.35); at seed 2 it drifted completely in one cell and not at all in the other (0.00 and 1.00), so its "at most 0.70" condition failed. The verdict on the baseline depended on the seed.
 
-> **Proposed in v0.2 (C1-5).** A new subsection. DeepSeek's plan raised the gap as its question 5 ("There is no clean place in the manifest schema for comparison claims"):
+> **Proposed in v0.2 (C1-5).** A new subsection. DeepSeek's plan raised the gap as its question 5 ('There is no clean place in the manifest schema for "comparison claims."'):
 >
 > ### 8.6 Comparison claims
 >
@@ -384,6 +384,8 @@ Example: the gated-vs-ungated comparison in test_cell_lineage.py.
 >    - could the treatment pass without its mechanism?
 >
 >    If the training or test data cannot tell the hypothesis from its alternative, the claim is redesigned before it is run.
+>
+> A claim MAY also list `controls`: runs that change the data or setting rather than the model, such as mixed training data, to show whether the data can separate the hypothesis from its alternative. A control is not a difference and needs no ablation.
 >
 > *Cycle 1:* the typed model differed from the baseline in three ways at once: attention mask, supervised gate and logit bias. Its training data was 100% matched, so it couldn't show whether a model follows the control token or the content. With half the training examples mismatched, a plain transformer followed the control token in every cell and every seed.
 
@@ -747,6 +749,7 @@ properties:
 >         differences: {type: array, items: {type: string}, minItems: 1}
 >         ablations: {type: array, items: {type: string}}
 >         design_check: {type: string}
+>         controls: {type: array, items: {type: string}}
 > ```
 
 ---
@@ -793,7 +796,7 @@ This specification draws on:
 
 > **Proposed in v0.2 (C1-9).** The Seemann entry becomes:
 > - Robinson (2006), "Consumer-Driven Contracts: A Service Evolution Pattern", martinfowler.com — compatibility verification.
-> - Pact, the contract-testing tool first written at realestate.com.au in 2013, with consultants from DiUS.
+> - Pact, the contract-testing tool first written in 2013 by a development team at realestate.com.au that included Ron Holshausen of DiUS (Pact's own history page, https://docs.pact.io/history).
 >
 > Checked online on 2026-12-26.
 

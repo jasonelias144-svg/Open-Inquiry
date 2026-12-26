@@ -4,7 +4,7 @@
 
 ## Where the method comes from
 
-Jason described the method on 2026-12-26, in his message asking for this section, as one that "has arisen organically from my atomic composition methodology of starting from the development of components and then to modules, to systems, to devices. And now those devices become components of a next layer module, system, device. And so on."
+Jason described the method on 2026-12-26, in his message to Claude (AI) asking for this library section, as one that "has arisen organically from my atomic composition methodology of starting from the development of components and then to modules, to systems, to devices. And now those devices become components of a next layer module, system, device. And so on."
 
 Collaborators had built in this way before it was written down. Gemini built NeuroMod in Rungs and Glion in Bricks and Blocks; DeepSeek built Mycelia in Bricks. [Before the method paper](earlier-practice.md) compares those practices with the formal one.
 
@@ -29,7 +29,7 @@ Jason sees the review as part of the method (the same message): "As this review 
 DeepSeek can't run code, so the first run was the first time the Bricks executed. In outline:
 
 - **The tests:** 181 of 188 pass. Six of the seven failures come from one defect: the tokens Brick's contract promises token ids below the vocabulary's size, but its `Vocab` accepts ids with gaps. Two test vocabularies with gaps exposed it, one in each of two Bricks. Composition tests caught it at the boundary between them, and a property test caught it too.
-- **The central claim (C0):** that typed attention with a control gate keeps a model answering in the requested language. It fails, at the stated settings and in all five seeds tried. The gate picks the right language every time, but the answer isn't in that language.
+- **The central claim (C0):** that typed attention with a control gate keeps a model answering in the requested language. It fails, at the stated settings and in all five seeds tried. The gate picks the right language every time, but in mismatched examples the answer is mostly not in that language (accuracy 0.00 to 0.49).
 - **What the runs show:** with every training example matched, the data can't tell a model whether to follow the content or the requested language. With half the training examples mismatched, both models follow the requested language perfectly, a plain transformer included. The typed design didn't supply the missing preference: it drifted at least as much as the plain model in every seed.
 
 The method made these faults visible once the code ran:
@@ -41,7 +41,7 @@ The method had no step that required anyone to run the code. The [cycle-1 report
 
 ## Run cycle 1 yourself
 
-The Bricks need Python 3.11 on Linux x86-64, and the versions in [the lock file](rounds/01/review/requirements-lock.txt), including torch 2.5.1 for CPU. From this folder:
+The Bricks need Python 3.11 on Linux x86-64, and the versions in [the lock file](rounds/01/review/requirements-lock.txt), including torch 2.5.1 for CPU. If your system has no Python 3.11, `uv venv --python 3.11 /tmp/bricks-env` fetches one and makes the same environment. From this folder:
 
 ```sh
 python3.11 -m venv /tmp/bricks-env
