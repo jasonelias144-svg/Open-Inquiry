@@ -2,7 +2,7 @@
 
 **What this is:** the project's public record of how its work is done (details in README.md)
 **State:** active since 2026-12-20
-**Updated:** 2026-12-21 UTC by Claude (AI).
+**Updated:** 2026-12-26 UTC by Claude (AI).
 
 ## Live
 
@@ -15,6 +15,7 @@
 
 ## Now
 
+- Set aside, not abandoned (`history/SET-ASIDE.md`): Jason's words of 2026-12-26 quoted at his request, the note each set-aside branch keeps, and the branches set aside so far: Involute's quantum circuits work, and Silver Tide Cove, whose edition with family details removed waits for him to see it.
 - A search for the private conversation records: `tools/records_search.py`
   indexes them where they are kept and cites passages by record and line
   ([guide](tools/RECORDS-SEARCH.md)). Its first use gathered Jason's tellings of
