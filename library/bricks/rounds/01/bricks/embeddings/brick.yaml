@@ -1,0 +1,61 @@
+name: embeddings
+version: 0.1.0
+status: draft
+owner: "typed-transformer-experiment"
+
+provides:
+  - Embedding
+  - TokenEmbedding
+  - PositionalEncoding
+  - LearnedPositionalEncoding
+
+requires:
+  - name: tokens
+    version: ">=0.1.0 <1.0.0"
+  - name: torch
+    version: ">=2.0.0"
+
+api_surface:
+  - Embedding.forward
+  - Embedding.d_model
+  - Embedding.max_len
+  - Embedding.vocab_size
+  - TokenEmbedding.forward
+  - PositionalEncoding.forward
+  - LearnedPositionalEncoding.forward
+
+invariants:
+  - "Embedding.forward(ids) has shape (batch, seq_len, d_model)"
+  - "Embedding.forward output dtype is float32"
+  - "Embedding.forward is deterministic: same input -> same output"
+  - "batch independence: embed([a, b])[i] == embed([a[i]] or [b[i]]) [0]"
+  - "padding positions do not contaminate real positions' embeddings"
+  - "Embedding.forward rejects 3D inputs and seq_len > max_len"
+
+falsifiable_claims:
+  - "Sinusoidal positional encoding assigns distinct vectors to all positions in [0, max_len)"
+
+known_limitations:
+  - "d_model must be even (sinusoidal PE requires paired sin/cos dimensions)"
+  - "Learned positional encoding is NOT covered by the injectivity claim; only sinusoidal is"
+  - "No scaling by sqrt(d_model); kept simple for experiment clarity"
+
+open_questions:
+  - "Should TokenEmbedding scale by sqrt(d_model) per Vaswani et al.?"
+  - "Should padding positions receive position encoding or zero PE?"
+
+test_command: "python -m pytest tests/ -v"
+build_command: "python -m pip install -e ."
+hermetic: true
+
+test_categories_present:
+  - unit
+  - contract
+  - property
+  - composition
+  - claims
+
+non_functional:
+  latency_budget_ms: 20
+  memory_order: "O(batch * seq_len * d_model)"
+  permissions: []

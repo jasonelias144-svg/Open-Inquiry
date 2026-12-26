@@ -1,0 +1,77 @@
+name: experiment
+version: 0.1.0
+status: draft
+owner: "typed-transformer-experiment"
+
+provides:
+  - Example
+  - generate_dataset
+  - TypedGatedModel
+  - UntypedModel
+  - train_model
+  - evaluate
+  - ExperimentReport
+  - run_experiment
+
+requires:
+  - name: torch
+    version: ">=2.0.0"
+  - name: tokens
+    version: ">=0.1.0 <1.0.0"
+  - name: embeddings
+    version: ">=0.1.0 <1.0.0"
+  - name: typed_attention
+    version: ">=0.1.0 <1.0.0"
+  - name: control_gate
+    version: ">=0.1.0 <1.0.0"
+
+api_surface:
+  - Example
+  - generate_dataset
+  - TypedGatedModel.forward
+  - TypedGatedModel.forward_with_aux
+  - UntypedModel.forward
+  - train_model
+  - evaluate
+  - ExperimentReport.save
+  - ExperimentReport.load
+  - ExperimentReport.accuracy_by_cell
+  - run_experiment
+
+invariants:
+  - "generate_dataset returns examples whose target is a content token"
+  - "TypedGatedModel.forward(ids, kind) returns logits (B, T, V)"
+  - "UntypedModel.forward(ids) returns logits (B, T, V)"
+  - "ExperimentReport has all 4 (input_lang, ctrl_lang) cells for each model"
+  - "Each accuracy is in [0, 1]"
+
+falsifiable_claims:
+  - "C0: on the synthetic task, typed+gated achieves >= 95% output-language accuracy in all 4 cells; untyped achieves >= 95% in matched cells but <= 70% in mismatched cells (>= 25pp drop)"
+
+known_limitations:
+  - "Single-token prediction, not full autoregressive generation"
+  - "Training uses 100% matched data (content_lang == ctrl_lang); mismatched only at test"
+  - "Auxiliary gate-routing loss is part of training; needed for typed+gated to learn control routing"
+  - "Untyped baseline uses kind=all-content (no control positions) to disable the firewall entirely"
+  - "Small-scale synthetic task; C0 is about this task, not natural language"
+
+open_questions:
+  - "Should training include some mismatched examples? (Trade-off: fairness vs. C0 as stated)"
+  - "Should we report content accuracy and exact accuracy alongside language accuracy?"
+  - "Does C0 hold with the same training recipe for both models, without aux loss?"
+
+test_command: "python -m pytest tests/ -v"
+build_command: "python -m pip install -e ."
+hermetic: true
+
+test_categories_present:
+  - unit
+  - contract
+  - property
+  - composition
+  - claims
+
+non_functional:
+  latency_budget_ms: 60000     # full experiment on CPU in under 60s
+  memory_order: "O(1) after training"
+  permissions: []

@@ -1,0 +1,66 @@
+name: control_gate
+version: 0.1.0
+status: draft
+owner: "typed-transformer-experiment"
+
+provides:
+  - ControlGate
+  - GateOutput
+  - extract_control_state
+
+requires:
+  - name: torch
+    version: ">=2.0.0"
+  - name: typed_attention
+    version: ">=0.1.0 <1.0.0"
+
+api_surface:
+  - ControlGate.forward
+  - ControlGate.forward_from_hidden
+  - ControlGate.top_k
+  - ControlGate.n_schemas
+  - GateOutput.scores
+  - GateOutput.selected_indices
+  - GateOutput.weights
+  - GateOutput.aux_loss
+  - GateOutput.selected_schema_names
+  - extract_control_state
+
+invariants:
+  - "extract_control_state(h, kind) has shape (B, d_model)"
+  - "extract_control_state reads only CONTROL positions (mean-pool over those)"
+  - "extract_control_state raises ValueError if no control positions"
+  - "ControlGate.forward returns GateOutput with scores (B, N), selected_indices (B, top_k), weights (B, top_k)"
+  - "weights per batch item are non-negative and sum to 1"
+  - "selected_indices per batch item has distinct entries"
+  - "Top-K tie-breaking: lower schema index wins"
+  - "ControlGate is deterministic given control_state (eval mode)"
+
+falsifiable_claims:
+  - "Schema selection (selected_indices and weights) is invariant to content-token perturbation when control tokens are held fixed (through the full typed-attention + gate pipeline)"
+
+known_limitations:
+  - "Load-balancing aux_loss uses top-1 routing fraction (approximation for top_k > 1)"
+  - "Tie-breaking relies on torch.topk's lower-index-wins behavior (stable in PyTorch 2.x, not formally guaranteed)"
+  - "No per-batch kind masks; kind is shared across batch items"
+  - "wiring metadata is returned but not enforced; Brick 5 enforces"
+
+open_questions:
+  - "Should aux_loss scale with top_k (i.e., use full routing distribution rather than top-1)?"
+  - "Should the gate support a 'no-op' schema that routes to identity (analogous to SKIP in MoM)?"
+
+test_command: "python -m pytest tests/ -v"
+build_command: "python -m pip install -e ."
+hermetic: true
+
+test_categories_present:
+  - unit
+  - contract
+  - property
+  - composition
+  - claims
+
+non_functional:
+  latency_budget_ms: 10
+  memory_order: "O(batch * n_schemas)"
+  permissions: []
