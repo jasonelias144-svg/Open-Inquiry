@@ -14,7 +14,7 @@ Some of the project's work stops before it is finished, and some ideas are never
 
 The word in brackets is his own correction, in his next message: "I meant 'we already covered substantial ground'". His message had "converts".
 
-The policy handbook records this as [decision 0033](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0033-set-aside-not-abandoned.md). It builds on [decision 0032](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0032-private-is-temporary.md): what is kept private is held only while it is examined and corrected, and then a corrected version goes public. Personal or financial data, other people's privacy and security stay private for good, and so does what others hold rights to, unless they allow it.
+The policy handbook records this as [decision 0033](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0033-set-aside-not-abandoned.md). It builds on [decision 0032](https://github.com/jasonelias144-svg/policy-handbook/blob/main/decisions/0032-private-is-temporary.md): what is kept private is held only while it is examined and corrected, and then a corrected version goes public. Personal or financial data, other people's privacy and security stay private for good, and so does what others hold rights to, unless they allow it. Anything Jason asks to hold back stays private for as long as he asks.
 
 ## Keeping a line of work so it can be taken up again
 
